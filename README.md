@@ -15,20 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 21:20 UTC
+## Latest list — 2026-11-28 22:19 UTC
 
-New packages created between 2026-11-28 20:19 UTC and 2026-11-28 21:20 UTC.
+New packages created between 2026-11-28 21:20 UTC and 2026-11-28 22:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-28T21-20-59-591817Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-28T22-19-53-120913Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-28 20:22:43 | [stijnhau/moderation-bundle](https://www.nuget.org/packages/stijnhau%2Fmoderation-bundle) | v0.1.1 |  | User moderation for Symfony apps: temporary or permanent bans and mutes with re… |
-| 2026-11-28 20:28:58 | [atom-fm/client](https://www.nuget.org/packages/atom-fm%2Fclient) | v0.1.0 |  | Standalone Atom browser runtime for server-rendered HTML |
-| 2026-11-28 20:38:29 | [padam87/image-filter-bundle](https://www.nuget.org/packages/padam87%2Fimage-filter-bundle) | v0.1.1 | Adam Prager | Image presets (thumbnails, previews, pages of PDFs) generated on upload through… |
-| 2026-11-28 20:59:33 | [bitshost/upmvc-psr-bridge](https://www.nuget.org/packages/bitshost%2Fupmvc-psr-bridge) | v0.1.0 | Adrian D | Optional PSR-7, PSR-15, and PSR-17 bridge pack for upMVC — run external PSR-15… |
-| 2026-11-28 21:08:15 | [jaizendra-netizen/campaign-roi-report](https://www.nuget.org/packages/jaizendra-netizen%2Fcampaign-roi-report) | v1.0.0 | OneGTMLab | PHP CLI and library: spend against revenue per campaign from a CSV, with ROI, R… |
-| 2026-11-28 21:08:27 | [jaizendra-netizen/nurture-gap-finder](https://www.nuget.org/packages/jaizendra-netizen%2Fnurture-gap-finder) | v1.0.0 | OneGTMLab | PHP CLI and library: list leads whose last touch is older than the gap you allo… |
+| 2026-11-28 21:26:28 | [survos/names-bundle](https://www.nuget.org/packages/survos%2Fnames-bundle) | 2.46.4 |  | Deterministic lookups of common English given names and surnames, from a DuckDB… |
+| 2026-11-28 21:50:21 | [mettr/mettr](https://www.nuget.org/packages/mettr%2Fmettr) | v0.1.0 |  | Send a PHP app's own events to mettr, live analytics for websites and SaaS prod… |
+| 2026-11-28 21:53:14 | [chx2/steamidparser](https://www.nuget.org/packages/chx2%2Fsteamidparser) | v2.0.0 | Christopher O. Hackett | A PHP class to convert Steam Profile URLS to SteamID, Community, and UserID's |
+| 2026-11-28 22:12:59 | [johwi-studio/artisan-ui](https://www.nuget.org/packages/johwi-studio%2Fartisan-ui) | v0.1.0 | johwi-studio | A lightweight web UI to browse and run Laravel Artisan commands without the CLI. |
 
 ## Data source
 

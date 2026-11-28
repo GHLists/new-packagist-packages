@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-11-28T21:26:28Z,survos/names-bundle,2.46.4,,"Deterministic lookups of common English given names and surnames, from a DuckDB file kept locally or on S3."
+2026-11-28T21:50:21Z,mettr/mettr,v0.1.0,,"Send a PHP app's own events to mettr, live analytics for websites and SaaS products"
+2026-11-28T21:53:14Z,chx2/steamidparser,v2.0.0,Christopher O. Hackett,"A PHP class to convert Steam Profile URLS to SteamID, Community, and UserID's"
+2026-11-28T22:12:59Z,johwi-studio/artisan-ui,v0.1.0,johwi-studio,A lightweight web UI to browse and run Laravel Artisan commands without the CLI.
