@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 18:19 UTC
+## Latest list — 2026-11-28 19:21 UTC
 
-New packages created between 2026-11-28 17:20 UTC and 2026-11-28 18:19 UTC.
+New packages created between 2026-11-28 18:19 UTC and 2026-11-28 19:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-28T18-19-43-962184Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-28T19-21-59-928128Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-28 17:34:15 | [ernestdefoe/stepwise](https://www.nuget.org/packages/ernestdefoe%2Fstepwise) | 1.0.0 | Ernest Defoe | Step-by-step guides in Flarum posts: tools and materials, steps in groups with… |
-| 2026-11-28 17:58:07 | [crom/crom](https://www.nuget.org/packages/crom%2Fcrom) | 1.0.1 | Cedric Chetty | Crom: a flat-file-first CMS for Laravel. |
-| 2026-11-28 17:58:13 | [crom/starter](https://www.nuget.org/packages/crom%2Fstarter) | v1.0.0 | Cedric Chetty | Crom starter project: Laravel + Crom CMS ready for composer create-project. |
-| 2026-11-28 18:03:42 | [ernestdefoe/rosette](https://www.nuget.org/packages/ernestdefoe%2Frosette) | 1.0.0 | Ernest Defoe | Rosette: contests and game jams for Flarum. Members enter a discussion, a link,… |
+| 2026-11-28 18:30:34 | [egensolve/calls](https://www.nuget.org/packages/egensolve%2Fcalls) | 0.2.0 |  | Trusted-backend PHP client for Egensolve Calls |
+| 2026-11-28 18:37:34 | [infrangible/m2-catalog-filter-advanced](https://www.nuget.org/packages/infrangible%2Fm2-catalog-filter-advanced) | 2.0.0 | Andreas Knollmann | Lets shoppers select several values of one layered navigation filter at once, s… |
+| 2026-11-28 18:57:07 | [crom/cli](https://www.nuget.org/packages/crom%2Fcli) | v1.0.1 | Cedric Chetty | Crom CLI — create new Crom sites (like `crom new my-site`). |
 
 ## Data source
 

@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-11-28T18:30:34Z,egensolve/calls,0.2.0,,Trusted-backend PHP client for Egensolve Calls
+2026-11-28T18:37:34Z,infrangible/m2-catalog-filter-advanced,2.0.0,Andreas Knollmann,"Lets shoppers select several values of one layered navigation filter at once, shows filter values as tiles, and opens chosen filters when the page loads."
+2026-11-28T18:57:07Z,crom/cli,v1.0.1,Cedric Chetty,Crom CLI — create new Crom sites (like `crom new my-site`).
