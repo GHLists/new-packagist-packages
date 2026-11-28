@@ -15,18 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 22:19 UTC
+## Latest list — 2026-11-28 23:19 UTC
 
-New packages created between 2026-11-28 21:20 UTC and 2026-11-28 22:19 UTC.
+New packages created between 2026-11-28 22:19 UTC and 2026-11-28 23:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-28T22-19-53-120913Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-28T23-19-35-292247Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-28 21:26:28 | [survos/names-bundle](https://www.nuget.org/packages/survos%2Fnames-bundle) | 2.46.4 |  | Deterministic lookups of common English given names and surnames, from a DuckDB… |
-| 2026-11-28 21:50:21 | [mettr/mettr](https://www.nuget.org/packages/mettr%2Fmettr) | v0.1.0 |  | Send a PHP app's own events to mettr, live analytics for websites and SaaS prod… |
-| 2026-11-28 21:53:14 | [chx2/steamidparser](https://www.nuget.org/packages/chx2%2Fsteamidparser) | v2.0.0 | Christopher O. Hackett | A PHP class to convert Steam Profile URLS to SteamID, Community, and UserID's |
-| 2026-11-28 22:12:59 | [johwi-studio/artisan-ui](https://www.nuget.org/packages/johwi-studio%2Fartisan-ui) | v0.1.0 | johwi-studio | A lightweight web UI to browse and run Laravel Artisan commands without the CLI. |
+| 2026-11-28 22:26:30 | [zyberspace/yaml-surgeon](https://www.nuget.org/packages/zyberspace%2Fyaml-surgeon) | v0.1.0-alpha1 | Eric Enold | Update YAML files while preserving comments, references and formatting. |
+| 2026-11-28 22:38:47 | [jaizendra-netizen/spintax-validator](https://www.nuget.org/packages/jaizendra-netizen%2Fspintax-validator) | v1.0.0 | OneGTMLab | PHP CLI and library: check spintax in cold email copy for unbalanced braces, em… |
+| 2026-11-28 22:39:00 | [jaizendra-netizen/send-window-planner](https://www.nuget.org/packages/jaizendra-netizen%2Fsend-window-planner) | v1.0.0 | OneGTMLab | PHP CLI and library: plan UTC send slots so every contact gets your email at th… |
+| 2026-11-28 22:41:06 | [mygento/module-image](https://www.nuget.org/packages/mygento%2Fmodule-image) | 2.4.0 | Nikita Tarasov | Magento 2 Image Resize Module for GraphQL, PWA and native frontend |
+| 2026-11-28 22:51:17 | [le-pave/press-topics](https://www.nuget.org/packages/le-pave%2Fpress-topics) | v0.1.0 |  | Transparent topic classification of press articles with a weighted dictionary:… |
+| 2026-11-28 23:08:35 | [4rn0/statamic-captains-log](https://www.nuget.org/packages/4rn0%2Fstatamic-captains-log) | v1.0.0 | Arno Hoogma | Clear, specific commit messages for Statamic's Git integration: built from what… |
+| 2026-11-28 23:09:29 | [mage-os/module-agentic](https://www.nuget.org/packages/mage-os%2Fmodule-agentic) | 1.0.0 | Mark Rees | Agentic commerce discovery: the Universal Commerce Protocol (UCP) business prof… |
 
 ## Data source
 

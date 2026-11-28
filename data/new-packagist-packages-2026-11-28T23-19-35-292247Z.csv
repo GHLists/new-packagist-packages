@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-11-28T22:26:30Z,zyberspace/yaml-surgeon,v0.1.0-alpha1,Eric Enold,"Update YAML files while preserving comments, references and formatting."
+2026-11-28T22:38:47Z,jaizendra-netizen/spintax-validator,v1.0.0,OneGTMLab,"PHP CLI and library: check spintax in cold email copy for unbalanced braces, empty options, one-option groups and deep nesting, and count the variants."
+2026-11-28T22:39:00Z,jaizendra-netizen/send-window-planner,v1.0.0,OneGTMLab,"PHP CLI and library: plan UTC send slots so every contact gets your email at the same local hour, from a CSV of contacts and UTC offsets."
+2026-11-28T22:41:06Z,mygento/module-image,2.4.0,Nikita Tarasov,"Magento 2 Image Resize Module for GraphQL, PWA and native frontend"
+2026-11-28T22:51:17Z,le-pave/press-topics,v0.1.0,,"Transparent topic classification of press articles with a weighted dictionary: no AI service, no third party, every result explained."
+2026-11-28T23:08:35Z,4rn0/statamic-captains-log,v1.0.0,Arno Hoogma,"Clear, specific commit messages for Statamic's Git integration: built from what changed, optionally summarised by AI."
+2026-11-28T23:09:29Z,mage-os/module-agentic,1.0.0,Mark Rees,Agentic commerce discovery: the Universal Commerce Protocol (UCP) business profile at /.well-known/ucp
