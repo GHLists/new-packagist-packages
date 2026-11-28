@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-11-28T17:34:15Z,ernestdefoe/stepwise,1.0.0,Ernest Defoe,"Step-by-step guides in Flarum posts: tools and materials, steps in groups with time and cost, tips and warnings, a full-screen reading mode that remembers your place, and a guide library. Works with Scribe, FoF Rich Text and the plain composer."
+2026-11-28T17:58:07Z,crom/crom,1.0.1,Cedric Chetty,Crom: a flat-file-first CMS for Laravel.
+2026-11-28T17:58:13Z,crom/starter,v1.0.0,Cedric Chetty,Crom starter project: Laravel + Crom CMS ready for composer create-project.
+2026-11-28T18:03:42Z,ernestdefoe/rosette,1.0.0,Ernest Defoe,"Rosette: contests and game jams for Flarum. Members enter a discussion, a link, a file or a Garage build; judges and the community score them on weighted criteria; winners get a podium, category awards and prizes."

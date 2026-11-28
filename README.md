@@ -15,21 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 17:20 UTC
+## Latest list — 2026-11-28 18:19 UTC
 
-New packages created between 2026-11-28 16:20 UTC and 2026-11-28 17:20 UTC.
+New packages created between 2026-11-28 17:20 UTC and 2026-11-28 18:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-28T17-20-03-867725Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-28T18-19-43-962184Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-28 16:34:49 | [egensolve/intelligence](https://www.nuget.org/packages/egensolve%2Fintelligence) | 0.2.0 |  | Egensolve Intelligence client for PHP |
-| 2026-11-28 16:45:32 | [altlimit/altengine](https://www.nuget.org/packages/altlimit%2Faltengine) | v0.1.0 | altlimit | Official PHP SDK for altengine - managed datastore, search, and realtime channe… |
-| 2026-11-28 16:50:06 | [growtask/simflex-file-manager](https://www.nuget.org/packages/growtask%2Fsimflex-file-manager) | v1.0.0 | pf; Denis Glushkov; Arseniy K… | Файловый менеджер для PHP-сайтов: окно выбора и управления файлами каталога заг… |
-| 2026-11-28 16:50:06 | [simflex/file-manager](https://www.nuget.org/packages/simflex%2Ffile-manager) | v1.0.0 | pf; Denis Glushkov; Arseniy K… | Файловый менеджер для PHP-сайтов: окно выбора и управления файлами каталога заг… |
-| 2026-11-28 17:04:16 | [ernestdefoe/callboard](https://www.nuget.org/packages/ernestdefoe%2Fcallboard) | 1.0.0 | Ernest Defoe | Callboard: a light sticky-note board where members post collaboration calls (lo… |
-| 2026-11-28 17:05:42 | [ernestdefoe/mayfly](https://www.nuget.org/packages/ernestdefoe%2Fmayfly) | 1.0.0 | Ernest Defoe | Disappearing messages for Flarum's Messages: a timer for each conversation, cou… |
-| 2026-11-28 17:06:30 | [ernestdefoe/livery](https://www.nuget.org/packages/ernestdefoe%2Flivery) | 1.0.0 | Ernest Defoe | Colors for every Flarum tag: generate a palette for all of them at once, readab… |
+| 2026-11-28 17:34:15 | [ernestdefoe/stepwise](https://www.nuget.org/packages/ernestdefoe%2Fstepwise) | 1.0.0 | Ernest Defoe | Step-by-step guides in Flarum posts: tools and materials, steps in groups with… |
+| 2026-11-28 17:58:07 | [crom/crom](https://www.nuget.org/packages/crom%2Fcrom) | 1.0.1 | Cedric Chetty | Crom: a flat-file-first CMS for Laravel. |
+| 2026-11-28 17:58:13 | [crom/starter](https://www.nuget.org/packages/crom%2Fstarter) | v1.0.0 | Cedric Chetty | Crom starter project: Laravel + Crom CMS ready for composer create-project. |
+| 2026-11-28 18:03:42 | [ernestdefoe/rosette](https://www.nuget.org/packages/ernestdefoe%2Frosette) | 1.0.0 | Ernest Defoe | Rosette: contests and game jams for Flarum. Members enter a discussion, a link,… |
 
 ## Data source
 
