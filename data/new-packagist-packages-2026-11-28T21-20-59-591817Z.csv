@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-11-28T20:22:43Z,stijnhau/moderation-bundle,v0.1.1,,"User moderation for Symfony apps: temporary or permanent bans and mutes with reasons, admin role changes, an audit log, and ban enforcement at login and mid-session."
+2026-11-28T20:28:58Z,atom-fm/client,v0.1.0,,Standalone Atom browser runtime for server-rendered HTML
+2026-11-28T20:38:29Z,padam87/image-filter-bundle,v0.1.1,Adam Prager,"Image presets (thumbnails, previews, pages of PDFs) generated on upload through Messenger, with optional mutool, rsvg-convert, Ghostscript and ffmpeg preloaders in front of Imagick."
+2026-11-28T20:59:33Z,bitshost/upmvc-psr-bridge,v0.1.0,Adrian D,"Optional PSR-7, PSR-15, and PSR-17 bridge pack for upMVC — run external PSR-15 middleware or PSR-7 handlers while keeping the upMVC kernel zero-dependency KISS."
+2026-11-28T21:08:15Z,jaizendra-netizen/campaign-roi-report,v1.0.0,OneGTMLab,"PHP CLI and library: spend against revenue per campaign from a CSV, with ROI, ROAS and a verdict against the ROAS target you set."
+2026-11-28T21:08:27Z,jaizendra-netizen/nurture-gap-finder,v1.0.0,OneGTMLab,"PHP CLI and library: list leads whose last touch is older than the gap you allow for their stage, biggest overrun first."

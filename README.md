@@ -15,21 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 20:19 UTC
+## Latest list — 2026-11-28 21:20 UTC
 
-New packages created between 2026-11-28 19:21 UTC and 2026-11-28 20:19 UTC.
+New packages created between 2026-11-28 20:19 UTC and 2026-11-28 21:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-28T20-19-56-395839Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-28T21-20-59-591817Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-28 19:36:40 | [php-io-extensions/avkit](https://www.nuget.org/packages/php-io-extensions%2Favkit) | v0.11.3 | Project Saturn Studios, LLC | 1:1 PHP bindings of AVFoundation, AVFAudio, AVKit, CoreMedia and CoreVideo, as… |
-| 2026-11-28 19:41:27 | [bitshost/upmvc-jobs-pack](https://www.nuget.org/packages/bitshost%2Fupmvc-jobs-pack) | v0.1.0 | Adrian D | Lightweight DB-backed background jobs & cron worker pack for upMVC (works stand… |
-| 2026-11-28 19:41:31 | [bitshost/upmvc-files-pack](https://www.nuget.org/packages/bitshost%2Fupmvc-files-pack) | v0.1.0 | Adrian D | Private file storage, MIME/size validation, and HMAC signed downloads for upMVC… |
-| 2026-11-28 19:41:43 | [jovian/venusian-avkit](https://www.nuget.org/packages/jovian%2Fvenusian-avkit) | 0.11.3 | Angel Gonzalez | A media player for Venusian on AVFoundation and AVKit: an AVPlayer shown in an… |
-| 2026-11-28 19:42:59 | [stijnhau/messaging-bundle](https://www.nuget.org/packages/stijnhau%2Fmessaging-bundle) | v0.1.0 |  | Private messages between users for Symfony apps: inbox, sent box, read state, p… |
-| 2026-11-28 19:55:17 | [medicoassassino/laravel-bale-wallet](https://www.nuget.org/packages/medicoassassino%2Flaravel-bale-wallet) | v1.0.0 |  | Laravel 12+ package for Bale Messenger E-Wallet & In-App Payments (sendInvoice,… |
-| 2026-11-28 20:11:31 | [tracewick/psr-15](https://www.nuget.org/packages/tracewick%2Fpsr-15) | v1.0.0-rc.1 |  | PSR-15 middleware for profiling PHP HTTP requests with Tracewick. |
+| 2026-11-28 20:22:43 | [stijnhau/moderation-bundle](https://www.nuget.org/packages/stijnhau%2Fmoderation-bundle) | v0.1.1 |  | User moderation for Symfony apps: temporary or permanent bans and mutes with re… |
+| 2026-11-28 20:28:58 | [atom-fm/client](https://www.nuget.org/packages/atom-fm%2Fclient) | v0.1.0 |  | Standalone Atom browser runtime for server-rendered HTML |
+| 2026-11-28 20:38:29 | [padam87/image-filter-bundle](https://www.nuget.org/packages/padam87%2Fimage-filter-bundle) | v0.1.1 | Adam Prager | Image presets (thumbnails, previews, pages of PDFs) generated on upload through… |
+| 2026-11-28 20:59:33 | [bitshost/upmvc-psr-bridge](https://www.nuget.org/packages/bitshost%2Fupmvc-psr-bridge) | v0.1.0 | Adrian D | Optional PSR-7, PSR-15, and PSR-17 bridge pack for upMVC — run external PSR-15… |
+| 2026-11-28 21:08:15 | [jaizendra-netizen/campaign-roi-report](https://www.nuget.org/packages/jaizendra-netizen%2Fcampaign-roi-report) | v1.0.0 | OneGTMLab | PHP CLI and library: spend against revenue per campaign from a CSV, with ROI, R… |
+| 2026-11-28 21:08:27 | [jaizendra-netizen/nurture-gap-finder](https://www.nuget.org/packages/jaizendra-netizen%2Fnurture-gap-finder) | v1.0.0 | OneGTMLab | PHP CLI and library: list leads whose last touch is older than the gap you allo… |
 
 ## Data source
 
