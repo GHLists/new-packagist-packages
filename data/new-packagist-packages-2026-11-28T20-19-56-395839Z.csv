@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-11-28T19:36:40Z,php-io-extensions/avkit,v0.11.3,"Project Saturn Studios, LLC","1:1 PHP bindings of AVFoundation, AVFAudio, AVKit, CoreMedia and CoreVideo, as classes and functions named after their native counterparts"
+2026-11-28T19:41:27Z,bitshost/upmvc-jobs-pack,v0.1.0,Adrian D,Lightweight DB-backed background jobs & cron worker pack for upMVC (works standalone or with upmvc-saas-pack; zero Redis required).
+2026-11-28T19:41:31Z,bitshost/upmvc-files-pack,v0.1.0,Adrian D,"Private file storage, MIME/size validation, and HMAC signed downloads for upMVC (works standalone or with upmvc-saas-pack; never stores uploads under public/)."
+2026-11-28T19:41:43Z,jovian/venusian-avkit,0.11.3,Angel Gonzalez,"A media player for Venusian on AVFoundation and AVKit: an AVPlayer shown in an AVPlayerView, through ext-avkit."
+2026-11-28T19:42:59Z,stijnhau/messaging-bundle,v0.1.0,,"Private messages between users for Symfony apps: inbox, sent box, read state, per-side deletion and moderation."
+2026-11-28T19:55:17Z,medicoassassino/laravel-bale-wallet,v1.0.0,,"Laravel 12+ package for Bale Messenger E-Wallet & In-App Payments (sendInvoice, createInvoiceLink, answerPreCheckoutQuery, inquireTransaction, Webhooks)."
+2026-11-28T20:11:31Z,tracewick/psr-15,v1.0.0-rc.1,,PSR-15 middleware for profiling PHP HTTP requests with Tracewick.

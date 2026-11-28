@@ -15,17 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 19:21 UTC
+## Latest list — 2026-11-28 20:19 UTC
 
-New packages created between 2026-11-28 18:19 UTC and 2026-11-28 19:21 UTC.
+New packages created between 2026-11-28 19:21 UTC and 2026-11-28 20:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-28T19-21-59-928128Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-28T20-19-56-395839Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-28 18:30:34 | [egensolve/calls](https://www.nuget.org/packages/egensolve%2Fcalls) | 0.2.0 |  | Trusted-backend PHP client for Egensolve Calls |
-| 2026-11-28 18:37:34 | [infrangible/m2-catalog-filter-advanced](https://www.nuget.org/packages/infrangible%2Fm2-catalog-filter-advanced) | 2.0.0 | Andreas Knollmann | Lets shoppers select several values of one layered navigation filter at once, s… |
-| 2026-11-28 18:57:07 | [crom/cli](https://www.nuget.org/packages/crom%2Fcli) | v1.0.1 | Cedric Chetty | Crom CLI — create new Crom sites (like `crom new my-site`). |
+| 2026-11-28 19:36:40 | [php-io-extensions/avkit](https://www.nuget.org/packages/php-io-extensions%2Favkit) | v0.11.3 | Project Saturn Studios, LLC | 1:1 PHP bindings of AVFoundation, AVFAudio, AVKit, CoreMedia and CoreVideo, as… |
+| 2026-11-28 19:41:27 | [bitshost/upmvc-jobs-pack](https://www.nuget.org/packages/bitshost%2Fupmvc-jobs-pack) | v0.1.0 | Adrian D | Lightweight DB-backed background jobs & cron worker pack for upMVC (works stand… |
+| 2026-11-28 19:41:31 | [bitshost/upmvc-files-pack](https://www.nuget.org/packages/bitshost%2Fupmvc-files-pack) | v0.1.0 | Adrian D | Private file storage, MIME/size validation, and HMAC signed downloads for upMVC… |
+| 2026-11-28 19:41:43 | [jovian/venusian-avkit](https://www.nuget.org/packages/jovian%2Fvenusian-avkit) | 0.11.3 | Angel Gonzalez | A media player for Venusian on AVFoundation and AVKit: an AVPlayer shown in an… |
+| 2026-11-28 19:42:59 | [stijnhau/messaging-bundle](https://www.nuget.org/packages/stijnhau%2Fmessaging-bundle) | v0.1.0 |  | Private messages between users for Symfony apps: inbox, sent box, read state, p… |
+| 2026-11-28 19:55:17 | [medicoassassino/laravel-bale-wallet](https://www.nuget.org/packages/medicoassassino%2Flaravel-bale-wallet) | v1.0.0 |  | Laravel 12+ package for Bale Messenger E-Wallet & In-App Payments (sendInvoice,… |
+| 2026-11-28 20:11:31 | [tracewick/psr-15](https://www.nuget.org/packages/tracewick%2Fpsr-15) | v1.0.0-rc.1 |  | PSR-15 middleware for profiling PHP HTTP requests with Tracewick. |
 
 ## Data source
 
