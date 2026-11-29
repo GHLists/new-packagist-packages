@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-11-29T15:29:30Z,haztakki-yritys/recordings,v0.1,,"Recordings gives your Eloquent models a complete history. Every edit becomes a new version, attributed to the user who made it, and nothing is lost until it leaves the Recycle Bin."
+2026-11-29T15:50:48Z,spline/http,v0.1.0,Maarten Thiebou,PSR-7 HTTP message implementation with additional utilities
+2026-11-29T16:08:21Z,nubos/starterkit,v1.59.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."

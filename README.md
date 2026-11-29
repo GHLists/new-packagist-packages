@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 15:19 UTC
+## Latest list — 2026-11-29 16:21 UTC
 
-New packages created between 2026-11-29 14:20 UTC and 2026-11-29 15:19 UTC.
+New packages created between 2026-11-29 15:19 UTC and 2026-11-29 16:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T15-19-22-954304Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T16-21-07-939974Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 14:31:54 | [uams-web/aether-pages](https://www.nuget.org/packages/uams-web%2Faether-pages) | v0.1.0 | UAMS Web Services; Josh Daugh… | The pages collection for UAMS Statamic sites: its blueprint, fieldsets and beha… |
-| 2026-11-29 14:40:17 | [klobanov/webman-cycle-orm](https://www.nuget.org/packages/klobanov%2Fwebman-cycle-orm) | v1.0.0 | Lobanov Kirill | Cycle ORM integration for webman: coroutine-safe Database/ORM, versioned migrat… |
-| 2026-11-29 14:48:00 | [yii2-extensions/csv-export](https://www.nuget.org/packages/yii2-extensions%2Fcsv-export) | 0.1.0 | Wilmer Arambula | Yii2 extension data export to CSV file |
-| 2026-11-29 15:09:19 | [fronx/laravel-permission-migrations](https://www.nuget.org/packages/fronx%2Flaravel-permission-migrations) | v0.1.0 | Fronx Team | Versioned, reversible permission migrations for spatie/laravel-permission, run… |
+| 2026-11-29 15:29:30 | [haztakki-yritys/recordings](https://www.nuget.org/packages/haztakki-yritys%2Frecordings) | v0.1 |  | Recordings gives your Eloquent models a complete history. Every edit becomes a… |
+| 2026-11-29 15:50:48 | [spline/http](https://www.nuget.org/packages/spline%2Fhttp) | v0.1.0 | Maarten Thiebou | PSR-7 HTTP message implementation with additional utilities |
+| 2026-11-29 16:08:21 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.59.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
 
 ## Data source
 
