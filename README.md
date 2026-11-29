@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 20:22 UTC
+## Latest list — 2026-11-29 21:19 UTC
 
-New packages created between 2026-11-29 19:21 UTC and 2026-11-29 20:22 UTC.
+New packages created between 2026-11-29 20:22 UTC and 2026-11-29 21:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T20-22-10-853274Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T21-19-39-353641Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 19:21:29 | [solidping/solidping](https://www.nuget.org/packages/solidping%2Fsolidping) | v0.1.0 |  | Official PHP SDK for SolidPing: manage checks, incidents and status pages from… |
-| 2026-11-29 19:27:48 | [uams-web/aether-clinical](https://www.nuget.org/packages/uams-web%2Faether-clinical) | v0.1.0 | UAMS Web Services; Josh Daugh… | The clinical collections, the clinical provider layer and the Find a Doc blocks… |
-| 2026-11-29 20:05:27 | [paulrbrt/nord-single-egress](https://www.nuget.org/packages/paulrbrt%2Fnord-single-egress) | v0.1.0 |  | One egress process for a single-device VPN account: shared login gate, warm tun… |
+| 2026-11-29 20:22:34 | [mettr/laravel](https://www.nuget.org/packages/mettr%2Flaravel) | v0.1.1 |  | Send a Laravel app's page views, events, errors and sign-ins to mettr, live |
+| 2026-11-29 20:27:20 | [haztakki-yritys/guppi](https://www.nuget.org/packages/haztakki-yritys%2Fguppi) | v0.1 |  | Guppi is a friendly command line for deploying applications with Kamal. It runs… |
 
 ## Data source
 
