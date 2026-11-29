@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 03:20 UTC
+## Latest list — 2026-11-29 04:20 UTC
 
-New packages created between 2026-11-29 02:20 UTC and 2026-11-29 03:20 UTC.
+New packages created between 2026-11-29 03:20 UTC and 2026-11-29 04:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T03-20-32-222093Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T04-20-47-448573Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 02:24:59 | [uams-web/aether-reusable-content](https://www.nuget.org/packages/uams-web%2Faether-reusable-content) | v0.1.0 | UAMS Web Services; Josh Daugh… | Reusable content for UAMS Statamic sites, packaged as a Statamic add-on. |
-| 2026-11-29 02:35:54 | [uams-web/aether-campus](https://www.nuget.org/packages/uams-web%2Faether-campus) | v0.1.0 | UAMS Web Services; Josh Daugh… | Facilities, buildings and parking for Statamic, with address and parking resolv… |
-| 2026-11-29 02:38:41 | [uams-web/aether-posts](https://www.nuget.org/packages/uams-web%2Faether-posts) | v0.1.0 | UAMS Web Services; Josh Daugh… | Posts, post categories and post tags for Statamic sites. |
-| 2026-11-29 02:40:42 | [jeffersongoncalves/laravel-ip-reputation](https://www.nuget.org/packages/jeffersongoncalves%2Flaravel-ip-reputation) | 1.1.0 | Jefferson Gonçalves | Check IP address reputation (VirusTotal) from Laravel, with free-tier rate limi… |
-| 2026-11-29 02:44:50 | [uams-web/aether-calculators](https://www.nuget.org/packages/uams-web%2Faether-calculators) | v0.1.0 | UAMS Web Services; Josh Daugh… | Calculators for Statamic: the calculators collection and its tools, as an add-o… |
+| 2026-11-29 03:35:31 | [jaizendra-netizen/objection-handling-report](https://www.nuget.org/packages/jaizendra-netizen%2Fobjection-handling-report) | v1.0.0 | OneGTMLab | PHP CLI and library: count the sales objections in a CSV you labelled, and show… |
+| 2026-11-29 03:35:44 | [jaizendra-netizen/next-step-hygiene-report](https://www.nuget.org/packages/jaizendra-netizen%2Fnext-step-hygiene-report) | v1.0.0 | OneGTMLab | PHP CLI and library: check a CSV of open deals for missing, undated and overdue… |
+| 2026-11-29 03:49:12 | [uams-web/aether-logo-list](https://www.nuget.org/packages/uams-web%2Faether-logo-list) | v0.1.0 | UAMS Web Services; Josh Daugh… | A Statamic add-on for the logo list items collection and its category and label… |
+| 2026-11-29 03:51:50 | [nocustpay/nocustpay-php](https://www.nuget.org/packages/nocustpay%2Fnocustpay-php) | v1.0.0 |  | PHP SDK for the NoCustPay crypto payment API. |
 
 ## Data source
 

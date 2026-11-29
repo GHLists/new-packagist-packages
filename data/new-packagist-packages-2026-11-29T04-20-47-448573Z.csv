@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-11-29T03:35:31Z,jaizendra-netizen/objection-handling-report,v1.0.0,OneGTMLab,"PHP CLI and library: count the sales objections in a CSV you labelled, and show per objection who handled it (agent, human or nobody) and how often the conversation went on."
+2026-11-29T03:35:44Z,jaizendra-netizen/next-step-hygiene-report,v1.0.0,OneGTMLab,"PHP CLI and library: check a CSV of open deals for missing, undated and overdue next steps, and show which owners have the most deals that need attention."
+2026-11-29T03:49:12Z,uams-web/aether-logo-list,v0.1.0,UAMS Web Services; Josh Daugherty,"A Statamic add-on for the logo list items collection and its category and label collections, shared across UAMS sites."
+2026-11-29T03:51:50Z,nocustpay/nocustpay-php,v1.0.0,,PHP SDK for the NoCustPay crypto payment API.
