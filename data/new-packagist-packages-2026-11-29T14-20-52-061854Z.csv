@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-11-29T13:29:06Z,bazzastyle/bazzauserbot,1.1.1,,"Framework per userbot Telegram sopra MadelineProto, con API in stile BazzaBot."
+2026-11-29T13:37:27Z,andrexdd/discussion-export,v1.0.0,andre,"Export any discussion as Markdown, HTML or PDF. One click, no dependencies."
+2026-11-29T13:38:28Z,lucassdoro/filament-sheetpilot,v1.0.0,Lucas Dóro,"Excel and CSV import action for Filament, compatible with the eightynine/filament-excel-import API."
+2026-11-29T13:42:12Z,delgraf/module-option-image-scope,v1.0.0,Delgraf,"Store view scoped option value images for MageWorx Advanced Product Options on Magento 2: a different set of images (main image replacement, overlay, swatch, tooltip) for each store view, with fallback to the default set"
+2026-11-29T13:49:59Z,lumiza/image-captcha,1.4.0,LuMiza,独立可用的图形验证码 / 点选验证码 / 逻辑验证码组件，无框架依赖；统一门面按类型分派，支持 PDO、Db、内存等多种存储驱动。
+2026-11-29T14:05:06Z,pulmonata/eet,1.1.0,Jiri Smach; Pulmonata,"PHP 8.4+ client for Czech EET 2.0 (interface 4.1) with sale validation, SOAP/WS-Security signing, submission, and signed response validation"
