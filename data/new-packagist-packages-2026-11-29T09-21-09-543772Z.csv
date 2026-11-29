@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-11-29T08:31:38Z,jaizendra-netizen/talk-listen-ratio,1.0.0,OneGTMLab,"PHP CLI and library: add up the seconds each speaker talked per call from a CSV you give, and show the rep's share of the talk time against minimum and maximum shares you set."
+2026-11-29T08:31:39Z,jaizendra-netizen/website-domain-cleaner,1.0.0,OneGTMLab,"PHP CLI and library: turn the website column of a CSV into plain domains with fixed string steps (no network, no public suffix list), and list the rows that end up with the same domain."
+2026-11-29T08:45:23Z,programster/web-push-wrapper,0.1.0,Stuart Page,"Send push notifications to browsers and installed web apps, as a small, type-safe wrapper around minishlink/web-push."
+2026-11-29T08:53:35Z,damoscky/ecommerce,v1.0.1,Damilola Akinwunmi,Adds the ecommerce package to package.app
+2026-11-29T09:08:33Z,socialdept/atp-host,v0.1.0,,Host your users' AT Protocol accounts on a PDS your Laravel app runs

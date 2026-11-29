@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 08:21 UTC
+## Latest list — 2026-11-29 09:21 UTC
 
-New packages created between 2026-11-29 07:21 UTC and 2026-11-29 08:21 UTC.
+New packages created between 2026-11-29 08:21 UTC and 2026-11-29 09:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T08-21-12-258222Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T09-21-09-543772Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 07:23:42 | [jaizendra-netizen/linkedin-url-normalizer](https://www.nuget.org/packages/jaizendra-netizen%2Flinkedin-url-normalizer) | 1.0.0 | OneGTMLab | PHP CLI and library: reshape LinkedIn profile URLs in a CSV into one canonical… |
-| 2026-11-29 07:23:43 | [jaizendra-netizen/email-readability-score](https://www.nuget.org/packages/jaizendra-netizen%2Femail-readability-score) | 1.0.0 | OneGTMLab | PHP CLI and library: give each email body in a CSV a rough Flesch reading ease… |
-| 2026-11-29 07:28:23 | [klsoft/auth-session](https://www.nuget.org/packages/klsoft%2Fauth-session) | 1.0.0 |  | Session based authentication |
-| 2026-11-29 08:09:49 | [programster/webauthn-wrapper](https://www.nuget.org/packages/programster%2Fwebauthn-wrapper) | 0.1.0 | Stuart Page | Passkey (WebAuthn) registration and sign-in, as a small, type-safe wrapper arou… |
+| 2026-11-29 08:31:38 | [jaizendra-netizen/talk-listen-ratio](https://www.nuget.org/packages/jaizendra-netizen%2Ftalk-listen-ratio) | 1.0.0 | OneGTMLab | PHP CLI and library: add up the seconds each speaker talked per call from a CSV… |
+| 2026-11-29 08:31:39 | [jaizendra-netizen/website-domain-cleaner](https://www.nuget.org/packages/jaizendra-netizen%2Fwebsite-domain-cleaner) | 1.0.0 | OneGTMLab | PHP CLI and library: turn the website column of a CSV into plain domains with f… |
+| 2026-11-29 08:45:23 | [programster/web-push-wrapper](https://www.nuget.org/packages/programster%2Fweb-push-wrapper) | 0.1.0 | Stuart Page | Send push notifications to browsers and installed web apps, as a small, type-sa… |
+| 2026-11-29 08:53:35 | [damoscky/ecommerce](https://www.nuget.org/packages/damoscky%2Fecommerce) | v1.0.1 | Damilola Akinwunmi | Adds the ecommerce package to package.app |
+| 2026-11-29 09:08:33 | [socialdept/atp-host](https://www.nuget.org/packages/socialdept%2Fatp-host) | v0.1.0 |  | Host your users' AT Protocol accounts on a PDS your Laravel app runs |
 
 ## Data source
 
