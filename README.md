@@ -15,18 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 10:18 UTC
+## Latest list — 2026-11-29 11:19 UTC
 
-New packages created between 2026-11-29 09:21 UTC and 2026-11-29 10:18 UTC.
+New packages created between 2026-11-29 10:18 UTC and 2026-11-29 11:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T10-18-44-811639Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T11-19-12-819944Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 09:35:11 | [infonyte/magento-search](https://www.nuget.org/packages/infonyte%2Fmagento-search) | 3.0.1 |  | Semantic search for Magento 2 powered by the Infonyte search API |
-| 2026-11-29 09:35:37 | [infonyte/magento-search-elasticsuite](https://www.nuget.org/packages/infonyte%2Fmagento-search-elasticsuite) | 3.0.1 |  | Smile ElasticSuite integration of the Infonyte semantic search for Magento 2 |
-| 2026-11-29 09:59:06 | [meismem/ethio-kit](https://www.nuget.org/packages/meismem%2Fethio-kit) | v0.6.2 | meismeM | Zero-dependency Ethiopian developer and creator kit for PHP (Calendar, Ge'ez Nu… |
-| 2026-11-29 10:12:21 | [markhutsefluts/phpmailer-diagnose](https://www.nuget.org/packages/markhutsefluts%2Fphpmailer-diagnose) | v1.0.0 | markhutsefluts | Step-by-step SMTP diagnostics for PHPMailer: DNS, connection, TLS certificate,… |
+| 2026-11-29 10:44:43 | [alareqi/filament-ai-assistant](https://www.nuget.org/packages/alareqi%2Ffilament-ai-assistant) | 1.0.0 |  | A panel assistant that prepares reviewable changes through existing Filament re… |
+| 2026-11-29 10:51:37 | [review-automation/magento2-reviews](https://www.nuget.org/packages/review-automation%2Fmagento2-reviews) | 0.1.0-beta.1 | William James Wright; Review… | Configurable Magento 2 review requests, customer feedback, product review email… |
+| 2026-11-29 10:59:28 | [sec/cmselements](https://www.nuget.org/packages/sec%2Fcmselements) | 1.0.3 | Stefan Eik Christiansen | Additional CMS blocks and elements. |
+| 2026-11-29 11:06:20 | [airsoft-defense/connector](https://www.nuget.org/packages/airsoft-defense%2Fconnector) | v0.1.0 | Airsoft Defence Ltd. | PHP SDK for the Airsoft Defence API |
 
 ## Data source
 

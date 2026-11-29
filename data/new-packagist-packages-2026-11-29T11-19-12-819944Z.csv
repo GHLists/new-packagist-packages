@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-11-29T10:44:43Z,alareqi/filament-ai-assistant,1.0.0,,A panel assistant that prepares reviewable changes through existing Filament resource forms.
+2026-11-29T10:51:37Z,review-automation/magento2-reviews,0.1.0-beta.1,William James Wright; Review Automation contributors,"Configurable Magento 2 review requests, customer feedback, product review emails and historical-order campaigns."
+2026-11-29T10:59:28Z,sec/cmselements,1.0.3,Stefan Eik Christiansen,Additional CMS blocks and elements.
+2026-11-29T11:06:20Z,airsoft-defense/connector,v0.1.0,Airsoft Defence Ltd.,PHP SDK for the Airsoft Defence API
