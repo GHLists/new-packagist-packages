@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-11-29T12:40:52Z,klobanov/webman-cycle-orm,v1.0.0,Lobanov Kirill,"Cycle ORM integration for webman: coroutine-safe Database/ORM, versioned migrations (cycle/migrations) and an extensible SOLID architecture"
+2026-11-29T12:54:15Z,kuiper/kuiper,v0.9.0,Ye Wenbin,The Kuiper PHP framework
+2026-11-29T13:01:43Z,whappy/whappy-php,v0.1.0,,SDK PHP oficial para a API pública do Whappy (WhatsApp).
+2026-11-29T13:04:42Z,tapp/tapp-filament-starter-kit,v1.0.0,,Opinionated Laravel 13 and Filament 5 starter kit from Tapp Network.
+2026-11-29T13:06:14Z,php-http/guzzle8-adapter,1.0.0,Tobias Nyholm,Guzzle 8 HTTP Adapter

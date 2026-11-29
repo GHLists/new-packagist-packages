@@ -15,19 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 12:20 UTC
+## Latest list — 2026-11-29 13:22 UTC
 
-New packages created between 2026-11-29 11:19 UTC and 2026-11-29 12:20 UTC.
+New packages created between 2026-11-29 12:20 UTC and 2026-11-29 13:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T12-20-40-662947Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T13-22-04-923011Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 11:33:16 | [basescale/spectar](https://www.nuget.org/packages/basescale%2Fspectar) | 0.0.1 | siddhantsr | spectar |
-| 2026-11-29 11:33:29 | [basescale/basescale](https://www.nuget.org/packages/basescale%2Fbasescale) | 0.0.1 | siddhantsr | basescale |
-| 2026-11-29 11:35:45 | [kcabor/kcabor-laravel](https://www.nuget.org/packages/kcabor%2Fkcabor-laravel) | v1.0.0 | Kcabor | Official Laravel package for the Kcabor Developer API: service provider, facade… |
-| 2026-11-29 11:44:49 | [drupal/mutamad_project](https://www.nuget.org/packages/drupal%2Fmutamad_project) | 1.0.0-alpha1 | iSpectra; Mutamad maintainers | Project template for the Mutamad distribution. |
-| 2026-11-29 12:13:51 | [jamframe/jamframe](https://www.nuget.org/packages/jamframe%2Fjamframe) | 0.1.0 | Alphacloud Technologies Pte L… | PHP client for the JamFrame API: render templates to images, carousels, PDFs an… |
+| 2026-11-29 12:40:52 | [klobanov/webman-cycle-orm](https://www.nuget.org/packages/klobanov%2Fwebman-cycle-orm) | v1.0.0 | Lobanov Kirill | Cycle ORM integration for webman: coroutine-safe Database/ORM, versioned migrat… |
+| 2026-11-29 12:54:15 | [kuiper/kuiper](https://www.nuget.org/packages/kuiper%2Fkuiper) | v0.9.0 | Ye Wenbin | The Kuiper PHP framework |
+| 2026-11-29 13:01:43 | [whappy/whappy-php](https://www.nuget.org/packages/whappy%2Fwhappy-php) | v0.1.0 |  | SDK PHP oficial para a API pública do Whappy (WhatsApp). |
+| 2026-11-29 13:04:42 | [tapp/tapp-filament-starter-kit](https://www.nuget.org/packages/tapp%2Ftapp-filament-starter-kit) | v1.0.0 |  | Opinionated Laravel 13 and Filament 5 starter kit from Tapp Network. |
+| 2026-11-29 13:06:14 | [php-http/guzzle8-adapter](https://www.nuget.org/packages/php-http%2Fguzzle8-adapter) | 1.0.0 | Tobias Nyholm | Guzzle 8 HTTP Adapter |
 
 ## Data source
 
