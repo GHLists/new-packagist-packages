@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 19:21 UTC
+## Latest list — 2026-11-29 20:22 UTC
 
-New packages created between 2026-11-29 18:20 UTC and 2026-11-29 19:21 UTC.
+New packages created between 2026-11-29 19:21 UTC and 2026-11-29 20:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T19-21-09-303607Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T20-22-10-853274Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 18:25:00 | [whilesmart/entitlements-revenuecat](https://www.nuget.org/packages/whilesmart%2Fentitlements-revenuecat) | 0.1.0 | Whilesmart Team | RevenueCat adapter for whilesmart/eloquent-entitlements: app store and Play pur… |
-| 2026-11-29 18:28:33 | [valerianmemsk/laravel-semantic-search](https://www.nuget.org/packages/valerianmemsk%2Flaravel-semantic-search) | v1.0.0 | Valerian Memsk | Semantic & hybrid search with native vector embeddings for Laravel on MariaDB a… |
-| 2026-11-29 18:28:54 | [metricool/mautic-housekeeping-bundle](https://www.nuget.org/packages/metricool%2Fmautic-housekeeping-bundle) | v1.0.0 | Metricool; Leuchtfeuer Digita… | Deletes old rows from Mautic's largest tables, so the database stays small |
-| 2026-11-29 18:30:05 | [abdur-rahaman/laravel-bd-payment](https://www.nuget.org/packages/abdur-rahaman%2Flaravel-bd-payment) | v1.0.1 | Abdurrahaman | Universal Laravel Payment Gateway Package for Bangladesh - bKash, Nagad, SSLCom… |
+| 2026-11-29 19:21:29 | [solidping/solidping](https://www.nuget.org/packages/solidping%2Fsolidping) | v0.1.0 |  | Official PHP SDK for SolidPing: manage checks, incidents and status pages from… |
+| 2026-11-29 19:27:48 | [uams-web/aether-clinical](https://www.nuget.org/packages/uams-web%2Faether-clinical) | v0.1.0 | UAMS Web Services; Josh Daugh… | The clinical collections, the clinical provider layer and the Find a Doc blocks… |
+| 2026-11-29 20:05:27 | [paulrbrt/nord-single-egress](https://www.nuget.org/packages/paulrbrt%2Fnord-single-egress) | v0.1.0 |  | One egress process for a single-device VPN account: shared login gate, warm tun… |
 
 ## Data source
 

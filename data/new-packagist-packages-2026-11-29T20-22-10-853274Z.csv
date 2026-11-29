@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-11-29T19:21:29Z,solidping/solidping,v0.1.0,,"Official PHP SDK for SolidPing: manage checks, incidents and status pages from PHP"
+2026-11-29T19:27:48Z,uams-web/aether-clinical,v0.1.0,UAMS Web Services; Josh Daugherty,"The clinical collections, the clinical provider layer and the Find a Doc blocks for UAMS Statamic sites."
+2026-11-29T20:05:27Z,paulrbrt/nord-single-egress,v0.1.0,,"One egress process for a single-device VPN account: shared login gate, warm tunnel reuse, handoff and rotation, over a local socket. Keeps a NordVPN-style account within its concurrent-session and login-rate limits while many workers keep using it."
