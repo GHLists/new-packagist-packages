@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-11-29T04:25:51Z,flareia/laravel-sdk,0.2.6,FlareIA,Reports exceptions from a Laravel application to a FlareIA instance.
+2026-11-29T04:44:45Z,stougeiro/pdo-contract,v0.1.0,stougeiro,"PDO-based database contract: interfaces and enums for a dialect-agnostic model, a single-method IR-driven driver and a normalized raw/result layer, covering SQLite, MySQL and PostgreSQL."
+2026-11-29T05:02:37Z,jaizendra-netizen/signal-dedupe-window,v1.0.0,OneGTMLab,"PHP CLI and library: collapse repeated buying signals for the same account and signal type inside a day window you set, and show what is left."
+2026-11-29T05:02:49Z,jaizendra-netizen/reply-label-mix,v1.0.0,OneGTMLab,"PHP CLI and library: count the labels you gave to email replies, overall and per campaign, with an optional positive share for the labels you name."
+2026-11-29T05:07:55Z,stougeiro/router-contract,v0.1.0,stougeiro,"Minimal, declarative and performance-first routing contracts for PHP. Provides clean interfaces for route collections, route resolution and router matching, enabling modular and framework-agnostic routing architectures."

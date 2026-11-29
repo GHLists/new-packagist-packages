@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 04:20 UTC
+## Latest list — 2026-11-29 05:20 UTC
 
-New packages created between 2026-11-29 03:20 UTC and 2026-11-29 04:20 UTC.
+New packages created between 2026-11-29 04:20 UTC and 2026-11-29 05:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T04-20-47-448573Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T05-20-22-205545Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 03:35:31 | [jaizendra-netizen/objection-handling-report](https://www.nuget.org/packages/jaizendra-netizen%2Fobjection-handling-report) | v1.0.0 | OneGTMLab | PHP CLI and library: count the sales objections in a CSV you labelled, and show… |
-| 2026-11-29 03:35:44 | [jaizendra-netizen/next-step-hygiene-report](https://www.nuget.org/packages/jaizendra-netizen%2Fnext-step-hygiene-report) | v1.0.0 | OneGTMLab | PHP CLI and library: check a CSV of open deals for missing, undated and overdue… |
-| 2026-11-29 03:49:12 | [uams-web/aether-logo-list](https://www.nuget.org/packages/uams-web%2Faether-logo-list) | v0.1.0 | UAMS Web Services; Josh Daugh… | A Statamic add-on for the logo list items collection and its category and label… |
-| 2026-11-29 03:51:50 | [nocustpay/nocustpay-php](https://www.nuget.org/packages/nocustpay%2Fnocustpay-php) | v1.0.0 |  | PHP SDK for the NoCustPay crypto payment API. |
+| 2026-11-29 04:25:51 | [flareia/laravel-sdk](https://www.nuget.org/packages/flareia%2Flaravel-sdk) | 0.2.6 | FlareIA | Reports exceptions from a Laravel application to a FlareIA instance. |
+| 2026-11-29 04:44:45 | [stougeiro/pdo-contract](https://www.nuget.org/packages/stougeiro%2Fpdo-contract) | v0.1.0 | stougeiro | PDO-based database contract: interfaces and enums for a dialect-agnostic model,… |
+| 2026-11-29 05:02:37 | [jaizendra-netizen/signal-dedupe-window](https://www.nuget.org/packages/jaizendra-netizen%2Fsignal-dedupe-window) | v1.0.0 | OneGTMLab | PHP CLI and library: collapse repeated buying signals for the same account and… |
+| 2026-11-29 05:02:49 | [jaizendra-netizen/reply-label-mix](https://www.nuget.org/packages/jaizendra-netizen%2Freply-label-mix) | v1.0.0 | OneGTMLab | PHP CLI and library: count the labels you gave to email replies, overall and pe… |
+| 2026-11-29 05:07:55 | [stougeiro/router-contract](https://www.nuget.org/packages/stougeiro%2Frouter-contract) | v0.1.0 | stougeiro | Minimal, declarative and performance-first routing contracts for PHP. Provides… |
 
 ## Data source
 
