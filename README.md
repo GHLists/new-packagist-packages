@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 02:20 UTC
+## Latest list — 2026-11-29 03:20 UTC
 
-New packages created between 2026-11-29 01:19 UTC and 2026-11-29 02:20 UTC.
+New packages created between 2026-11-29 02:20 UTC and 2026-11-29 03:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T02-20-58-701021Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T03-20-32-222093Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 01:29:20 | [flareia/php-sdk](https://www.nuget.org/packages/flareia%2Fphp-sdk) | 0.1.6 | FlareIA | Report exceptions from plain PHP applications to FlareIA. |
-| 2026-11-29 01:39:58 | [noas/jwt](https://www.nuget.org/packages/noas%2Fjwt) | v0.1.0 |  | Zero-dependency native JWT verifier and signer for Noas. |
-| 2026-11-29 01:59:28 | [jaizendra-netizen/ad-creative-fatigue-check](https://www.nuget.org/packages/jaizendra-netizen%2Fad-creative-fatigue-check) | v1.0.0 | OneGTMLab | PHP CLI and library: flag the weeks where an ad creative's click-through rate d… |
-| 2026-11-29 01:59:41 | [jaizendra-netizen/ai-sdr-review-router](https://www.nuget.org/packages/jaizendra-netizen%2Fai-sdr-review-router) | v1.0.0 | OneGTMLab | PHP CLI and library: route AI-written outreach drafts to auto send or human rev… |
+| 2026-11-29 02:24:59 | [uams-web/aether-reusable-content](https://www.nuget.org/packages/uams-web%2Faether-reusable-content) | v0.1.0 | UAMS Web Services; Josh Daugh… | Reusable content for UAMS Statamic sites, packaged as a Statamic add-on. |
+| 2026-11-29 02:35:54 | [uams-web/aether-campus](https://www.nuget.org/packages/uams-web%2Faether-campus) | v0.1.0 | UAMS Web Services; Josh Daugh… | Facilities, buildings and parking for Statamic, with address and parking resolv… |
+| 2026-11-29 02:38:41 | [uams-web/aether-posts](https://www.nuget.org/packages/uams-web%2Faether-posts) | v0.1.0 | UAMS Web Services; Josh Daugh… | Posts, post categories and post tags for Statamic sites. |
+| 2026-11-29 02:40:42 | [jeffersongoncalves/laravel-ip-reputation](https://www.nuget.org/packages/jeffersongoncalves%2Flaravel-ip-reputation) | 1.1.0 | Jefferson Gonçalves | Check IP address reputation (VirusTotal) from Laravel, with free-tier rate limi… |
+| 2026-11-29 02:44:50 | [uams-web/aether-calculators](https://www.nuget.org/packages/uams-web%2Faether-calculators) | v0.1.0 | UAMS Web Services; Josh Daugh… | Calculators for Statamic: the calculators collection and its tools, as an add-o… |
 
 ## Data source
 

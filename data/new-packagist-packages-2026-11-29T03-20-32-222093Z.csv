@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-11-29T02:24:59Z,uams-web/aether-reusable-content,v0.1.0,UAMS Web Services; Josh Daugherty,"Reusable content for UAMS Statamic sites, packaged as a Statamic add-on."
+2026-11-29T02:35:54Z,uams-web/aether-campus,v0.1.0,UAMS Web Services; Josh Daugherty,"Facilities, buildings and parking for Statamic, with address and parking resolvers."
+2026-11-29T02:38:41Z,uams-web/aether-posts,v0.1.0,UAMS Web Services; Josh Daugherty,"Posts, post categories and post tags for Statamic sites."
+2026-11-29T02:40:42Z,jeffersongoncalves/laravel-ip-reputation,1.1.0,Jefferson Gonçalves,"Check IP address reputation (VirusTotal) from Laravel, with free-tier rate limits and quota tracking built in"
+2026-11-29T02:44:50Z,uams-web/aether-calculators,v0.1.0,UAMS Web Services; Josh Daugherty,"Calculators for Statamic: the calculators collection and its tools, as an add-on separate from the UAMS site."
