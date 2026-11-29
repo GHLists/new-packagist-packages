@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-11-29T11:33:16Z,basescale/spectar,0.0.1,siddhantsr,spectar
+2026-11-29T11:33:29Z,basescale/basescale,0.0.1,siddhantsr,basescale
+2026-11-29T11:35:45Z,kcabor/kcabor-laravel,v1.0.0,Kcabor,"Official Laravel package for the Kcabor Developer API: service provider, facade, webhook route with signature check and events, Artisan commands and a test fake."
+2026-11-29T11:44:49Z,drupal/mutamad_project,1.0.0-alpha1,iSpectra; Mutamad maintainers,Project template for the Mutamad distribution.
+2026-11-29T12:13:51Z,jamframe/jamframe,0.1.0,Alphacloud Technologies Pte Ltd,"PHP client for the JamFrame API: render templates to images, carousels, PDFs and MP4 videos, design templates with AI, run workflows, post to social accounts and verify webhooks."
