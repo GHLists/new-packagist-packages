@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-11-29T06:32:22Z,nishtman/laravel-insights,v1.0.0,Mohsen Mirhosseini,A reusable Laravel analytics integration package for multiple websites and providers.
+2026-11-29T06:55:50Z,openreceive/magento2-engine,v0.6.4,,"The OpenReceive PHP engine, prefixed for Magento: Bitcoin Lightning payments with your own wallet. Optional USDT, USDC, SOL and ETH swaps settle as BTC over Lightning."
+2026-11-29T06:56:11Z,openreceive/magento2-module,v0.6.4,,"Accept Bitcoin Lightning payments in Magento Open Source with your own wallet and existing database. Optional USDT, USDC, SOL and ETH swaps settle as BTC over Lightning."

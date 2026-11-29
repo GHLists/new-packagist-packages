@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 06:21 UTC
+## Latest list — 2026-11-29 07:21 UTC
 
-New packages created between 2026-11-29 05:20 UTC and 2026-11-29 06:21 UTC.
+New packages created between 2026-11-29 06:21 UTC and 2026-11-29 07:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T06-21-32-509292Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T07-21-50-632569Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 06:10:20 | [uams-web/aether-knowledge-base](https://www.nuget.org/packages/uams-web%2Faether-knowledge-base) | v0.1.0 | UAMS Web Services; Josh Daugh… | Knowledge bases and knowledge base tags for UAMS Statamic sites. |
-| 2026-11-29 06:11:12 | [jaizendra-netizen/invoice-aging-report](https://www.nuget.org/packages/jaizendra-netizen%2Finvoice-aging-report) | 1.0.0 | OneGTMLab | PHP CLI and library: bucket the open invoices in a CSV by days past due as of a… |
-| 2026-11-29 06:11:12 | [jaizendra-netizen/meeting-weekday-mix](https://www.nuget.org/packages/jaizendra-netizen%2Fmeeting-weekday-mix) | 1.0.0 | OneGTMLab | PHP CLI and library: count the meetings in a CSV per weekday, from the calendar… |
+| 2026-11-29 06:32:22 | [nishtman/laravel-insights](https://www.nuget.org/packages/nishtman%2Flaravel-insights) | v1.0.0 | Mohsen Mirhosseini | A reusable Laravel analytics integration package for multiple websites and prov… |
+| 2026-11-29 06:55:50 | [openreceive/magento2-engine](https://www.nuget.org/packages/openreceive%2Fmagento2-engine) | v0.6.4 |  | The OpenReceive PHP engine, prefixed for Magento: Bitcoin Lightning payments wi… |
+| 2026-11-29 06:56:11 | [openreceive/magento2-module](https://www.nuget.org/packages/openreceive%2Fmagento2-module) | v0.6.4 |  | Accept Bitcoin Lightning payments in Magento Open Source with your own wallet a… |
 
 ## Data source
 
