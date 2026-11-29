@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 00:22 UTC
+## Latest list — 2026-11-29 01:19 UTC
 
-New packages created between 2026-11-28 23:19 UTC and 2026-11-29 00:22 UTC.
+New packages created between 2026-11-29 00:22 UTC and 2026-11-29 01:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T00-22-07-274224Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T01-19-56-359072Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-28 23:38:07 | [angelvilaplana/module-visual-search](https://www.nuget.org/packages/angelvilaplana%2Fmodule-visual-search) | 1.0.0 |  | Search the Magento 2 catalog with a photo: image embeddings and OpenSearch k-NN… |
-| 2026-11-29 00:07:51 | [jaizendra-netizen/partner-sourced-pipeline-report](https://www.nuget.org/packages/jaizendra-netizen%2Fpartner-sourced-pipeline-report) | v1.0.0 | OneGTMLab | PHP CLI and library: split a deal list into partner-sourced and direct pipeline… |
-| 2026-11-29 00:08:04 | [jaizendra-netizen/dkim-record-check](https://www.nuget.org/packages/jaizendra-netizen%2Fdkim-record-check) | v1.0.0 | OneGTMLab | PHP CLI and library: check DKIM TXT records for tag problems, revoked keys and… |
+| 2026-11-29 00:26:32 | [noas/framework](https://www.nuget.org/packages/noas%2Fframework) | v0.1.0 |  | The zero-magic, API-first PHP 8.4+ micro-framework built for FrankenPHP, TypeSc… |
+| 2026-11-29 01:16:45 | [noas/openapi](https://www.nuget.org/packages/noas%2Fopenapi) | v0.1.0 |  | Zero-dependency OpenAPI 3.1 specification generator for Noas. |
 
 ## Data source
 
