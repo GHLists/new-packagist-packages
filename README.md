@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 07:21 UTC
+## Latest list — 2026-11-29 08:21 UTC
 
-New packages created between 2026-11-29 06:21 UTC and 2026-11-29 07:21 UTC.
+New packages created between 2026-11-29 07:21 UTC and 2026-11-29 08:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T07-21-50-632569Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T08-21-12-258222Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 06:32:22 | [nishtman/laravel-insights](https://www.nuget.org/packages/nishtman%2Flaravel-insights) | v1.0.0 | Mohsen Mirhosseini | A reusable Laravel analytics integration package for multiple websites and prov… |
-| 2026-11-29 06:55:50 | [openreceive/magento2-engine](https://www.nuget.org/packages/openreceive%2Fmagento2-engine) | v0.6.4 |  | The OpenReceive PHP engine, prefixed for Magento: Bitcoin Lightning payments wi… |
-| 2026-11-29 06:56:11 | [openreceive/magento2-module](https://www.nuget.org/packages/openreceive%2Fmagento2-module) | v0.6.4 |  | Accept Bitcoin Lightning payments in Magento Open Source with your own wallet a… |
+| 2026-11-29 07:23:42 | [jaizendra-netizen/linkedin-url-normalizer](https://www.nuget.org/packages/jaizendra-netizen%2Flinkedin-url-normalizer) | 1.0.0 | OneGTMLab | PHP CLI and library: reshape LinkedIn profile URLs in a CSV into one canonical… |
+| 2026-11-29 07:23:43 | [jaizendra-netizen/email-readability-score](https://www.nuget.org/packages/jaizendra-netizen%2Femail-readability-score) | 1.0.0 | OneGTMLab | PHP CLI and library: give each email body in a CSV a rough Flesch reading ease… |
+| 2026-11-29 07:28:23 | [klsoft/auth-session](https://www.nuget.org/packages/klsoft%2Fauth-session) | 1.0.0 |  | Session based authentication |
+| 2026-11-29 08:09:49 | [programster/webauthn-wrapper](https://www.nuget.org/packages/programster%2Fwebauthn-wrapper) | 0.1.0 | Stuart Page | Passkey (WebAuthn) registration and sign-in, as a small, type-safe wrapper arou… |
 
 ## Data source
 

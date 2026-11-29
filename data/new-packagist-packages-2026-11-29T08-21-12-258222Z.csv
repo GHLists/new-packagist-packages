@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-11-29T07:23:42Z,jaizendra-netizen/linkedin-url-normalizer,1.0.0,OneGTMLab,"PHP CLI and library: reshape LinkedIn profile URLs in a CSV into one canonical text form, classify each row and list rows that point at the same profile. Text only, no network."
+2026-11-29T07:23:43Z,jaizendra-netizen/email-readability-score,1.0.0,OneGTMLab,"PHP CLI and library: give each email body in a CSV a rough Flesch reading ease score, flag long sentences and hard-to-read bodies. Offline, a published formula, not a measure of whether an email works."
+2026-11-29T07:28:23Z,klsoft/auth-session,1.0.0,,Session based authentication
+2026-11-29T08:09:49Z,programster/webauthn-wrapper,0.1.0,Stuart Page,"Passkey (WebAuthn) registration and sign-in, as a small, type-safe wrapper around web-auth/webauthn-lib."
