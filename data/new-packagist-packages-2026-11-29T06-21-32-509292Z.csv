@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-11-29T06:10:20Z,uams-web/aether-knowledge-base,v0.1.0,UAMS Web Services; Josh Daugherty,Knowledge bases and knowledge base tags for UAMS Statamic sites.
+2026-11-29T06:11:12Z,jaizendra-netizen/invoice-aging-report,1.0.0,OneGTMLab,"PHP CLI and library: bucket the open invoices in a CSV by days past due as of a date you give, and show per bucket the count, amount and share."
+2026-11-29T06:11:12Z,jaizendra-netizen/meeting-weekday-mix,1.0.0,OneGTMLab,"PHP CLI and library: count the meetings in a CSV per weekday, from the calendar date of each, and show the share, a text bar and the mix per meeting type."
