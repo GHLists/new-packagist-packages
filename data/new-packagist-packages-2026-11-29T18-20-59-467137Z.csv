@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-11-29T17:43:48Z,laravel-tipi/schema,v0.1.0,Irakli,Declarative database schemas and safe migration generation for Laravel.
+2026-11-29T17:52:09Z,rbaezc/hexagen-app,v1.0.0,,Application skeleton for the HexaGen PHP framework.
+2026-11-29T17:54:00Z,sunnysideup/ai-llm-connector,1.0.0,Nicolaas Thiemen Francken,"Sets up a unified way to connect to google, anthropic, and the not so nice chatgpt"
+2026-11-29T17:59:49Z,abolaradev/laravel-dockerize,v1.1.0,,Docker tools for Laravel applications
+2026-11-29T18:03:16Z,sunnysideup/slideshowblock,1.0.0,Nicolaas Thiemen Francken,Adds an elemental block to your Silverstripe website that looks like a slideshow.
+2026-11-29T18:09:41Z,klxm/consent_kit_base,2.0.0-beta.1,KLXM Crossmedia GmbH and contributors,"Consent management core shared by KLXM Studio and REDAXO (consent_kit): checked service presets, CSP-safe delivery, accessible banner web component, 2-click placeholders, Google Consent Mode v2, GPC, proof log without IP address"
+2026-11-29T18:09:44Z,klxm/consent_kit,2.0.0-beta.1,Thomas Skerbis; KLXM Crossmedia GmbH,"Consent management (cookie banner) for REDAXO 6 on the shared core klxm/consent_kit_base – checked service presets, CSP without inline code, accessible web component, 2-click placeholders, Google Consent Mode v2, GPC, proof log without IP address; works with fluid and TipTap"
+2026-11-29T18:14:13Z,sad_spirit/quickform2-json-renderer,v0.1.0,Alexey Borzov,A renderer for pear/HTML_QuickForm2 serializing the form so that it can be rebuilt on client side

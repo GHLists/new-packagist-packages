@@ -15,19 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 17:21 UTC
+## Latest list — 2026-11-29 18:20 UTC
 
-New packages created between 2026-11-29 16:21 UTC and 2026-11-29 17:21 UTC.
+New packages created between 2026-11-29 17:21 UTC and 2026-11-29 18:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T17-21-20-598472Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T18-20-59-467137Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 16:21:20 | [floor9design/laravel-json-api-exceptions](https://www.nuget.org/packages/floor9design%2Flaravel-json-api-exceptions) | 1.0.0 | Rick Morice | A set of classes that allow for creating JSON API compliant objects |
-| 2026-11-29 16:33:30 | [kaio-souza/calculadora-cbs-ibs-php](https://www.nuget.org/packages/kaio-souza%2Fcalculadora-cbs-ibs-php) | v0.1.0 | Kaio Souza | Calculadora da Reforma Tributária (CBS, IBS e Imposto Seletivo) em PHP puro: re… |
-| 2026-11-29 16:54:26 | [esoul-cz/laravel-ai-connector](https://www.nuget.org/packages/esoul-cz%2Flaravel-ai-connector) | 0.1.0 |  | The OAuth 2.1 and MCP protocol layer of the eSoul AI connector for Laravel: dis… |
-| 2026-11-29 16:58:36 | [clavia-auth/clavia-php](https://www.nuget.org/packages/clavia-auth%2Fclavia-php) | v0.1.0 | Julien Guittard | The Clavia SDK for PHP: access token checks for APIs, sign-in for applications… |
-| 2026-11-29 17:16:56 | [alibabacloud/qwenb2bchat-20261127](https://www.nuget.org/packages/alibabacloud%2Fqwenb2bchat-20261127) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud QwenB2BChat (20261127) SDK Library for PHP |
+| 2026-11-29 17:43:48 | [laravel-tipi/schema](https://www.nuget.org/packages/laravel-tipi%2Fschema) | v0.1.0 | Irakli | Declarative database schemas and safe migration generation for Laravel. |
+| 2026-11-29 17:52:09 | [rbaezc/hexagen-app](https://www.nuget.org/packages/rbaezc%2Fhexagen-app) | v1.0.0 |  | Application skeleton for the HexaGen PHP framework. |
+| 2026-11-29 17:54:00 | [sunnysideup/ai-llm-connector](https://www.nuget.org/packages/sunnysideup%2Fai-llm-connector) | 1.0.0 | Nicolaas Thiemen Francken | Sets up a unified way to connect to google, anthropic, and the not so nice chat… |
+| 2026-11-29 17:59:49 | [abolaradev/laravel-dockerize](https://www.nuget.org/packages/abolaradev%2Flaravel-dockerize) | v1.1.0 |  | Docker tools for Laravel applications |
+| 2026-11-29 18:03:16 | [sunnysideup/slideshowblock](https://www.nuget.org/packages/sunnysideup%2Fslideshowblock) | 1.0.0 | Nicolaas Thiemen Francken | Adds an elemental block to your Silverstripe website that looks like a slidesho… |
+| 2026-11-29 18:09:41 | [klxm/consent_kit_base](https://www.nuget.org/packages/klxm%2Fconsent_kit_base) | 2.0.0-beta.1 | KLXM Crossmedia GmbH and cont… | Consent management core shared by KLXM Studio and REDAXO (consent_kit): checked… |
+| 2026-11-29 18:09:44 | [klxm/consent_kit](https://www.nuget.org/packages/klxm%2Fconsent_kit) | 2.0.0-beta.1 | Thomas Skerbis; KLXM Crossmed… | Consent management (cookie banner) for REDAXO 6 on the shared core klxm/consent… |
+| 2026-11-29 18:14:13 | [sad_spirit/quickform2-json-renderer](https://www.nuget.org/packages/sad_spirit%2Fquickform2-json-renderer) | v0.1.0 | Alexey Borzov | A renderer for pear/HTML_QuickForm2 serializing the form so that it can be rebu… |
 
 ## Data source
 
