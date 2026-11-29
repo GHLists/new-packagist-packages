@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-11-29T09:35:11Z,infonyte/magento-search,3.0.1,,Semantic search for Magento 2 powered by the Infonyte search API
+2026-11-29T09:35:37Z,infonyte/magento-search-elasticsuite,3.0.1,,Smile ElasticSuite integration of the Infonyte semantic search for Magento 2
+2026-11-29T09:59:06Z,meismem/ethio-kit,v0.6.2,meismeM,"Zero-dependency Ethiopian developer and creator kit for PHP (Calendar, Ge'ez Numerals, Bahire Hasab, Business Days, Ethiopic Script & IME, 14 Regions, Phones, Fayda Verhoeff, ETB Currency & Words, Payments, Webhooks & 35+ Bank Receipts)."
+2026-11-29T10:12:21Z,markhutsefluts/phpmailer-diagnose,v1.0.0,markhutsefluts,"Step-by-step SMTP diagnostics for PHPMailer: DNS, connection, TLS certificate, authentication and sender checks, with plain-language hints."

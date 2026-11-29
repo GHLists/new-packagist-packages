@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 09:21 UTC
+## Latest list — 2026-11-29 10:18 UTC
 
-New packages created between 2026-11-29 08:21 UTC and 2026-11-29 09:21 UTC.
+New packages created between 2026-11-29 09:21 UTC and 2026-11-29 10:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T09-21-09-543772Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T10-18-44-811639Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 08:31:38 | [jaizendra-netizen/talk-listen-ratio](https://www.nuget.org/packages/jaizendra-netizen%2Ftalk-listen-ratio) | 1.0.0 | OneGTMLab | PHP CLI and library: add up the seconds each speaker talked per call from a CSV… |
-| 2026-11-29 08:31:39 | [jaizendra-netizen/website-domain-cleaner](https://www.nuget.org/packages/jaizendra-netizen%2Fwebsite-domain-cleaner) | 1.0.0 | OneGTMLab | PHP CLI and library: turn the website column of a CSV into plain domains with f… |
-| 2026-11-29 08:45:23 | [programster/web-push-wrapper](https://www.nuget.org/packages/programster%2Fweb-push-wrapper) | 0.1.0 | Stuart Page | Send push notifications to browsers and installed web apps, as a small, type-sa… |
-| 2026-11-29 08:53:35 | [damoscky/ecommerce](https://www.nuget.org/packages/damoscky%2Fecommerce) | v1.0.1 | Damilola Akinwunmi | Adds the ecommerce package to package.app |
-| 2026-11-29 09:08:33 | [socialdept/atp-host](https://www.nuget.org/packages/socialdept%2Fatp-host) | v0.1.0 |  | Host your users' AT Protocol accounts on a PDS your Laravel app runs |
+| 2026-11-29 09:35:11 | [infonyte/magento-search](https://www.nuget.org/packages/infonyte%2Fmagento-search) | 3.0.1 |  | Semantic search for Magento 2 powered by the Infonyte search API |
+| 2026-11-29 09:35:37 | [infonyte/magento-search-elasticsuite](https://www.nuget.org/packages/infonyte%2Fmagento-search-elasticsuite) | 3.0.1 |  | Smile ElasticSuite integration of the Infonyte semantic search for Magento 2 |
+| 2026-11-29 09:59:06 | [meismem/ethio-kit](https://www.nuget.org/packages/meismem%2Fethio-kit) | v0.6.2 | meismeM | Zero-dependency Ethiopian developer and creator kit for PHP (Calendar, Ge'ez Nu… |
+| 2026-11-29 10:12:21 | [markhutsefluts/phpmailer-diagnose](https://www.nuget.org/packages/markhutsefluts%2Fphpmailer-diagnose) | v1.0.0 | markhutsefluts | Step-by-step SMTP diagnostics for PHPMailer: DNS, connection, TLS certificate,… |
 
 ## Data source
 
