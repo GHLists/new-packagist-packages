@@ -15,17 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 16:21 UTC
+## Latest list — 2026-11-29 17:21 UTC
 
-New packages created between 2026-11-29 15:19 UTC and 2026-11-29 16:21 UTC.
+New packages created between 2026-11-29 16:21 UTC and 2026-11-29 17:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T16-21-07-939974Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T17-21-20-598472Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 15:29:30 | [haztakki-yritys/recordings](https://www.nuget.org/packages/haztakki-yritys%2Frecordings) | v0.1 |  | Recordings gives your Eloquent models a complete history. Every edit becomes a… |
-| 2026-11-29 15:50:48 | [spline/http](https://www.nuget.org/packages/spline%2Fhttp) | v0.1.0 | Maarten Thiebou | PSR-7 HTTP message implementation with additional utilities |
-| 2026-11-29 16:08:21 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.59.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-11-29 16:21:20 | [floor9design/laravel-json-api-exceptions](https://www.nuget.org/packages/floor9design%2Flaravel-json-api-exceptions) | 1.0.0 | Rick Morice | A set of classes that allow for creating JSON API compliant objects |
+| 2026-11-29 16:33:30 | [kaio-souza/calculadora-cbs-ibs-php](https://www.nuget.org/packages/kaio-souza%2Fcalculadora-cbs-ibs-php) | v0.1.0 | Kaio Souza | Calculadora da Reforma Tributária (CBS, IBS e Imposto Seletivo) em PHP puro: re… |
+| 2026-11-29 16:54:26 | [esoul-cz/laravel-ai-connector](https://www.nuget.org/packages/esoul-cz%2Flaravel-ai-connector) | 0.1.0 |  | The OAuth 2.1 and MCP protocol layer of the eSoul AI connector for Laravel: dis… |
+| 2026-11-29 16:58:36 | [clavia-auth/clavia-php](https://www.nuget.org/packages/clavia-auth%2Fclavia-php) | v0.1.0 | Julien Guittard | The Clavia SDK for PHP: access token checks for APIs, sign-in for applications… |
+| 2026-11-29 17:16:56 | [alibabacloud/qwenb2bchat-20261127](https://www.nuget.org/packages/alibabacloud%2Fqwenb2bchat-20261127) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud QwenB2BChat (20261127) SDK Library for PHP |
 
 ## Data source
 

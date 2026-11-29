@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-11-29T16:21:20Z,floor9design/laravel-json-api-exceptions,1.0.0,Rick Morice,A set of classes that allow for creating JSON API compliant objects
+2026-11-29T16:33:30Z,kaio-souza/calculadora-cbs-ibs-php,v0.1.0,Kaio Souza,"Calculadora da Reforma Tributária (CBS, IBS e Imposto Seletivo) em PHP puro: regime regular, Simples Nacional, bases de cálculo, NFS-e, pedágio, XML dos DF-e e dados abertos, com as tabelas oficiais da Receita Federal embarcadas. Compatível com PHP >= 7.1."
+2026-11-29T16:54:26Z,esoul-cz/laravel-ai-connector,0.1.0,,"The OAuth 2.1 and MCP protocol layer of the eSoul AI connector for Laravel: discovery, client registration (CIMD and DCR), token binding to the MCP resource, scopes and the ai-connector guard, on laravel/mcp and Passport."
+2026-11-29T16:58:36Z,clavia-auth/clavia-php,v0.1.0,Julien Guittard,"The Clavia SDK for PHP: access token checks for APIs, sign-in for applications and a Management API client, on PSR-7, PSR-15, PSR-17 and PSR-18"
+2026-11-29T17:16:56Z,alibabacloud/qwenb2bchat-20261127,1.0.0,Alibaba Cloud SDK,Alibaba Cloud QwenB2BChat (20261127) SDK Library for PHP
