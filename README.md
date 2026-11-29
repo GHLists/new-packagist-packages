@@ -15,16 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 21:19 UTC
+## Latest list — 2026-11-29 22:20 UTC
 
-New packages created between 2026-11-29 20:22 UTC and 2026-11-29 21:19 UTC.
+New packages created between 2026-11-29 21:19 UTC and 2026-11-29 22:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T21-19-39-353641Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T22-20-10-0164Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 20:22:34 | [mettr/laravel](https://www.nuget.org/packages/mettr%2Flaravel) | v0.1.1 |  | Send a Laravel app's page views, events, errors and sign-ins to mettr, live |
-| 2026-11-29 20:27:20 | [haztakki-yritys/guppi](https://www.nuget.org/packages/haztakki-yritys%2Fguppi) | v0.1 |  | Guppi is a friendly command line for deploying applications with Kamal. It runs… |
+| 2026-11-29 21:44:20 | [spline/tus](https://www.nuget.org/packages/spline%2Ftus) | v0.1.0 | Maarten Thiebou | PSR-7 native server for the TUS resumable upload protocol |
+| 2026-11-29 22:01:51 | [nowo-tech/invoice-kit-bundle](https://www.nuget.org/packages/nowo-tech%2Finvoice-kit-bundle) | v0.1.0 | Héctor Franco Aceituno; Nowo.… | Tenant-aware invoicing for Symfony: issuer and numbering series per tenant, dra… |
+| 2026-11-29 22:17:43 | [grit/forms](https://www.nuget.org/packages/grit%2Fforms) | v1.0.1 | Gregor Grešak | Small form backend for static sites: CSRF, spam checks, MySQL storage, SMTP not… |
 
 ## Data source
 

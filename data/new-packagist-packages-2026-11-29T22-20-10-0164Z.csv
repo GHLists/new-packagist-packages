@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-11-29T21:44:20Z,spline/tus,v0.1.0,Maarten Thiebou,PSR-7 native server for the TUS resumable upload protocol
+2026-11-29T22:01:51Z,nowo-tech/invoice-kit-bundle,v0.1.0,Héctor Franco Aceituno; Nowo.tech,"Tenant-aware invoicing for Symfony: issuer and numbering series per tenant, drafts, gapless numbers drawn at issue, immutable issued invoices, VAT per rate group in integer minor units, a branded PDF stored with its SHA-256, sending through the host, a JSON API and agent-ready operations; off by de…"
+2026-11-29T22:17:43Z,grit/forms,v1.0.1,Gregor Grešak,"Small form backend for static sites: CSRF, spam checks, MySQL storage, SMTP notifications and a scheduled spreadsheet export."
