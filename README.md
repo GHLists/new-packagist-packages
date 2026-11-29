@@ -15,22 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 18:20 UTC
+## Latest list — 2026-11-29 19:21 UTC
 
-New packages created between 2026-11-29 17:21 UTC and 2026-11-29 18:20 UTC.
+New packages created between 2026-11-29 18:20 UTC and 2026-11-29 19:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T18-20-59-467137Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T19-21-09-303607Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 17:43:48 | [laravel-tipi/schema](https://www.nuget.org/packages/laravel-tipi%2Fschema) | v0.1.0 | Irakli | Declarative database schemas and safe migration generation for Laravel. |
-| 2026-11-29 17:52:09 | [rbaezc/hexagen-app](https://www.nuget.org/packages/rbaezc%2Fhexagen-app) | v1.0.0 |  | Application skeleton for the HexaGen PHP framework. |
-| 2026-11-29 17:54:00 | [sunnysideup/ai-llm-connector](https://www.nuget.org/packages/sunnysideup%2Fai-llm-connector) | 1.0.0 | Nicolaas Thiemen Francken | Sets up a unified way to connect to google, anthropic, and the not so nice chat… |
-| 2026-11-29 17:59:49 | [abolaradev/laravel-dockerize](https://www.nuget.org/packages/abolaradev%2Flaravel-dockerize) | v1.1.0 |  | Docker tools for Laravel applications |
-| 2026-11-29 18:03:16 | [sunnysideup/slideshowblock](https://www.nuget.org/packages/sunnysideup%2Fslideshowblock) | 1.0.0 | Nicolaas Thiemen Francken | Adds an elemental block to your Silverstripe website that looks like a slidesho… |
-| 2026-11-29 18:09:41 | [klxm/consent_kit_base](https://www.nuget.org/packages/klxm%2Fconsent_kit_base) | 2.0.0-beta.1 | KLXM Crossmedia GmbH and cont… | Consent management core shared by KLXM Studio and REDAXO (consent_kit): checked… |
-| 2026-11-29 18:09:44 | [klxm/consent_kit](https://www.nuget.org/packages/klxm%2Fconsent_kit) | 2.0.0-beta.1 | Thomas Skerbis; KLXM Crossmed… | Consent management (cookie banner) for REDAXO 6 on the shared core klxm/consent… |
-| 2026-11-29 18:14:13 | [sad_spirit/quickform2-json-renderer](https://www.nuget.org/packages/sad_spirit%2Fquickform2-json-renderer) | v0.1.0 | Alexey Borzov | A renderer for pear/HTML_QuickForm2 serializing the form so that it can be rebu… |
+| 2026-11-29 18:25:00 | [whilesmart/entitlements-revenuecat](https://www.nuget.org/packages/whilesmart%2Fentitlements-revenuecat) | 0.1.0 | Whilesmart Team | RevenueCat adapter for whilesmart/eloquent-entitlements: app store and Play pur… |
+| 2026-11-29 18:28:33 | [valerianmemsk/laravel-semantic-search](https://www.nuget.org/packages/valerianmemsk%2Flaravel-semantic-search) | v1.0.0 | Valerian Memsk | Semantic & hybrid search with native vector embeddings for Laravel on MariaDB a… |
+| 2026-11-29 18:28:54 | [metricool/mautic-housekeeping-bundle](https://www.nuget.org/packages/metricool%2Fmautic-housekeeping-bundle) | v1.0.0 | Metricool; Leuchtfeuer Digita… | Deletes old rows from Mautic's largest tables, so the database stays small |
+| 2026-11-29 18:30:05 | [abdur-rahaman/laravel-bd-payment](https://www.nuget.org/packages/abdur-rahaman%2Flaravel-bd-payment) | v1.0.1 | Abdurrahaman | Universal Laravel Payment Gateway Package for Bangladesh - bKash, Nagad, SSLCom… |
 
 ## Data source
 

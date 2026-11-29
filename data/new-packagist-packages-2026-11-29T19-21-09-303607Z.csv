@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-11-29T18:25:00Z,whilesmart/entitlements-revenuecat,0.1.0,Whilesmart Team,"RevenueCat adapter for whilesmart/eloquent-entitlements: app store and Play purchases grant the owner's plan, kept in sync from RevenueCat webhooks and its REST API v2."
+2026-11-29T18:28:33Z,valerianmemsk/laravel-semantic-search,v1.0.0,Valerian Memsk,Semantic & hybrid search with native vector embeddings for Laravel on MariaDB and MySQL
+2026-11-29T18:28:54Z,metricool/mautic-housekeeping-bundle,v1.0.0,Metricool; Leuchtfeuer Digital Marketing GmbH,"Deletes old rows from Mautic's largest tables, so the database stays small"
+2026-11-29T18:30:05Z,abdur-rahaman/laravel-bd-payment,v1.0.1,Abdurrahaman,"Universal Laravel Payment Gateway Package for Bangladesh - bKash, Nagad, SSLCommerz, ShurjoPay, AamarPay, PayStation, EPS, PortPos"
