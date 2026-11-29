@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-11-29T01:29:20Z,flareia/php-sdk,0.1.6,FlareIA,Report exceptions from plain PHP applications to FlareIA.
+2026-11-29T01:39:58Z,noas/jwt,v0.1.0,,Zero-dependency native JWT verifier and signer for Noas.
+2026-11-29T01:59:28Z,jaizendra-netizen/ad-creative-fatigue-check,v1.0.0,OneGTMLab,PHP CLI and library: flag the weeks where an ad creative's click-through rate drops below its own earlier average by more than a threshold you set.
+2026-11-29T01:59:41Z,jaizendra-netizen/ai-sdr-review-router,v1.0.0,OneGTMLab,"PHP CLI and library: route AI-written outreach drafts to auto send or human review with simple rules you set (price mention, link count, confidence, first touch)."

@@ -15,16 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 01:19 UTC
+## Latest list — 2026-11-29 02:20 UTC
 
-New packages created between 2026-11-29 00:22 UTC and 2026-11-29 01:19 UTC.
+New packages created between 2026-11-29 01:19 UTC and 2026-11-29 02:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T01-19-56-359072Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T02-20-58-701021Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 00:26:32 | [noas/framework](https://www.nuget.org/packages/noas%2Fframework) | v0.1.0 |  | The zero-magic, API-first PHP 8.4+ micro-framework built for FrankenPHP, TypeSc… |
-| 2026-11-29 01:16:45 | [noas/openapi](https://www.nuget.org/packages/noas%2Fopenapi) | v0.1.0 |  | Zero-dependency OpenAPI 3.1 specification generator for Noas. |
+| 2026-11-29 01:29:20 | [flareia/php-sdk](https://www.nuget.org/packages/flareia%2Fphp-sdk) | 0.1.6 | FlareIA | Report exceptions from plain PHP applications to FlareIA. |
+| 2026-11-29 01:39:58 | [noas/jwt](https://www.nuget.org/packages/noas%2Fjwt) | v0.1.0 |  | Zero-dependency native JWT verifier and signer for Noas. |
+| 2026-11-29 01:59:28 | [jaizendra-netizen/ad-creative-fatigue-check](https://www.nuget.org/packages/jaizendra-netizen%2Fad-creative-fatigue-check) | v1.0.0 | OneGTMLab | PHP CLI and library: flag the weeks where an ad creative's click-through rate d… |
+| 2026-11-29 01:59:41 | [jaizendra-netizen/ai-sdr-review-router](https://www.nuget.org/packages/jaizendra-netizen%2Fai-sdr-review-router) | v1.0.0 | OneGTMLab | PHP CLI and library: route AI-written outreach drafts to auto send or human rev… |
 
 ## Data source
 
