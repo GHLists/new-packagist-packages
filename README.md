@@ -15,21 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 23:19 UTC
+## Latest list — 2026-11-29 00:22 UTC
 
-New packages created between 2026-11-28 22:19 UTC and 2026-11-28 23:19 UTC.
+New packages created between 2026-11-28 23:19 UTC and 2026-11-29 00:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-28T23-19-35-292247Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-29T00-22-07-274224Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-28 22:26:30 | [zyberspace/yaml-surgeon](https://www.nuget.org/packages/zyberspace%2Fyaml-surgeon) | v0.1.0-alpha1 | Eric Enold | Update YAML files while preserving comments, references and formatting. |
-| 2026-11-28 22:38:47 | [jaizendra-netizen/spintax-validator](https://www.nuget.org/packages/jaizendra-netizen%2Fspintax-validator) | v1.0.0 | OneGTMLab | PHP CLI and library: check spintax in cold email copy for unbalanced braces, em… |
-| 2026-11-28 22:39:00 | [jaizendra-netizen/send-window-planner](https://www.nuget.org/packages/jaizendra-netizen%2Fsend-window-planner) | v1.0.0 | OneGTMLab | PHP CLI and library: plan UTC send slots so every contact gets your email at th… |
-| 2026-11-28 22:41:06 | [mygento/module-image](https://www.nuget.org/packages/mygento%2Fmodule-image) | 2.4.0 | Nikita Tarasov | Magento 2 Image Resize Module for GraphQL, PWA and native frontend |
-| 2026-11-28 22:51:17 | [le-pave/press-topics](https://www.nuget.org/packages/le-pave%2Fpress-topics) | v0.1.0 |  | Transparent topic classification of press articles with a weighted dictionary:… |
-| 2026-11-28 23:08:35 | [4rn0/statamic-captains-log](https://www.nuget.org/packages/4rn0%2Fstatamic-captains-log) | v1.0.0 | Arno Hoogma | Clear, specific commit messages for Statamic's Git integration: built from what… |
-| 2026-11-28 23:09:29 | [mage-os/module-agentic](https://www.nuget.org/packages/mage-os%2Fmodule-agentic) | 1.0.0 | Mark Rees | Agentic commerce discovery: the Universal Commerce Protocol (UCP) business prof… |
+| 2026-11-28 23:38:07 | [angelvilaplana/module-visual-search](https://www.nuget.org/packages/angelvilaplana%2Fmodule-visual-search) | 1.0.0 |  | Search the Magento 2 catalog with a photo: image embeddings and OpenSearch k-NN… |
+| 2026-11-29 00:07:51 | [jaizendra-netizen/partner-sourced-pipeline-report](https://www.nuget.org/packages/jaizendra-netizen%2Fpartner-sourced-pipeline-report) | v1.0.0 | OneGTMLab | PHP CLI and library: split a deal list into partner-sourced and direct pipeline… |
+| 2026-11-29 00:08:04 | [jaizendra-netizen/dkim-record-check](https://www.nuget.org/packages/jaizendra-netizen%2Fdkim-record-check) | v1.0.0 | OneGTMLab | PHP CLI and library: check DKIM TXT records for tag problems, revoked keys and… |
 
 ## Data source
 

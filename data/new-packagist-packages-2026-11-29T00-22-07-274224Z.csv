@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-11-28T23:38:07Z,angelvilaplana/module-visual-search,1.0.0,,Search the Magento 2 catalog with a photo: image embeddings and OpenSearch k-NN vector search.
+2026-11-29T00:07:51Z,jaizendra-netizen/partner-sourced-pipeline-report,v1.0.0,OneGTMLab,"PHP CLI and library: split a deal list into partner-sourced and direct pipeline, with open pipeline, won amount, win rate and a ranking of partners by won amount."
+2026-11-29T00:08:04Z,jaizendra-netizen/dkim-record-check,v1.0.0,OneGTMLab,"PHP CLI and library: check DKIM TXT records for tag problems, revoked keys and weak RSA keys, reading the modulus length straight from the key's DER bytes."
