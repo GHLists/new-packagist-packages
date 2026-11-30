@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-11-30T20:24:06Z,brewless/filament,v0.2.0,Coding Agency,"Publish Filament records to the Brewless edge when they are saved, with actions, a status widget and a redirects resource."
+2026-11-30T20:31:59Z,mena-ehab/laravel-inertia-toolkit,v1.1.0,Mena Ehab,"A collection of reusable tools, generators, components, and hooks for faster Laravel + Inertia.js + React development."
+2026-11-30T20:36:11Z,siberfx/laravel-log-bus,1.1.0,Selim Görmüş (siberfx),"Store every Laravel log record in a database (MongoDB, SQLite, Elasticsearch, OpenSearch, Redis or DynamoDB) instead of physical log files."
+2026-11-30T20:36:17Z,c975l/genealogy-bundle,v1.0.0,Laurent Marquet; 975L Community,"Symfony bundle for a family tree on the c975L core — the GEDCOM exported by the genealogy software imported as people, families, events, places and media, each member's own family at a glance, person sheets and a printable book redone only when its data changes. The tree itself stays in the genealo…"
+2026-11-30T20:40:40Z,infrangible/m2-catalog-product-badge,1.0.0,Andreas Knollmann,"Shows New, Sale and Sold Out badges on the product images of product lists and product pages, with the discount in percent if wanted."
+2026-11-30T20:42:11Z,turkeryildirim/laravel-api-specs,v0.1.0,Türker Yıldırım,"Auto-generate OpenAPI 3.1, AsyncAPI 3.1 and Postman specs from Laravel projects"
+2026-11-30T20:45:10Z,vidovo/pixel-php,v0.2.0,,"Send conversions, refunds and cancellations from your server to the Vidovo pixel."
+2026-11-30T20:46:30Z,owner888/php-mysql,v1.0.0,owner888,"Pure-PHP asynchronous MySQL client (caching_sha2_password, prepared statements, transactions, Fiber connection pool), powered by owner888/php-async."
