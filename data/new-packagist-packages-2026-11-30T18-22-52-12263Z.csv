@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-11-30T17:33:03Z,alibabacloud/qwencreate-20261120,1.0.0,Alibaba Cloud SDK,Alibaba Cloud QwenCreate (20261120) SDK Library for PHP
+2026-11-30T17:35:44Z,alibabacloud/waf-openapi-20170930,1.0.0,Alibaba Cloud SDK,Alibaba Cloud waf-openapi (20170930) SDK Library for PHP
+2026-11-30T17:43:58Z,runapi-ai/nemotron,v0.1.1,RunAPI,RunAPI Nemotron Composer package for PHP applications
+2026-11-30T17:46:22Z,yii2-extensions/ldap,0.1.0,,"Integrate Yii2 with LDAP for login, native models, user synchronization, and group membership management."
+2026-11-30T17:53:21Z,eugene-erg/llm-icu-i18n-translator,1.0.0,,"LLM translation provider for eugene-erg/icu-i18n-translator: one translation core, any model behind it (HTTP API, OpenAI-compatible local servers, command-line tools)"
+2026-11-30T18:07:21Z,eugene-erg/claude-icu-i18n-translator,1.0.0,,Claude translation provider for eugene-erg/icu-i18n-translator: the Anthropic API or the claude command-line tool
+2026-11-30T18:10:11Z,awcodes/critters,v1.0.0,Adam Weston,Small animated companions for Filament panels.

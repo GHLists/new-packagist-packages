@@ -15,17 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 17:20 UTC
+## Latest list — 2026-11-30 18:22 UTC
 
-New packages created between 2026-11-30 16:22 UTC and 2026-11-30 17:20 UTC.
+New packages created between 2026-11-30 17:20 UTC and 2026-11-30 18:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-30T17-20-34-330672Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-30T18-22-52-12263Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-30 16:36:20 | [survos/lecto-php](https://www.nuget.org/packages/survos%2Flecto-php) | 2.46.10 |  | PHP client for the Lecto Translation API (v2 LLM translation, batching, glossar… |
-| 2026-11-30 16:49:43 | [owner888/php-async](https://www.nuget.org/packages/owner888%2Fphp-async) | v1.0.0 |  | Zero-dependency pure-PHP Fiber runtime with pluggable scheduling, native I/O po… |
-| 2026-11-30 16:57:52 | [owlwire/filament-ai-prompter](https://www.nuget.org/packages/owlwire%2Ffilament-ai-prompter) | v1.0.0 | Owlwire | An AI assistant prompt for Filament panels: ask questions about your data, ment… |
+| 2026-11-30 17:33:03 | [alibabacloud/qwencreate-20261120](https://www.nuget.org/packages/alibabacloud%2Fqwencreate-20261120) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud QwenCreate (20261120) SDK Library for PHP |
+| 2026-11-30 17:35:44 | [alibabacloud/waf-openapi-20170930](https://www.nuget.org/packages/alibabacloud%2Fwaf-openapi-20170930) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud waf-openapi (20170930) SDK Library for PHP |
+| 2026-11-30 17:43:58 | [runapi-ai/nemotron](https://www.nuget.org/packages/runapi-ai%2Fnemotron) | v0.1.1 | RunAPI | RunAPI Nemotron Composer package for PHP applications |
+| 2026-11-30 17:46:22 | [yii2-extensions/ldap](https://www.nuget.org/packages/yii2-extensions%2Fldap) | 0.1.0 |  | Integrate Yii2 with LDAP for login, native models, user synchronization, and gr… |
+| 2026-11-30 17:53:21 | [eugene-erg/llm-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Fllm-icu-i18n-translator) | 1.0.0 |  | LLM translation provider for eugene-erg/icu-i18n-translator: one translation co… |
+| 2026-11-30 18:07:21 | [eugene-erg/claude-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Fclaude-icu-i18n-translator) | 1.0.0 |  | Claude translation provider for eugene-erg/icu-i18n-translator: the Anthropic A… |
+| 2026-11-30 18:10:11 | [awcodes/critters](https://www.nuget.org/packages/awcodes%2Fcritters) | v1.0.0 | Adam Weston | Small animated companions for Filament panels. |
 
 ## Data source
 
