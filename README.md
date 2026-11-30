@@ -15,16 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 16:22 UTC
+## Latest list — 2026-11-30 17:20 UTC
 
-New packages created between 2026-11-30 15:19 UTC and 2026-11-30 16:22 UTC.
+New packages created between 2026-11-30 16:22 UTC and 2026-11-30 17:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-30T16-22-21-467548Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-30T17-20-34-330672Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-30 15:28:18 | [nowo-tech/dns-kit-bundle](https://www.nuget.org/packages/nowo-tech%2Fdns-kit-bundle) | v0.1.0 | Héctor Franco Aceituno; Nowo.… | DNS management for multi-tenant Symfony hosts: per-tenant provider connections… |
-| 2026-11-30 16:08:11 | [infrangible/m2-catalog-product-list-sort-stock](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-list-sort-stock) | 1.0.0 | Andreas Knollmann | Moves out-of-stock products to the end of the product lists of all categories,… |
+| 2026-11-30 16:36:20 | [survos/lecto-php](https://www.nuget.org/packages/survos%2Flecto-php) | 2.46.10 |  | PHP client for the Lecto Translation API (v2 LLM translation, batching, glossar… |
+| 2026-11-30 16:49:43 | [owner888/php-async](https://www.nuget.org/packages/owner888%2Fphp-async) | v1.0.0 |  | Zero-dependency pure-PHP Fiber runtime with pluggable scheduling, native I/O po… |
+| 2026-11-30 16:57:52 | [owlwire/filament-ai-prompter](https://www.nuget.org/packages/owlwire%2Ffilament-ai-prompter) | v1.0.0 | Owlwire | An AI assistant prompt for Filament panels: ask questions about your data, ment… |
 
 ## Data source
 

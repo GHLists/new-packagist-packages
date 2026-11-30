@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-11-30T16:36:20Z,survos/lecto-php,2.46.10,,"PHP client for the Lecto Translation API (v2 LLM translation, batching, glossaries). Works with any PSR-18 HTTP client: Symfony HttpClient, Guzzle, ..."
+2026-11-30T16:49:43Z,owner888/php-async,v1.0.0,,"Zero-dependency pure-PHP Fiber runtime with pluggable scheduling, native I/O polling, non-blocking TCP/TLS sockets, DNS, futures and cancellation."
+2026-11-30T16:57:52Z,owlwire/filament-ai-prompter,v1.0.0,Owlwire,"An AI assistant prompt for Filament panels: ask questions about your data, mention records with @ and run quick actions."
