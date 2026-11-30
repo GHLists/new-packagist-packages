@@ -15,15 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 06:20 UTC
+## Latest list — 2026-11-30 07:19 UTC
 
-New packages created between 2026-11-30 05:20 UTC and 2026-11-30 06:20 UTC.
+New packages created between 2026-11-30 06:20 UTC and 2026-11-30 07:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-30T06-20-25-093987Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-30T07-19-10-903744Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-30 05:26:03 | [mcpstat/php-sdk](https://www.nuget.org/packages/mcpstat%2Fphp-sdk) | v0.3.0 |  | MCP telemetry for Metrix, with MCP SDK and Yii2 PHP-FPM integrations |
+| 2026-11-30 06:24:09 | [shadpay/sdk](https://www.nuget.org/packages/shadpay%2Fsdk) | v1.2.0 |  | Official PHP client library for the ShadPay merchant API (/v1). All amounts are… |
+| 2026-11-30 06:43:27 | [szgyds/gy-cron](https://www.nuget.org/packages/szgyds%2Fgy-cron) | v1.1.2 | szgyds | Hyperf 2.2 / 3.1 / 3.2 跨版本分布式定时任务组件：Scheduler 主动调度，Worker 注解声明任务，JSON-RPC 同步执行。 |
+| 2026-11-30 06:51:38 | [denetorus/galaxy-db-migration](https://www.nuget.org/packages/denetorus%2Fgalaxy-db-migration) | v0.1.0 |  | Database schema validation and structured migration planning. |
+| 2026-11-30 07:06:42 | [jhemmmm/laravel-worker-mail-relay](https://www.nuget.org/packages/jhemmmm%2Flaravel-worker-mail-relay) | v1.0.0 |  | Send Laravel mail through any SMTP provider from a Cloudflare Worker. |
 
 ## Data source
 
