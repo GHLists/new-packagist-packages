@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-11-30T09:25:59Z,incenar/sdk,v0.2.0,,Official PHP client for the InceNar API.
+2026-11-30T09:31:35Z,callismart/mail,v1.0.0,Callistus Nwachukwu,"Lightweight PHP 8.1+ email client: SMTP with STARTTLS/implicit TLS and PLAIN/LOGIN/CRAM-MD5/XOAUTH2 login, PHP mail(), and the Brevo, SendGrid, Mailgun, Postmark, Resend and Amazon SES APIs, behind one message and provider interface."
+2026-11-30T09:46:10Z,denetorus/galaxy-db,v0.1.0,,Independent tabular data access with a structured array query API.
+2026-11-30T09:56:30Z,smbgen/genvx,v0.15.0-beta.2,smbGEN,smbGEN GenVX — universal AI platform for Laravel applications
+2026-11-30T10:05:06Z,eekes/sulu-deepl-bundle,v0.1.0,Ewald Vanderveken,"DeepL for Sulu 3: translate a field or a whole page, article or snippet in the admin, with a log of every translation and the monthly usage"
