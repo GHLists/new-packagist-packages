@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-11-29T23:40:51Z,angelvilaplana/module-visual-search-hyva,1.0.0,,Hyvä Themes compatibility for the Magento 2 visual search module: search the catalog with a photo.
+2026-11-29T23:58:16Z,mily/magento2-ooh-widget,v0.1.1,,Mily OOH Checkout Widget for Magento 2: parcel locker and parcel shop selection in the checkout.
+2026-11-30T00:11:34Z,spline/framework,v0.1.0,Maarten Thiebou,"A lean PHP framework built on Symfony components and Doctrine ORM, with hand-wired DI, attribute routing, and first-class Inertia.js support"

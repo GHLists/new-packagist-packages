@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 22:20 UTC
+## Latest list — 2026-11-30 00:19 UTC
 
-New packages created between 2026-11-29 21:19 UTC and 2026-11-29 22:20 UTC.
+New packages created between 2026-11-29 23:21 UTC and 2026-11-30 00:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-29T22-20-10-0164Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-30T00-19-10-885748Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 21:44:20 | [spline/tus](https://www.nuget.org/packages/spline%2Ftus) | v0.1.0 | Maarten Thiebou | PSR-7 native server for the TUS resumable upload protocol |
-| 2026-11-29 22:01:51 | [nowo-tech/invoice-kit-bundle](https://www.nuget.org/packages/nowo-tech%2Finvoice-kit-bundle) | v0.1.0 | Héctor Franco Aceituno; Nowo.… | Tenant-aware invoicing for Symfony: issuer and numbering series per tenant, dra… |
-| 2026-11-29 22:17:43 | [grit/forms](https://www.nuget.org/packages/grit%2Fforms) | v1.0.1 | Gregor Grešak | Small form backend for static sites: CSRF, spam checks, MySQL storage, SMTP not… |
+| 2026-11-29 23:40:51 | [angelvilaplana/module-visual-search-hyva](https://www.nuget.org/packages/angelvilaplana%2Fmodule-visual-search-hyva) | 1.0.0 |  | Hyvä Themes compatibility for the Magento 2 visual search module: search the ca… |
+| 2026-11-29 23:58:16 | [mily/magento2-ooh-widget](https://www.nuget.org/packages/mily%2Fmagento2-ooh-widget) | v0.1.1 |  | Mily OOH Checkout Widget for Magento 2: parcel locker and parcel shop selection… |
+| 2026-11-30 00:11:34 | [spline/framework](https://www.nuget.org/packages/spline%2Fframework) | v0.1.0 | Maarten Thiebou | A lean PHP framework built on Symfony components and Doctrine ORM, with hand-wi… |
 
 ## Data source
 
