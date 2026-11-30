@@ -15,22 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 21:20 UTC
+## Latest list — 2026-11-30 22:21 UTC
 
-New packages created between 2026-11-30 20:21 UTC and 2026-11-30 21:20 UTC.
+New packages created between 2026-11-30 21:20 UTC and 2026-11-30 22:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-30T21-20-49-191771Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-30T22-21-51-170184Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-30 20:24:06 | [brewless/filament](https://www.nuget.org/packages/brewless%2Ffilament) | v0.2.0 | Coding Agency | Publish Filament records to the Brewless edge when they are saved, with actions… |
-| 2026-11-30 20:31:59 | [mena-ehab/laravel-inertia-toolkit](https://www.nuget.org/packages/mena-ehab%2Flaravel-inertia-toolkit) | v1.1.0 | Mena Ehab | A collection of reusable tools, generators, components, and hooks for faster La… |
-| 2026-11-30 20:36:11 | [siberfx/laravel-log-bus](https://www.nuget.org/packages/siberfx%2Flaravel-log-bus) | 1.1.0 | Selim Görmüş (siberfx) | Store every Laravel log record in a database (MongoDB, SQLite, Elasticsearch, O… |
-| 2026-11-30 20:36:17 | [c975l/genealogy-bundle](https://www.nuget.org/packages/c975l%2Fgenealogy-bundle) | v1.0.0 | Laurent Marquet; 975L Communi… | Symfony bundle for a family tree on the c975L core — the GEDCOM exported by the… |
-| 2026-11-30 20:40:40 | [infrangible/m2-catalog-product-badge](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-badge) | 1.0.0 | Andreas Knollmann | Shows New, Sale and Sold Out badges on the product images of product lists and… |
-| 2026-11-30 20:42:11 | [turkeryildirim/laravel-api-specs](https://www.nuget.org/packages/turkeryildirim%2Flaravel-api-specs) | v0.1.0 | Türker Yıldırım | Auto-generate OpenAPI 3.1, AsyncAPI 3.1 and Postman specs from Laravel projects |
-| 2026-11-30 20:45:10 | [vidovo/pixel-php](https://www.nuget.org/packages/vidovo%2Fpixel-php) | v0.2.0 |  | Send conversions, refunds and cancellations from your server to the Vidovo pixe… |
-| 2026-11-30 20:46:30 | [owner888/php-mysql](https://www.nuget.org/packages/owner888%2Fphp-mysql) | v1.0.0 | owner888 | Pure-PHP asynchronous MySQL client (caching_sha2_password, prepared statements,… |
+| 2026-11-30 21:38:52 | [peter9x/laravel-pwa](https://www.nuget.org/packages/peter9x%2Flaravel-pwa) | v0.1.0 | Pedro Teixeira | Friendly PWA tooling for Laravel + Inertia + React: dynamic manifest, a smart s… |
+| 2026-11-30 21:43:10 | [jemgames/game-auth](https://www.nuget.org/packages/jemgames%2Fgame-auth) | v1.0.0 |  | Local JWT verification, guards and role middleware for JEM Games backends. |
+| 2026-11-30 21:56:58 | [midnite81/prowl-notifications](https://www.nuget.org/packages/midnite81%2Fprowl-notifications) | v1.0.1 | Simon Rogers | Send notifications through the Prowl V2 and legacy V1 APIs. |
+| 2026-11-30 21:59:25 | [dmstr/webhook-bundle](https://www.nuget.org/packages/dmstr%2Fwebhook-bundle) | 0.1.0 | diemeisterei GmbH | Symfony bundle for incoming webhooks: endpoints per source (slug, encrypted wri… |
+| 2026-11-30 22:21:45 | [adachsoft/data-backup-http-target](https://www.nuget.org/packages/adachsoft%2Fdata-backup-http-target) | v0.1.0 | Arkadiusz Adach | PSR-18 HTTP backup target for remote data backup APIs. |
 
 ## Data source
 

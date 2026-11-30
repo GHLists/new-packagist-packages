@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-11-30T21:38:52Z,peter9x/laravel-pwa,v0.1.0,Pedro Teixeira,"Friendly PWA tooling for Laravel + Inertia + React: dynamic manifest, a smart service worker, icon generation and ready-to-use React hooks and components."
+2026-11-30T21:43:10Z,jemgames/game-auth,v1.0.0,,"Local JWT verification, guards and role middleware for JEM Games backends."
+2026-11-30T21:56:58Z,midnite81/prowl-notifications,v1.0.1,Simon Rogers,Send notifications through the Prowl V2 and legacy V1 APIs.
+2026-11-30T21:59:25Z,dmstr/webhook-bundle,0.1.0,diemeisterei GmbH,"Symfony bundle for incoming webhooks: endpoints per source (slug, encrypted write-only secret, IP allowlist, limits) with an audited admin API for API Platform, an event trail aligned with CloudEvents, and source adapters on the RequestParser contract of symfony/webhook, enabled per source by bundl…"
+2026-11-30T22:21:45Z,adachsoft/data-backup-http-target,v0.1.0,Arkadiusz Adach,PSR-18 HTTP backup target for remote data backup APIs.
