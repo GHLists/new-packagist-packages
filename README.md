@@ -15,19 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 22:21 UTC
+## Latest list — 2026-11-30 23:19 UTC
 
-New packages created between 2026-11-30 21:20 UTC and 2026-11-30 22:21 UTC.
+New packages created between 2026-11-30 22:21 UTC and 2026-11-30 23:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-30T22-21-51-170184Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-30T23-19-59-403221Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-30 21:38:52 | [peter9x/laravel-pwa](https://www.nuget.org/packages/peter9x%2Flaravel-pwa) | v0.1.0 | Pedro Teixeira | Friendly PWA tooling for Laravel + Inertia + React: dynamic manifest, a smart s… |
-| 2026-11-30 21:43:10 | [jemgames/game-auth](https://www.nuget.org/packages/jemgames%2Fgame-auth) | v1.0.0 |  | Local JWT verification, guards and role middleware for JEM Games backends. |
-| 2026-11-30 21:56:58 | [midnite81/prowl-notifications](https://www.nuget.org/packages/midnite81%2Fprowl-notifications) | v1.0.1 | Simon Rogers | Send notifications through the Prowl V2 and legacy V1 APIs. |
-| 2026-11-30 21:59:25 | [dmstr/webhook-bundle](https://www.nuget.org/packages/dmstr%2Fwebhook-bundle) | 0.1.0 | diemeisterei GmbH | Symfony bundle for incoming webhooks: endpoints per source (slug, encrypted wri… |
-| 2026-11-30 22:21:45 | [adachsoft/data-backup-http-target](https://www.nuget.org/packages/adachsoft%2Fdata-backup-http-target) | v0.1.0 | Arkadiusz Adach | PSR-18 HTTP backup target for remote data backup APIs. |
+| 2026-11-30 22:22:36 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.63.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-11-30 22:55:18 | [easyweek/craft-booking](https://www.nuget.org/packages/easyweek%2Fcraft-booking) | 1.0.0 | EasyWeek | Online appointment booking for Craft CMS with EasyWeek: a floating Book now but… |
+| 2026-11-30 23:08:17 | [blokbay/prestashop-payment](https://www.nuget.org/packages/blokbay%2Fprestashop-payment) | v1.2.0 | Blokbay | Blokbay crypto payments for PrestaShop: USDT, USDC, ETH, BTC and SOL paid strai… |
 
 ## Data source
 

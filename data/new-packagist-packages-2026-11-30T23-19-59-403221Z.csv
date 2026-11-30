@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-11-30T22:22:36Z,nubos/starterkit,v1.63.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-11-30T22:55:18Z,easyweek/craft-booking,1.0.0,EasyWeek,Online appointment booking for Craft CMS with EasyWeek: a floating Book now button on every page and a booking form for your Twig templates.
+2026-11-30T23:08:17Z,blokbay/prestashop-payment,v1.2.0,Blokbay,"Blokbay crypto payments for PrestaShop: USDT, USDC, ETH, BTC and SOL paid straight to the merchant's wallet, 1% per payment, no fixed costs."
