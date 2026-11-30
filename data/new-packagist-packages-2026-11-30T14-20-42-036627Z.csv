@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-11-30T13:23:48Z,butter/atlas,v0.1.0,Jasper Tey,"Unsupported, experimental, pre-1.0 PHP client for API Butter's PDF and Data APIs. No guarantees."
+2026-11-30T13:56:32Z,abdulkadir/seo-manager,1.0.1,Abdulkadir Agoliya,"All-in-one SEO Manager for Craft CMS 6. Complete metadata management, high-performance redirects, 404 monitoring, on-page SEO analysis, XML sitemaps, and JSON-LD structured data."
+2026-11-30T14:08:59Z,sleak/support,v1.0.0,Adam Alexandersson,"Shared utilities for the Sleak theme: attribute, class, and inline-style factories, color, slugs, and general helpers."
+2026-11-30T14:09:00Z,sleak/gutenberg,v1.0.0,Adam Alexandersson,"Block discovery, the editor host, and make:block for the Sleak theme."
+2026-11-30T14:09:06Z,sleak/query,v1.0.1,Adam Alexandersson,"WordPress post and term entities, query builders, and flat registration discovery for the Sleak theme."
