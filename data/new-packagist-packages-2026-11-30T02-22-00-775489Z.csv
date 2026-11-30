@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-11-30T02:05:42Z,omegaalfa/async-loop,v1.0.0,wrt,"Modern PHP async event loop with Fibers, timers, channels and native polling"
