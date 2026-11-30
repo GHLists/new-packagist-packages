@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-11-30T03:35:32Z,waitaamon/larafresco,v0.1.0,Amon Gathoka,"A Laravel filesystem disk that stores files in an Alfresco EDMS through an id-addressed document gateway, with optional write-behind uploads."
+2026-11-30T03:51:34Z,sunnysideup/password-saver,1.0.1,Nicolaas Francken,Silverstripe module that allows you to save passwords offline.
+2026-11-30T04:07:57Z,sunnysideup/migrate-from-fqcn-to-short-tablename,1.0.0,Nicolaas Thiemen Francken,"If you have bad table names (using FQCN) then this method will fix up your tables to be short table names, and migrate the data."
