@@ -15,19 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 10:20 UTC
+## Latest list — 2026-11-30 11:19 UTC
 
-New packages created between 2026-11-30 09:21 UTC and 2026-11-30 10:20 UTC.
+New packages created between 2026-11-30 10:20 UTC and 2026-11-30 11:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-30T10-20-50-723977Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-30T11-19-48-361523Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-30 09:25:59 | [incenar/sdk](https://www.nuget.org/packages/incenar%2Fsdk) | v0.2.0 |  | Official PHP client for the InceNar API. |
-| 2026-11-30 09:31:35 | [callismart/mail](https://www.nuget.org/packages/callismart%2Fmail) | v1.0.0 | Callistus Nwachukwu | Lightweight PHP 8.1+ email client: SMTP with STARTTLS/implicit TLS and PLAIN/LO… |
-| 2026-11-30 09:46:10 | [denetorus/galaxy-db](https://www.nuget.org/packages/denetorus%2Fgalaxy-db) | v0.1.0 |  | Independent tabular data access with a structured array query API. |
-| 2026-11-30 09:56:30 | [smbgen/genvx](https://www.nuget.org/packages/smbgen%2Fgenvx) | v0.15.0-beta.2 | smbGEN | smbGEN GenVX — universal AI platform for Laravel applications |
-| 2026-11-30 10:05:06 | [eekes/sulu-deepl-bundle](https://www.nuget.org/packages/eekes%2Fsulu-deepl-bundle) | v0.1.0 | Ewald Vanderveken | DeepL for Sulu 3: translate a field or a whole page, article or snippet in the… |
+| 2026-11-30 10:26:40 | [gupalo/beeperbz-client](https://www.nuget.org/packages/gupalo%2Fbeeperbz-client) | 0.1 |  | PHP client for sending plain and rich messages to a beeperbz server |
+| 2026-11-30 10:31:30 | [koderia-creative-lab/laravel-xpresspay](https://www.nuget.org/packages/koderia-creative-lab%2Flaravel-xpresspay) | v1.0.0 | Koderia Creative Lab | A modern Laravel client and driver for the XpressPay payment gateway. |
+| 2026-11-30 10:47:13 | [code-pulse/laravel](https://www.nuget.org/packages/code-pulse%2Flaravel) | v1.0.0 | Code Pulse | Send this Laravel application's source to Code Pulse for analysis. No Git crede… |
+| 2026-11-30 10:49:02 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.60.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-11-30 10:52:02 | [oxmark/oxmark](https://www.nuget.org/packages/oxmark%2Foxmark) | v0.1.0 |  | Markdown rendering with Mermaid diagrams and Shiki syntax highlighting, powered… |
+| 2026-11-30 10:53:29 | [koderia-creative-lab/laravel-squad](https://www.nuget.org/packages/koderia-creative-lab%2Flaravel-squad) | v1.0.0 | Koderia Creative Lab | A modern Laravel client and driver for the Squad (HabariPay) payment gateway. |
+| 2026-11-30 11:02:46 | [offsetwp/project-skeleton](https://www.nuget.org/packages/offsetwp%2Fproject-skeleton) | 1.0.0 | Jérôme Wohlschlegel | A WordPress project on the OffsetWP framework: core and extensions installed by… |
 
 ## Data source
 
