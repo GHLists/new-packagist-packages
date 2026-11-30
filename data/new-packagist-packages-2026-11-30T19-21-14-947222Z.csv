@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-11-30T18:24:32Z,nubos/starterkit,v1.62.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-11-30T18:50:00Z,abdur-rahaman/laravel-ai-review,v1.0.0,Abdur Rahaman,"AI-powered Laravel code review package — detect bugs, security vulnerabilities, suggest refactoring, generate PHPUnit tests, and review GitHub pull requests."
+2026-11-30T18:53:57Z,wikigods/laravel-kit,v1.0.1,wikigods,"Estandariza la configuración de proyectos Laravel: ajustes base, features y paquetes."
+2026-11-30T19:12:22Z,owner888/php-redis,v1.0.0,owner888,"Pure-PHP asynchronous Redis client (RESP2, Fiber connection pool, pipelines, transactions, Streams, Pub/Sub), powered by owner888/php-async."
