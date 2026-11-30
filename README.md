@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 00:19 UTC
+## Latest list — 2026-11-30 01:19 UTC
 
-New packages created between 2026-11-29 23:21 UTC and 2026-11-30 00:19 UTC.
+New packages created between 2026-11-30 00:19 UTC and 2026-11-30 01:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-30T00-19-10-885748Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-30T01-19-12-402707Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-29 23:40:51 | [angelvilaplana/module-visual-search-hyva](https://www.nuget.org/packages/angelvilaplana%2Fmodule-visual-search-hyva) | 1.0.0 |  | Hyvä Themes compatibility for the Magento 2 visual search module: search the ca… |
-| 2026-11-29 23:58:16 | [mily/magento2-ooh-widget](https://www.nuget.org/packages/mily%2Fmagento2-ooh-widget) | v0.1.1 |  | Mily OOH Checkout Widget for Magento 2: parcel locker and parcel shop selection… |
-| 2026-11-30 00:11:34 | [spline/framework](https://www.nuget.org/packages/spline%2Fframework) | v0.1.0 | Maarten Thiebou | A lean PHP framework built on Symfony components and Doctrine ORM, with hand-wi… |
+| 2026-11-30 00:34:08 | [mailway/mailway-mailer](https://www.nuget.org/packages/mailway%2Fmailway-mailer) | v1.0.0 | Mailway Ltd. | Mailway transport for Symfony Mailer and Laravel: send through Mailway's HTTP A… |
+| 2026-11-30 00:37:49 | [infrangible/m2-customer-address-countries](https://www.nuget.org/packages/infrangible%2Fm2-customer-address-countries) | 2.0.0 | Andreas Knollmann | Separate countries for shipping and billing addresses in the checkout and the c… |
+| 2026-11-30 00:39:06 | [lost-and-fonds/ticker-tape](https://www.nuget.org/packages/lost-and-fonds%2Fticker-tape) | v0.1.0 |  | A standalone RSS reader that preserves publisher data and reports uncertainty. |
+| 2026-11-30 00:46:07 | [klxm/nav](https://www.nuget.org/packages/klxm%2Fnav) | 1.0.0-beta.2 | Thomas Skerbis; KLXM Crossmed… | Navigation für REDAXO 6 als Baum typisierter Einträge mit Werkzeugen zum Auflös… |
 
 ## Data source
 

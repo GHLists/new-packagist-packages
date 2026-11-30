@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-11-30T00:34:08Z,mailway/mailway-mailer,v1.0.0,Mailway Ltd.,"Mailway transport for Symfony Mailer and Laravel: send through Mailway's HTTP API or SMTP relay, and verify Mailway's signed webhooks."
+2026-11-30T00:37:49Z,infrangible/m2-customer-address-countries,2.0.0,Andreas Knollmann,"Separate countries for shipping and billing addresses in the checkout and the customer account: shipping addresses in the countries of Allow Countries, billing addresses in the countries of the European Union, for example for the EU geo-blocking regulation."
+2026-11-30T00:39:06Z,lost-and-fonds/ticker-tape,v0.1.0,,A standalone RSS reader that preserves publisher data and reports uncertainty.
+2026-11-30T00:46:07Z,klxm/nav,1.0.0-beta.2,Thomas Skerbis; KLXM Crossmedia GmbH,"Navigation für REDAXO 6 als Baum typisierter Einträge mit Werkzeugen zum Auflösen – Kategorien, Artikel, Datensätze, Brotkrumen und JSON-LD; die Ausgabe bleibt bei dir"
