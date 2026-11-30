@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-11-30T08:38:29Z,ctxflow/semconv,v0.2.2,,"ctxflow semantic conventions (C1-C7): attribute name constants, generated from the registry."
+2026-11-30T08:38:31Z,ctxflow/otel,v0.2.2,,ctxflow for PHP: OpenTelemetry distribution that puts the conversation and the user on every span and exports them to ctxflow.
+2026-11-30T08:38:33Z,ctxflow/otel-prism,v0.2.2,,"ctxflow for Laravel/Prism: GenAI spans for the text and structured calls of Laravel Prism, exported to ctxflow by ctxflow/otel."
+2026-11-30T08:41:14Z,koderia-creative-lab/laravel-google-workspace,v1.0.0,Koderia Creative Lab,"A modern Laravel wrapper around google/apiclient for Google Workspace Admin Directory, Classroom, Calendar/Meet, and Drive."
+2026-11-30T08:55:57Z,run-as-root/module-agentic-commerce-protocol,0.1.0,Run_As_Root,Magento 2 Extension for the Agentic Commerce Protocol - Enable ChatGPT purchases
+2026-11-30T09:01:45Z,oxmark/oxmark-php-ext,v0.1.0,,"Native PHP extension for Comark Markdown, syntax highlighting, and Mermaid SVG."
+2026-11-30T09:01:54Z,run_as_root/ext-magento2-product-priorities,1.0.0,,This module provides a product priorities column inside Admin Products Grid.
+2026-11-30T09:02:39Z,squidweb/laravel-socialhub-client,v0.1.0,,"Laravel-client voor SocialHub: berichten publiceren en inplannen op Facebook en Instagram, statistieken ophalen en webhooks ontvangen."

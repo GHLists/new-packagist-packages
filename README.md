@@ -15,21 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 08:23 UTC
+## Latest list — 2026-11-30 09:21 UTC
 
-New packages created between 2026-11-30 07:19 UTC and 2026-11-30 08:23 UTC.
+New packages created between 2026-11-30 08:23 UTC and 2026-11-30 09:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-30T08-23-11-031065Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-30T09-21-00-17966Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-30 07:20:27 | [denetorus/galaxy-db-migration-postgres](https://www.nuget.org/packages/denetorus%2Fgalaxy-db-migration-postgres) | v0.1.0 |  | PostgreSQL implementation for GalaxyDBMigration. |
-| 2026-11-30 07:35:25 | [kuiper/console](https://www.nuget.org/packages/kuiper%2Fconsole) | v0.9.0 | Ye Wenbin | Symfony console application integration |
-| 2026-11-30 07:35:25 | [kuiper/runtime](https://www.nuget.org/packages/kuiper%2Fruntime) | v0.9.0 | Ye Wenbin | Application runtime runners (php -S, Swoole, FrankenPHP) |
-| 2026-11-30 07:48:09 | [kuiper/otel](https://www.nuget.org/packages/kuiper%2Fotel) | v0.9.0 | Ye Wenbin | OpenTelemetry metrics & traces integration |
-| 2026-11-30 07:52:43 | [koderia-creative-lab/laravel-monnify](https://www.nuget.org/packages/koderia-creative-lab%2Flaravel-monnify) | v1.0.0 | Koderia Creative Lab | A modern Laravel client and driver for the Monnify payment gateway. |
-| 2026-11-30 08:00:16 | [crea-troyes/easyframe](https://www.nuget.org/packages/crea-troyes%2Feasyframe) | V3.0.0 |  | Starter PHP procédural ultra-léger (Version 3.00). |
-| 2026-11-30 08:17:05 | [koderia-creative-lab/laravel-sendbox](https://www.nuget.org/packages/koderia-creative-lab%2Flaravel-sendbox) | v1.0.0 | Koderia Creative Lab | A modern Laravel client for the Sendbox shipping and logistics API. |
+| 2026-11-30 08:38:29 | [ctxflow/semconv](https://www.nuget.org/packages/ctxflow%2Fsemconv) | v0.2.2 |  | ctxflow semantic conventions (C1-C7): attribute name constants, generated from… |
+| 2026-11-30 08:38:31 | [ctxflow/otel](https://www.nuget.org/packages/ctxflow%2Fotel) | v0.2.2 |  | ctxflow for PHP: OpenTelemetry distribution that puts the conversation and the… |
+| 2026-11-30 08:38:33 | [ctxflow/otel-prism](https://www.nuget.org/packages/ctxflow%2Fotel-prism) | v0.2.2 |  | ctxflow for Laravel/Prism: GenAI spans for the text and structured calls of Lar… |
+| 2026-11-30 08:41:14 | [koderia-creative-lab/laravel-google-workspace](https://www.nuget.org/packages/koderia-creative-lab%2Flaravel-google-workspace) | v1.0.0 | Koderia Creative Lab | A modern Laravel wrapper around google/apiclient for Google Workspace Admin Dir… |
+| 2026-11-30 08:55:57 | [run-as-root/module-agentic-commerce-protocol](https://www.nuget.org/packages/run-as-root%2Fmodule-agentic-commerce-protocol) | 0.1.0 | Run_As_Root | Magento 2 Extension for the Agentic Commerce Protocol - Enable ChatGPT purchases |
+| 2026-11-30 09:01:45 | [oxmark/oxmark-php-ext](https://www.nuget.org/packages/oxmark%2Foxmark-php-ext) | v0.1.0 |  | Native PHP extension for Comark Markdown, syntax highlighting, and Mermaid SVG. |
+| 2026-11-30 09:01:54 | [run_as_root/ext-magento2-product-priorities](https://www.nuget.org/packages/run_as_root%2Fext-magento2-product-priorities) | 1.0.0 |  | This module provides a product priorities column inside Admin Products Grid. |
+| 2026-11-30 09:02:39 | [squidweb/laravel-socialhub-client](https://www.nuget.org/packages/squidweb%2Flaravel-socialhub-client) | v0.1.0 |  | Laravel-client voor SocialHub: berichten publiceren en inplannen op Facebook en… |
 
 ## Data source
 
