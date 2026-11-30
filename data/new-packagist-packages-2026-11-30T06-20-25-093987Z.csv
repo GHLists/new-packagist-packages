@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-11-30T05:26:03Z,mcpstat/php-sdk,v0.3.0,,"MCP telemetry for Metrix, with MCP SDK and Yii2 PHP-FPM integrations"

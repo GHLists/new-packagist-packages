@@ -15,17 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 04:21 UTC
+## Latest list — 2026-11-30 06:20 UTC
 
-New packages created between 2026-11-30 03:21 UTC and 2026-11-30 04:21 UTC.
+New packages created between 2026-11-30 05:20 UTC and 2026-11-30 06:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-30T04-21-37-697753Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-30T06-20-25-093987Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-30 03:35:32 | [waitaamon/larafresco](https://www.nuget.org/packages/waitaamon%2Flarafresco) | v0.1.0 | Amon Gathoka | A Laravel filesystem disk that stores files in an Alfresco EDMS through an id-a… |
-| 2026-11-30 03:51:34 | [sunnysideup/password-saver](https://www.nuget.org/packages/sunnysideup%2Fpassword-saver) | 1.0.1 | Nicolaas Francken | Silverstripe module that allows you to save passwords offline. |
-| 2026-11-30 04:07:57 | [sunnysideup/migrate-from-fqcn-to-short-tablename](https://www.nuget.org/packages/sunnysideup%2Fmigrate-from-fqcn-to-short-tablename) | 1.0.0 | Nicolaas Thiemen Francken | If you have bad table names (using FQCN) then this method will fix up your tabl… |
+| 2026-11-30 05:26:03 | [mcpstat/php-sdk](https://www.nuget.org/packages/mcpstat%2Fphp-sdk) | v0.3.0 |  | MCP telemetry for Metrix, with MCP SDK and Yii2 PHP-FPM integrations |
 
 ## Data source
 
