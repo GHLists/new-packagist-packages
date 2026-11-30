@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-11-30T19:24:11Z,kaushalbro/quick-laravel-saas,0.1.0,,"All-in-one modular Laravel 5.5-16+ multi-tenant SaaS engine, billing, subscriptions, org/branch RBAC, and self-contained Developer Center."
+2026-11-30T20:03:15Z,pepperfm/sloyka-core,v0.1.0,,Declarative application composition
+2026-11-30T20:03:16Z,pepperfm/sloyka-http,v0.1.0,,HTTP entrypoint for the framework
+2026-11-30T20:03:17Z,pepperfm/sloyka-routing,v0.1.0,,Explicit routing and native HTTP kernel integration
+2026-11-30T20:03:18Z,pepperfm/sloyka-frontend,v0.1.0,,Explicit Inertia page rendering and Vite assets
+2026-11-30T20:03:19Z,pepperfm/sloyka-session,v0.1.0,,Explicit native session lifecycle and stateful CSRF
+2026-11-30T20:03:20Z,pepperfm/sloyka-database,v0.1.0,,Optional native PostgreSQL DBAL connection and explicit lifecycle
+2026-11-30T20:03:21Z,pepperfm/sloyka-types,v0.1.0,,Opt-in development-time PHP to TypeScript contracts
+2026-11-30T20:03:24Z,pepperfm/sloyka-installer,v0.1.0,,Sloyka project installer

@@ -15,18 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 19:21 UTC
+## Latest list — 2026-11-30 20:21 UTC
 
-New packages created between 2026-11-30 18:22 UTC and 2026-11-30 19:21 UTC.
+New packages created between 2026-11-30 19:21 UTC and 2026-11-30 20:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-30T19-21-14-947222Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-30T20-21-25-344149Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-30 18:24:32 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.62.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-11-30 18:50:00 | [abdur-rahaman/laravel-ai-review](https://www.nuget.org/packages/abdur-rahaman%2Flaravel-ai-review) | v1.0.0 | Abdur Rahaman | AI-powered Laravel code review package — detect bugs, security vulnerabilities,… |
-| 2026-11-30 18:53:57 | [wikigods/laravel-kit](https://www.nuget.org/packages/wikigods%2Flaravel-kit) | v1.0.1 | wikigods | Estandariza la configuración de proyectos Laravel: ajustes base, features y paq… |
-| 2026-11-30 19:12:22 | [owner888/php-redis](https://www.nuget.org/packages/owner888%2Fphp-redis) | v1.0.0 | owner888 | Pure-PHP asynchronous Redis client (RESP2, Fiber connection pool, pipelines, tr… |
+| 2026-11-30 19:24:11 | [kaushalbro/quick-laravel-saas](https://www.nuget.org/packages/kaushalbro%2Fquick-laravel-saas) | 0.1.0 |  | All-in-one modular Laravel 5.5-16+ multi-tenant SaaS engine, billing, subscript… |
+| 2026-11-30 20:03:15 | [pepperfm/sloyka-core](https://www.nuget.org/packages/pepperfm%2Fsloyka-core) | v0.1.0 |  | Declarative application composition |
+| 2026-11-30 20:03:16 | [pepperfm/sloyka-http](https://www.nuget.org/packages/pepperfm%2Fsloyka-http) | v0.1.0 |  | HTTP entrypoint for the framework |
+| 2026-11-30 20:03:17 | [pepperfm/sloyka-routing](https://www.nuget.org/packages/pepperfm%2Fsloyka-routing) | v0.1.0 |  | Explicit routing and native HTTP kernel integration |
+| 2026-11-30 20:03:18 | [pepperfm/sloyka-frontend](https://www.nuget.org/packages/pepperfm%2Fsloyka-frontend) | v0.1.0 |  | Explicit Inertia page rendering and Vite assets |
+| 2026-11-30 20:03:19 | [pepperfm/sloyka-session](https://www.nuget.org/packages/pepperfm%2Fsloyka-session) | v0.1.0 |  | Explicit native session lifecycle and stateful CSRF |
+| 2026-11-30 20:03:20 | [pepperfm/sloyka-database](https://www.nuget.org/packages/pepperfm%2Fsloyka-database) | v0.1.0 |  | Optional native PostgreSQL DBAL connection and explicit lifecycle |
+| 2026-11-30 20:03:21 | [pepperfm/sloyka-types](https://www.nuget.org/packages/pepperfm%2Fsloyka-types) | v0.1.0 |  | Opt-in development-time PHP to TypeScript contracts |
+| 2026-11-30 20:03:24 | [pepperfm/sloyka-installer](https://www.nuget.org/packages/pepperfm%2Fsloyka-installer) | v0.1.0 |  | Sloyka project installer |
 
 ## Data source
 
