@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-11-30T02:57:57Z,drupal/familyspace,1.0.0-alpha1,,"A private home on the web for a family, with an avatar that knows each of you and helps the children with homework at home. A Drupal CMS site template."
+2026-11-30T02:58:26Z,drupal/schoolspace,1.0.0-alpha1,,"A private home on the web for a school, with an avatar tutor that helps students learn at home and in class. A Drupal CMS site template."
+2026-11-30T02:58:54Z,drupal/unispace,1.0.0-alpha1,,"A home on the web for a university: departments, programmes, courses, researchers, research and publications with their citations, and a formal avatar guide. A Drupal CMS site template."
+2026-11-30T03:01:16Z,drupal/testspace,1.0.0-alpha1,,"A private home on the web for a QA team, with an avatar guide that answers from its test plans, runs and defects. A Drupal CMS site template."
+2026-11-30T03:05:45Z,drupal/comspace,1.0.0-alpha1,,"A private home on the web for a company, with an avatar assistant that knows the team, the products and the policies. A Drupal CMS site template."
+2026-11-30T03:07:51Z,codepulse2020/laravel-captcha,v2.0.0,,"A Laravel package providing unified captcha verification with support for reCAPTCHA, Turnstile, and hCaptcha"

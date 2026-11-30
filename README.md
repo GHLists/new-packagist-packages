@@ -15,15 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 02:22 UTC
+## Latest list — 2026-11-30 03:21 UTC
 
-New packages created between 2026-11-30 01:19 UTC and 2026-11-30 02:22 UTC.
+New packages created between 2026-11-30 02:22 UTC and 2026-11-30 03:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-30T02-22-00-775489Z.csv)
+[Full CSV](data/new-packagist-packages-2026-11-30T03-21-43-632854Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-30 02:05:42 | [omegaalfa/async-loop](https://www.nuget.org/packages/omegaalfa%2Fasync-loop) | v1.0.0 | wrt | Modern PHP async event loop with Fibers, timers, channels and native polling |
+| 2026-11-30 02:57:57 | [drupal/familyspace](https://www.nuget.org/packages/drupal%2Ffamilyspace) | 1.0.0-alpha1 |  | A private home on the web for a family, with an avatar that knows each of you a… |
+| 2026-11-30 02:58:26 | [drupal/schoolspace](https://www.nuget.org/packages/drupal%2Fschoolspace) | 1.0.0-alpha1 |  | A private home on the web for a school, with an avatar tutor that helps student… |
+| 2026-11-30 02:58:54 | [drupal/unispace](https://www.nuget.org/packages/drupal%2Funispace) | 1.0.0-alpha1 |  | A home on the web for a university: departments, programmes, courses, researche… |
+| 2026-11-30 03:01:16 | [drupal/testspace](https://www.nuget.org/packages/drupal%2Ftestspace) | 1.0.0-alpha1 |  | A private home on the web for a QA team, with an avatar guide that answers from… |
+| 2026-11-30 03:05:45 | [drupal/comspace](https://www.nuget.org/packages/drupal%2Fcomspace) | 1.0.0-alpha1 |  | A private home on the web for a company, with an avatar assistant that knows th… |
+| 2026-11-30 03:07:51 | [codepulse2020/laravel-captcha](https://www.nuget.org/packages/codepulse2020%2Flaravel-captcha) | v2.0.0 |  | A Laravel package providing unified captcha verification with support for reCAP… |
 
 ## Data source
 
