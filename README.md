@@ -15,15 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 19:23 UTC
+## Latest list — 2026-12-01 20:21 UTC
 
-New packages created between 2026-12-01 18:22 UTC and 2026-12-01 19:23 UTC.
+New packages created between 2026-12-01 19:23 UTC and 2026-12-01 20:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T19-23-04-435898Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T20-21-35-988254Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 18:50:57 | [egircys/doctrine-safe-migrations](https://www.nuget.org/packages/egircys%2Fdoctrine-safe-migrations) | v0.1.0 | Egidijus Girčys | Fast, zero-DB-connection static analysis CLI linter for Doctrine Migrations (Po… |
+| 2026-12-01 19:23:36 | [juksgraphic/flightphp-debug](https://www.nuget.org/packages/juksgraphic%2Fflightphp-debug) | v0.1.1 | Kingsley | Alpine debug bar, redacted Tracy panels, exception pages and log reader for Fli… |
+| 2026-12-01 19:32:52 | [crustum/cakephp-mongo-odm](https://www.nuget.org/packages/crustum%2Fcakephp-mongo-odm) | 5.0.0 | Evgeny Tomenko | MongoDB ODM for CakePHP: Cake-style collections, documents, fluent query builde… |
+| 2026-12-01 19:46:34 | [flowgistics/converse-ms-botframework](https://www.nuget.org/packages/flowgistics%2Fconverse-ms-botframework) | v0.0.1 | Flowgistics | Microsoft Teams (Bot Framework) driver for Laravel Converse. |
+| 2026-12-01 19:53:19 | [trama/trama](https://www.nuget.org/packages/trama%2Ftrama) | v0.1.0 |  | Business logic first framework for admin panels. |
 
 ## Data source
 

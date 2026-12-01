@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-01T19:23:36Z,juksgraphic/flightphp-debug,v0.1.1,Kingsley,"Alpine debug bar, redacted Tracy panels, exception pages and log reader for FlightPHP and Eloquent."
+2026-12-01T19:32:52Z,crustum/cakephp-mongo-odm,5.0.0,Evgeny Tomenko,"MongoDB ODM for CakePHP: Cake-style collections, documents, fluent query builder over aggregation pipelines, associations, behaviors, validation, migrations, Bake code generation and an ORM bridge"
+2026-12-01T19:46:34Z,flowgistics/converse-ms-botframework,v0.0.1,Flowgistics,Microsoft Teams (Bot Framework) driver for Laravel Converse.
+2026-12-01T19:53:19Z,trama/trama,v0.1.0,,Business logic first framework for admin panels.
