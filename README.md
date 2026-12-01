@@ -15,15 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 03:22 UTC
+## Latest list — 2026-12-01 04:22 UTC
 
-New packages created between 2026-12-01 02:19 UTC and 2026-12-01 03:22 UTC.
+New packages created between 2026-12-01 03:22 UTC and 2026-12-01 04:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T03-22-39-16123Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T04-22-02-286512Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 03:07:56 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v0.3.0 |  | Framework-agnostic, production-ready LLM gateway client for PHP — Chinese provi… |
+| 2026-12-01 03:26:19 | [artisanpack-ui/ecommerce-admin-inertia](https://www.nuget.org/packages/artisanpack-ui%2Fecommerce-admin-inertia) | v1.0.0 | Jacob Martella | Inertia admin for the ArtisanPack UI ecommerce engine: routes, controllers and… |
+| 2026-12-01 03:34:09 | [augustdai/jyim-oauth2-php](https://www.nuget.org/packages/augustdai%2Fjyim-oauth2-php) | v1.0.0 | Orion Team | PHP SDK for the Orion OAuth 2.0 / OpenID Connect public account platform (autho… |
+| 2026-12-01 03:37:38 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v0.6.0 |  | Framework-agnostic, production-ready LLM gateway client for PHP — Chinese provi… |
 
 ## Data source
 

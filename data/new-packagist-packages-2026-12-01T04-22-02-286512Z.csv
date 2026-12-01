@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-01T03:26:19Z,artisanpack-ui/ecommerce-admin-inertia,v1.0.0,Jacob Martella,"Inertia admin for the ArtisanPack UI ecommerce engine: routes, controllers and props for the React and Vue admin front ends."
+2026-12-01T03:34:09Z,augustdai/jyim-oauth2-php,v1.0.0,Orion Team,"PHP SDK for the Orion OAuth 2.0 / OpenID Connect public account platform (authorization code, PKCE, id_token verification)"
+2026-12-01T03:37:38Z,relay-php/relay,v0.6.0,,"Framework-agnostic, production-ready LLM gateway client for PHP — Chinese providers first, with retries and fallback built in."
