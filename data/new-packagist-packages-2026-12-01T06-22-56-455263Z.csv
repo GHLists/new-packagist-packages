@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-01T05:39:40Z,triomize/laravel-seo,v1.0.0,Triomize,"SEO, AEO and GEO content scoring for any Eloquent model: 47 local checks, schema.org JSON-LD, llms.txt, robots.txt analysis and IndexNow, with no external scoring service."
+2026-12-01T05:40:12Z,pccomponentes/simple-state-machine,v1.6.1,Cristian Almohalla,Simple State Machine
+2026-12-01T05:51:24Z,wikigods/laravel-sidebar,v1.0.0,wikigods; Maatwebsite.nl,"A sidebar builder for Laravel: menus, groups, items, badges, permissions and caching."
