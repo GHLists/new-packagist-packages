@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-01T12:44:34Z,nedarta/omnipay-makecommerce,v2.0.2,Edgars Karlsons; Stanislav Prokopov; nedarta contributors,MakeCommerce (Maksekeskus) gateway for the Omnipay payment processing library
+2026-12-01T12:56:25Z,mailset-app/php,v0.7.0,,"Mailset's official PHP SDK: send mail from your own domains, verify webhooks, and run every Mailset command."
+2026-12-01T13:01:42Z,easyweek/contao-booking-bundle,1.0.0,EasyWeek,EasyWeek online booking for Contao: a floating Book now button on every page and a content element with the booking form.
+2026-12-01T13:07:50Z,romanfedorskij/class-discovery,v1.0.0-alpha.1,Roman Fedorskij,Composer-aware PHP class discovery with typed listener targets and deterministic dispatch
+2026-12-01T13:10:56Z,renatomaldonado/laravel-manticore-sync,v1.0.0,renato maldonado,"Keep Manticore Search indexes in sync with your Eloquent models - observer + queue based, cost-aware about full-text REPLACE and embeddings."
