@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-01T20:30:23Z,uniparticle/filament-engagement,v0.1.0,,"Event analytics for Laravel and Filament 3: app event collection through a GraphQL mutation, reports, segments, targeted push campaigns and an AI assistant."
+2026-12-01T20:31:15Z,newgeode/everylogs,1.0.0,New Geode,Zero-config global middleware to log every HTTP request activity in Laravel.
+2026-12-01T20:44:56Z,calorieapi/calorie-api,v0.1.0,BusyBody FIT LTD,"Calorie API client for PHP. Nutrition API for food search, barcode lookup, nutrient data, macro targets, portions and recipe nutrition across 6.8M+ foods."

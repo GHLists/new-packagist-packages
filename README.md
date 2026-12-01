@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 20:21 UTC
+## Latest list — 2026-12-01 21:21 UTC
 
-New packages created between 2026-12-01 19:23 UTC and 2026-12-01 20:21 UTC.
+New packages created between 2026-12-01 20:21 UTC and 2026-12-01 21:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T20-21-35-988254Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T21-21-13-83218Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 19:23:36 | [juksgraphic/flightphp-debug](https://www.nuget.org/packages/juksgraphic%2Fflightphp-debug) | v0.1.1 | Kingsley | Alpine debug bar, redacted Tracy panels, exception pages and log reader for Fli… |
-| 2026-12-01 19:32:52 | [crustum/cakephp-mongo-odm](https://www.nuget.org/packages/crustum%2Fcakephp-mongo-odm) | 5.0.0 | Evgeny Tomenko | MongoDB ODM for CakePHP: Cake-style collections, documents, fluent query builde… |
-| 2026-12-01 19:46:34 | [flowgistics/converse-ms-botframework](https://www.nuget.org/packages/flowgistics%2Fconverse-ms-botframework) | v0.0.1 | Flowgistics | Microsoft Teams (Bot Framework) driver for Laravel Converse. |
-| 2026-12-01 19:53:19 | [trama/trama](https://www.nuget.org/packages/trama%2Ftrama) | v0.1.0 |  | Business logic first framework for admin panels. |
+| 2026-12-01 20:30:23 | [uniparticle/filament-engagement](https://www.nuget.org/packages/uniparticle%2Ffilament-engagement) | v0.1.0 |  | Event analytics for Laravel and Filament 3: app event collection through a Grap… |
+| 2026-12-01 20:31:15 | [newgeode/everylogs](https://www.nuget.org/packages/newgeode%2Feverylogs) | 1.0.0 | New Geode | Zero-config global middleware to log every HTTP request activity in Laravel. |
+| 2026-12-01 20:44:56 | [calorieapi/calorie-api](https://www.nuget.org/packages/calorieapi%2Fcalorie-api) | v0.1.0 | BusyBody FIT LTD | Calorie API client for PHP. Nutrition API for food search, barcode lookup, nutr… |
 
 ## Data source
 
