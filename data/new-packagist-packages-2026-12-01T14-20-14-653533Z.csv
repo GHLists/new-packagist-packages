@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-01T13:37:13Z,fusion-stack/starter,v0.1.1,,"An API-first Laravel starter kit with Fusion Stack: JSON:API, API keys and Sanctum tokens, idempotency, HTTP caching, versioning and an API reference."
+2026-12-01T13:42:33Z,muhsubeqi/filament-studio-theme,v1.0.1,,"Modern Editorial Studio theme plugin for Filament v5 — customizable dark full-height sidebar, precision collapsed icon rail, warm #FAF9F6 canvas, glass topbar with chevron-double collapse toggle, left global search, borderless desktop user profile, and optional split login page."

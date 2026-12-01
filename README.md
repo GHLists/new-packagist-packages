@@ -15,19 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 13:21 UTC
+## Latest list — 2026-12-01 14:20 UTC
 
-New packages created between 2026-12-01 12:20 UTC and 2026-12-01 13:21 UTC.
+New packages created between 2026-12-01 13:21 UTC and 2026-12-01 14:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T13-21-49-924934Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T14-20-14-653533Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 12:44:34 | [nedarta/omnipay-makecommerce](https://www.nuget.org/packages/nedarta%2Fomnipay-makecommerce) | v2.0.2 | Edgars Karlsons; Stanislav Pr… | MakeCommerce (Maksekeskus) gateway for the Omnipay payment processing library |
-| 2026-12-01 12:56:25 | [mailset-app/php](https://www.nuget.org/packages/mailset-app%2Fphp) | v0.7.0 |  | Mailset's official PHP SDK: send mail from your own domains, verify webhooks, a… |
-| 2026-12-01 13:01:42 | [easyweek/contao-booking-bundle](https://www.nuget.org/packages/easyweek%2Fcontao-booking-bundle) | 1.0.0 | EasyWeek | EasyWeek online booking for Contao: a floating Book now button on every page an… |
-| 2026-12-01 13:07:50 | [romanfedorskij/class-discovery](https://www.nuget.org/packages/romanfedorskij%2Fclass-discovery) | v1.0.0-alpha.1 | Roman Fedorskij | Composer-aware PHP class discovery with typed listener targets and deterministi… |
-| 2026-12-01 13:10:56 | [renatomaldonado/laravel-manticore-sync](https://www.nuget.org/packages/renatomaldonado%2Flaravel-manticore-sync) | v1.0.0 | renato maldonado | Keep Manticore Search indexes in sync with your Eloquent models - observer + qu… |
+| 2026-12-01 13:37:13 | [fusion-stack/starter](https://www.nuget.org/packages/fusion-stack%2Fstarter) | v0.1.1 |  | An API-first Laravel starter kit with Fusion Stack: JSON:API, API keys and Sanc… |
+| 2026-12-01 13:42:33 | [muhsubeqi/filament-studio-theme](https://www.nuget.org/packages/muhsubeqi%2Ffilament-studio-theme) | v1.0.1 |  | Modern Editorial Studio theme plugin for Filament v5 — customizable dark full-h… |
 
 ## Data source
 
