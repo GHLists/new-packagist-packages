@@ -15,19 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 09:21 UTC
+## Latest list — 2026-12-01 10:22 UTC
 
-New packages created between 2026-12-01 08:21 UTC and 2026-12-01 09:21 UTC.
+New packages created between 2026-12-01 09:21 UTC and 2026-12-01 10:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T09-21-27-134553Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T10-22-03-498592Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 08:26:25 | [hungqd/envseal-laravel](https://www.nuget.org/packages/hungqd%2Fenvseal-laravel) | v0.1.1 |  | Tích hợp Unica EnvSeal với config cache của Laravel 13 |
-| 2026-12-01 08:29:59 | [wrdev/atol-v5-client](https://www.nuget.org/packages/wrdev%2Fatol-v5-client) | 1.0.0 | Vlad G. | ATOL Online API V5 client for PHP |
-| 2026-12-01 08:31:19 | [gardeshpay/sdk](https://www.nuget.org/packages/gardeshpay%2Fsdk) | v0.1.1 | GardeshPay | Official PHP SDK for the GardeshPay Merchant API. |
-| 2026-12-01 08:35:37 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.2.0 |  | Framework-agnostic, production-ready LLM gateway client for PHP — Chinese provi… |
-| 2026-12-01 08:51:28 | [cleq/cleq-php](https://www.nuget.org/packages/cleq%2Fcleq-php) | 0.1.0 |  | PHP client for the CLEQ ingest gateway, with a Monolog handler and Laravel inte… |
+| 2026-12-01 09:26:15 | [helsingborg-stad/wpmu-disable-media-delete](https://www.nuget.org/packages/helsingborg-stad%2Fwpmu-disable-media-delete) | 0.2.3 | Thor Brink @ Helsingborg Stad | Disable media delete by config. Typically useful in staging environments using… |
+| 2026-12-01 09:34:14 | [ibrcan/dijital-vergi](https://www.nuget.org/packages/ibrcan%2Fdijital-vergi) | v0.1.0 |  | GİB Dijital Vergi Dairesi (dijital.gib.gov.tr) için modern PHP 8.4+ SDK — iki a… |
+| 2026-12-01 09:38:09 | [reikem/mail-client](https://www.nuget.org/packages/reikem%2Fmail-client) | v1.0.1 | Reikem IT Systemhaus GmbH | PHP client for the RKMail email API: send single, list and personalized batch m… |
+| 2026-12-01 09:50:20 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.64.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-01 09:50:56 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.3.0 |  | Framework-agnostic, production-ready LLM gateway client for PHP — Chinese provi… |
 
 ## Data source
 

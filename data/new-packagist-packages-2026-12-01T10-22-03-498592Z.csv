@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-01T09:26:15Z,helsingborg-stad/wpmu-disable-media-delete,0.2.3,Thor Brink @ Helsingborg Stad,Disable media delete by config. Typically useful in staging environments using same media files as production.
+2026-12-01T09:34:14Z,ibrcan/dijital-vergi,v0.1.0,,"GİB Dijital Vergi Dairesi (dijital.gib.gov.tr) için modern PHP 8.4+ SDK — iki adımlı CAPTCHA/2FA girişi, gelen e-Arşiv faturaları, borç, e-Tebligat ve POS sorgulama."
+2026-12-01T09:38:09Z,reikem/mail-client,v1.0.1,Reikem IT Systemhaus GmbH,"PHP client for the RKMail email API: send single, list and personalized batch mails, query history and download files."
+2026-12-01T09:50:20Z,nubos/starterkit,v1.64.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-01T09:50:56Z,relay-php/relay,v1.3.0,,"Framework-agnostic, production-ready LLM gateway client for PHP — Chinese providers first, with retries and fallback built in."
