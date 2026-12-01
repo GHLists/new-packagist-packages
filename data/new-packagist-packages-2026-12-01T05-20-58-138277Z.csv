@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-01T04:37:47Z,mahesh-kerai/support-assistant,v1.0.0,,"Reusable, documentation-grounded AI customer support for Laravel applications."
+2026-12-01T04:42:00Z,wikigods/laravel-assertions,v1.0.0,wikigods,"Aserciones nativas de PHPUnit para Laravel: rutas, modelos, relaciones Eloquent, broadcasting y vistas."

@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 04:22 UTC
+## Latest list — 2026-12-01 05:20 UTC
 
-New packages created between 2026-12-01 03:22 UTC and 2026-12-01 04:22 UTC.
+New packages created between 2026-12-01 04:22 UTC and 2026-12-01 05:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T04-22-02-286512Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T05-20-58-138277Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 03:26:19 | [artisanpack-ui/ecommerce-admin-inertia](https://www.nuget.org/packages/artisanpack-ui%2Fecommerce-admin-inertia) | v1.0.0 | Jacob Martella | Inertia admin for the ArtisanPack UI ecommerce engine: routes, controllers and… |
-| 2026-12-01 03:34:09 | [augustdai/jyim-oauth2-php](https://www.nuget.org/packages/augustdai%2Fjyim-oauth2-php) | v1.0.0 | Orion Team | PHP SDK for the Orion OAuth 2.0 / OpenID Connect public account platform (autho… |
-| 2026-12-01 03:37:38 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v0.6.0 |  | Framework-agnostic, production-ready LLM gateway client for PHP — Chinese provi… |
+| 2026-12-01 04:37:47 | [mahesh-kerai/support-assistant](https://www.nuget.org/packages/mahesh-kerai%2Fsupport-assistant) | v1.0.0 |  | Reusable, documentation-grounded AI customer support for Laravel applications. |
+| 2026-12-01 04:42:00 | [wikigods/laravel-assertions](https://www.nuget.org/packages/wikigods%2Flaravel-assertions) | v1.0.0 | wikigods | Aserciones nativas de PHPUnit para Laravel: rutas, modelos, relaciones Eloquent… |
 
 ## Data source
 
