@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-01T07:35:14Z,infrangible/m2-ai-visibility,1.0.0,Andreas Knollmann,"Makes the shop visible to AI assistants and AI search: llms.txt, Markdown versions of product, category and CMS pages, rules for AI crawlers in robots.txt and IndexNow notifications."
+2026-12-01T07:39:55Z,msstc4php/phpstan-rules,v0.1.0,,PHPStan rules and disallowed-calls defaults for Symfony bundles with a hexagonal layer layout.
+2026-12-01T07:41:01Z,pepperfm/sloyka-console,v0.1.0,,Sloyka application CLI
+2026-12-01T07:44:42Z,hesb/hyperf-plus,v1.0.0,tc,php hyperf plus
+2026-12-01T07:56:44Z,carlin/laravel-resumable,v1.0.0,carlin,"Lightweight resumable checkpoint package for Laravel 8-13 — read last recovery point, run your business logic, save recovery point."
+2026-12-01T08:00:02Z,roseblade/silverstripe-opening-hours,1.0.0,Roseblade Media,"Regular opening hours and special hours (holidays, Christmas closures) for SilverStripe, with announcements that show and hide themselves, and optional schema.org structured data."

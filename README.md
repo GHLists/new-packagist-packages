@@ -15,18 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 07:19 UTC
+## Latest list — 2026-12-01 08:21 UTC
 
-New packages created between 2026-12-01 06:22 UTC and 2026-12-01 07:19 UTC.
+New packages created between 2026-12-01 07:19 UTC and 2026-12-01 08:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T07-19-52-948324Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T08-21-56-039873Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 06:38:04 | [adachsoft/data-backup-encryption](https://www.nuget.org/packages/adachsoft%2Fdata-backup-encryption) | v0.1.1 | Arkadiusz Adach | Encrypts and decrypts backup archives through a PSR-7 stream-based storage deco… |
-| 2026-12-01 06:43:36 | [rasket/rasket-php](https://www.nuget.org/packages/rasket%2Frasket-php) | v0.1.0 |  | The Rasket PHP client. Typed against the API's own OpenAPI document; retries on… |
-| 2026-12-01 06:48:08 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.0.0 |  | Framework-agnostic, production-ready LLM gateway client for PHP — Chinese provi… |
-| 2026-12-01 06:48:45 | [eugene-erg/android-resources-formatter-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Fandroid-resources-formatter-icu-i18n-translator) | 1.0.0 |  | Android string resources (strings.xml) for eugene-erg/icu-i18n-translator: prin… |
+| 2026-12-01 07:35:14 | [infrangible/m2-ai-visibility](https://www.nuget.org/packages/infrangible%2Fm2-ai-visibility) | 1.0.0 | Andreas Knollmann | Makes the shop visible to AI assistants and AI search: llms.txt, Markdown versi… |
+| 2026-12-01 07:39:55 | [msstc4php/phpstan-rules](https://www.nuget.org/packages/msstc4php%2Fphpstan-rules) | v0.1.0 |  | PHPStan rules and disallowed-calls defaults for Symfony bundles with a hexagona… |
+| 2026-12-01 07:41:01 | [pepperfm/sloyka-console](https://www.nuget.org/packages/pepperfm%2Fsloyka-console) | v0.1.0 |  | Sloyka application CLI |
+| 2026-12-01 07:44:42 | [hesb/hyperf-plus](https://www.nuget.org/packages/hesb%2Fhyperf-plus) | v1.0.0 | tc | php hyperf plus |
+| 2026-12-01 07:56:44 | [carlin/laravel-resumable](https://www.nuget.org/packages/carlin%2Flaravel-resumable) | v1.0.0 | carlin | Lightweight resumable checkpoint package for Laravel 8-13 — read last recovery… |
+| 2026-12-01 08:00:02 | [roseblade/silverstripe-opening-hours](https://www.nuget.org/packages/roseblade%2Fsilverstripe-opening-hours) | 1.0.0 | Roseblade Media | Regular opening hours and special hours (holidays, Christmas closures) for Silv… |
 
 ## Data source
 
