@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-01T08:26:25Z,hungqd/envseal-laravel,v0.1.1,,Tích hợp Unica EnvSeal với config cache của Laravel 13
+2026-12-01T08:29:59Z,wrdev/atol-v5-client,1.0.0,Vlad G.,ATOL Online API V5 client for PHP
+2026-12-01T08:31:19Z,gardeshpay/sdk,v0.1.1,GardeshPay,Official PHP SDK for the GardeshPay Merchant API.
+2026-12-01T08:35:37Z,relay-php/relay,v1.2.0,,"Framework-agnostic, production-ready LLM gateway client for PHP — Chinese providers first, with retries and fallback built in."
+2026-12-01T08:51:28Z,cleq/cleq-php,0.1.0,,"PHP client for the CLEQ ingest gateway, with a Monolog handler and Laravel integration."
