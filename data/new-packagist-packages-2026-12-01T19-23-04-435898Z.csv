@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-01T18:50:57Z,egircys/doctrine-safe-migrations,v0.1.0,Egidijus Girčys,"Fast, zero-DB-connection static analysis CLI linter for Doctrine Migrations (PostgreSQL, MySQL, MariaDB)."

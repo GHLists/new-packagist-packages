@@ -15,21 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 18:22 UTC
+## Latest list — 2026-12-01 19:23 UTC
 
-New packages created between 2026-12-01 17:22 UTC and 2026-12-01 18:22 UTC.
+New packages created between 2026-12-01 18:22 UTC and 2026-12-01 19:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T18-22-53-685272Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T19-23-04-435898Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 17:38:18 | [snipershady/iplocationnet](https://www.nuget.org/packages/snipershady%2Fiplocationnet) | v1.0.0 | Stefano Perrini | Typed, dependency-light PHP client for the IPLocation.net API v2 (IP geolocatio… |
-| 2026-12-01 17:40:25 | [zdenekgebauer/heureka-cz-feed](https://www.nuget.org/packages/zdenekgebauer%2Fheureka-cz-feed) | 1.0.0 | Zdenek Gebauer | Create product XML feed for Heureka.cz |
-| 2026-12-01 17:48:01 | [tualo/votemanager-data-check](https://www.nuget.org/packages/tualo%2Fvotemanager-data-check) | 1.0.1 |  | Datencheck für das tualo-CMS |
-| 2026-12-01 17:54:02 | [converter-studio/craft-converter-studio](https://www.nuget.org/packages/converter-studio%2Fcraft-converter-studio) | 1.0.0 | Converter Studio | Converts iPhone photos (HEIC), camera RAW photos, videos, office documents and… |
-| 2026-12-01 17:54:02 | [converter-studio/typo3-converter-studio](https://www.nuget.org/packages/converter-studio%2Ftypo3-converter-studio) | 1.0.1 | Converter Studio | Converts HEIC and camera RAW photos to JPEG on upload, iPhone videos to MP4 and… |
-| 2026-12-01 18:13:18 | [yu-dev/nova-poshta-api](https://www.nuget.org/packages/yu-dev%2Fnova-poshta-api) | v1.0.0 | Yuriy Akishin | PHP library for the Nova Poshta API: cities, branches and parcel lockers, stree… |
-| 2026-12-01 18:15:14 | [pepperfm/framework-dev](https://www.nuget.org/packages/pepperfm%2Fframework-dev) | v0.2.13 |  | Framework development harness |
+| 2026-12-01 18:50:57 | [egircys/doctrine-safe-migrations](https://www.nuget.org/packages/egircys%2Fdoctrine-safe-migrations) | v0.1.0 | Egidijus Girčys | Fast, zero-DB-connection static analysis CLI linter for Doctrine Migrations (Po… |
 
 ## Data source
 
