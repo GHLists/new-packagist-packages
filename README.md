@@ -15,15 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 01:22 UTC
+## Latest list — 2026-12-01 02:19 UTC
 
-New packages created between 2026-12-01 00:22 UTC and 2026-12-01 01:22 UTC.
+New packages created between 2026-12-01 01:22 UTC and 2026-12-01 02:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T01-22-17-680752Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T02-19-27-259751Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 00:26:20 | [firstlightui/share-receiver](https://www.nuget.org/packages/firstlightui%2Fshare-receiver) | v1.0.0-beta1 |  | Receive files, photos, links and text that people share to your NativePHP Mobil… |
+| 2026-12-01 01:33:53 | [tinywan/webman-staticphp](https://www.nuget.org/packages/tinywan%2Fwebman-staticphp) | v1.0.0 | Tinywan | StaticPHP 3.0 single-file binary builder and packager plugin for Webman |
+| 2026-12-01 01:37:16 | [proqualex/javascript-formatters-core](https://www.nuget.org/packages/proqualex%2Fjavascript-formatters-core) | 0.1.0 |  | Formats JSON as a JavaScript declaration. |
+| 2026-12-01 01:37:16 | [proqualex/javascript-formatters-laravel](https://www.nuget.org/packages/proqualex%2Fjavascript-formatters-laravel) | 0.1.0 |  | Laravel middleware that formats successful JSON responses as JavaScript. |
+| 2026-12-01 02:05:48 | [juggernautsei/oe-module-telehealth-jse](https://www.nuget.org/packages/juggernautsei%2Foe-module-telehealth-jse) | v1.8.1 | Sherwin Gaddis | OpenEMR 8x8 Jitsi telehealth module with MHDC Stripe paywall, hosted JaaS JWT m… |
+| 2026-12-01 02:15:35 | [lucassdoro/filament-flowpilot](https://www.nuget.org/packages/lucassdoro%2Ffilament-flowpilot) | 1.0.0 | Lucas Dóro | Draw flowcharts, org charts and family trees inside Filament forms with the ful… |
 
 ## Data source
 

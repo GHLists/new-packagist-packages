@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-01T01:33:53Z,tinywan/webman-staticphp,v1.0.0,Tinywan,StaticPHP 3.0 single-file binary builder and packager plugin for Webman
+2026-12-01T01:37:16Z,proqualex/javascript-formatters-core,0.1.0,,Formats JSON as a JavaScript declaration.
+2026-12-01T01:37:16Z,proqualex/javascript-formatters-laravel,0.1.0,,Laravel middleware that formats successful JSON responses as JavaScript.
+2026-12-01T02:05:48Z,juggernautsei/oe-module-telehealth-jse,v1.8.1,Sherwin Gaddis,"OpenEMR 8x8 Jitsi telehealth module with MHDC Stripe paywall, hosted JaaS JWT minting, and patient invites"
+2026-12-01T02:15:35Z,lucassdoro/filament-flowpilot,1.0.0,Lucas Dóro,"Draw flowcharts, org charts and family trees inside Filament forms with the full draw.io editor, served from your own app."
