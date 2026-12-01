@@ -15,21 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 16:21 UTC
+## Latest list — 2026-12-01 17:22 UTC
 
-New packages created between 2026-12-01 15:21 UTC and 2026-12-01 16:21 UTC.
+New packages created between 2026-12-01 16:21 UTC and 2026-12-01 17:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T16-21-27-669941Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T17-22-05-21468Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 15:25:06 | [eugene-erg/po-formatter-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Fpo-formatter-icu-i18n-translator) | 1.0.0 |  | gettext PO files for eugene-erg/icu-i18n-translator: plural forms by the file's… |
-| 2026-12-01 15:26:33 | [flexext/craft-cookie-consent](https://www.nuget.org/packages/flexext%2Fcraft-cookie-consent) | 1.0.2 | FlexExt | Native GDPR Cookie Banner, Google Consent Mode v2, Prior Script Blocker, and SH… |
-| 2026-12-01 15:26:45 | [flexext/craft-faq-knowledge-base](https://www.nuget.org/packages/flexext%2Fcraft-faq-knowledge-base) | 1.0.2 | FlexExt | WCAG 2.2 AA FAQ Accordion, Automated Schema.org FAQPage JSON-LD, Instant Keywor… |
-| 2026-12-01 15:26:56 | [flexext/craft-article-reader-ux](https://www.nuget.org/packages/flexext%2Fcraft-article-reader-ux) | 1.0.2 | FlexExt | Automatic Table of Contents (H2-H4 anchor injector), Reading Time Estimator, St… |
-| 2026-12-01 15:54:51 | [mirror-and-mountain/aeris-foundations](https://www.nuget.org/packages/mirror-and-mountain%2Faeris-foundations) | v1.0.0 |  | Extensible Laravel foundations for the Aeris site management portal. |
-| 2026-12-01 16:06:39 | [mindtwo/base-flipbook](https://www.nuget.org/packages/mindtwo%2Fbase-flipbook) | v1.0.0 | mindtwo GmbH | Framework-agnostic core of the mindtwo flipbook packages: turns a PDF into page… |
-| 2026-12-01 16:09:19 | [xima/xima-typo3-matomo-deferred-tracking](https://www.nuget.org/packages/xima%2Fxima-typo3-matomo-deferred-tracking) | 1.0.0 | Maik Schneider | Sends the server-side Matomo tracking requests of pagemachine/matomo-tracking a… |
+| 2026-12-01 16:23:41 | [inilim/windows-dir-finder](https://www.nuget.org/packages/inilim%2Fwindows-dir-finder) | 0.0.20261201 | inilim; Web community |  |
+| 2026-12-01 16:30:27 | [initearth/think-enum](https://www.nuget.org/packages/initearth%2Fthink-enum) | v2.0.0 | initearth | PHP 枚举增强工具，内置 ThinkPHP 8 语言包适配器 |
+| 2026-12-01 16:33:13 | [ctlogs/ctlogs](https://www.nuget.org/packages/ctlogs%2Fctlogs) | v0.1.0 | Apps34 | PHP client for the ctlogs.dev Certificate Transparency API: search TLS certific… |
+| 2026-12-01 16:50:25 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.67.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-01 16:53:18 | [datacircle/laravel](https://www.nuget.org/packages/datacircle%2Flaravel) | v0.1.0 | Wayne Hamadi | Find the best GTM APIs. A Laravel client, facade and artisan commands for Datac… |
+| 2026-12-01 16:59:53 | [notonza/php-enumex](https://www.nuget.org/packages/notonza%2Fphp-enumex) | v1.0.0 | Kangin Kim | Native enum extensions, reusable enum traits, and class-based enums for PHP >=… |
+| 2026-12-01 17:10:51 | [initearth/think-response](https://www.nuget.org/packages/initearth%2Fthink-response) | v2.0.0 | initearth; AI | 为 ThinkPHP 8 API 项目提供规范统一的响应数据结构 |
+| 2026-12-01 17:12:58 | [spline/image](https://www.nuget.org/packages/spline%2Fimage) | v0.1.0 | Maarten Thiebou | Image processing for PHP: dimensions and EXIF, resizing and cropping with GD, I… |
+| 2026-12-01 17:14:10 | [datacircle/datacircle-bundle](https://www.nuget.org/packages/datacircle%2Fdatacircle-bundle) | v0.1.0 | Wayne Hamadi | Find the best GTM APIs. A Symfony bundle with a client and console commands for… |
 
 ## Data source
 

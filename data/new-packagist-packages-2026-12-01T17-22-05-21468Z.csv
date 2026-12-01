@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-01T16:23:41Z,inilim/windows-dir-finder,0.0.20261201,inilim; Web community,
+2026-12-01T16:30:27Z,initearth/think-enum,v2.0.0,initearth,PHP 枚举增强工具，内置 ThinkPHP 8 语言包适配器
+2026-12-01T16:33:13Z,ctlogs/ctlogs,v0.1.0,Apps34,PHP client for the ctlogs.dev Certificate Transparency API: search TLS certificates and subdomains from every public CT log
+2026-12-01T16:50:25Z,nubos/starterkit,v1.67.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-01T16:53:18Z,datacircle/laravel,v0.1.0,Wayne Hamadi,"Find the best GTM APIs. A Laravel client, facade and artisan commands for Datacircle's public API. You need no API key."
+2026-12-01T16:59:53Z,notonza/php-enumex,v1.0.0,Kangin Kim,"Native enum extensions, reusable enum traits, and class-based enums for PHP >= 8.4"
+2026-12-01T17:10:51Z,initearth/think-response,v2.0.0,initearth; AI,为 ThinkPHP 8 API 项目提供规范统一的响应数据结构
+2026-12-01T17:12:58Z,spline/image,v0.1.0,Maarten Thiebou,"Image processing for PHP: dimensions and EXIF, resizing and cropping with GD, ImageMagick or libvips"
+2026-12-01T17:14:10Z,datacircle/datacircle-bundle,v0.1.0,Wayne Hamadi,Find the best GTM APIs. A Symfony bundle with a client and console commands for Datacircle's public API. You need no API key.
