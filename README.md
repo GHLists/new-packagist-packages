@@ -15,19 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 10:22 UTC
+## Latest list — 2026-12-01 11:22 UTC
 
-New packages created between 2026-12-01 09:21 UTC and 2026-12-01 10:22 UTC.
+New packages created between 2026-12-01 10:22 UTC and 2026-12-01 11:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T10-22-03-498592Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T11-22-24-451014Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 09:26:15 | [helsingborg-stad/wpmu-disable-media-delete](https://www.nuget.org/packages/helsingborg-stad%2Fwpmu-disable-media-delete) | 0.2.3 | Thor Brink @ Helsingborg Stad | Disable media delete by config. Typically useful in staging environments using… |
-| 2026-12-01 09:34:14 | [ibrcan/dijital-vergi](https://www.nuget.org/packages/ibrcan%2Fdijital-vergi) | v0.1.0 |  | GİB Dijital Vergi Dairesi (dijital.gib.gov.tr) için modern PHP 8.4+ SDK — iki a… |
-| 2026-12-01 09:38:09 | [reikem/mail-client](https://www.nuget.org/packages/reikem%2Fmail-client) | v1.0.1 | Reikem IT Systemhaus GmbH | PHP client for the RKMail email API: send single, list and personalized batch m… |
-| 2026-12-01 09:50:20 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.64.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-01 09:50:56 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.3.0 |  | Framework-agnostic, production-ready LLM gateway client for PHP — Chinese provi… |
+| 2026-12-01 10:31:34 | [meetmage/module-abandoned-cart](https://www.nuget.org/packages/meetmage%2Fmodule-abandoned-cart) | v1.0.0 | Meet Shekhat | Free abandoned cart emails for Magento 2: a reminder sequence of up to 3 emails… |
+| 2026-12-01 10:35:40 | [wearejust/statamic-ai-page-builder](https://www.nuget.org/packages/wearejust%2Fstatamic-ai-page-builder) | v0.1.0 | JUST | Draft Statamic 6 entries with AI (Anthropic or OpenAI) from a prompt, using the… |
+| 2026-12-01 10:42:07 | [ramir1/laravel-pulsar](https://www.nuget.org/packages/ramir1%2Flaravel-pulsar) | v0.2.0 |  | Status endpoint for Pulsar monitoring (contract v0.1): the app writes check res… |
+| 2026-12-01 10:43:11 | [anubit/gatekeeper](https://www.nuget.org/packages/anubit%2Fgatekeeper) | 1.0.0 | Anu Bhuvanendran Nair | Gatekeeper - Visual policy layer for the TYPO3 backend editing experience (cont… |
+| 2026-12-01 10:52:30 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.65.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-01 10:57:44 | [alauddin020/zkteco](https://www.nuget.org/packages/alauddin020%2Fzkteco) | v2.0.0 | alauddin020 | ZKTeco attendance devices for Laravel: SDK client (old, comm-key and secure 600… |
+| 2026-12-01 11:02:25 | [atoolo/oparl-bundle](https://www.nuget.org/packages/atoolo%2Foparl-bundle) | 1.0.0 | Felix Becker | Indexes OParl data (meetings, papers, organizations, ...) into the search index |
+| 2026-12-01 11:19:43 | [ogzcnozdmr/notifier](https://www.nuget.org/packages/ogzcnozdmr%2Fnotifier) | v0.1.0 |  | Laravel client for a self-hosted notification service. |
 
 ## Data source
 

@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-01T10:31:34Z,meetmage/module-abandoned-cart,v1.0.0,Meet Shekhat,"Free abandoned cart emails for Magento 2: a reminder sequence of up to 3 emails, one-time discount codes, one-click cart restore, unsubscribe links and a recovered-revenue report. No third-party email service needed."
+2026-12-01T10:35:40Z,wearejust/statamic-ai-page-builder,v0.1.0,JUST,"Draft Statamic 6 entries with AI (Anthropic or OpenAI) from a prompt, using the blueprint's fields and editorial guidelines. Never saves on its own."
+2026-12-01T10:42:07Z,ramir1/laravel-pulsar,v0.2.0,,"Status endpoint for Pulsar monitoring (contract v0.1): the app writes check results, the package serves them as JSON."
+2026-12-01T10:43:11Z,anubit/gatekeeper,1.0.0,Anu Bhuvanendran Nair,"Gatekeeper - Visual policy layer for the TYPO3 backend editing experience (content types, fields, layout columns)"
+2026-12-01T10:52:30Z,nubos/starterkit,v1.65.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-01T10:57:44Z,alauddin020/zkteco,v2.0.0,alauddin020,"ZKTeco attendance devices for Laravel: SDK client (old, comm-key and secure 6001 firmware over UDP/TCP), ADMS push receiver, device management, day-wise sync, attendance dashboard and ZKBio Time import."
+2026-12-01T11:02:25Z,atoolo/oparl-bundle,1.0.0,Felix Becker,"Indexes OParl data (meetings, papers, organizations, ...) into the search index"
+2026-12-01T11:19:43Z,ogzcnozdmr/notifier,v0.1.0,,Laravel client for a self-hosted notification service.
