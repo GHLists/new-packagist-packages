@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 06:22 UTC
+## Latest list — 2026-12-01 07:19 UTC
 
-New packages created between 2026-12-01 05:20 UTC and 2026-12-01 06:22 UTC.
+New packages created between 2026-12-01 06:22 UTC and 2026-12-01 07:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T06-22-56-455263Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T07-19-52-948324Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 05:39:40 | [triomize/laravel-seo](https://www.nuget.org/packages/triomize%2Flaravel-seo) | v1.0.0 | Triomize | SEO, AEO and GEO content scoring for any Eloquent model: 47 local checks, schem… |
-| 2026-12-01 05:40:12 | [pccomponentes/simple-state-machine](https://www.nuget.org/packages/pccomponentes%2Fsimple-state-machine) | v1.6.1 | Cristian Almohalla | Simple State Machine |
-| 2026-12-01 05:51:24 | [wikigods/laravel-sidebar](https://www.nuget.org/packages/wikigods%2Flaravel-sidebar) | v1.0.0 | wikigods; Maatwebsite.nl | A sidebar builder for Laravel: menus, groups, items, badges, permissions and ca… |
+| 2026-12-01 06:38:04 | [adachsoft/data-backup-encryption](https://www.nuget.org/packages/adachsoft%2Fdata-backup-encryption) | v0.1.1 | Arkadiusz Adach | Encrypts and decrypts backup archives through a PSR-7 stream-based storage deco… |
+| 2026-12-01 06:43:36 | [rasket/rasket-php](https://www.nuget.org/packages/rasket%2Frasket-php) | v0.1.0 |  | The Rasket PHP client. Typed against the API's own OpenAPI document; retries on… |
+| 2026-12-01 06:48:08 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.0.0 |  | Framework-agnostic, production-ready LLM gateway client for PHP — Chinese provi… |
+| 2026-12-01 06:48:45 | [eugene-erg/android-resources-formatter-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Fandroid-resources-formatter-icu-i18n-translator) | 1.0.0 |  | Android string resources (strings.xml) for eugene-erg/icu-i18n-translator: prin… |
 
 ## Data source
 

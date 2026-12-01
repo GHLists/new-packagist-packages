@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-01T06:38:04Z,adachsoft/data-backup-encryption,v0.1.1,Arkadiusz Adach,Encrypts and decrypts backup archives through a PSR-7 stream-based storage decorator.
+2026-12-01T06:43:36Z,rasket/rasket-php,v0.1.0,,The Rasket PHP client. Typed against the API's own OpenAPI document; retries only what is safe to repeat.
+2026-12-01T06:48:08Z,relay-php/relay,v1.0.0,,"Framework-agnostic, production-ready LLM gateway client for PHP — Chinese providers first, with retries and fallback built in."
+2026-12-01T06:48:45Z,eugene-erg/android-resources-formatter-icu-i18n-translator,1.0.0,,"Android string resources (strings.xml) for eugene-erg/icu-i18n-translator: printf strings, plurals and string arrays, or ICU messages inside the XML"
