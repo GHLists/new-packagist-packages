@@ -15,23 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 17:22 UTC
+## Latest list — 2026-12-01 18:22 UTC
 
-New packages created between 2026-12-01 16:21 UTC and 2026-12-01 17:22 UTC.
+New packages created between 2026-12-01 17:22 UTC and 2026-12-01 18:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T17-22-05-21468Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T18-22-53-685272Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 16:23:41 | [inilim/windows-dir-finder](https://www.nuget.org/packages/inilim%2Fwindows-dir-finder) | 0.0.20261201 | inilim; Web community |  |
-| 2026-12-01 16:30:27 | [initearth/think-enum](https://www.nuget.org/packages/initearth%2Fthink-enum) | v2.0.0 | initearth | PHP 枚举增强工具，内置 ThinkPHP 8 语言包适配器 |
-| 2026-12-01 16:33:13 | [ctlogs/ctlogs](https://www.nuget.org/packages/ctlogs%2Fctlogs) | v0.1.0 | Apps34 | PHP client for the ctlogs.dev Certificate Transparency API: search TLS certific… |
-| 2026-12-01 16:50:25 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.67.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-01 16:53:18 | [datacircle/laravel](https://www.nuget.org/packages/datacircle%2Flaravel) | v0.1.0 | Wayne Hamadi | Find the best GTM APIs. A Laravel client, facade and artisan commands for Datac… |
-| 2026-12-01 16:59:53 | [notonza/php-enumex](https://www.nuget.org/packages/notonza%2Fphp-enumex) | v1.0.0 | Kangin Kim | Native enum extensions, reusable enum traits, and class-based enums for PHP >=… |
-| 2026-12-01 17:10:51 | [initearth/think-response](https://www.nuget.org/packages/initearth%2Fthink-response) | v2.0.0 | initearth; AI | 为 ThinkPHP 8 API 项目提供规范统一的响应数据结构 |
-| 2026-12-01 17:12:58 | [spline/image](https://www.nuget.org/packages/spline%2Fimage) | v0.1.0 | Maarten Thiebou | Image processing for PHP: dimensions and EXIF, resizing and cropping with GD, I… |
-| 2026-12-01 17:14:10 | [datacircle/datacircle-bundle](https://www.nuget.org/packages/datacircle%2Fdatacircle-bundle) | v0.1.0 | Wayne Hamadi | Find the best GTM APIs. A Symfony bundle with a client and console commands for… |
+| 2026-12-01 17:38:18 | [snipershady/iplocationnet](https://www.nuget.org/packages/snipershady%2Fiplocationnet) | v1.0.0 | Stefano Perrini | Typed, dependency-light PHP client for the IPLocation.net API v2 (IP geolocatio… |
+| 2026-12-01 17:40:25 | [zdenekgebauer/heureka-cz-feed](https://www.nuget.org/packages/zdenekgebauer%2Fheureka-cz-feed) | 1.0.0 | Zdenek Gebauer | Create product XML feed for Heureka.cz |
+| 2026-12-01 17:48:01 | [tualo/votemanager-data-check](https://www.nuget.org/packages/tualo%2Fvotemanager-data-check) | 1.0.1 |  | Datencheck für das tualo-CMS |
+| 2026-12-01 17:54:02 | [converter-studio/craft-converter-studio](https://www.nuget.org/packages/converter-studio%2Fcraft-converter-studio) | 1.0.0 | Converter Studio | Converts iPhone photos (HEIC), camera RAW photos, videos, office documents and… |
+| 2026-12-01 17:54:02 | [converter-studio/typo3-converter-studio](https://www.nuget.org/packages/converter-studio%2Ftypo3-converter-studio) | 1.0.1 | Converter Studio | Converts HEIC and camera RAW photos to JPEG on upload, iPhone videos to MP4 and… |
+| 2026-12-01 18:13:18 | [yu-dev/nova-poshta-api](https://www.nuget.org/packages/yu-dev%2Fnova-poshta-api) | v1.0.0 | Yuriy Akishin | PHP library for the Nova Poshta API: cities, branches and parcel lockers, stree… |
+| 2026-12-01 18:15:14 | [pepperfm/framework-dev](https://www.nuget.org/packages/pepperfm%2Fframework-dev) | v0.2.13 |  | Framework development harness |
 
 ## Data source
 

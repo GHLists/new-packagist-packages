@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-01T17:38:18Z,snipershady/iplocationnet,v1.0.0,Stefano Perrini,"Typed, dependency-light PHP client for the IPLocation.net API v2 (IP geolocation, country lookup, public IP, MAC vendor lookup, proxy check, proxy list, SMTP validation)"
+2026-12-01T17:40:25Z,zdenekgebauer/heureka-cz-feed,1.0.0,Zdenek Gebauer,Create product XML feed for Heureka.cz
+2026-12-01T17:48:01Z,tualo/votemanager-data-check,1.0.1,,Datencheck für das tualo-CMS
+2026-12-01T17:54:02Z,converter-studio/craft-converter-studio,1.0.0,Converter Studio,"Converts iPhone photos (HEIC), camera RAW photos, videos, office documents and audio into JPG, MP4, PDF and MP3 as they are uploaded, through converter.studio."
+2026-12-01T17:54:02Z,converter-studio/typo3-converter-studio,1.0.1,Converter Studio,"Converts HEIC and camera RAW photos to JPEG on upload, iPhone videos to MP4 and Office documents to PDF, and converts any file in the file list to one of 67 formats, through the Converter Studio API."
+2026-12-01T18:13:18Z,yu-dev/nova-poshta-api,v1.0.0,Yuriy Akishin,"PHP library for the Nova Poshta API: cities, branches and parcel lockers, streets, waybills, label printing, tracking, counterparties"
+2026-12-01T18:15:14Z,pepperfm/framework-dev,v0.2.13,,Framework development harness
