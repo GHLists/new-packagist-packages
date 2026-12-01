@@ -15,16 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 14:20 UTC
+## Latest list — 2026-12-01 15:21 UTC
 
-New packages created between 2026-12-01 13:21 UTC and 2026-12-01 14:20 UTC.
+New packages created between 2026-12-01 14:20 UTC and 2026-12-01 15:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T14-20-14-653533Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T15-21-52-428133Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 13:37:13 | [fusion-stack/starter](https://www.nuget.org/packages/fusion-stack%2Fstarter) | v0.1.1 |  | An API-first Laravel starter kit with Fusion Stack: JSON:API, API keys and Sanc… |
-| 2026-12-01 13:42:33 | [muhsubeqi/filament-studio-theme](https://www.nuget.org/packages/muhsubeqi%2Ffilament-studio-theme) | v1.0.1 |  | Modern Editorial Studio theme plugin for Filament v5 — customizable dark full-h… |
+| 2026-12-01 14:22:37 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.66.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-01 14:37:54 | [wikigods/laravel-installer](https://www.nuget.org/packages/wikigods%2Flaravel-installer) | v1.0.0 | Wikigods; Rachid Laasri; Jere… | Web installer and updater for Laravel 10 to 13 applications. Rewritten fork of… |
+| 2026-12-01 14:38:10 | [uams-web/aether-shared](https://www.nuget.org/packages/uams-web%2Faether-shared) | v0.1.0 | UAMS Web Services; Josh Daugh… | Fields and utilities shared by more than one UAMS Aether Statamic add-on. |
+| 2026-12-01 14:45:56 | [kirbydesk/kirby-newsroom](https://www.nuget.org/packages/kirbydesk%2Fkirby-newsroom) | 0.2.0 | Christian Fickinger | Blog and news for Kirby CMS – an extension of kirby-pagewizard |
+| 2026-12-01 14:54:06 | [zeimoto/layout](https://www.nuget.org/packages/zeimoto%2Flayout) | v0.1.0 | zeimoto | An enhanced Kirby layout field with non-content layout rows. |
+| 2026-12-01 15:11:48 | [cryptpays/laravel](https://www.nuget.org/packages/cryptpays%2Flaravel) | v0.1.0 |  | Official Laravel integration for the CryptPays PHP SDK |
+| 2026-12-01 15:12:17 | [aseqbase/captcha](https://www.nuget.org/packages/aseqbase%2Fcaptcha) | v8.0 | Mohammad Fathi | CAPTCHA Plugin for aseqbase - Image generator CAPTCHA acceptor with admin panel |
 
 ## Data source
 

@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-01T14:22:37Z,nubos/starterkit,v1.66.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-01T14:37:54Z,wikigods/laravel-installer,v1.0.0,Wikigods; Rachid Laasri; Jeremy Kenedy,Web installer and updater for Laravel 10 to 13 applications. Rewritten fork of LaravelInstaller by Rachid Laasri and Jeremy Kenedy.
+2026-12-01T14:38:10Z,uams-web/aether-shared,v0.1.0,UAMS Web Services; Josh Daugherty,Fields and utilities shared by more than one UAMS Aether Statamic add-on.
+2026-12-01T14:45:56Z,kirbydesk/kirby-newsroom,0.2.0,Christian Fickinger,Blog and news for Kirby CMS – an extension of kirby-pagewizard
+2026-12-01T14:54:06Z,zeimoto/layout,v0.1.0,zeimoto,An enhanced Kirby layout field with non-content layout rows.
+2026-12-01T15:11:48Z,cryptpays/laravel,v0.1.0,,Official Laravel integration for the CryptPays PHP SDK
+2026-12-01T15:12:17Z,aseqbase/captcha,v8.0,Mohammad Fathi,CAPTCHA Plugin for aseqbase - Image generator CAPTCHA acceptor with admin panel
