@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-01T15:25:06Z,eugene-erg/po-formatter-icu-i18n-translator,1.0.0,,"gettext PO files for eugene-erg/icu-i18n-translator: plural forms by the file's own Plural-Forms formula, printf formats, comments and flags kept"
+2026-12-01T15:26:33Z,flexext/craft-cookie-consent,1.0.2,FlexExt,"Native GDPR Cookie Banner, Google Consent Mode v2, Prior Script Blocker, and SHA-256 Consent Audit Ledger for Craft CMS 4 & 5 - zero jQuery, zero SaaS fees."
+2026-12-01T15:26:45Z,flexext/craft-faq-knowledge-base,1.0.2,FlexExt,"WCAG 2.2 AA FAQ Accordion, Automated Schema.org FAQPage JSON-LD, Instant Keyword Search, Category Filters, and Helpfulness Voting for Craft CMS 4 & 5."
+2026-12-01T15:26:56Z,flexext/craft-article-reader-ux,1.0.2,FlexExt,"Automatic Table of Contents (H2-H4 anchor injector), Reading Time Estimator, Sticky Scroll Reading Progress Bar, and Article Schema.org JSON-LD for Craft CMS 4 & 5."
+2026-12-01T15:54:51Z,mirror-and-mountain/aeris-foundations,v1.0.0,,Extensible Laravel foundations for the Aeris site management portal.
+2026-12-01T16:06:39Z,mindtwo/base-flipbook,v1.0.0,mindtwo GmbH,"Framework-agnostic core of the mindtwo flipbook packages: turns a PDF into page images, page text and a manifest, and ships the accessible page-flip viewer."
+2026-12-01T16:09:19Z,xima/xima-typo3-matomo-deferred-tracking,1.0.0,Maik Schneider,Sends the server-side Matomo tracking requests of pagemachine/matomo-tracking after the response has been delivered

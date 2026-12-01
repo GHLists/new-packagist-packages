@@ -15,21 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 15:21 UTC
+## Latest list — 2026-12-01 16:21 UTC
 
-New packages created between 2026-12-01 14:20 UTC and 2026-12-01 15:21 UTC.
+New packages created between 2026-12-01 15:21 UTC and 2026-12-01 16:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-01T15-21-52-428133Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T16-21-27-669941Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-01 14:22:37 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.66.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-01 14:37:54 | [wikigods/laravel-installer](https://www.nuget.org/packages/wikigods%2Flaravel-installer) | v1.0.0 | Wikigods; Rachid Laasri; Jere… | Web installer and updater for Laravel 10 to 13 applications. Rewritten fork of… |
-| 2026-12-01 14:38:10 | [uams-web/aether-shared](https://www.nuget.org/packages/uams-web%2Faether-shared) | v0.1.0 | UAMS Web Services; Josh Daugh… | Fields and utilities shared by more than one UAMS Aether Statamic add-on. |
-| 2026-12-01 14:45:56 | [kirbydesk/kirby-newsroom](https://www.nuget.org/packages/kirbydesk%2Fkirby-newsroom) | 0.2.0 | Christian Fickinger | Blog and news for Kirby CMS – an extension of kirby-pagewizard |
-| 2026-12-01 14:54:06 | [zeimoto/layout](https://www.nuget.org/packages/zeimoto%2Flayout) | v0.1.0 | zeimoto | An enhanced Kirby layout field with non-content layout rows. |
-| 2026-12-01 15:11:48 | [cryptpays/laravel](https://www.nuget.org/packages/cryptpays%2Flaravel) | v0.1.0 |  | Official Laravel integration for the CryptPays PHP SDK |
-| 2026-12-01 15:12:17 | [aseqbase/captcha](https://www.nuget.org/packages/aseqbase%2Fcaptcha) | v8.0 | Mohammad Fathi | CAPTCHA Plugin for aseqbase - Image generator CAPTCHA acceptor with admin panel |
+| 2026-12-01 15:25:06 | [eugene-erg/po-formatter-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Fpo-formatter-icu-i18n-translator) | 1.0.0 |  | gettext PO files for eugene-erg/icu-i18n-translator: plural forms by the file's… |
+| 2026-12-01 15:26:33 | [flexext/craft-cookie-consent](https://www.nuget.org/packages/flexext%2Fcraft-cookie-consent) | 1.0.2 | FlexExt | Native GDPR Cookie Banner, Google Consent Mode v2, Prior Script Blocker, and SH… |
+| 2026-12-01 15:26:45 | [flexext/craft-faq-knowledge-base](https://www.nuget.org/packages/flexext%2Fcraft-faq-knowledge-base) | 1.0.2 | FlexExt | WCAG 2.2 AA FAQ Accordion, Automated Schema.org FAQPage JSON-LD, Instant Keywor… |
+| 2026-12-01 15:26:56 | [flexext/craft-article-reader-ux](https://www.nuget.org/packages/flexext%2Fcraft-article-reader-ux) | 1.0.2 | FlexExt | Automatic Table of Contents (H2-H4 anchor injector), Reading Time Estimator, St… |
+| 2026-12-01 15:54:51 | [mirror-and-mountain/aeris-foundations](https://www.nuget.org/packages/mirror-and-mountain%2Faeris-foundations) | v1.0.0 |  | Extensible Laravel foundations for the Aeris site management portal. |
+| 2026-12-01 16:06:39 | [mindtwo/base-flipbook](https://www.nuget.org/packages/mindtwo%2Fbase-flipbook) | v1.0.0 | mindtwo GmbH | Framework-agnostic core of the mindtwo flipbook packages: turns a PDF into page… |
+| 2026-12-01 16:09:19 | [xima/xima-typo3-matomo-deferred-tracking](https://www.nuget.org/packages/xima%2Fxima-typo3-matomo-deferred-tracking) | 1.0.0 | Maik Schneider | Sends the server-side Matomo tracking requests of pagemachine/matomo-tracking a… |
 
 ## Data source
 
