@@ -1,0 +1,12 @@
+created_at,package,version,author,description
+2026-12-01T11:25:43Z,coolsam/filament-chrome,v1.0.0,Sam Maosa,Customize Filament's chrome. Themes own the look; navigation modes own the layout.
+2026-12-01T11:32:34Z,alibabacloud/qwenb2bmed-20261201,1.0.0,Alibaba Cloud SDK,Alibaba Cloud QwenB2BMed (20261201) SDK Library for PHP
+2026-12-01T11:41:01Z,juggernautsei/oe-module-fiserv-cc,v1.0.0,Sherwin Gaddis,OpenEMR Fiserv/Clover credit card processing module
+2026-12-01T11:42:51Z,heroku/applink,v0.1.0,,Heroku AppLink SDK: parse invocations from Salesforce and look up Heroku AppLink authorizations.
+2026-12-01T11:48:50Z,vaultody/sdk,v0.9.0-rc.1,,"The official Vaultody SDK for PHP: a method for every documented API operation, every request signed, every response and every vault address verified."
+2026-12-01T11:52:23Z,alauddin020/zkteco,v2.1.0,alauddin020,"ZKTeco attendance devices for Laravel: SDK client (old, comm-key and secure 6001 firmware over UDP/TCP), ADMS push receiver, device management, day-wise sync, attendance dashboard and ZKBio Time import."
+2026-12-01T11:52:40Z,eugene-erg/laravel-syntax-icu-i18n-translator,1.0.0,,"Laravel message syntax (:name placeholders, a|b plurals, {0} and [2,19] conditions) for eugene-erg/icu-i18n-translator: converted to ICU and back"
+2026-12-01T11:52:47Z,notascore/sdk,v0.1.0,SPEMM Tecnologias LTDA,SDK oficial da Notas Core: API de NFS-e pelo padrão nacional.
+2026-12-01T12:09:48Z,inspace/nova-typo3,v0.1.0,LUNA B.V.,NOVA publishing for TYPO3: map NOVA content to TYPO3 layouts and receive posting-service deliveries.
+2026-12-01T12:10:17Z,x-dep/ai-bundle,v2.0.0,x-dep contributors,"Russian-language AI assistant core for Symfony: model provider gateway, tools and widgets, dialog turns, conversation storage port, budgets and per-person limits, call journal, admin pages"
+2026-12-01T12:10:51Z,eugene-erg/xliff-formatter-icu-i18n-translator,1.0.0,,"XLIFF 1.2 and 2.0 translation files for eugene-erg/icu-i18n-translator: source and target in one file (Symfony, Crowdin, Lokalise, Phrase)"
