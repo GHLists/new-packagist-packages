@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 23:19 UTC
+## Latest list — 2026-12-01 00:22 UTC
 
-New packages created between 2026-11-30 22:21 UTC and 2026-11-30 23:19 UTC.
+New packages created between 2026-11-30 23:19 UTC and 2026-12-01 00:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-11-30T23-19-59-403221Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-01T00-22-46-50146Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-11-30 22:22:36 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.63.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-11-30 22:55:18 | [easyweek/craft-booking](https://www.nuget.org/packages/easyweek%2Fcraft-booking) | 1.0.0 | EasyWeek | Online appointment booking for Craft CMS with EasyWeek: a floating Book now but… |
-| 2026-11-30 23:08:17 | [blokbay/prestashop-payment](https://www.nuget.org/packages/blokbay%2Fprestashop-payment) | v1.2.0 | Blokbay | Blokbay crypto payments for PrestaShop: USDT, USDC, ETH, BTC and SOL paid strai… |
+| 2026-11-30 23:36:12 | [maxcode/module-store-smtp](https://www.nuget.org/packages/maxcode%2Fmodule-store-smtp) | 1.0.1 |  | EN: Makes the native SMTP settings of Magento 2.4.8+ apply per store view: ever… |
+| 2026-11-30 23:38:57 | [easyweek/module-booking](https://www.nuget.org/packages/easyweek%2Fmodule-booking) | 1.0.0 | EasyWeek | EasyWeek online appointment booking for Magento 2: a floating Book now button o… |
+| 2026-11-30 23:40:12 | [portrino/database-export-anonymized](https://www.nuget.org/packages/portrino%2Fdatabase-export-anonymized) | 0.1.0 | Axel Böswetter | Anonymized Database Export - Exports the TYPO3 database to stdout like database… |
+| 2026-12-01 00:06:38 | [dayal/php-page-router](https://www.nuget.org/packages/dayal%2Fphp-page-router) | v1.0.0 |  | A lightweight PHP file-based page router with configurable section directories. |
 
 ## Data source
 

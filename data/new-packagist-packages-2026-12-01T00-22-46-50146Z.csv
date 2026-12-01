@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-11-30T23:36:12Z,maxcode/module-store-smtp,1.0.1,,"EN: Makes the native SMTP settings of Magento 2.4.8+ apply per store view: every transactional email is sent with the SMTP server of its own store, also when it is sent from the admin, by cron or asynchronously. FR : Applique par vue magasin les réglages SMTP natifs de Magento 2.4.8+ : chaque e-mai…"
+2026-11-30T23:38:57Z,easyweek/module-booking,1.0.0,EasyWeek,EasyWeek online appointment booking for Magento 2: a floating Book now button on every storefront page and a booking form widget for CMS pages and blocks.
+2026-11-30T23:40:12Z,portrino/database-export-anonymized,0.1.0,Axel Böswetter,"Anonymized Database Export - Exports the TYPO3 database to stdout like database:export, with personal data replaced by fake data"
+2026-12-01T00:06:38Z,dayal/php-page-router,v1.0.0,,A lightweight PHP file-based page router with configurable section directories.
