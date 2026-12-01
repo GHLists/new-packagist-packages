@@ -1,0 +1,15 @@
+created_at,package,version,author,description
+2026-12-01T21:24:40Z,jakub-lipinski/oxidize-for-laravel,v0.1.0,,"Run a Laravel app and a Laravel for Rust app side by side, and move routes to Rust one at a time."
+2026-12-01T21:30:58Z,lapis/cms,v1.0.0,,"File-routed, inline-editable CMS on top of Tempest PHP"
+2026-12-01T21:35:57Z,fga-php/melange,v0.1.0,,"PDO client for Melange, the PostgreSQL-native OpenFGA-compatible authorization engine."
+2026-12-01T21:42:32Z,pepperfm/sloyka-auth,v0.2.15,,Optional session-based authentication and authorization
+2026-12-01T21:55:48Z,lapis/cookie-consent,v1.0.0,,"Cookie consent for Lapis CMS: one accept-or-decline banner, scripts that wait for consent, a list of the cookies in use"
+2026-12-01T21:55:48Z,lapis/link-check,v1.0.0,,"Broken link report for Lapis CMS: checks the links editors put on pages, daily, and shows the broken ones in the toolbar"
+2026-12-01T21:55:48Z,lapis/map,v1.0.0,,"Maps for Lapis CMS: a map block for OpenStreetMap, Google Maps and Mapbox, with links to Apple and Google Maps"
+2026-12-01T21:55:48Z,lapis/opening-hours,v1.0.0,,"Opening hours for Lapis CMS: a block type, closed days, a toolbar panel and schema.org JSON-LD"
+2026-12-01T21:55:48Z,lapis/search,v1.0.0,,Site search for Lapis CMS: a search page and an x-search component over the published pages
+2026-12-01T21:55:48Z,lapis/stats,v1.0.0,,"Cookie-free visitor statistics for Lapis CMS: page views, visitors and referrers in a toolbar panel"
+2026-12-01T21:55:48Z,lapis/tailwind,v1.0.0,,"Tailwind CSS for Lapis CMS: ./lapis tailwind:build with the standalone CLI, no Node.js"
+2026-12-01T22:04:01Z,entelisteam/lbaf-rabbit,1.0.0,Dim Entelis,RabbitMQ client and queue consumer daemon for LBAF.
+2026-12-01T22:07:40Z,nubos/starterkit,v1.68.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-01T22:14:30Z,lapis/app,v1.0.0,,A new site on Lapis CMS
