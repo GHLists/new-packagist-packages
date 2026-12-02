@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-02T13:34:53Z,cubear/cwd_deploy_email,v1.0.0,Bill Juda,Drupal Custom module to send deploy emails.
+2026-12-02T13:53:03Z,sp4cecat/kodex-laravel-editor,v0.1.0,,"Laravel integration for Kodex Editor, a rich text editor: HTML sanitiser, uploads, content renderer, PDF export, Filament field, Laravel Nova field and tool, and Inertia helper."
+2026-12-02T13:56:23Z,aseqbase/captcha,v0.1,Mohammad Fathi,CAPTCHA Plugin for aseqbase - Image generator CAPTCHA acceptor with admin panel
+2026-12-02T14:03:35Z,stougeiro/event,v0.1.0,stougeiro,"Lightweight event dispatcher with wildcard pattern matching and automatic deduplication. Dispatch string-based events, register invokable listeners, and load configurations from PHP files — all with zero cache overhead."
+2026-12-02T14:03:43Z,infrangible/m2-ai-traffic,1.0.0,Andreas Knollmann,"Shows what AI brings to the shop: visitors and orders from ChatGPT, Perplexity, Copilot, Gemini and Claude, and the visits of AI crawlers, in a report with conversion rate and revenue."

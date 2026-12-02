@@ -15,21 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 13:19 UTC
+## Latest list — 2026-12-02 14:23 UTC
 
-New packages created between 2026-12-02 12:20 UTC and 2026-12-02 13:19 UTC.
+New packages created between 2026-12-02 13:19 UTC and 2026-12-02 14:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-02T13-19-23-841968Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-02T14-23-08-86521Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-02 12:30:57 | [rossinipaolo/ti-ext-visualbuilder](https://www.nuget.org/packages/rossinipaolo%2Fti-ext-visualbuilder) | v1.0.0 | Paolo Rossini | Elementor-style live drag-and-drop Visual UI & Theme Builder for TastyIgniter v… |
-| 2026-12-02 12:33:24 | [softproidea/php-helpers](https://www.nuget.org/packages/softproidea%2Fphp-helpers) | v1.1.0 |  | Framework-agnostic PHP helpers: IDs and OTPs, dates and time ranges, geo and ge… |
-| 2026-12-02 12:37:20 | [mshkop/laravel-data-migrations](https://www.nuget.org/packages/mshkop%2Flaravel-data-migrations) | v3.0.0 | Mshkop; Jose Lorente | Data migrations for Laravel, kept apart from schema migrations (own table, fold… |
-| 2026-12-02 12:41:02 | [kesabr/seo-kirby](https://www.nuget.org/packages/kesabr%2Fseo-kirby) | 1.1.2 | Kenan Brunner | SEO Plugin for Kirby |
-| 2026-12-02 12:46:00 | [agilepixel/craft-alls-well](https://www.nuget.org/packages/agilepixel%2Fcraft-alls-well) | v1.0.0 | Agile Pixel | Connects a Craft CMS site to All's Well: reports its versions, plugins, adminis… |
-| 2026-12-02 12:51:58 | [ozkanozcan/laravel-turkiye-kargo](https://www.nuget.org/packages/ozkanozcan%2Flaravel-turkiye-kargo) | v1.0.0 | Özkan Özcan | Laravel 11-13 Turkish carriers: carrier registry, tracking links, tracking numb… |
-| 2026-12-02 12:52:34 | [agiledrop/moodle-block_faq_list](https://www.nuget.org/packages/agiledrop%2Fmoodle-block_faq_list) | v2.0.0 | Agiledrop ltd. | FAQ list block for Moodle |
+| 2026-12-02 13:34:53 | [cubear/cwd_deploy_email](https://www.nuget.org/packages/cubear%2Fcwd_deploy_email) | v1.0.0 | Bill Juda | Drupal Custom module to send deploy emails. |
+| 2026-12-02 13:53:03 | [sp4cecat/kodex-laravel-editor](https://www.nuget.org/packages/sp4cecat%2Fkodex-laravel-editor) | v0.1.0 |  | Laravel integration for Kodex Editor, a rich text editor: HTML sanitiser, uploa… |
+| 2026-12-02 13:56:23 | [aseqbase/captcha](https://www.nuget.org/packages/aseqbase%2Fcaptcha) | v0.1 | Mohammad Fathi | CAPTCHA Plugin for aseqbase - Image generator CAPTCHA acceptor with admin panel |
+| 2026-12-02 14:03:35 | [stougeiro/event](https://www.nuget.org/packages/stougeiro%2Fevent) | v0.1.0 | stougeiro | Lightweight event dispatcher with wildcard pattern matching and automatic dedup… |
+| 2026-12-02 14:03:43 | [infrangible/m2-ai-traffic](https://www.nuget.org/packages/infrangible%2Fm2-ai-traffic) | 1.0.0 | Andreas Knollmann | Shows what AI brings to the shop: visitors and orders from ChatGPT, Perplexity,… |
 
 ## Data source
 
