@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-02T07:48:48Z,findort/findort,v1.0.0,Kramer Multimedia Solutions,Geocoding and address search on OpenStreetMap. Tiny client for the Findort API.
+2026-12-02T07:50:43Z,meetmage/module-semantic-search,v1.0.0,Meet Shekhat,"Free AI semantic search for Magento 2: hybrid keyword + vector search on your own OpenSearch, with OpenAI, Google Gemini or a local Ollama model. Shoppers find products by meaning, not only exact words."
