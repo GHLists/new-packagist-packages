@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-02T08:46:45Z,webx-ui/module-icons,v0.103.0,WebX UI,"The site's own icons for the WebX UI admin panel: SVG kept in the database, cleaned by a white list and served as one sprite beside the theme's, with no query on a page."
+2026-12-02T09:10:41Z,hattabgroup/qa-impact,v0.1.0-beta.1,,Turns changes in a Git repository into evidence-backed regression checklists.

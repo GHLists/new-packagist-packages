@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 08:19 UTC
+## Latest list — 2026-12-02 09:20 UTC
 
-New packages created between 2026-12-02 07:19 UTC and 2026-12-02 08:19 UTC.
+New packages created between 2026-12-02 08:19 UTC and 2026-12-02 09:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-02T08-19-40-431002Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-02T09-20-30-309057Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-02 07:48:48 | [findort/findort](https://www.nuget.org/packages/findort%2Ffindort) | v1.0.0 | Kramer Multimedia Solutions | Geocoding and address search on OpenStreetMap. Tiny client for the Findort API. |
-| 2026-12-02 07:50:43 | [meetmage/module-semantic-search](https://www.nuget.org/packages/meetmage%2Fmodule-semantic-search) | v1.0.0 | Meet Shekhat | Free AI semantic search for Magento 2: hybrid keyword + vector search on your o… |
+| 2026-12-02 08:46:45 | [webx-ui/module-icons](https://www.nuget.org/packages/webx-ui%2Fmodule-icons) | v0.103.0 | WebX UI | The site's own icons for the WebX UI admin panel: SVG kept in the database, cle… |
+| 2026-12-02 09:10:41 | [hattabgroup/qa-impact](https://www.nuget.org/packages/hattabgroup%2Fqa-impact) | v0.1.0-beta.1 |  | Turns changes in a Git repository into evidence-backed regression checklists. |
 
 ## Data source
 
