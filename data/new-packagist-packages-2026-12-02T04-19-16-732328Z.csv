@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-02T03:19:52Z,iconify-set/wordpress,2.2.565,,"WordPress Icons from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data."
+2026-12-02T03:20:02Z,iconify-set/wpf,2.2.565,,"Icons8 Windows 8 Icons from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data."
+2026-12-02T03:20:13Z,iconify-set/xero-emoji,2.2.565,,"Xero Emoji from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data."
+2026-12-02T03:20:20Z,omnisense/skeleton,v1.0.1,Marco Meyer,"A minimal application on omnisense/omnibase: `composer create-project omnisense/skeleton my-app` gives a working, nearly empty application written on Base\ and App\, hosted by Symfony through omnibridge/symfony, without a database until one is added (omnibridge/doctrine or omnibridge/eloquent)"
+2026-12-02T03:20:25Z,iconify-set/zmdi,2.2.565,,"Material Design Iconic Font from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data."
+2026-12-02T03:20:35Z,iconify-set/zondicons,2.2.565,,"Zondicons from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data."
+2026-12-02T03:23:42Z,investbrainapp/investbrain-wag-nodes,v0.1.0,,"Investbrain nodes for wag.run: portfolios, holdings, transactions, quotes, and backups."
+2026-12-02T03:24:45Z,playerarm123/thai-slip-reader,v0.1.0,playerarm123,อ่านสลิปโอนเงินธนาคารไทยจาก QR Code ผ่านผู้ให้บริการตรวจสอบสลิป (EasySlip) รองรับ config/token แยกตาม tenant
+2026-12-02T04:03:51Z,wag-run/managed-nodes,v0.1.0,,"GitHub and Google nodes for wag.run, maintained by the wag.run project."
+2026-12-02T04:14:56Z,erdmannfreunde/contao-mail-automation-bundle,1.0.0,Erdmann & Freunde,"Mail Automation (Drip) Bundle for Contao 5 - Trigger-basierte E-Mail-Sequenzen mit Queue, Versand und Tracking."
