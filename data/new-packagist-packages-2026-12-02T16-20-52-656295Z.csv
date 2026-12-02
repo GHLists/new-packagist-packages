@@ -1,0 +1,15 @@
+created_at,package,version,author,description
+2026-12-02T15:25:45Z,veilio/sdk,v1.0.1,Veilio,Official Veilio SDK for PHP — data tokenization and cyber-resilience API client
+2026-12-02T15:27:41Z,hakhant/laravel-ai-context,v1.0.0,,"Machine-readable codebase context for AI assistants, with safe-refactor tooling for Laravel projects."
+2026-12-02T15:36:39Z,klsoft/yii3-cms-entities,1.0.0,,The package provides the entities required for creating websites managed by Yii3-CMS
+2026-12-02T15:45:07Z,klsoft/yii3-cms-auth-bootstrap5,1.0.0,,"This package provides the authentication part of the Yii3 CMS, which is built using the Bootstrap 5 framework"
+2026-12-02T15:48:25Z,stijnhau/push-bundle,v0.1.0,,"Web Push (browser notifications) for Symfony apps: subscriptions per user and browser, VAPID sending with expired-subscription cleanup, optional async delivery over Messenger, a subscribe endpoint, a service worker and a small client module."
+2026-12-02T15:49:32Z,pushinbr/pam-telegram-web,v0.1.0,,"Persistent Telegram Web client for PHP on PAM: QR login, chats, history, messages and events from a real Telegram account, without Node.js or Puppeteer."
+2026-12-02T15:51:27Z,klsoft/yii3-cms-admin-bootstrap5,1.0.0,,"This package provides the administrative part of the Yii3 CMS, which is built using the Bootstrap 5 framework"
+2026-12-02T15:53:31Z,avalynx/avalynx-animate,1.0.0,Juergen Schwind and the AvalynxAnimate Authors,AvalynxAnimate is a lightweight vanilla JavaScript animation library with scroll and visibility triggers.
+2026-12-02T15:54:15Z,imagex/coding-standards,1.0.0,Robert Phillips,Provides PHP_CodeSniffer rules and sniffs for ImageX coding standards.
+2026-12-02T15:58:06Z,klsoft/yii3-cms-site-bootstrap5,1.0.0,,The package provides a website built using the Bootstrap 5 framework and managed by Yii3 CMS
+2026-12-02T15:58:07Z,restruct/silverstripe-editor-datafields,1.0.0,Restruct,"TinyMCE plugin for placeholder data fields in the HTML editor, stored as template tags and live-updated from static or form-driven values"
+2026-12-02T16:04:45Z,imagex/composer-patches,1.0.1,Robert Phillips,Provides a GNU patcher fallback for Composer Patches v2.
+2026-12-02T16:13:14Z,eugene-erg/dbal-icu-i18n-translator,1.0.0,,"Doctrine DBAL storage for eugene-erg/icu-i18n-translator: the translation memory in MySQL, MariaDB, PostgreSQL or SQLite, with or without a framework"
+2026-12-02T16:13:26Z,eugene-erg/sync-icu-i18n-translator,1.0.0,,"Keeps a folder of translation files in step with its source language through eugene-erg/icu-i18n-translator: any layout, any format, what a person wrote is kept"
