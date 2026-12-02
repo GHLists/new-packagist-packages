@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-02T09:46:28Z,zhangglnuo-art/kirby-crypto-address-validator,1.0.0,AllSwap Security Labs,"Kirby CMS plugin for validating cryptocurrency wallet address syntax, deterministic checksums, mandatory memo tags, and address poisoning across 12 blockchains."
+2026-12-02T09:57:04Z,wysio/laravel,v0.0.1,Rens Verhaeven,"Laravel integration for Wysio Editor, a ProseMirror-based WYSIWYG editor."
+2026-12-02T09:57:26Z,neurophic/laravel,v0.1.0,,"Laravel integration for the Neurophic memory API: a facade, per-user scoping and optional Laravel AI tools"
+2026-12-02T09:57:26Z,neurophic/neurophic,v0.1.0,,Official PHP client for the Neurophic memory API
+2026-12-02T09:59:09Z,anselmocossa/filament-theme-grafite,v1.0.0,Anselmo Cossa,"Grafite: a calm, neutral theme for Filament v4 and v5 panels. Charcoal primary, hairlines instead of heavy shadows, Geist, an inset content panel and charts that read at a glance. Works with or without anselmocossa/filament-launchpad."
+2026-12-02T10:01:39Z,alt-design/alt-blog,v1.0.0,,"The logic behind the Alt blog starter kit: feed, structured data, related posts, table of contents, social images and control panel help"
+2026-12-02T10:04:29Z,sendfern/sendfern,v1.0.0,,The official PHP client for the Sendfern email API.
