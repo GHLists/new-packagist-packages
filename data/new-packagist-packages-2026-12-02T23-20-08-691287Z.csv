@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-02T22:25:46Z,wp-fail2ban/addon-cf7,v3.0.0,Charles Lecklider,Extends WP fail2ban to support firewall-level protection against spam detected by Contact Form 7.
+2026-12-02T22:26:51Z,lakamark/image-dock-core,v1.0.0-alpha.1,,"Framework-independent PHP library for storing original images, generating variants, and publishing image lifecycle events."
+2026-12-02T22:47:27Z,andyhatestheworld/romanian-cnp-validator,v1.0.0,Andrei-Florin Opriș,"Validate, parse and generate Romanian personal numeric codes (CNP). Zero dependencies, typed, rules backed by official sources."
+2026-12-02T23:01:55Z,raneomik/nette-rate-limiter,v0.1.0,,🚦 Nette Rate Limiter Extension: nette wrapper around https://github.com/symfony/rate-limiter
