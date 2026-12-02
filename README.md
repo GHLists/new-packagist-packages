@@ -15,22 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 12:20 UTC
+## Latest list — 2026-12-02 13:19 UTC
 
-New packages created between 2026-12-02 11:19 UTC and 2026-12-02 12:20 UTC.
+New packages created between 2026-12-02 12:20 UTC and 2026-12-02 13:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-02T12-20-04-049341Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-02T13-19-23-841968Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-02 11:21:27 | [servidge/connector-laravel](https://www.nuget.org/packages/servidge%2Fconnector-laravel) | v1.1.0 |  | Connects a Laravel application to the LivingWeb core: embeds the assistant widg… |
-| 2026-12-02 11:21:29 | [servidge/connector-codeigniter](https://www.nuget.org/packages/servidge%2Fconnector-codeigniter) | v1.1.0 |  | Connects a CodeIgniter 4 application to the LivingWeb core: embeds the assistan… |
-| 2026-12-02 11:31:31 | [ozkanozcan/laravel-turkiye](https://www.nuget.org/packages/ozkanozcan%2Flaravel-turkiye) | v1.0.0 | Özkan Özcan | Laravel 11-13 Turkish address data: provinces, districts, neighbourhoods and po… |
-| 2026-12-02 11:32:54 | [robschmitt/motogp-analysis-parser](https://www.nuget.org/packages/robschmitt%2Fmotogp-analysis-parser) | v1.0.1 | Rob Schmitt | Parses the lap-by-lap Analysis PDFs published for MotoGP sessions into structur… |
-| 2026-12-02 11:35:33 | [flexext/craft-stripe-payments](https://www.nuget.org/packages/flexext%2Fcraft-stripe-payments) | 1.0.0 | FlexExt | Lightweight Stripe Checkout payment forms, custom-amount donations, recurring p… |
-| 2026-12-02 11:39:39 | [ctrlwebinc/laravel-site-portrait](https://www.nuget.org/packages/ctrlwebinc%2Flaravel-site-portrait) | 1.0.1 | ctrlweb | Site Portrait protocol for Laravel: lets a service chosen by the site owner sec… |
-| 2026-12-02 12:08:25 | [j87nl/laravel-feedback](https://www.nuget.org/packages/j87nl%2Flaravel-feedback) | v0.1.0 | Johan | A feedback and bug report button for Laravel Inertia/Vue apps, with an annotate… |
-| 2026-12-02 12:13:39 | [silarhi/cerfahub-php](https://www.nuget.org/packages/silarhi%2Fcerfahub-php) | v1.0.0 | SILARHI | PHP client of the CerfaHub API: fill the official French CERFA forms in PDF fro… |
+| 2026-12-02 12:30:57 | [rossinipaolo/ti-ext-visualbuilder](https://www.nuget.org/packages/rossinipaolo%2Fti-ext-visualbuilder) | v1.0.0 | Paolo Rossini | Elementor-style live drag-and-drop Visual UI & Theme Builder for TastyIgniter v… |
+| 2026-12-02 12:33:24 | [softproidea/php-helpers](https://www.nuget.org/packages/softproidea%2Fphp-helpers) | v1.1.0 |  | Framework-agnostic PHP helpers: IDs and OTPs, dates and time ranges, geo and ge… |
+| 2026-12-02 12:37:20 | [mshkop/laravel-data-migrations](https://www.nuget.org/packages/mshkop%2Flaravel-data-migrations) | v3.0.0 | Mshkop; Jose Lorente | Data migrations for Laravel, kept apart from schema migrations (own table, fold… |
+| 2026-12-02 12:41:02 | [kesabr/seo-kirby](https://www.nuget.org/packages/kesabr%2Fseo-kirby) | 1.1.2 | Kenan Brunner | SEO Plugin for Kirby |
+| 2026-12-02 12:46:00 | [agilepixel/craft-alls-well](https://www.nuget.org/packages/agilepixel%2Fcraft-alls-well) | v1.0.0 | Agile Pixel | Connects a Craft CMS site to All's Well: reports its versions, plugins, adminis… |
+| 2026-12-02 12:51:58 | [ozkanozcan/laravel-turkiye-kargo](https://www.nuget.org/packages/ozkanozcan%2Flaravel-turkiye-kargo) | v1.0.0 | Özkan Özcan | Laravel 11-13 Turkish carriers: carrier registry, tracking links, tracking numb… |
+| 2026-12-02 12:52:34 | [agiledrop/moodle-block_faq_list](https://www.nuget.org/packages/agiledrop%2Fmoodle-block_faq_list) | v2.0.0 | Agiledrop ltd. | FAQ list block for Moodle |
 
 ## Data source
 

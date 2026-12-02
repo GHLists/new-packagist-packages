@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-02T12:30:57Z,rossinipaolo/ti-ext-visualbuilder,v1.0.0,Paolo Rossini,Elementor-style live drag-and-drop Visual UI & Theme Builder for TastyIgniter v4.0+.
+2026-12-02T12:33:24Z,softproidea/php-helpers,v1.1.0,,"Framework-agnostic PHP helpers: IDs and OTPs, dates and time ranges, geo and geofencing, tiered pricing, phone numbers and strings."
+2026-12-02T12:37:20Z,mshkop/laravel-data-migrations,v3.0.0,Mshkop; Jose Lorente,"Data migrations for Laravel, kept apart from schema migrations (own table, folder and artisan commands). Maintained fork of jlorente/laravel-data-migrations."
+2026-12-02T12:41:02Z,kesabr/seo-kirby,1.1.2,Kenan Brunner,SEO Plugin for Kirby
+2026-12-02T12:46:00Z,agilepixel/craft-alls-well,v1.0.0,Agile Pixel,"Connects a Craft CMS site to All's Well: reports its versions, plugins, administrators and security checks every hour."
+2026-12-02T12:51:58Z,ozkanozcan/laravel-turkiye-kargo,v1.0.0,Özkan Özcan,"Laravel 11-13 Turkish carriers: carrier registry, tracking links, tracking number detection, a unified shipment status model and a driver framework"
+2026-12-02T12:52:34Z,agiledrop/moodle-block_faq_list,v2.0.0,Agiledrop ltd.,FAQ list block for Moodle
