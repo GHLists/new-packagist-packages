@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-02T11:21:27Z,servidge/connector-laravel,v1.1.0,,Connects a Laravel application to the LivingWeb core: embeds the assistant widget and syncs public content to the index.
+2026-12-02T11:21:29Z,servidge/connector-codeigniter,v1.1.0,,Connects a CodeIgniter 4 application to the LivingWeb core: embeds the assistant widget and syncs public content to the index.
+2026-12-02T11:31:31Z,ozkanozcan/laravel-turkiye,v1.0.0,Özkan Özcan,"Laravel 11-13 Turkish address data: provinces, districts, neighbourhoods and postal codes"
+2026-12-02T11:32:54Z,robschmitt/motogp-analysis-parser,v1.0.1,Rob Schmitt,Parses the lap-by-lap Analysis PDFs published for MotoGP sessions into structured data.
+2026-12-02T11:35:33Z,flexext/craft-stripe-payments,1.0.0,FlexExt,"Lightweight Stripe Checkout payment forms, custom-amount donations, recurring plans, and shareable paid links for Craft CMS 4 & 5 — without Craft Commerce."
+2026-12-02T11:39:39Z,ctrlwebinc/laravel-site-portrait,1.0.1,ctrlweb,Site Portrait protocol for Laravel: lets a service chosen by the site owner securely read a privacy-minimised technical portrait of the application.
+2026-12-02T12:08:25Z,j87nl/laravel-feedback,v0.1.0,Johan,"A feedback and bug report button for Laravel Inertia/Vue apps, with an annotated screenshot, recent JavaScript errors and a mail to the team"
+2026-12-02T12:13:39Z,silarhi/cerfahub-php,v1.0.0,SILARHI,PHP client of the CerfaHub API: fill the official French CERFA forms in PDF from JSON
