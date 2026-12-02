@@ -15,17 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 20:19 UTC
+## Latest list — 2026-12-02 21:20 UTC
 
-New packages created between 2026-12-02 19:19 UTC and 2026-12-02 20:19 UTC.
+New packages created between 2026-12-02 20:19 UTC and 2026-12-02 21:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-02T20-19-58-702349Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-02T21-20-54-912147Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-02 19:23:24 | [inilim/v4a-diff](https://www.nuget.org/packages/inilim%2Fv4a-diff) | 0.0.20261203 | inilim |  |
-| 2026-12-02 19:35:20 | [greenter/sunat-catalog](https://www.nuget.org/packages/greenter%2Fsunat-catalog) | v1.0.0 | Giancarlos Salas | Catálogos de SUNAT (Anexo 8) y códigos de retorno de los comprobantes electróni… |
-| 2026-12-02 19:36:03 | [logs-inspector/logs-inspector](https://www.nuget.org/packages/logs-inspector%2Flogs-inspector) | 1.0.0 |  | Streaming log inspector for PHP, Symfony and Laravel. |
+| 2026-12-02 20:21:51 | [mohamedfayez/laravel-ai-assistant](https://www.nuget.org/packages/mohamedfayez%2Flaravel-ai-assistant) | v0.1.0 | Mohamed Fayez | Business Operation Discovery & Evidence Engine for Laravel: statically analyze… |
+| 2026-12-02 20:27:26 | [enfiladeguide/web-bot-auth](https://www.nuget.org/packages/enfiladeguide%2Fweb-bot-auth) | v0.1.0 |  | Sign HTTP requests as a Web Bot Auth agent (RFC 9421, Ed25519) and publish the… |
+| 2026-12-02 20:35:40 | [mgamadeus/ddd-clouddrive-server](https://www.nuget.org/packages/mgamadeus%2Fddd-clouddrive-server) | 0.1.1 | Marius-Eugen Gerdan | The cloud drive service of mgamadeus/ddd: the drive's metadata in its own Postg… |
+| 2026-12-02 20:37:32 | [rasuvaeff/concurrency-limits](https://www.nuget.org/packages/rasuvaeff%2Fconcurrency-limits) | v0.1.0 | Victor Razuvaev | Adaptive concurrency limiter (AIMD) for PHP: a drop-in bulkhead whose limit fol… |
+| 2026-12-02 20:52:41 | [mmkh/dynamic-routing-pages-fix](https://www.nuget.org/packages/mmkh%2Fdynamic-routing-pages-fix) | 0.1.0 |  | Lets new site configurations be written while smic/dynamic-routing-pages is ins… |
+| 2026-12-02 20:52:48 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.69.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
 
 ## Data source
 

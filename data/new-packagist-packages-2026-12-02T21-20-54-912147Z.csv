@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-02T20:21:51Z,mohamedfayez/laravel-ai-assistant,v0.1.0,Mohamed Fayez,Business Operation Discovery & Evidence Engine for Laravel: statically analyze a Laravel codebase to discover candidate business operations (future AI tools) with source-cited evidence. MVP scope.
+2026-12-02T20:27:26Z,enfiladeguide/web-bot-auth,v0.1.0,,"Sign HTTP requests as a Web Bot Auth agent (RFC 9421, Ed25519) and publish the signed key directory. Needs only ext-sodium."
+2026-12-02T20:35:40Z,mgamadeus/ddd-clouddrive-server,0.1.1,Marius-Eugen Gerdan,"The cloud drive service of mgamadeus/ddd: the drive's metadata in its own PostgreSQL database, bytes in its own bucket, the service API for ddd-clouddrive clients, malware scan, Office renditions, SVG sanitising, ingest and maintenance"
+2026-12-02T20:37:32Z,rasuvaeff/concurrency-limits,v0.1.0,Victor Razuvaev,Adaptive concurrency limiter (AIMD) for PHP: a drop-in bulkhead whose limit follows latency and overload
+2026-12-02T20:52:41Z,mmkh/dynamic-routing-pages-fix,0.1.0,,Lets new site configurations be written while smic/dynamic-routing-pages is installed
+2026-12-02T20:52:48Z,nubos/starterkit,v1.69.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
