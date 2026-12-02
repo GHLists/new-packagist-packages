@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-01T23:34:56Z,atannex/terminal,v1.0.1,Atanga Leke Collins,"A secure, real-time terminal for Laravel: live PTY sessions on this server, in Docker containers or over SSH, in the browser (xterm.js), over WebSockets (Laravel Reverb) or plain HTTP. Off by default; Gate-based permissions, session ownership, password re-check, origin checks, limits and an audit t…"
+2026-12-01T23:35:33Z,artisanpack-ui/ecommerce-storefront-inertia,v1.0.0,Jacob Martella,"Inertia storefront for the ArtisanPack UI ecommerce engine: routes, controllers and props for the React and Vue storefront front ends."
+2026-12-01T23:44:27Z,laluciole/statamic-shortlinks,1.0.0,La Luciole SAS,Generate short links & QR codes for Statamic entries.
+2026-12-02T00:01:55Z,sandermuller/laravel-rust-bridge,v0.1.0,Sander Muller,"Dispatch jobs from Laravel PHP to a Laravel Rust queue worker, and handle its callbacks"
+2026-12-02T00:19:54Z,adachsoft/code-operations-mql5,v0.1.0,Arkadiusz Adach,MQL5 code validation and MetaEditor runtime discovery for the AdachSoft Code Operations API.
