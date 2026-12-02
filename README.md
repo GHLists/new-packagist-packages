@@ -15,19 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 14:23 UTC
+## Latest list — 2026-12-02 15:20 UTC
 
-New packages created between 2026-12-02 13:19 UTC and 2026-12-02 14:23 UTC.
+New packages created between 2026-12-02 14:23 UTC and 2026-12-02 15:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-02T14-23-08-86521Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-02T15-20-28-447874Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-02 13:34:53 | [cubear/cwd_deploy_email](https://www.nuget.org/packages/cubear%2Fcwd_deploy_email) | v1.0.0 | Bill Juda | Drupal Custom module to send deploy emails. |
-| 2026-12-02 13:53:03 | [sp4cecat/kodex-laravel-editor](https://www.nuget.org/packages/sp4cecat%2Fkodex-laravel-editor) | v0.1.0 |  | Laravel integration for Kodex Editor, a rich text editor: HTML sanitiser, uploa… |
-| 2026-12-02 13:56:23 | [aseqbase/captcha](https://www.nuget.org/packages/aseqbase%2Fcaptcha) | v0.1 | Mohammad Fathi | CAPTCHA Plugin for aseqbase - Image generator CAPTCHA acceptor with admin panel |
-| 2026-12-02 14:03:35 | [stougeiro/event](https://www.nuget.org/packages/stougeiro%2Fevent) | v0.1.0 | stougeiro | Lightweight event dispatcher with wildcard pattern matching and automatic dedup… |
-| 2026-12-02 14:03:43 | [infrangible/m2-ai-traffic](https://www.nuget.org/packages/infrangible%2Fm2-ai-traffic) | 1.0.0 | Andreas Knollmann | Shows what AI brings to the shop: visitors and orders from ChatGPT, Perplexity,… |
+| 2026-12-02 14:26:09 | [mendesalexandre/tiff-kit-laravel](https://www.nuget.org/packages/mendesalexandre%2Ftiff-kit-laravel) | v0.1.0 |  | Laravel wrapper for the tiffkit CLI: convert multi-page TIFF to PNG or PDF/A wi… |
+| 2026-12-02 14:32:52 | [persislabs/persis-times](https://www.nuget.org/packages/persislabs%2Fpersis-times) | v0.1.0 | Abu Sabda: Dewan Hisab dan Ru… | Library hisab PERSIS TIMES untuk PHP: waktu salat, arah kiblat, kalender Hijria… |
+| 2026-12-02 14:33:06 | [klsoft/yii3-doctrine-app](https://www.nuget.org/packages/klsoft%2Fyii3-doctrine-app) | 1.0.0 |  | A Yii3 web application template that uses the Doctrine ORM |
+| 2026-12-02 14:34:24 | [del001/magento2-core](https://www.nuget.org/packages/del001%2Fmagento2-core) | 1.0.0 |  | Shared administration navigation and branding for Del001 Magento 2 extensions |
+| 2026-12-02 14:46:19 | [apimediaru/profanity](https://www.nuget.org/packages/apimediaru%2Fprofanity) | v0.1.0 |  | Russian text profanity filter with extensible word, phrase, wildcard and regex… |
+| 2026-12-02 14:54:59 | [pushinbr/pam-telegram](https://www.nuget.org/packages/pushinbr%2Fpam-telegram) | v0.1.1 |  | Telegram Bot API framework for PHP: middleware, commands, sessions, wizard scen… |
+| 2026-12-02 14:58:56 | [klsoft/yii3-cms-entities](https://www.nuget.org/packages/klsoft%2Fyii3-cms-entities) | 1.0.0 |  | The package provides the entities required for creating websites managed by Yii… |
+| 2026-12-02 15:06:57 | [authxi/laravel](https://www.nuget.org/packages/authxi%2Flaravel) | v0.1.0 |  | Sign in to Laravel apps through authxi (OpenID Connect): a Socialite driver, lo… |
 
 ## Data source
 

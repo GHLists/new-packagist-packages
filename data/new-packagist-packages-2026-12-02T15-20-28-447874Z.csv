@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-02T14:26:09Z,mendesalexandre/tiff-kit-laravel,v0.1.0,,Laravel wrapper for the tiffkit CLI: convert multi-page TIFF to PNG or PDF/A with low memory use.
+2026-12-02T14:32:52Z,persislabs/persis-times,v0.1.0,Abu Sabda: Dewan Hisab dan Rukyat PP PERSIS; PersisLabs,"Library hisab PERSIS TIMES untuk PHP: waktu salat, arah kiblat, kalender Hijriah (MABIMS/WH/UQ/KHGT), hisab awal bulan, visibilitas hilal, gerhana Bulan & Matahari. VSOP87D + ELPMPP02, paritas dengan package Dart persis_times."
+2026-12-02T14:33:06Z,klsoft/yii3-doctrine-app,1.0.0,,A Yii3 web application template that uses the Doctrine ORM
+2026-12-02T14:34:24Z,del001/magento2-core,1.0.0,,Shared administration navigation and branding for Del001 Magento 2 extensions
+2026-12-02T14:46:19Z,apimediaru/profanity,v0.1.0,,"Russian text profanity filter with extensible word, phrase, wildcard and regex rules."
+2026-12-02T14:54:59Z,pushinbr/pam-telegram,v0.1.1,,"Telegram Bot API framework for PHP: middleware, commands, sessions, wizard scenes, long polling and webhooks. Built for the PAM runtime, works anywhere."
+2026-12-02T14:58:56Z,klsoft/yii3-cms-entities,1.0.0,,The package provides the entities required for creating websites managed by Yii3-CMS
+2026-12-02T15:06:57Z,authxi/laravel,v0.1.0,,"Sign in to Laravel apps through authxi (OpenID Connect): a Socialite driver, login routes, step-up two-step verification and middleware."
