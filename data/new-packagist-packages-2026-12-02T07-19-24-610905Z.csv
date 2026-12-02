@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-02T06:31:24Z,tibor-src/grok-sdk-laravel,v0.2.13,,Unofficial Laravel integration for tibor-src/grok-sdk-php.
+2026-12-02T06:43:31Z,relay-php/relay,v1.6.2,,"Framework-agnostic, production-ready LLM gateway client for PHP — Chinese providers first, with retries and fallback built in."
+2026-12-02T06:57:54Z,se7enxweb/exp_app_store,v1.0.0,7x,"The App Store of Exponential: find apps on Packagist.org and other sources, see what the site has installed and what has updates, and install, update and roll back apps on every node of the site with Composer or git, from the administration."
+2026-12-02T07:06:50Z,activitysmith/laravel,v0.1.0,ActivitySmith,"ActivitySmith for Laravel: send Push Notifications and Live Activities to your iPhone from Laravel notifications, jobs, and controllers."
