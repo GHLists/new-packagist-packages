@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-02T16:25:14Z,zdenekgebauer/zbozi-cz-feed,1.0.0,Zdenek Gebauer,Create product XML feed for Zbozi.cz
+2026-12-02T16:25:22Z,kamal-abouzayed/recommend-kit,v0.1.0,,Self-hosted catalog recommendations for Laravel using CPU implicit ALS.
+2026-12-02T16:48:54Z,zdenekgebauer/google-merchant-feed,1.0.0,Zdenek Gebauer,Create product XML feed for Google Merchant Center
+2026-12-02T16:55:20Z,klsoft/yii3-cms-site-bootstrap5,1.0.0,,The package provides a website built using the Bootstrap 5 framework and managed by Yii3 CMS
+2026-12-02T16:56:34Z,spline/maker,v0.1.0,Maarten Thiebou,"Code generators for any project that uses Doctrine ORM: make:entity with entity and repository scaffolding, ported from Symfony MakerBundle. Works with Spline, Laravel, Slim or plain PHP. A development dependency."
+2026-12-02T17:04:01Z,pushinbr/pam-crawl,v0.1.2,,"Fast, browserless web crawler and scraper for PHP on PAM: clean Markdown for LLMs, typed extraction, deep crawling."
+2026-12-02T17:07:23Z,klsoft/yii3-cms,1.0.0,,A content management system based on the Yii3 framework that uses the Doctrine ORM. It can be customised using the Composer package manager.
+2026-12-02T17:11:32Z,pushinbr/pam-crawl-browser,v0.1.1,,"JavaScript renderer plugin for pushinbr/pam-crawl: headless Chrome and Lightpanda over CDP, screenshots, PDF, MHTML, sessions and crawl4ai browser parity."
+2026-12-02T17:13:05Z,appinitdev/core,v8.0.0,,6 scalar AppInitDev functions for PHP
+2026-12-02T17:14:13Z,appinitdev/process-client,v6.0.0,,Cliente PHP para AppInitDev Processing API
