@@ -15,28 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 19:19 UTC
+## Latest list — 2026-12-02 20:19 UTC
 
-New packages created between 2026-12-02 18:19 UTC and 2026-12-02 19:19 UTC.
+New packages created between 2026-12-02 19:19 UTC and 2026-12-02 20:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-02T19-19-50-800426Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-02T20-19-58-702349Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-02 18:31:49 | [pushinbr/nimbus-admin](https://www.nuget.org/packages/pushinbr%2Fnimbus-admin) | v0.8.0 |  | Server-rendered admin panel over Arcano entities for Nimbus. |
-| 2026-12-02 18:31:49 | [pushinbr/nimbus-broadcasting](https://www.nuget.org/packages/pushinbr%2Fnimbus-broadcasting) | v0.8.0 |  | Event broadcasting for Nimbus: PAM sockets, Pusher protocol (Pusher, Soketi, Re… |
-| 2026-12-02 18:31:49 | [pushinbr/nimbus-full](https://www.nuget.org/packages/pushinbr%2Fnimbus-full) | v0.8.0 |  | Nimbus with every first-party package: the core plus admin, broadcasting, push… |
-| 2026-12-02 18:31:49 | [pushinbr/nimbus-notifications-push](https://www.nuget.org/packages/pushinbr%2Fnimbus-notifications-push) | v0.8.0 |  | APNs and FCM push notification channel for Nimbus notifications. |
-| 2026-12-02 18:31:49 | [pushinbr/nimbus-notifications-webhook](https://www.nuget.org/packages/pushinbr%2Fnimbus-notifications-webhook) | v0.8.0 |  | Signed webhook notification channel for Nimbus notifications. |
-| 2026-12-02 18:31:49 | [pushinbr/nimbus-openapi](https://www.nuget.org/packages/pushinbr%2Fnimbus-openapi) | v0.8.0 |  | OpenAPI 3.1 document, typed clients and compatibility checks generated from Nim… |
-| 2026-12-02 18:31:49 | [pushinbr/nimbus-otel](https://www.nuget.org/packages/pushinbr%2Fnimbus-otel) | v0.8.0 |  | OpenTelemetry traces and metrics for Nimbus requests, queries, jobs and HTTP ca… |
-| 2026-12-02 18:31:49 | [pushinbr/nimbus-profiler](https://www.nuget.org/packages/pushinbr%2Fnimbus-profiler) | v0.8.0 |  | Request profiler and development debug panel for Nimbus. |
-| 2026-12-02 18:31:49 | [pushinbr/nimbus-redis](https://www.nuget.org/packages/pushinbr%2Fnimbus-redis) | v0.8.0 |  | Redis connections and the Redis drivers of Nimbus: cache, locks, sessions, rate… |
-| 2026-12-02 18:31:49 | [pushinbr/nimbus-sentry](https://www.nuget.org/packages/pushinbr%2Fnimbus-sentry) | v0.8.0 |  | Sentry exception reporting with worker-safe scopes for Nimbus. |
-| 2026-12-02 18:31:49 | [pushinbr/nimbus-socialite](https://www.nuget.org/packages/pushinbr%2Fnimbus-socialite) | v0.8.0 |  | OAuth 2 social login for Nimbus account routes, over league/oauth2-client. |
-| 2026-12-02 18:31:49 | [pushinbr/nimbus-tenancy](https://www.nuget.org/packages/pushinbr%2Fnimbus-tenancy) | v0.8.0 |  | Tenant resolution middleware and Arcano tenant scopes for Nimbus. |
-| 2026-12-02 18:31:49 | [pushinbr/nimbus-view](https://www.nuget.org/packages/pushinbr%2Fnimbus-view) | v0.8.0 |  | Blade-like `*.nim.php` templates, components and the view() helper for Nimbus. |
-| 2026-12-02 19:01:42 | [kalamuna/sharefile-api](https://www.nuget.org/packages/kalamuna%2Fsharefile-api) | 2.0.0 | Jan Willem Kaper | A minimal implementation of ShareFile Api |
+| 2026-12-02 19:23:24 | [inilim/v4a-diff](https://www.nuget.org/packages/inilim%2Fv4a-diff) | 0.0.20261203 | inilim |  |
+| 2026-12-02 19:35:20 | [greenter/sunat-catalog](https://www.nuget.org/packages/greenter%2Fsunat-catalog) | v1.0.0 | Giancarlos Salas | Catálogos de SUNAT (Anexo 8) y códigos de retorno de los comprobantes electróni… |
+| 2026-12-02 19:36:03 | [logs-inspector/logs-inspector](https://www.nuget.org/packages/logs-inspector%2Flogs-inspector) | 1.0.0 |  | Streaming log inspector for PHP, Symfony and Laravel. |
 
 ## Data source
 

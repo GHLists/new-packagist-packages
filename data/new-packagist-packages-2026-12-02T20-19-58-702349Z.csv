@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-02T19:23:24Z,inilim/v4a-diff,0.0.20261203,inilim,
+2026-12-02T19:35:20Z,greenter/sunat-catalog,v1.0.0,Giancarlos Salas,Catálogos de SUNAT (Anexo 8) y códigos de retorno de los comprobantes electrónicos y la guía de remisión electrónica - Perú
+2026-12-02T19:36:03Z,logs-inspector/logs-inspector,1.0.0,,"Streaming log inspector for PHP, Symfony and Laravel."
