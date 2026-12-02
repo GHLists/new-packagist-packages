@@ -15,24 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 17:20 UTC
+## Latest list — 2026-12-02 18:19 UTC
 
-New packages created between 2026-12-02 16:20 UTC and 2026-12-02 17:20 UTC.
+New packages created between 2026-12-02 17:20 UTC and 2026-12-02 18:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-02T17-20-07-231182Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-02T18-19-12-141779Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-02 16:25:14 | [zdenekgebauer/zbozi-cz-feed](https://www.nuget.org/packages/zdenekgebauer%2Fzbozi-cz-feed) | 1.0.0 | Zdenek Gebauer | Create product XML feed for Zbozi.cz |
-| 2026-12-02 16:25:22 | [kamal-abouzayed/recommend-kit](https://www.nuget.org/packages/kamal-abouzayed%2Frecommend-kit) | v0.1.0 |  | Self-hosted catalog recommendations for Laravel using CPU implicit ALS. |
-| 2026-12-02 16:48:54 | [zdenekgebauer/google-merchant-feed](https://www.nuget.org/packages/zdenekgebauer%2Fgoogle-merchant-feed) | 1.0.0 | Zdenek Gebauer | Create product XML feed for Google Merchant Center |
-| 2026-12-02 16:55:20 | [klsoft/yii3-cms-site-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-site-bootstrap5) | 1.0.0 |  | The package provides a website built using the Bootstrap 5 framework and manage… |
-| 2026-12-02 16:56:34 | [spline/maker](https://www.nuget.org/packages/spline%2Fmaker) | v0.1.0 | Maarten Thiebou | Code generators for any project that uses Doctrine ORM: make:entity with entity… |
-| 2026-12-02 17:04:01 | [pushinbr/pam-crawl](https://www.nuget.org/packages/pushinbr%2Fpam-crawl) | v0.1.2 |  | Fast, browserless web crawler and scraper for PHP on PAM: clean Markdown for LL… |
-| 2026-12-02 17:07:23 | [klsoft/yii3-cms](https://www.nuget.org/packages/klsoft%2Fyii3-cms) | 1.0.0 |  | A content management system based on the Yii3 framework that uses the Doctrine… |
-| 2026-12-02 17:11:32 | [pushinbr/pam-crawl-browser](https://www.nuget.org/packages/pushinbr%2Fpam-crawl-browser) | v0.1.1 |  | JavaScript renderer plugin for pushinbr/pam-crawl: headless Chrome and Lightpan… |
-| 2026-12-02 17:13:05 | [appinitdev/core](https://www.nuget.org/packages/appinitdev%2Fcore) | v8.0.0 |  | 6 scalar AppInitDev functions for PHP |
-| 2026-12-02 17:14:13 | [appinitdev/process-client](https://www.nuget.org/packages/appinitdev%2Fprocess-client) | v6.0.0 |  | Cliente PHP para AppInitDev Processing API |
+| 2026-12-02 17:31:48 | [wp-fail2ban/wp-fail2ban-cli](https://www.nuget.org/packages/wp-fail2ban%2Fwp-fail2ban-cli) | v1.0.0 | Charles Lecklider | WP-CLI commands for configuring, managing, and monitoring WP fail2ban and its a… |
+| 2026-12-02 17:37:06 | [initearth/think-enum](https://www.nuget.org/packages/initearth%2Fthink-enum) | v4.0.0 | initearth | PHP 枚举增强工具，内置 ThinkPHP 8 语言包适配器 |
+| 2026-12-02 17:47:12 | [stougeiro/support](https://www.nuget.org/packages/stougeiro%2Fsupport) | v0.1.0 | stougeiro | Lightweight, dependency-free PHP 8.3+ static helpers for arrays, strings, dates… |
+| 2026-12-02 17:55:18 | [nocustpay/nocustpay-php](https://www.nuget.org/packages/nocustpay%2Fnocustpay-php) | v1.0.0 |  | PHP SDK for the NoCustPay crypto payment API. |
+| 2026-12-02 18:11:56 | [engineertechlabs/dbadmin](https://www.nuget.org/packages/engineertechlabs%2Fdbadmin) | v1.0.0 |  | Unified phpMyAdmin-inspired database administration platform for PostgreSQL and… |
 
 ## Data source
 
