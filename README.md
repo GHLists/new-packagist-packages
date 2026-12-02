@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 05:21 UTC
+## Latest list — 2026-12-02 06:19 UTC
 
-New packages created between 2026-12-02 04:19 UTC and 2026-12-02 05:21 UTC.
+New packages created between 2026-12-02 05:21 UTC and 2026-12-02 06:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-02T05-21-16-146909Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-02T06-19-54-015722Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-02 04:38:52 | [tekwing/laravel-msg91-notifier](https://www.nuget.org/packages/tekwing%2Flaravel-msg91-notifier) | v1.0.1 | Ajith A | Dynamic SMS, WhatsApp, and Email notifications via MSG91 for Laravel with admin… |
+| 2026-12-02 05:22:38 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.6.0 |  | Framework-agnostic, production-ready LLM gateway client for PHP — Chinese provi… |
+| 2026-12-02 05:48:46 | [nice-yu/unique-code](https://www.nuget.org/packages/nice-yu%2Funique-code) | 1.1 | nice-yu | Generate a unique invitation code within the current system |
 
 ## Data source
 
