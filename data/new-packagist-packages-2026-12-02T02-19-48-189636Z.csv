@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-02T01:46:47Z,hudhaifas-forks/silverstripe-watermarking,6.0.0,Sam Jarvis,Watermarking for images in SilverStripe
+2026-12-02T01:59:49Z,bossartemii/matframe,v0.1.2,,"PHP helpers for MatFrame, an <iframe> wrapper web component: auto-height, Promise messaging, fallback."
+2026-12-02T02:17:04Z,iconify-set/mdi,2.2.565,,"Material Design Icons from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data."
+2026-12-02T02:17:42Z,uams-web/patches-pestphp-pest,v1.0.0,,Patches UAMS-Web repositories apply to pestphp/pest

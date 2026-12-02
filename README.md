@@ -15,15 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 01:20 UTC
+## Latest list — 2026-12-02 02:19 UTC
 
-New packages created between 2026-12-02 00:20 UTC and 2026-12-02 01:20 UTC.
+New packages created between 2026-12-02 01:20 UTC and 2026-12-02 02:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-02T01-20-23-392658Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-02T02-19-48-189636Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-02 00:50:50 | [hamforge/laravel-defaults](https://www.nuget.org/packages/hamforge%2Flaravel-defaults) | v1.0.0 | hamforge | Interactive development defaults for Laravel applications. |
+| 2026-12-02 01:46:47 | [hudhaifas-forks/silverstripe-watermarking](https://www.nuget.org/packages/hudhaifas-forks%2Fsilverstripe-watermarking) | 6.0.0 | Sam Jarvis | Watermarking for images in SilverStripe |
+| 2026-12-02 01:59:49 | [bossartemii/matframe](https://www.nuget.org/packages/bossartemii%2Fmatframe) | v0.1.2 |  | PHP helpers for MatFrame, an <iframe> wrapper web component: auto-height, Promi… |
+| 2026-12-02 02:17:04 | [iconify-set/mdi](https://www.nuget.org/packages/iconify-set%2Fmdi) | 2.2.565 |  | Material Design Icons from Iconify: a PHP enum of every icon name, plus the set… |
+| 2026-12-02 02:17:42 | [uams-web/patches-pestphp-pest](https://www.nuget.org/packages/uams-web%2Fpatches-pestphp-pest) | v1.0.0 |  | Patches UAMS-Web repositories apply to pestphp/pest |
 
 ## Data source
 
