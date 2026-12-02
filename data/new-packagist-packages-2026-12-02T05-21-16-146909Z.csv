@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-02T04:38:52Z,tekwing/laravel-msg91-notifier,v1.0.1,Ajith A,"Dynamic SMS, WhatsApp, and Email notifications via MSG91 for Laravel with admin-managed templates and toggles"
