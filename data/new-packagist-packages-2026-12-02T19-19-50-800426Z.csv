@@ -1,0 +1,15 @@
+created_at,package,version,author,description
+2026-12-02T18:31:49Z,pushinbr/nimbus-admin,v0.8.0,,Server-rendered admin panel over Arcano entities for Nimbus.
+2026-12-02T18:31:49Z,pushinbr/nimbus-broadcasting,v0.8.0,,"Event broadcasting for Nimbus: PAM sockets, Pusher protocol (Pusher, Soketi, Reverb) and Redis drivers."
+2026-12-02T18:31:49Z,pushinbr/nimbus-full,v0.8.0,,"Nimbus with every first-party package: the core plus admin, broadcasting, push and webhook notifications, OpenAPI, profiler, Sentry, OpenTelemetry, social login, views, Redis and tenancy."
+2026-12-02T18:31:49Z,pushinbr/nimbus-notifications-push,v0.8.0,,APNs and FCM push notification channel for Nimbus notifications.
+2026-12-02T18:31:49Z,pushinbr/nimbus-notifications-webhook,v0.8.0,,Signed webhook notification channel for Nimbus notifications.
+2026-12-02T18:31:49Z,pushinbr/nimbus-openapi,v0.8.0,,"OpenAPI 3.1 document, typed clients and compatibility checks generated from Nimbus routes."
+2026-12-02T18:31:49Z,pushinbr/nimbus-otel,v0.8.0,,"OpenTelemetry traces and metrics for Nimbus requests, queries, jobs and HTTP calls."
+2026-12-02T18:31:49Z,pushinbr/nimbus-profiler,v0.8.0,,Request profiler and development debug panel for Nimbus.
+2026-12-02T18:31:49Z,pushinbr/nimbus-redis,v0.8.0,,"Redis connections and the Redis drivers of Nimbus: cache, locks, sessions, rate limits, idempotency, queue and scheduler lock."
+2026-12-02T18:31:49Z,pushinbr/nimbus-sentry,v0.8.0,,Sentry exception reporting with worker-safe scopes for Nimbus.
+2026-12-02T18:31:49Z,pushinbr/nimbus-socialite,v0.8.0,,"OAuth 2 social login for Nimbus account routes, over league/oauth2-client."
+2026-12-02T18:31:49Z,pushinbr/nimbus-tenancy,v0.8.0,,Tenant resolution middleware and Arcano tenant scopes for Nimbus.
+2026-12-02T18:31:49Z,pushinbr/nimbus-view,v0.8.0,,"Blade-like `*.nim.php` templates, components and the view() helper for Nimbus."
+2026-12-02T19:01:42Z,kalamuna/sharefile-api,2.0.0,Jan Willem Kaper,A minimal implementation of ShareFile Api

@@ -15,19 +15,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 18:19 UTC
+## Latest list — 2026-12-02 19:19 UTC
 
-New packages created between 2026-12-02 17:20 UTC and 2026-12-02 18:19 UTC.
+New packages created between 2026-12-02 18:19 UTC and 2026-12-02 19:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-02T18-19-12-141779Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-02T19-19-50-800426Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-02 17:31:48 | [wp-fail2ban/wp-fail2ban-cli](https://www.nuget.org/packages/wp-fail2ban%2Fwp-fail2ban-cli) | v1.0.0 | Charles Lecklider | WP-CLI commands for configuring, managing, and monitoring WP fail2ban and its a… |
-| 2026-12-02 17:37:06 | [initearth/think-enum](https://www.nuget.org/packages/initearth%2Fthink-enum) | v4.0.0 | initearth | PHP 枚举增强工具，内置 ThinkPHP 8 语言包适配器 |
-| 2026-12-02 17:47:12 | [stougeiro/support](https://www.nuget.org/packages/stougeiro%2Fsupport) | v0.1.0 | stougeiro | Lightweight, dependency-free PHP 8.3+ static helpers for arrays, strings, dates… |
-| 2026-12-02 17:55:18 | [nocustpay/nocustpay-php](https://www.nuget.org/packages/nocustpay%2Fnocustpay-php) | v1.0.0 |  | PHP SDK for the NoCustPay crypto payment API. |
-| 2026-12-02 18:11:56 | [engineertechlabs/dbadmin](https://www.nuget.org/packages/engineertechlabs%2Fdbadmin) | v1.0.0 |  | Unified phpMyAdmin-inspired database administration platform for PostgreSQL and… |
+| 2026-12-02 18:31:49 | [pushinbr/nimbus-admin](https://www.nuget.org/packages/pushinbr%2Fnimbus-admin) | v0.8.0 |  | Server-rendered admin panel over Arcano entities for Nimbus. |
+| 2026-12-02 18:31:49 | [pushinbr/nimbus-broadcasting](https://www.nuget.org/packages/pushinbr%2Fnimbus-broadcasting) | v0.8.0 |  | Event broadcasting for Nimbus: PAM sockets, Pusher protocol (Pusher, Soketi, Re… |
+| 2026-12-02 18:31:49 | [pushinbr/nimbus-full](https://www.nuget.org/packages/pushinbr%2Fnimbus-full) | v0.8.0 |  | Nimbus with every first-party package: the core plus admin, broadcasting, push… |
+| 2026-12-02 18:31:49 | [pushinbr/nimbus-notifications-push](https://www.nuget.org/packages/pushinbr%2Fnimbus-notifications-push) | v0.8.0 |  | APNs and FCM push notification channel for Nimbus notifications. |
+| 2026-12-02 18:31:49 | [pushinbr/nimbus-notifications-webhook](https://www.nuget.org/packages/pushinbr%2Fnimbus-notifications-webhook) | v0.8.0 |  | Signed webhook notification channel for Nimbus notifications. |
+| 2026-12-02 18:31:49 | [pushinbr/nimbus-openapi](https://www.nuget.org/packages/pushinbr%2Fnimbus-openapi) | v0.8.0 |  | OpenAPI 3.1 document, typed clients and compatibility checks generated from Nim… |
+| 2026-12-02 18:31:49 | [pushinbr/nimbus-otel](https://www.nuget.org/packages/pushinbr%2Fnimbus-otel) | v0.8.0 |  | OpenTelemetry traces and metrics for Nimbus requests, queries, jobs and HTTP ca… |
+| 2026-12-02 18:31:49 | [pushinbr/nimbus-profiler](https://www.nuget.org/packages/pushinbr%2Fnimbus-profiler) | v0.8.0 |  | Request profiler and development debug panel for Nimbus. |
+| 2026-12-02 18:31:49 | [pushinbr/nimbus-redis](https://www.nuget.org/packages/pushinbr%2Fnimbus-redis) | v0.8.0 |  | Redis connections and the Redis drivers of Nimbus: cache, locks, sessions, rate… |
+| 2026-12-02 18:31:49 | [pushinbr/nimbus-sentry](https://www.nuget.org/packages/pushinbr%2Fnimbus-sentry) | v0.8.0 |  | Sentry exception reporting with worker-safe scopes for Nimbus. |
+| 2026-12-02 18:31:49 | [pushinbr/nimbus-socialite](https://www.nuget.org/packages/pushinbr%2Fnimbus-socialite) | v0.8.0 |  | OAuth 2 social login for Nimbus account routes, over league/oauth2-client. |
+| 2026-12-02 18:31:49 | [pushinbr/nimbus-tenancy](https://www.nuget.org/packages/pushinbr%2Fnimbus-tenancy) | v0.8.0 |  | Tenant resolution middleware and Arcano tenant scopes for Nimbus. |
+| 2026-12-02 18:31:49 | [pushinbr/nimbus-view](https://www.nuget.org/packages/pushinbr%2Fnimbus-view) | v0.8.0 |  | Blade-like `*.nim.php` templates, components and the view() helper for Nimbus. |
+| 2026-12-02 19:01:42 | [kalamuna/sharefile-api](https://www.nuget.org/packages/kalamuna%2Fsharefile-api) | 2.0.0 | Jan Willem Kaper | A minimal implementation of ShareFile Api |
 
 ## Data source
 
