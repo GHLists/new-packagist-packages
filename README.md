@@ -15,20 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 21:20 UTC
+## Latest list — 2026-12-02 22:19 UTC
 
-New packages created between 2026-12-02 20:19 UTC and 2026-12-02 21:20 UTC.
+New packages created between 2026-12-02 21:20 UTC and 2026-12-02 22:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-02T21-20-54-912147Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-02T22-19-13-3542Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-02 20:21:51 | [mohamedfayez/laravel-ai-assistant](https://www.nuget.org/packages/mohamedfayez%2Flaravel-ai-assistant) | v0.1.0 | Mohamed Fayez | Business Operation Discovery & Evidence Engine for Laravel: statically analyze… |
-| 2026-12-02 20:27:26 | [enfiladeguide/web-bot-auth](https://www.nuget.org/packages/enfiladeguide%2Fweb-bot-auth) | v0.1.0 |  | Sign HTTP requests as a Web Bot Auth agent (RFC 9421, Ed25519) and publish the… |
-| 2026-12-02 20:35:40 | [mgamadeus/ddd-clouddrive-server](https://www.nuget.org/packages/mgamadeus%2Fddd-clouddrive-server) | 0.1.1 | Marius-Eugen Gerdan | The cloud drive service of mgamadeus/ddd: the drive's metadata in its own Postg… |
-| 2026-12-02 20:37:32 | [rasuvaeff/concurrency-limits](https://www.nuget.org/packages/rasuvaeff%2Fconcurrency-limits) | v0.1.0 | Victor Razuvaev | Adaptive concurrency limiter (AIMD) for PHP: a drop-in bulkhead whose limit fol… |
-| 2026-12-02 20:52:41 | [mmkh/dynamic-routing-pages-fix](https://www.nuget.org/packages/mmkh%2Fdynamic-routing-pages-fix) | 0.1.0 |  | Lets new site configurations be written while smic/dynamic-routing-pages is ins… |
-| 2026-12-02 20:52:48 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.69.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-02 21:25:48 | [pushinbr/nimbus-2fa](https://www.nuget.org/packages/pushinbr%2Fnimbus-2fa) | v0.8.0 |  | TOTP, recovery codes and passkeys (WebAuthn) for Nimbus logins. |
+| 2026-12-02 21:25:48 | [pushinbr/nimbus-audit](https://www.nuget.org/packages/pushinbr%2Fnimbus-audit) | v0.8.0 |  | Activity and audit log of Arcano entity changes for Nimbus. |
+| 2026-12-02 21:25:48 | [pushinbr/nimbus-permission](https://www.nuget.org/packages/pushinbr%2Fnimbus-permission) | v0.8.0 |  | Roles and permissions with optional teams, Gate integration and route middlewar… |
+| 2026-12-02 21:42:21 | [concept7/statamic-mailerlite-connector](https://www.nuget.org/packages/concept7%2Fstatamic-mailerlite-connector) | 0.1.0 | Jan Henk Hazelaar | A Statamic form connector that subscribes form submissions to MailerLite, with… |
+| 2026-12-02 21:58:12 | [zinxan/native-web](https://www.nuget.org/packages/zinxan%2Fnative-web) | v0.1.0 |  | Error tracking for Laravel websites and web apps, reported to NativeWatch. |
 
 ## Data source
 

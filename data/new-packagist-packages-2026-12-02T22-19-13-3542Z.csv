@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-02T21:25:48Z,pushinbr/nimbus-2fa,v0.8.0,,"TOTP, recovery codes and passkeys (WebAuthn) for Nimbus logins."
+2026-12-02T21:25:48Z,pushinbr/nimbus-audit,v0.8.0,,Activity and audit log of Arcano entity changes for Nimbus.
+2026-12-02T21:25:48Z,pushinbr/nimbus-permission,v0.8.0,,"Roles and permissions with optional teams, Gate integration and route middleware for Nimbus."
+2026-12-02T21:42:21Z,concept7/statamic-mailerlite-connector,0.1.0,Jan Henk Hazelaar,"A Statamic form connector that subscribes form submissions to MailerLite, with per-connection field mapping and groups."
+2026-12-02T21:58:12Z,zinxan/native-web,v0.1.0,,"Error tracking for Laravel websites and web apps, reported to NativeWatch."
