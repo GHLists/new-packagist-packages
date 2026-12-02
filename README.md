@@ -15,21 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 10:20 UTC
+## Latest list — 2026-12-02 11:19 UTC
 
-New packages created between 2026-12-02 09:20 UTC and 2026-12-02 10:20 UTC.
+New packages created between 2026-12-02 10:20 UTC and 2026-12-02 11:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-02T10-20-27-753185Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-02T11-19-39-274155Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-02 09:46:28 | [zhangglnuo-art/kirby-crypto-address-validator](https://www.nuget.org/packages/zhangglnuo-art%2Fkirby-crypto-address-validator) | 1.0.0 | AllSwap Security Labs | Kirby CMS plugin for validating cryptocurrency wallet address syntax, determini… |
-| 2026-12-02 09:57:04 | [wysio/laravel](https://www.nuget.org/packages/wysio%2Flaravel) | v0.0.1 | Rens Verhaeven | Laravel integration for Wysio Editor, a ProseMirror-based WYSIWYG editor. |
-| 2026-12-02 09:57:26 | [neurophic/laravel](https://www.nuget.org/packages/neurophic%2Flaravel) | v0.1.0 |  | Laravel integration for the Neurophic memory API: a facade, per-user scoping an… |
-| 2026-12-02 09:57:26 | [neurophic/neurophic](https://www.nuget.org/packages/neurophic%2Fneurophic) | v0.1.0 |  | Official PHP client for the Neurophic memory API |
-| 2026-12-02 09:59:09 | [anselmocossa/filament-theme-grafite](https://www.nuget.org/packages/anselmocossa%2Ffilament-theme-grafite) | v1.0.0 | Anselmo Cossa | Grafite: a calm, neutral theme for Filament v4 and v5 panels. Charcoal primary,… |
-| 2026-12-02 10:01:39 | [alt-design/alt-blog](https://www.nuget.org/packages/alt-design%2Falt-blog) | v1.0.0 |  | The logic behind the Alt blog starter kit: feed, structured data, related posts… |
-| 2026-12-02 10:04:29 | [sendfern/sendfern](https://www.nuget.org/packages/sendfern%2Fsendfern) | v1.0.0 |  | The official PHP client for the Sendfern email API. |
+| 2026-12-02 10:22:57 | [samaun/laravel-notify](https://www.nuget.org/packages/samaun%2Flaravel-notify) | v0.1.0 |  | Beautiful, customizable toast notifications for Laravel. |
+| 2026-12-02 10:35:31 | [robschmitt/motogp-analysis-parser](https://www.nuget.org/packages/robschmitt%2Fmotogp-analysis-parser) | v1.0.0 | Rob Schmitt | Parses the lap-by-lap Analysis PDFs published for MotoGP sessions into structur… |
+| 2026-12-02 10:39:16 | [softcomtecnologia/sped-nfe](https://www.nuget.org/packages/softcomtecnologia%2Fsped-nfe) | v5.0.127.2 | Roberto L. Machado; Comunidad… | API para geração e comunicação da NFe e NFCe com as SEFAZ autorizadoras. |
+| 2026-12-02 10:43:30 | [concept7/statamic-data-layer-connector](https://www.nuget.org/packages/concept7%2Fstatamic-data-layer-connector) | v1.0.1 |  | Push Google Tag Manager dataLayer events after Statamic form submissions, confi… |
+| 2026-12-02 10:51:13 | [cartrade/anpr](https://www.nuget.org/packages/cartrade%2Fanpr) | v1.0.0 |  | Indian number plate reader (ANPR) for PHP: detects and reads vehicle plates in… |
+| 2026-12-02 10:56:39 | [platon-net/openapi-php-simple](https://www.nuget.org/packages/platon-net%2Fopenapi-php-simple) | v1.0.0 |  | Lightweight PHP client for OpenAPI and REST APIs. |
+| 2026-12-02 11:00:25 | [apimediaru/laravel-thumbnails](https://www.nuget.org/packages/apimediaru%2Flaravel-thumbnails) | v0.1.0 |  | Laravel thumbnail requests for Blade and PHP. |
+| 2026-12-02 11:17:00 | [x-dep/chat-bundle](https://www.nuget.org/packages/x-dep%2Fchat-bundle) | v1.0.0 | x-dep contributors | Local storage for x-dep/ai-bundle chats: conversations, messages and photos wit… |
 
 ## Data source
 

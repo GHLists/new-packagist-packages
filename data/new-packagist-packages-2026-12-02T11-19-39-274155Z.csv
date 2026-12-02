@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-02T10:22:57Z,samaun/laravel-notify,v0.1.0,,"Beautiful, customizable toast notifications for Laravel."
+2026-12-02T10:35:31Z,robschmitt/motogp-analysis-parser,v1.0.0,Rob Schmitt,Parses the lap-by-lap Analysis PDFs published for MotoGP sessions into structured data.
+2026-12-02T10:39:16Z,softcomtecnologia/sped-nfe,v5.0.127.2,Roberto L. Machado; Comunidade NFePHP,API para geração e comunicação da NFe e NFCe com as SEFAZ autorizadoras.
+2026-12-02T10:43:30Z,concept7/statamic-data-layer-connector,v1.0.1,,"Push Google Tag Manager dataLayer events after Statamic form submissions, configured per form in the Control Panel."
+2026-12-02T10:51:13Z,cartrade/anpr,v1.0.0,,"Indian number plate reader (ANPR) for PHP: detects and reads vehicle plates in photos with two small ONNX models, fully on your server."
+2026-12-02T10:56:39Z,platon-net/openapi-php-simple,v1.0.0,,Lightweight PHP client for OpenAPI and REST APIs.
+2026-12-02T11:00:25Z,apimediaru/laravel-thumbnails,v0.1.0,,Laravel thumbnail requests for Blade and PHP.
+2026-12-02T11:17:00Z,x-dep/chat-bundle,v1.0.0,x-dep contributors,"Local storage for x-dep/ai-bundle chats: conversations, messages and photos with retention, owner-wide deletion and photo normalization"
