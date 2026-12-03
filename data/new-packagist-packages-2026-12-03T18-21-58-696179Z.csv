@@ -1,0 +1,26 @@
+created_at,package,version,author,description
+2026-12-03T17:41:18Z,celke/kole-laravel,v1.1.0,Cesar Szpak,"Layout e componentes Blade para sistemas administrativos em Laravel 12 e 13, com o mesmo visual do @celke/kole-react."
+2026-12-03T17:45:53Z,pd-it-de/var-tui-dumper,v0.1.0,Peter Dietrich,Browse Symfony VarDumper server dumps in an interactive terminal
+2026-12-03T17:53:11Z,jk-oster/laravel-cron-monitor,v1.0.0,Jakob Osterberger,Laravel package to monitor external cron jobs. Inspired by spatie uptime monitor
+2026-12-03T17:59:18Z,jk-oster/pa11y-php,v1.0.0,Jakob Osterberger,A package to create accessibility reports using pa11y in php.
+2026-12-03T18:07:59Z,se7enxweb/createmultiplelocationruleevent,v1.0.0,7x; eZ Publish Community; Jean-Luc NGUYEN,Adds locations to content when they are created dynamicaly via workflow event. Great for savy developers!
+2026-12-03T18:08:44Z,se7enxweb/owmultisite,v1.4.0,7x; Open Wide,eZ Publish extension which provides template operators to use to build flexible multi website content handling. Time Tested. Great for all ecommerce websites. Great for smart developers!
+2026-12-03T18:09:34Z,se7enxweb/exp_static_html_imports,v0.1.0,7x,"Exponential Static Site Import: import a static site (HTML files, Markdown or a crawled site) into the content tree by content classes, and keep it in step with its source. Types are pluggable (--doc-html, --html-generic, --markdown, --sitemap-crawl)."
+2026-12-03T18:10:02Z,se7enxweb/sevenx_smarty,v1.0.0,7x,Exponential extension which provides for a brand new way to use smarty based template engine templates enhanced with Exponential features for any ezpublish compatible installations via a separate extension providing the engine via kernel override extension.. Great for all Exponential based websites…
+2026-12-03T18:10:39Z,testwbb4-max/au-statistical-toolkit,v1.0.0,,PHP toolkit for discrete probability and statistical risk modelling
+2026-12-03T18:12:39Z,se7enxweb/addcollabrule,v2.1.0,7x; Kristof Coomans,eZ Publish Legacy extension which provides a simple solution for extending the default eZ Publish to adding collaboration rules. Great for smart developers!
+2026-12-03T18:12:56Z,se7enxweb/batchtool,v1.2,arnebratt; 7x,"This is a command line utility to do the same operations on lots of selected objects/nodes. For instance to move, copy or delete a bunch of nodes. It is based o"
+2026-12-03T18:13:12Z,se7enxweb/bccleanuprss,v0.0.19,brookinsconsulting; 7x,"BC Cleanup RSS is simple extension to clear rss feed caches, a common need for most eZ Publish websites."
+2026-12-03T18:13:31Z,se7enxweb/bcmemberofrole,v0.1.8,brookinsconsulting; 7x,BC Member of Role - eZ Publish Template Operator Extension
+2026-12-03T18:14:11Z,se7enxweb/bcsimplesubscription,v1.1.0,brookinsconsulting; 7x,bcsimplesubscription is a basic extension providing webshop purchased content subscription features through Exponential
+2026-12-03T18:14:46Z,se7enxweb/bcsubtreeremovebyrange,v0.0.1,brookinsconsulting; 7x,These scripts can remove a range of nodes. This is an improvement for some who do not wish to specify the nodeIDs of all nodes which one wishes to remove.
+2026-12-03T18:15:27Z,se7enxweb/bcuserpasswordcheck,v1.2.0,brookinsconsulting; 7x,"BC User Password Check is a true eZ Publish extension that provides a login handler, module view replacement for user/login to provide for additional login user"
+2026-12-03T18:16:12Z,se7enxweb/calendar2,v1.0,mugoweb; 7x,Calendar extension with Ajax front-end for eZ Publish
+2026-12-03T18:16:40Z,se7enxweb/changelog,v0.0.0.1,brookinsconsulting; 7x,Exponential / eZ Publish 4 - Datatype Providing Storage of A Edit Changelog Text Field in Editor
+2026-12-03T18:16:57Z,se7enxweb/children_indexer,v0.0.0.1,nxc; 7x,Ezpublish extension: Allowing you to index subitems as an attribute of the parent node. It also work with eZfind.
+2026-12-03T18:17:23Z,se7enxweb/createsubtreenotificationruleevent,1.0.2,Opencontent; 7x,Fork of http://projects.ez.no/createsubtreenotificationruleevent
+2026-12-03T18:18:19Z,se7enxweb/eaberrorpages,v0.0.0.1,eab-dev; 7x,"Simple eZ Publish legacy extension providing a template with a search box for ""Page Not Found"" errors."
+2026-12-03T18:18:49Z,se7enxweb/ezapprove2,v0.8.0,eab-dev; 7x,Exponential extension providing enhanced collaboration approval solutions and features. Great for smart organizations and developers!
+2026-12-03T18:19:19Z,se7enxweb/ezdevtools,v0.0.0.1,lolautruche; 7x,Developer tools extension for eZ Publish
+2026-12-03T18:20:11Z,se7enxweb/ezplanet,v1.0.1,eab-dev; 7x,Planet for eZ Publish 4.
+2026-12-03T18:21:12Z,se7enxweb/ezrss2,v0.1,dspe; 7x,extend original eZRSS from eZ Publish
