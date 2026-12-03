@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-03T06:21:05Z,relay-php/relay,v1.10.1,,"Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Claude with presets, retries, fallback and RAG built in."
+2026-12-03T06:45:52Z,diarsa/logview,v1.0.0,Bayu Diarsa,"Fast, memory-safe, zero-build log viewer for Laravel. Reads multi-GB log files backwards with cursor pagination."
+2026-12-03T07:01:48Z,eugeneerg/telegram-bot-api-client,0.1.0,,Fully typed Telegram Bot API client generated from the official API specification
+2026-12-03T07:03:59Z,ezitisitis/laravel-plausible-exclude,2.0.0,Marks Bogdanovs; Swiftmade OÜ,Adds a page to your Laravel app that excludes your browser from Plausible Analytics.
+2026-12-03T07:04:29Z,eugene-erg/google-cloud-icu-i18n-translator,1.0.0,,"Google Cloud Translation (Basic with an API key, Advanced with a service account) as a translation provider of eugene-erg/icu-i18n-translator"
