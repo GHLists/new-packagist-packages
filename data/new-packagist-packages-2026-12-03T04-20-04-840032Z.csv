@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-03T03:51:34Z,relay-php/relay,v1.10.0,,"Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Claude with presets, retries, fallback and RAG built in."
+2026-12-03T03:56:00Z,alibabacloud/dataphin-public-20261130,1.0.0,Alibaba Cloud SDK,Alibaba Cloud dataphin-public (20261130) SDK Library for PHP
+2026-12-03T04:06:57Z,travelbrisk/connect-laravel,v1.0.0,TravelBrisk,Laravel client for the TravelBrisk Connect API

@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 03:21 UTC
+## Latest list — 2026-12-03 04:20 UTC
 
-New packages created between 2026-12-03 02:22 UTC and 2026-12-03 03:21 UTC.
+New packages created between 2026-12-03 03:21 UTC and 2026-12-03 04:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-03T03-21-20-046561Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-03T04-20-04-840032Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-03 02:42:18 | [progalaxyelabs/stonescriptphp-accounting](https://www.nuget.org/packages/progalaxyelabs%2Fstonescriptphp-accounting) | 0.1.0 | StoneScriptPHP Team | Double-entry accounting and a fixed-asset register for StoneScriptPHP apps: cha… |
-| 2026-12-03 02:53:38 | [presentkim/pmmp-test-utils](https://www.nuget.org/packages/presentkim%2Fpmmp-test-utils) | 1.0.0 |  | PHPUnit helpers for axolotl-pm/PocketMine-MP plugins and libraries: native exte… |
-| 2026-12-03 03:08:14 | [viget/viget-google-maps-block](https://www.nuget.org/packages/viget%2Fviget-google-maps-block) | v1.0.0 | Viget | Google Maps blocks for any post type: background geocoding, clustering, search,… |
-| 2026-12-03 03:15:18 | [wuguofeng/satoken-webman](https://www.nuget.org/packages/wuguofeng%2Fsatoken-webman) | v1.0.0 | wuguofeng | A generic PHP port of Java Sa-Token with first-class webman 2.x support (reside… |
+| 2026-12-03 03:51:34 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.10.0 |  | Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Clau… |
+| 2026-12-03 03:56:00 | [alibabacloud/dataphin-public-20261130](https://www.nuget.org/packages/alibabacloud%2Fdataphin-public-20261130) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud dataphin-public (20261130) SDK Library for PHP |
+| 2026-12-03 04:06:57 | [travelbrisk/connect-laravel](https://www.nuget.org/packages/travelbrisk%2Fconnect-laravel) | v1.0.0 | TravelBrisk | Laravel client for the TravelBrisk Connect API |
 
 ## Data source
 
