@@ -15,30 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 20:19 UTC
+## Latest list — 2026-12-03 21:20 UTC
 
-New packages created between 2026-12-03 19:20 UTC and 2026-12-03 20:19 UTC.
+New packages created between 2026-12-03 20:19 UTC and 2026-12-03 21:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-03T20-19-59-727884Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-03T21-20-00-54315Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-03 19:21:29 | [se7enxweb/ocmailchimp](https://www.nuget.org/packages/se7enxweb%2Focmailchimp) | v0.0.0.1 | OpencontentCoop; 7x | ocmailchimp extension for Exponential Official Community Project: usable with E… |
-| 2026-12-03 19:25:16 | [elkuku/maxfield-parser](https://www.nuget.org/packages/elkuku%2Fmaxfield-parser) | 0.1.0 | Nikolai Plath |  |
-| 2026-12-03 19:29:42 | [se7enxweb/owscriptlogger](https://www.nuget.org/packages/se7enxweb%2Fowscriptlogger) | v1.1.1 | Open-Wide; 7x | Script logger from eZ publish Official Community Project: usable with Exponenti… |
-| 2026-12-03 19:29:54 | [se7enxweb/owseo](https://www.nuget.org/packages/se7enxweb%2Fowseo) | v1.0.1 | Open-Wide; 7x | Provides Search Engine Optimisation datatype for eZ Publish Official Community… |
-| 2026-12-03 19:30:07 | [se7enxweb/pvr500px](https://www.nuget.org/packages/se7enxweb%2Fpvr500px) | v0.0.0.1 | dspe; 7x | Connect eZ Publish with 500px.com Official Community Project: usable with Expon… |
-| 2026-12-03 19:30:21 | [se7enxweb/pvrupdatesocial](https://www.nuget.org/packages/se7enxweb%2Fpvrupdatesocial) | v0.0.0.1 | dspe; 7x | Publish article automaticaly on Social Web Site via eZPublish Official Communit… |
-| 2026-12-03 19:30:33 | [se7enxweb/superuser](https://www.nuget.org/packages/se7enxweb%2Fsuperuser) | v0.0.0.1 | brookinsconsulting; 7x | The super user login handler allows you to log in to each user account with one… |
-| 2026-12-03 19:30:58 | [se7enxweb/tuteisocial](https://www.nuget.org/packages/se7enxweb%2Ftuteisocial) | v0.0.1 | tutei; 7x | A social networking project for eZ publish Official Community Project: usable w… |
-| 2026-12-03 19:31:36 | [se7enxweb/xrowaws](https://www.nuget.org/packages/se7enxweb%2Fxrowaws) | v0.0.0.1 | xrowgmbh; 7x | eZ Publish extension for a AWS based setup Official Community Project: usable w… |
-| 2026-12-03 19:32:00 | [se7enxweb/xrowcdn](https://www.nuget.org/packages/se7enxweb%2Fxrowcdn) | v1.0 | xrowgmbh; 7x | xrowcdn extension for Exponential Official Community Project: usable with Expon… |
-| 2026-12-03 19:32:23 | [se7enxweb/xrowfeed](https://www.nuget.org/packages/se7enxweb%2Fxrowfeed) | v1.0 | xrowgmbh; 7x | xrowfeed Official Community Project: usable with Exponential 6 after review; no… |
-| 2026-12-03 19:32:35 | [se7enxweb/xrowmssql](https://www.nuget.org/packages/se7enxweb%2Fxrowmssql) | v0.0.0.1 | xrowgmbh; 7x | A full-featured open source Microsoft SQL Server database plugin for eZ Publish… |
-| 2026-12-03 19:33:55 | [se7enxweb/bckernelmoduleoverride](https://www.nuget.org/packages/se7enxweb%2Fbckernelmoduleoverride) | v0.1.1 | 7x; Brookins Consulting; eZ S… | BC Kernel Module Override is a simple eZ Publish Platform (Legacy) kernel overr… |
-| 2026-12-03 19:34:23 | [se7enxweb/bctoplevelnode](https://www.nuget.org/packages/se7enxweb%2Fbctoplevelnode) | v0.0.3 | 7x; eZ Publish Community; Bro… | Creates Skeleton Content Tree Node In Root Of Content Tree (Above default conte… |
-| 2026-12-03 19:41:36 | [despacho/despacho-php](https://www.nuget.org/packages/despacho%2Fdespacho-php) | v0.1.0 |  | SDK PHP oficial do Despacho, a API brasileira de e-mail transacional. |
-| 2026-12-03 20:02:03 | [ismailnakkar/laravel-ui-behaviours](https://www.nuget.org/packages/ismailnakkar%2Flaravel-ui-behaviours) | v1.0.0 | Ismail Nakkar | The Blade side of @ismailnakkar/ui-behaviours, its markup frozen from 1.0: a bu… |
+| 2026-12-03 20:24:27 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.73.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-03 20:28:58 | [llcu/wordpress-coding-standards](https://www.nuget.org/packages/llcu%2Fwordpress-coding-standards) | v1.0.0 |  | PHPCS standard for LLC University WordPress plugins and themes. |
+| 2026-12-03 20:30:29 | [mohamad-zatar/saudi-nafath-integration](https://www.nuget.org/packages/mohamad-zatar%2Fsaudi-nafath-integration) | v2.0.0 | Mohamad Zatar | PHP SDK and Laravel bridge for Saudi Nafath (نفاذ) identity verification throug… |
+| 2026-12-03 20:49:54 | [rubenjisan/jisanutils](https://www.nuget.org/packages/rubenjisan%2Fjisanutils) | v0.1.1 | RubenJisan | A Pocketmine-MP 5 library for common Pocketmine plugins utils |
+| 2026-12-03 20:54:46 | [cieplik206/model-audit](https://www.nuget.org/packages/cieplik206%2Fmodel-audit) | v5.0.2 | Quetzy Garcia | The auditing & accountability package for Laravel's Eloquent ORM. |
+| 2026-12-03 21:09:16 | [athos99/symfony-menu-bundle](https://www.nuget.org/packages/athos99%2Fsymfony-menu-bundle) | 1.0.2 | Michel Bobillier aka Athos99 | A Symfony bundle to dynamically manage menus from a controller or a twig view,… |
 
 ## Data source
 

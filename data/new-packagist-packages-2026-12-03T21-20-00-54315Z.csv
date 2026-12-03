@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-03T20:24:27Z,nubos/starterkit,v1.73.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-03T20:28:58Z,llcu/wordpress-coding-standards,v1.0.0,,PHPCS standard for LLC University WordPress plugins and themes.
+2026-12-03T20:30:29Z,mohamad-zatar/saudi-nafath-integration,v2.0.0,Mohamad Zatar,"PHP SDK and Laravel bridge for Saudi Nafath (نفاذ) identity verification through TCC, azakaw or Elm, with signed-callback verification, local expiry and PDPL-aware storage."
+2026-12-03T20:49:54Z,rubenjisan/jisanutils,v0.1.1,RubenJisan,A Pocketmine-MP 5 library for common Pocketmine plugins utils
+2026-12-03T20:54:46Z,cieplik206/model-audit,v5.0.2,Quetzy Garcia,The auditing & accountability package for Laravel's Eloquent ORM.
+2026-12-03T21:09:16Z,athos99/symfony-menu-bundle,1.0.2,Michel Bobillier aka Athos99,"A Symfony bundle to dynamically manage menus from a controller or a twig view, and to statically configure one or more menus"
