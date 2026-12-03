@@ -15,19 +15,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 07:21 UTC
+## Latest list — 2026-12-03 08:23 UTC
 
-New packages created between 2026-12-03 06:20 UTC and 2026-12-03 07:21 UTC.
+New packages created between 2026-12-03 07:21 UTC and 2026-12-03 08:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-03T07-21-52-346597Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-03T08-23-00-893621Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-03 06:21:05 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.10.1 |  | Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Clau… |
-| 2026-12-03 06:45:52 | [diarsa/logview](https://www.nuget.org/packages/diarsa%2Flogview) | v1.0.0 | Bayu Diarsa | Fast, memory-safe, zero-build log viewer for Laravel. Reads multi-GB log files… |
-| 2026-12-03 07:01:48 | [eugeneerg/telegram-bot-api-client](https://www.nuget.org/packages/eugeneerg%2Ftelegram-bot-api-client) | 0.1.0 |  | Fully typed Telegram Bot API client generated from the official API specificati… |
-| 2026-12-03 07:03:59 | [ezitisitis/laravel-plausible-exclude](https://www.nuget.org/packages/ezitisitis%2Flaravel-plausible-exclude) | 2.0.0 | Marks Bogdanovs; Swiftmade OÜ | Adds a page to your Laravel app that excludes your browser from Plausible Analy… |
-| 2026-12-03 07:04:29 | [eugene-erg/google-cloud-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Fgoogle-cloud-icu-i18n-translator) | 1.0.0 |  | Google Cloud Translation (Basic with an API key, Advanced with a service accoun… |
+| 2026-12-03 07:24:20 | [eugene-erg/codeigniter-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Fcodeigniter-icu-i18n-translator) | 1.0.0 |  | CodeIgniter 4 integration for eugene-erg/icu-i18n-translator: the translator as… |
+| 2026-12-03 07:24:20 | [teneo/teneo-laravel](https://www.nuget.org/packages/teneo%2Fteneo-laravel) | v0.1.0 | Teneo | Send mail through the Teneo relay from Laravel over SMTP or the submission API,… |
+| 2026-12-03 07:40:39 | [twitterviewer/twitterviewer](https://www.nuget.org/packages/twitterviewer%2Ftwitterviewer) | v0.1.0 | TwitterViewer | Official PHP client for the TwitterViewer API: read public X (Twitter) posts, t… |
+| 2026-12-03 07:49:58 | [eugene-erg/yii-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Fyii-icu-i18n-translator) | 1.0.0 |  | Yii 3 integration for eugene-erg/icu-i18n-translator: the translator in the con… |
+| 2026-12-03 07:59:21 | [lameco/craft-mcp-activity](https://www.nuget.org/packages/lameco%2Fcraft-mcp-activity) | 0.1.0 | Laméco | Logs the calls made on Craft CMS's native authenticated MCP server and shows th… |
+| 2026-12-03 08:03:13 | [wenshuai/tools](https://www.nuget.org/packages/wenshuai%2Ftools) | v1.2.4 | wenshuai |  |
+| 2026-12-03 08:03:51 | [mignuti/shopware-trackd-analytics](https://www.nuget.org/packages/mignuti%2Fshopware-trackd-analytics) | 1.0.1 | Mignuti Media | trackd.one for Shopware 6: cookieless, privacy-friendly analytics with revenue,… |
+| 2026-12-03 08:04:50 | [eugene-erg/libretranslate-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Flibretranslate-icu-i18n-translator) | 1.0.0 |  | LibreTranslate (your own server or libretranslate.com) as a translation provide… |
+| 2026-12-03 08:05:03 | [eugene-erg/amazon-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Famazon-icu-i18n-translator) | 1.0.0 |  | Amazon Translate as a translation provider of eugene-erg/icu-i18n-translator: p… |
+| 2026-12-03 08:05:20 | [eugene-erg/azure-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Fazure-icu-i18n-translator) | 1.0.0 |  | Azure AI Translator as a translation provider of eugene-erg/icu-i18n-translator… |
+| 2026-12-03 08:17:08 | [mattitja/mattitja-analytics](https://www.nuget.org/packages/mattitja%2Fmattitja-analytics) | v1.0 |  | Laravel middleware package for sending analytics data to Mattitja Analytics API |
+| 2026-12-03 08:21:21 | [bleizstudio/translang-bundle](https://www.nuget.org/packages/bleizstudio%2Ftranslang-bundle) | 1.0.0 | Sébastien CHOQUET (SKRYPTAR) | Ergonomic translation trait (getLang) and Twig extension (lang function & filte… |
 
 ## Data source
 

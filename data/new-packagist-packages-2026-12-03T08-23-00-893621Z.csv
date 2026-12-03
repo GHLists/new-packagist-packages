@@ -1,0 +1,13 @@
+created_at,package,version,author,description
+2026-12-03T07:24:20Z,eugene-erg/codeigniter-icu-i18n-translator,1.0.0,,"CodeIgniter 4 integration for eugene-erg/icu-i18n-translator: the translator as a service, its memory in your database, spark commands to install the tables and translate app/Language"
+2026-12-03T07:24:20Z,teneo/teneo-laravel,v0.1.0,Teneo,"Send mail through the Teneo relay from Laravel over SMTP or the submission API, with tags, metadata and signed webhook events."
+2026-12-03T07:40:39Z,twitterviewer/twitterviewer,v0.1.0,TwitterViewer,"Official PHP client for the TwitterViewer API: read public X (Twitter) posts, threads, profiles and replies as JSON, Markdown, text or PDF."
+2026-12-03T07:49:58Z,eugene-erg/yii-icu-i18n-translator,1.0.0,,"Yii 3 integration for eugene-erg/icu-i18n-translator: the translator in the container, its memory in your database, console commands to install the tables and translate messages/"
+2026-12-03T07:59:21Z,lameco/craft-mcp-activity,0.1.0,Laméco,Logs the calls made on Craft CMS's native authenticated MCP server and shows them in the control panel
+2026-12-03T08:03:13Z,wenshuai/tools,v1.2.4,wenshuai,
+2026-12-03T08:03:51Z,mignuti/shopware-trackd-analytics,1.0.1,Mignuti Media,"trackd.one for Shopware 6: cookieless, privacy-friendly analytics with revenue, order lines, shop funnel and payment status — EU-hosted."
+2026-12-03T08:04:50Z,eugene-erg/libretranslate-icu-i18n-translator,1.0.0,,LibreTranslate (your own server or libretranslate.com) as a translation provider of eugene-erg/icu-i18n-translator
+2026-12-03T08:05:03Z,eugene-erg/amazon-icu-i18n-translator,1.0.0,,"Amazon Translate as a translation provider of eugene-erg/icu-i18n-translator: placeholders kept, Signature V4 without the AWS SDK"
+2026-12-03T08:05:20Z,eugene-erg/azure-icu-i18n-translator,1.0.0,,"Azure AI Translator as a translation provider of eugene-erg/icu-i18n-translator: placeholders kept, batches, custom models"
+2026-12-03T08:17:08Z,mattitja/mattitja-analytics,v1.0,,Laravel middleware package for sending analytics data to Mattitja Analytics API
+2026-12-03T08:21:21Z,bleizstudio/translang-bundle,1.0.0,Sébastien CHOQUET (SKRYPTAR),Ergonomic translation trait (getLang) and Twig extension (lang function & filter with domain-first signature) for Symfony 7 & 8.
