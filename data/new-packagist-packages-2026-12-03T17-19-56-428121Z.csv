@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-03T16:41:43Z,nubos/starterkit,v1.72.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-03T17:00:19Z,rubenjisan/jisancommandbuilder,v0.1.2,RubenJisan,Libreria para crear comandos con subcomandos de forma rapida
