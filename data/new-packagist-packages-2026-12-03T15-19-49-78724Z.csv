@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-03T14:22:46Z,perturbatio/phpstan-cwe,v1.0.0,Kris Kelly,Identify *potential* CWE (Common Weakness Enumeration) vulnerabilities in your application
+2026-12-03T14:26:18Z,zwo3/fe-magiclink,0.1.1,Gregor Agnes; Markus Cousin,Passwordless frontend login for TYPO3 via magic link sent by e-mail
+2026-12-03T14:29:56Z,simonet85/laravel-saspay,v1.0.0,Simonet,"Laravel package for the SasPay API: mobile money and card payments, payouts, wallet and signed webhooks."
+2026-12-03T14:38:18Z,spyck/sonata-extension,1.0.0,Willem Verspyck,Sonata Extension for Symfony
+2026-12-03T14:38:45Z,spyck/visualization-sonata-bundle,1.0.0,Willem Verspyck,Visualization Sonata Bundle for Symfony
+2026-12-03T14:41:29Z,spyck/automation-sonata-bundle,1.0.0,Willem Verspyck,Automation Sonata Bundle for Symfony
+2026-12-03T15:17:37Z,clearance-rest/sdk,v0.0.1,,"PHP SDK for clearance.rest: numbers, emails, captchas, webhooks"
+2026-12-03T15:17:42Z,inspector-rest/sdk,v0.0.1,Yakup Yigit,PHP SDK for inspector.rest: records the HTTP requests your application makes (Guzzle) without slowing it down.

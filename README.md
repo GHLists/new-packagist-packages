@@ -15,26 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 14:21 UTC
+## Latest list — 2026-12-03 15:19 UTC
 
-New packages created between 2026-12-03 13:22 UTC and 2026-12-03 14:21 UTC.
+New packages created between 2026-12-03 14:21 UTC and 2026-12-03 15:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-03T14-21-15-162842Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-03T15-19-49-78724Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-03 13:26:45 | [falconmedia/magento2-agentic-checkout](https://www.nuget.org/packages/falconmedia%2Fmagento2-agentic-checkout) | 0.1.0 | Henk Valk | OpenAI Agentic Commerce Protocol (ACP) agentic checkout merchant API for Magent… |
-| 2026-12-03 13:26:46 | [falconmedia/magento2-agentic-checkout-mollie](https://www.nuget.org/packages/falconmedia%2Fmagento2-agentic-checkout-mollie) | 0.1.0 | Henk Valk | Mollie hosted checkout pay URL provider for the FalconMedia ACP agentic checkout |
-| 2026-12-03 13:36:15 | [johnnyxlemonade/framework](https://www.nuget.org/packages/johnnyxlemonade%2Fframework) | 1.0.0 |  | Modular PHP 8.3+ framework with PSR-based HTTP runtime, PSR-11 compatible DI co… |
-| 2026-12-03 13:38:31 | [johnnyxlemonade/cms-core](https://www.nuget.org/packages/johnnyxlemonade%2Fcms-core) | 1.0.0 |  | Reusable public CMS route runtime for Lemonade. |
-| 2026-12-03 13:40:17 | [johnnyxlemonade/admin-image](https://www.nuget.org/packages/johnnyxlemonade%2Fadmin-image) | 1.0.0 |  | Reusable Lemonade module image URL delivery over the Framework image pipeline. |
-| 2026-12-03 13:42:10 | [johnnyxlemonade/email-generator](https://www.nuget.org/packages/johnnyxlemonade%2Femail-generator) | 1.0.0 |  | A component-based HTML email generator for Lemonade Framework. |
-| 2026-12-03 13:44:03 | [johnnyxlemonade/profiler](https://www.nuget.org/packages/johnnyxlemonade%2Fprofiler) | 1.0.0 |  | Request, SQL and rendering profiler for Lemonade Framework with an interactive… |
-| 2026-12-03 13:46:16 | [johnnyxlemonade/admin-platform](https://www.nuget.org/packages/johnnyxlemonade%2Fadmin-platform) | 1.0.0 |  | Reusable Lemonade administration and module platform. |
-| 2026-12-03 13:49:22 | [johnnyxlemonade/admin-cms-content-types](https://www.nuget.org/packages/johnnyxlemonade%2Fadmin-cms-content-types) | 1.0.0 |  | Content type definitions for Lemonade CMS administration. |
-| 2026-12-03 13:51:12 | [johnnyxlemonade/admin-cms-news](https://www.nuget.org/packages/johnnyxlemonade%2Fadmin-cms-news) | 1.0.0 |  | Reusable localized CMS news module for Lemonade Admin. |
-| 2026-12-03 13:52:52 | [johnnyxlemonade/admin-cms-page](https://www.nuget.org/packages/johnnyxlemonade%2Fadmin-cms-page) | 1.0.0 |  | Hierarchical localized CMS pages for Lemonade Admin. |
-| 2026-12-03 14:01:01 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.71.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-03 14:22:46 | [perturbatio/phpstan-cwe](https://www.nuget.org/packages/perturbatio%2Fphpstan-cwe) | v1.0.0 | Kris Kelly | Identify *potential* CWE (Common Weakness Enumeration) vulnerabilities in your… |
+| 2026-12-03 14:26:18 | [zwo3/fe-magiclink](https://www.nuget.org/packages/zwo3%2Ffe-magiclink) | 0.1.1 | Gregor Agnes; Markus Cousin | Passwordless frontend login for TYPO3 via magic link sent by e-mail |
+| 2026-12-03 14:29:56 | [simonet85/laravel-saspay](https://www.nuget.org/packages/simonet85%2Flaravel-saspay) | v1.0.0 | Simonet | Laravel package for the SasPay API: mobile money and card payments, payouts, wa… |
+| 2026-12-03 14:38:18 | [spyck/sonata-extension](https://www.nuget.org/packages/spyck%2Fsonata-extension) | 1.0.0 | Willem Verspyck | Sonata Extension for Symfony |
+| 2026-12-03 14:38:45 | [spyck/visualization-sonata-bundle](https://www.nuget.org/packages/spyck%2Fvisualization-sonata-bundle) | 1.0.0 | Willem Verspyck | Visualization Sonata Bundle for Symfony |
+| 2026-12-03 14:41:29 | [spyck/automation-sonata-bundle](https://www.nuget.org/packages/spyck%2Fautomation-sonata-bundle) | 1.0.0 | Willem Verspyck | Automation Sonata Bundle for Symfony |
+| 2026-12-03 15:17:37 | [clearance-rest/sdk](https://www.nuget.org/packages/clearance-rest%2Fsdk) | v0.0.1 |  | PHP SDK for clearance.rest: numbers, emails, captchas, webhooks |
+| 2026-12-03 15:17:42 | [inspector-rest/sdk](https://www.nuget.org/packages/inspector-rest%2Fsdk) | v0.0.1 | Yakup Yigit | PHP SDK for inspector.rest: records the HTTP requests your application makes (G… |
 
 ## Data source
 
