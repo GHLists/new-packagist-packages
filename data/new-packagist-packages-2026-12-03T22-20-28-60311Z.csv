@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-03T21:25:09Z,amjadiqbal/laravel-commission-plans,v0.1.2,Amjad Iqbal,"Open, tested commission-plan engine for legitimate direct-selling companies on Laravel: unilevel, binary and hybrid rank-bonus plans driven only by retail sales volume, genealogy, monthly payout runs with dry-run report, CSV export and a small distributor back office."
+2026-12-03T21:30:23Z,datawolves/cookieofficer,1.0.0,CookieOfficer,"CookieOfficer - Cookie banner adapted to GDPR, CCPA and other regulations. Google Consent Mode v2 integration. Automatic cookie scanning and blocking. Free plan available. Setup in minutes."
+2026-12-03T21:39:31Z,somecoding/guzzle-tor,2.0.2,Alexey Prokhorov,This Guzzle middleware allows to use Tor client as a proxy
+2026-12-03T22:11:44Z,nubos/starterkit,v1.74.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
