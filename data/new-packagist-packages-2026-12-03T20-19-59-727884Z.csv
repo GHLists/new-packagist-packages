@@ -1,0 +1,17 @@
+created_at,package,version,author,description
+2026-12-03T19:21:29Z,se7enxweb/ocmailchimp,v0.0.0.1,OpencontentCoop; 7x,ocmailchimp extension for Exponential Official Community Project: usable with Exponential 6 after review; not yet in the App Store.
+2026-12-03T19:25:16Z,elkuku/maxfield-parser,0.1.0,Nikolai Plath,
+2026-12-03T19:29:42Z,se7enxweb/owscriptlogger,v1.1.1,Open-Wide; 7x,Script logger from eZ publish Official Community Project: usable with Exponential 6 after review; not yet in the App Store.
+2026-12-03T19:29:54Z,se7enxweb/owseo,v1.0.1,Open-Wide; 7x,Provides Search Engine Optimisation datatype for eZ Publish Official Community Project: usable with Exponential 6 after review; not yet in the App Store.
+2026-12-03T19:30:07Z,se7enxweb/pvr500px,v0.0.0.1,dspe; 7x,Connect eZ Publish with 500px.com Official Community Project: usable with Exponential 6 after review; not yet in the App Store.
+2026-12-03T19:30:21Z,se7enxweb/pvrupdatesocial,v0.0.0.1,dspe; 7x,Publish article automaticaly on Social Web Site via eZPublish Official Community Project: usable with Exponential 6 after review; not yet in the App Store.
+2026-12-03T19:30:33Z,se7enxweb/superuser,v0.0.0.1,brookinsconsulting; 7x,The super user login handler allows you to log in to each user account with one super password. Official Community Project: usable with Exponential 6 after review; not yet in the App Store.
+2026-12-03T19:30:58Z,se7enxweb/tuteisocial,v0.0.1,tutei; 7x,A social networking project for eZ publish Official Community Project: usable with Exponential 6 after review; not yet in the App Store.
+2026-12-03T19:31:36Z,se7enxweb/xrowaws,v0.0.0.1,xrowgmbh; 7x,eZ Publish extension for a AWS based setup Official Community Project: usable with Exponential 6 after review; not yet in the App Store.
+2026-12-03T19:32:00Z,se7enxweb/xrowcdn,v1.0,xrowgmbh; 7x,xrowcdn extension for Exponential Official Community Project: usable with Exponential 6 after review; not yet in the App Store.
+2026-12-03T19:32:23Z,se7enxweb/xrowfeed,v1.0,xrowgmbh; 7x,xrowfeed Official Community Project: usable with Exponential 6 after review; not yet in the App Store.
+2026-12-03T19:32:35Z,se7enxweb/xrowmssql,v0.0.0.1,xrowgmbh; 7x,A full-featured open source Microsoft SQL Server database plugin for eZ Publish. Official Community Project: usable with Exponential 6 after review; not yet in the App Store.
+2026-12-03T19:33:55Z,se7enxweb/bckernelmoduleoverride,v0.1.1,7x; Brookins Consulting; eZ Systems AS,BC Kernel Module Override is a simple eZ Publish Platform (Legacy) kernel override extension which overrides the default ezmodule class to provide a simple feature it allows extension based module views to override default kernel module views. Great for advanced developers!
+2026-12-03T19:34:23Z,se7enxweb/bctoplevelnode,v0.0.3,7x; eZ Publish Community; Brookins Consulting,"Creates Skeleton Content Tree Node In Root Of Content Tree (Above default content root node) right next to the other top level nodes like media, user, design, setup. Easy to use. Use it once and experence the true freedom of eZ Content Trees!"
+2026-12-03T19:41:36Z,despacho/despacho-php,v0.1.0,,"SDK PHP oficial do Despacho, a API brasileira de e-mail transacional."
+2026-12-03T20:02:03Z,ismailnakkar/laravel-ui-behaviours,v1.0.0,Ismail Nakkar,"The Blade side of @ismailnakkar/ui-behaviours, its markup frozen from 1.0: a button that waits for scripts, the status region where a wait is said, the copy region, and an element shown for a choice."
