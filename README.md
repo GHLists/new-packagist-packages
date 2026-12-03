@@ -15,39 +15,136 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 18:21 UTC
+## Latest list — 2026-12-03 19:20 UTC
 
-New packages created between 2026-12-03 17:19 UTC and 2026-12-03 18:21 UTC.
+New packages created between 2026-12-03 18:21 UTC and 2026-12-03 19:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-03T18-21-58-696179Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-03T19-20-14-7795Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-03 17:41:18 | [celke/kole-laravel](https://www.nuget.org/packages/celke%2Fkole-laravel) | v1.1.0 | Cesar Szpak | Layout e componentes Blade para sistemas administrativos em Laravel 12 e 13, co… |
-| 2026-12-03 17:45:53 | [pd-it-de/var-tui-dumper](https://www.nuget.org/packages/pd-it-de%2Fvar-tui-dumper) | v0.1.0 | Peter Dietrich | Browse Symfony VarDumper server dumps in an interactive terminal |
-| 2026-12-03 17:53:11 | [jk-oster/laravel-cron-monitor](https://www.nuget.org/packages/jk-oster%2Flaravel-cron-monitor) | v1.0.0 | Jakob Osterberger | Laravel package to monitor external cron jobs. Inspired by spatie uptime monitor |
-| 2026-12-03 17:59:18 | [jk-oster/pa11y-php](https://www.nuget.org/packages/jk-oster%2Fpa11y-php) | v1.0.0 | Jakob Osterberger | A package to create accessibility reports using pa11y in php. |
-| 2026-12-03 18:07:59 | [se7enxweb/createmultiplelocationruleevent](https://www.nuget.org/packages/se7enxweb%2Fcreatemultiplelocationruleevent) | v1.0.0 | 7x; eZ Publish Community; Jea… | Adds locations to content when they are created dynamicaly via workflow event.… |
-| 2026-12-03 18:08:44 | [se7enxweb/owmultisite](https://www.nuget.org/packages/se7enxweb%2Fowmultisite) | v1.4.0 | 7x; Open Wide | eZ Publish extension which provides template operators to use to build flexible… |
-| 2026-12-03 18:09:34 | [se7enxweb/exp_static_html_imports](https://www.nuget.org/packages/se7enxweb%2Fexp_static_html_imports) | v0.1.0 | 7x | Exponential Static Site Import: import a static site (HTML files, Markdown or a… |
-| 2026-12-03 18:10:02 | [se7enxweb/sevenx_smarty](https://www.nuget.org/packages/se7enxweb%2Fsevenx_smarty) | v1.0.0 | 7x | Exponential extension which provides for a brand new way to use smarty based te… |
-| 2026-12-03 18:10:39 | [testwbb4-max/au-statistical-toolkit](https://www.nuget.org/packages/testwbb4-max%2Fau-statistical-toolkit) | v1.0.0 |  | PHP toolkit for discrete probability and statistical risk modelling |
-| 2026-12-03 18:12:39 | [se7enxweb/addcollabrule](https://www.nuget.org/packages/se7enxweb%2Faddcollabrule) | v2.1.0 | 7x; Kristof Coomans | eZ Publish Legacy extension which provides a simple solution for extending the… |
-| 2026-12-03 18:12:56 | [se7enxweb/batchtool](https://www.nuget.org/packages/se7enxweb%2Fbatchtool) | v1.2 | arnebratt; 7x | This is a command line utility to do the same operations on lots of selected ob… |
-| 2026-12-03 18:13:12 | [se7enxweb/bccleanuprss](https://www.nuget.org/packages/se7enxweb%2Fbccleanuprss) | v0.0.19 | brookinsconsulting; 7x | BC Cleanup RSS is simple extension to clear rss feed caches, a common need for… |
-| 2026-12-03 18:13:31 | [se7enxweb/bcmemberofrole](https://www.nuget.org/packages/se7enxweb%2Fbcmemberofrole) | v0.1.8 | brookinsconsulting; 7x | BC Member of Role - eZ Publish Template Operator Extension |
-| 2026-12-03 18:14:11 | [se7enxweb/bcsimplesubscription](https://www.nuget.org/packages/se7enxweb%2Fbcsimplesubscription) | v1.1.0 | brookinsconsulting; 7x | bcsimplesubscription is a basic extension providing webshop purchased content s… |
-| 2026-12-03 18:14:46 | [se7enxweb/bcsubtreeremovebyrange](https://www.nuget.org/packages/se7enxweb%2Fbcsubtreeremovebyrange) | v0.0.1 | brookinsconsulting; 7x | These scripts can remove a range of nodes. This is an improvement for some who… |
-| 2026-12-03 18:15:27 | [se7enxweb/bcuserpasswordcheck](https://www.nuget.org/packages/se7enxweb%2Fbcuserpasswordcheck) | v1.2.0 | brookinsconsulting; 7x | BC User Password Check is a true eZ Publish extension that provides a login han… |
-| 2026-12-03 18:16:12 | [se7enxweb/calendar2](https://www.nuget.org/packages/se7enxweb%2Fcalendar2) | v1.0 | mugoweb; 7x | Calendar extension with Ajax front-end for eZ Publish |
-| 2026-12-03 18:16:40 | [se7enxweb/changelog](https://www.nuget.org/packages/se7enxweb%2Fchangelog) | v0.0.0.1 | brookinsconsulting; 7x | Exponential / eZ Publish 4 - Datatype Providing Storage of A Edit Changelog Tex… |
-| 2026-12-03 18:16:57 | [se7enxweb/children_indexer](https://www.nuget.org/packages/se7enxweb%2Fchildren_indexer) | v0.0.0.1 | nxc; 7x | Ezpublish extension: Allowing you to index subitems as an attribute of the pare… |
-| 2026-12-03 18:17:23 | [se7enxweb/createsubtreenotificationruleevent](https://www.nuget.org/packages/se7enxweb%2Fcreatesubtreenotificationruleevent) | 1.0.2 | Opencontent; 7x | Fork of http://projects.ez.no/createsubtreenotificationruleevent |
-| 2026-12-03 18:18:19 | [se7enxweb/eaberrorpages](https://www.nuget.org/packages/se7enxweb%2Feaberrorpages) | v0.0.0.1 | eab-dev; 7x | Simple eZ Publish legacy extension providing a template with a search box for "… |
-| 2026-12-03 18:18:49 | [se7enxweb/ezapprove2](https://www.nuget.org/packages/se7enxweb%2Fezapprove2) | v0.8.0 | eab-dev; 7x | Exponential extension providing enhanced collaboration approval solutions and f… |
-| 2026-12-03 18:19:19 | [se7enxweb/ezdevtools](https://www.nuget.org/packages/se7enxweb%2Fezdevtools) | v0.0.0.1 | lolautruche; 7x | Developer tools extension for eZ Publish |
-| 2026-12-03 18:20:11 | [se7enxweb/ezplanet](https://www.nuget.org/packages/se7enxweb%2Fezplanet) | v1.0.1 | eab-dev; 7x | Planet for eZ Publish 4. |
-| 2026-12-03 18:21:12 | [se7enxweb/ezrss2](https://www.nuget.org/packages/se7enxweb%2Fezrss2) | v0.1 | dspe; 7x | extend original eZRSS from eZ Publish |
+| 2026-12-03 18:22:14 | [harryonline/eztagfeed](https://www.nuget.org/packages/harryonline%2Feztagfeed) | 0.0.0.1 | HarryOnline | HarryOnline - eztagfeed |
+| 2026-12-03 18:22:40 | [se7enxweb/eztidy](https://www.nuget.org/packages/se7enxweb%2Feztidy) | v1.0.1 | brookinsconsulting; 7x | Complete solution for cleaning code generated by eZ Publish 4. |
+| 2026-12-03 18:23:13 | [se7enxweb/hwgroupsa](https://www.nuget.org/packages/se7enxweb%2Fhwgroupsa) | v1.0.0 | holzweg; 7x | eZPublish Group Site Access |
+| 2026-12-03 18:23:59 | [se7enxweb/jvlogout](https://www.nuget.org/packages/se7enxweb%2Fjvlogout) | 1.1 | lolautruche; 7x | Extension for eZ Publish allowing to add logout hooks through dedicated handlers |
+| 2026-12-03 18:24:25 | [se7enxweb/mugo_esi](https://www.nuget.org/packages/se7enxweb%2Fmugo_esi) | v0.0.0.1 | mugoweb; 7x | Mugo ESI is a framework to enable you to embed ESI widgets into your eZ Publish… |
+| 2026-12-03 18:26:05 | [se7enxweb/mugodiskspace](https://www.nuget.org/packages/se7enxweb%2Fmugodiskspace) | v1.0 | mugoweb; 7x | The purpose of this extension is to place statistics about disk space directly… |
+| 2026-12-03 18:26:18 | [se7enxweb/mugoobjectrelations](https://www.nuget.org/packages/se7enxweb%2Fmugoobjectrelations) | v1.0 | mugoweb; 7x | The Mugo Object Relations extension enables you to add cross reference metadata… |
+| 2026-12-03 18:26:42 | [se7enxweb/mugosurvey_addons](https://www.nuget.org/packages/se7enxweb%2Fmugosurvey_addons) | v2.1 | mugoweb; 7x | Additional question types for eZ Survey |
+| 2026-12-03 18:26:55 | [se7enxweb/mugovalidatedstring](https://www.nuget.org/packages/se7enxweb%2Fmugovalidatedstring) | v1.0 | mugoweb; 7x | eZ Publish datatype that provides a simple way to extend validation rules |
+| 2026-12-03 18:28:41 | [se7enxweb/ngsuggest](https://www.nuget.org/packages/se7enxweb%2Fngsuggest) | v1.0 | netgen; 7x | This extension implements drop down suggestions on search fields using eZ Find/… |
+| 2026-12-03 18:28:53 | [se7enxweb/nxc_content_class_diff](https://www.nuget.org/packages/se7enxweb%2Fnxc_content_class_diff) | v1.0 | nxc; 7x | nxc_content_class_diff extension for Exponential |
+| 2026-12-03 18:29:06 | [se7enxweb/nxc_datalist](https://www.nuget.org/packages/se7enxweb%2Fnxc_datalist) | v1.0 | nxc; 7x | eZ Publish 4.x extension which provides advanced interface to manage content ob… |
+| 2026-12-03 18:29:19 | [se7enxweb/nxc_esi](https://www.nuget.org/packages/se7enxweb%2Fnxc_esi) | v0.0.0.1 | nxc; 7x | NXC Edge Side Include extension for eZ Publish |
+| 2026-12-03 18:29:33 | [se7enxweb/nxc_extendedfilter](https://www.nuget.org/packages/se7enxweb%2Fnxc_extendedfilter) | v1.0 | nxc; 7x | NXC Extended Attribute Filter eZ Publish extension |
+| 2026-12-03 18:29:44 | [se7enxweb/nxc_hotkeys](https://www.nuget.org/packages/se7enxweb%2Fnxc_hotkeys) | v1.0 | nxc; 7x | NXC Hotkeys eZ Publish extension |
+| 2026-12-03 18:29:56 | [se7enxweb/nxc_import](https://www.nuget.org/packages/se7enxweb%2Fnxc_import) | v1.0 | nxc; 7x | eZ Publish import framework |
+| 2026-12-03 18:30:10 | [se7enxweb/nxc_pdfgallery](https://www.nuget.org/packages/se7enxweb%2Fnxc_pdfgallery) | v1.0 | nxc; 7x | eZ Publish 4.x extension which generates image gallery from the PDF file |
+| 2026-12-03 18:30:23 | [se7enxweb/nxc_saferpay_gw](https://www.nuget.org/packages/se7enxweb%2Fnxc_saferpay_gw) | v1.0 | nxc; 7x | eZ Publish 4.x extension: redirect gateway for Saferpay (SIX Payment Services)… |
+| 2026-12-03 18:30:36 | [se7enxweb/nxc_string](https://www.nuget.org/packages/se7enxweb%2Fnxc_string) | v1.0 | nxc; 7x | NXC String eZ Publish datatype |
+| 2026-12-03 18:30:48 | [se7enxweb/nxc_tools](https://www.nuget.org/packages/se7enxweb%2Fnxc_tools) | v0.2 | nxc; 7x | NXC Tools eZ Publish extension |
+| 2026-12-03 18:31:02 | [se7enxweb/nxc_translations](https://www.nuget.org/packages/se7enxweb%2Fnxc_translations) | v1.0 | nxc; 7x | eZ Publish 4.x CLI script to generate translation files |
+| 2026-12-03 18:31:15 | [se7enxweb/nxc_varnish](https://www.nuget.org/packages/se7enxweb%2Fnxc_varnish) | v1.0 | nxc; 7x | eZ Publish extension it clears object Varnish cache when it is published |
+| 2026-12-03 18:31:26 | [se7enxweb/nxc_world_map](https://www.nuget.org/packages/se7enxweb%2Fnxc_world_map) | v1.0 | nxc; 7x | eZ Publish 4.x World Map datatype |
+| 2026-12-03 18:35:52 | [se7enxweb/owcalendar](https://www.nuget.org/packages/se7enxweb%2Fowcalendar) | v3.1 | Open-Wide; 7x | Provides an ajax calendar for eZ Publish |
+| 2026-12-03 18:36:05 | [se7enxweb/owdatabasecheckup](https://www.nuget.org/packages/se7enxweb%2Fowdatabasecheckup) | v0.0.0.1 | Open-Wide; 7x | Checkup and maintenance command-line scripts to fix common inconsistencies in e… |
+| 2026-12-03 18:36:18 | [se7enxweb/owform](https://www.nuget.org/packages/se7enxweb%2Fowform) | v0.0.0.1 | Open-Wide; 7x | Forms enhancement and utils for eZPublish |
+| 2026-12-03 18:36:31 | [se7enxweb/owlanguageredirect](https://www.nuget.org/packages/se7enxweb%2Fowlanguageredirect) | v1.2 | Open-Wide; 7x | owLanguageRedirect is a template operator which allows to redirect to the user… |
+| 2026-12-03 18:36:43 | [se7enxweb/oworfilter](https://www.nuget.org/packages/se7enxweb%2Foworfilter) | v0.2 | Open-Wide; 7x | Provides an object relation(s) filter for fetch functions in eZPublish |
+| 2026-12-03 18:37:27 | [se7enxweb/owrobotstxt](https://www.nuget.org/packages/se7enxweb%2Fowrobotstxt) | v0.0.0.1 | Open-Wide; 7x | eZ Publish extension |
+| 2026-12-03 18:37:43 | [se7enxweb/owsortoperator](https://www.nuget.org/packages/se7enxweb%2Fowsortoperator) | v0.0.0.1 | Open-Wide; 7x | An eZ Publish extension to provide the PHP sort functions as template operators. |
+| 2026-12-03 18:37:57 | [se7enxweb/payperdownload](https://www.nuget.org/packages/se7enxweb%2Fpayperdownload) | v1.0 | mugoweb; 7x | Framework to set up a pay-per-download workflow in eZ Publish |
+| 2026-12-03 18:38:11 | [se7enxweb/smilebinaryfilecollectordatatype](https://www.nuget.org/packages/se7enxweb%2Fsmilebinaryfilecollectordatatype) | v0.1 | brookinsconsulting; 7x | smilebinaryfilecollectordatatype extension for Exponential |
+| 2026-12-03 18:38:24 | [se7enxweb/smilecollectattributes](https://www.nuget.org/packages/se7enxweb%2Fsmilecollectattributes) | v0.1 | brookinsconsulting; 7x | You enable the Information Collector check box for attributes of type Object Re… |
+| 2026-12-03 18:38:37 | [se7enxweb/smilematrixcollectordatatype](https://www.nuget.org/packages/se7enxweb%2Fsmilematrixcollectordatatype) | v0.1 | brookinsconsulting; 7x | smilematrixcollectordatatype extension for Exponential |
+| 2026-12-03 18:38:49 | [se7enxweb/smileobjectrelationlistdatatype](https://www.nuget.org/packages/se7enxweb%2Fsmileobjectrelationlistdatatype) | v0.1 | brookinsconsulting; 7x | What is smile object relation list collector datatype for eZ Publish? This solu… |
+| 2026-12-03 18:39:07 | [graystackit/laravel-brave-api](https://www.nuget.org/packages/graystackit%2Flaravel-brave-api) | v0.5.0 | GraystackIT | Laravel package for the Brave Search API (web, images, video, news), built on S… |
+| 2026-12-03 18:39:16 | [se7enxweb/styleflasher-paradoxpdf](https://www.nuget.org/packages/se7enxweb%2Fstyleflasher-paradoxpdf) | v2.2 | styleflasher; 7x | ParadoxPDF is an eZ Publish (Legacy) extension that provides a simple way to ex… |
+| 2026-12-03 18:40:07 | [se7enxweb/xrowquestionnaire](https://www.nuget.org/packages/se7enxweb%2Fxrowquestionnaire) | v0.0.0.1 | xrowgmbh; 7x | Questionnaires, Polls and Quizes for eZ Publish |
+| 2026-12-03 18:40:36 | [se7enxweb/bccontentdiffnotifications](https://www.nuget.org/packages/se7enxweb%2Fbccontentdiffnotifications) | v0.0.0.1 | brookinsconsulting; 7x | bccontentdiffnotifications is an extension based solution for providing detaile… |
+| 2026-12-03 18:40:48 | [se7enxweb/bcproductinventory](https://www.nuget.org/packages/se7enxweb%2Fbcproductinventory) | v0.0.0.1 | brookinsconsulting; 7x | bcproductinventory is a workflow event which decrements the product count for o… |
+| 2026-12-03 18:41:00 | [se7enxweb/bcstaticshipping](https://www.nuget.org/packages/se7enxweb%2Fbcstaticshipping) | v0.0.0.1 | brookinsconsulting; 7x | bcstaticshipping is a simple workflow event based extension which provides feat… |
+| 2026-12-03 18:41:14 | [se7enxweb/blendcalendar](https://www.nuget.org/packages/se7enxweb%2Fblendcalendar) | v0.0.0.1 | mugoweb; 7x | BlendCalendar extension for Exponential |
+| 2026-12-03 18:41:27 | [se7enxweb/bugmebar](https://www.nuget.org/packages/se7enxweb%2Fbugmebar) | v0.0.0.1 | eab-dev; 7x | eZ Publish extension providing a cookie based pop-up notice. |
+| 2026-12-03 18:41:41 | [se7enxweb/ca_glossary](https://www.nuget.org/packages/se7enxweb%2Fca_glossary) | v0.0.0.1 | heliopsis; 7x | ca_glossary extension for Exponential |
+| 2026-12-03 18:41:53 | [se7enxweb/eabwhois](https://www.nuget.org/packages/se7enxweb%2Feabwhois) | v0.0.0.1 | eab-dev; 7x | eZ Publish legacy extension providing an interface to whois servers. |
+| 2026-12-03 18:41:54 | [elkuku/maxfield-bundle](https://www.nuget.org/packages/elkuku%2Fmaxfield-bundle) | 0.1.0 |  | Ingress Maxfield: Linking and Fielding Strategy Generator - Symfony Bundle |
+| 2026-12-03 18:42:05 | [graystackit/laravel-ship24-api](https://www.nuget.org/packages/graystackit%2Flaravel-ship24-api) | v0.5.0 | GraystackIT | Laravel package for the Ship24 shipment tracking API, built on Saloon 4 |
+| 2026-12-03 18:42:06 | [se7enxweb/ezapprovetanta](https://www.nuget.org/packages/se7enxweb%2Fezapprovetanta) | v0.0.0.1 | crevillo; 7x | ezapprovetanta extension for Exponential |
+| 2026-12-03 18:42:18 | [se7enxweb/ezgithub](https://www.nuget.org/packages/se7enxweb%2Fezgithub) | v0.0.0.1 | lolautruche; 7x | This extension allow you to list gists and repositories from Github to your eZ… |
+| 2026-12-03 18:42:30 | [se7enxweb/ezoe_smilies](https://www.nuget.org/packages/se7enxweb%2Fezoe_smilies) | v0.0.0.1 | mugoweb; 7x | Stub for an eZ Publish Online Editor smilies plugin |
+| 2026-12-03 18:42:43 | [se7enxweb/eztagmaps](https://www.nuget.org/packages/se7enxweb%2Feztagmaps) | v0.0.0.1 | brookinsconsulting; 7x | Create a map based on eZ Tags assigned to objects in eZ Publish |
+| 2026-12-03 18:42:56 | [se7enxweb/hwseo](https://www.nuget.org/packages/se7enxweb%2Fhwseo) | v0.0.0.1 | holzweg; 7x | eZPublish extension containing SEO helpers |
+| 2026-12-03 18:43:10 | [se7enxweb/hwsettingsmanager](https://www.nuget.org/packages/se7enxweb%2Fhwsettingsmanager) | v0.0.0.1 | holzweg; 7x | eZPublish Settings Manager |
+| 2026-12-03 18:43:22 | [se7enxweb/keyteq-sitemap-extension](https://www.nuget.org/packages/se7enxweb%2Fkeyteq-sitemap-extension) | v0.0.0.1 | Keyteq; 7x | Small extension that will respond to /sitemap.xml |
+| 2026-12-03 18:43:37 | [se7enxweb/mugo_calendar](https://www.nuget.org/packages/se7enxweb%2Fmugo_calendar) | v0.0.0.1 | mugoweb; 7x | eZ Publish extension to add calendar functionality |
+| 2026-12-03 18:43:50 | [se7enxweb/nxcmetatags](https://www.nuget.org/packages/se7enxweb%2Fnxcmetatags) | v0.0.0.1 | nxc; 7x | Adding metatags to specified classes |
+| 2026-12-03 18:44:02 | [se7enxweb/nxc_ajax_search_example](https://www.nuget.org/packages/se7enxweb%2Fnxc_ajax_search_example) | v0.0.0.1 | nxc; 7x | nxc_ajax_search_example extension for Exponential |
+| 2026-12-03 18:44:14 | [rasuvaeff/property-testing-sim](https://www.nuget.org/packages/rasuvaeff%2Fproperty-testing-sim) | v0.1.0 | Victor Razuvaev | Deterministic simulation helpers for property tests: virtual clock, one-shot fa… |
+| 2026-12-03 18:44:14 | [se7enxweb/nxc_news_sitemap](https://www.nuget.org/packages/se7enxweb%2Fnxc_news_sitemap) | v0.0.0.1 | nxc; 7x | nxc_news_sitemap extension for Exponential |
+| 2026-12-03 18:44:26 | [se7enxweb/nxc_restoretrash](https://www.nuget.org/packages/se7enxweb%2Fnxc_restoretrash) | v0.0.0.1 | nxc; 7x | restore subtree from trash |
+| 2026-12-03 18:44:37 | [se7enxweb/nxc_sitemap](https://www.nuget.org/packages/se7enxweb%2Fnxc_sitemap) | v0.0.0.1 | nxc; 7x | Generates sitemap in xml |
+| 2026-12-03 18:44:48 | [graystackit/laravel-smstools-api](https://www.nuget.org/packages/graystackit%2Flaravel-smstools-api) | v0.5.0 | GraystackIT | Laravel package for integrating the Smstools API (www.smstools.at) |
+| 2026-12-03 18:44:49 | [se7enxweb/ocsocialbuttons](https://www.nuget.org/packages/se7enxweb%2Focsocialbuttons) | v0.0.0.1 | OpencontentCoop; 7x | ocsocialbuttons extension for Exponential |
+| 2026-12-03 18:45:01 | [se7enxweb/owattributebackoffice](https://www.nuget.org/packages/se7enxweb%2Fowattributebackoffice) | v1.1 | Open-Wide; 7x | owattributebackoffice extension for Exponential |
+| 2026-12-03 18:45:13 | [se7enxweb/oweditorial](https://www.nuget.org/packages/se7enxweb%2Foweditorial) | v0.0.0.1 | Open-Wide; 7x | Editorial workflow for eZ publish |
+| 2026-12-03 18:45:24 | [se7enxweb/owexportcontent](https://www.nuget.org/packages/se7enxweb%2Fowexportcontent) | v0.0.0.1 | Open-Wide; 7x | eZ Publish extension |
+| 2026-12-03 18:45:35 | [se7enxweb/owfiltersearch](https://www.nuget.org/packages/se7enxweb%2Fowfiltersearch) | v0.0.0.1 | Open-Wide; 7x | eZ Publish solution |
+| 2026-12-03 18:45:47 | [se7enxweb/owselectioncategory](https://www.nuget.org/packages/se7enxweb%2Fowselectioncategory) | v0.0.0.1 | Open-Wide; 7x | Datatype for eZ Publish |
+| 2026-12-03 18:45:58 | [se7enxweb/owshop](https://www.nuget.org/packages/se7enxweb%2Fowshop) | v0.0.0.1 | Open-Wide; 7x | Shop for eZ Publish |
+| 2026-12-03 18:46:09 | [se7enxweb/responsys](https://www.nuget.org/packages/se7enxweb%2Fresponsys) | v0.0.0.1 | nxc; 7x | eZ Publish wrapper for Responsys REST API |
+| 2026-12-03 18:46:22 | [se7enxweb/simpleselection](https://www.nuget.org/packages/se7enxweb%2Fsimpleselection) | v0.0.0.1 | brookinsconsulting; 7x | simpleselection extension for eZ Publish provides a simple selection datatype a… |
+| 2026-12-03 18:46:34 | [se7enxweb/sitelink](https://www.nuget.org/packages/se7enxweb%2Fsitelink) | v0.0.0.1 | ezpublishlegacy; 7x | a simple template operator solution for multi site content detection and linkin… |
+| 2026-12-03 18:46:46 | [se7enxweb/stamppdf](https://www.nuget.org/packages/se7enxweb%2Fstamppdf) | v0.0.0.1 | mugoweb; 7x | Sample extension to stamp PDFs |
+| 2026-12-03 18:46:57 | [se7enxweb/xrowakamai](https://www.nuget.org/packages/se7enxweb%2Fxrowakamai) | v0.0.0.1 | xrowgmbh; 7x | Integration with Akamai for eZ Publish |
+| 2026-12-03 18:47:10 | [se7enxweb/xrowgroupworkflow](https://www.nuget.org/packages/se7enxweb%2Fxrowgroupworkflow) | v0.0.0.1 | xrowgmbh; 7x | xrowgroupworkflow extension for Exponential |
+| 2026-12-03 18:47:23 | [se7enxweb/xrowmailchange](https://www.nuget.org/packages/se7enxweb%2Fxrowmailchange) | v0.0.0.1 | xrowgmbh; 7x | Extension which provides a proper e-mail change workflow for users |
+| 2026-12-03 18:47:35 | [se7enxweb/xrowpodcast](https://www.nuget.org/packages/se7enxweb%2Fxrowpodcast) | v0.0.0.1 | xrowgmbh; 7x | Brings podcasts to eZ Publish |
+| 2026-12-03 18:47:48 | [se7enxweb/xrowqualifiedrelationlist](https://www.nuget.org/packages/se7enxweb%2Fxrowqualifiedrelationlist) | v0.0.0.1 | xrowgmbh; 7x | Relates source object to other objects with is qualified relation. |
+| 2026-12-03 18:48:48 | [se7enxweb/xrowsecuredfiles](https://www.nuget.org/packages/se7enxweb%2Fxrowsecuredfiles) | v0.0.0.1 | xrowgmbh; 7x | xrowsecuredfiles extension for Exponential |
+| 2026-12-03 19:03:03 | [se7enxweb/sevenx_exponential_platform_v5_database_translator](https://www.nuget.org/packages/se7enxweb%2Fsevenx_exponential_platform_v5_database_translator) | v1.0.0 | 7x | 7x Exponential Platform v5 Database Translator is an Exponenital Platform Legac… |
+| 2026-12-03 19:03:54 | [se7enxweb/eabhtml5](https://www.nuget.org/packages/se7enxweb%2Feabhtml5) | v0.0.0.1 | eab-dev; 7x | Templates to make eZ Publish pass W3C validation for HTML5 Official Community P… |
+| 2026-12-03 19:04:21 | [se7enxweb/eabresetusersmail](https://www.nuget.org/packages/se7enxweb%2Feabresetusersmail) | v0.0.0.1 | eab-dev; 7x | CLI script to reset email address of all eZ Publish users Official Community Pr… |
+| 2026-12-03 19:04:35 | [se7enxweb/eabweather](https://www.nuget.org/packages/se7enxweb%2Feabweather) | v0.0.0.1 | eab-dev; 7x | eZ Publish extension to fetch weather information from weather.yahoo.com Offici… |
+| 2026-12-03 19:05:26 | [archim/common](https://www.nuget.org/packages/archim%2Fcommon) | v0.1.0 |  | Shared kernel of ArchIM: generic, stateless value types and Ecotone modelling h… |
+| 2026-12-03 19:05:26 | [archim/testing](https://www.nuget.org/packages/archim%2Ftesting) | v0.1.0 |  | Test support for ArchIM modules: Ecotone Lite set up for a module, and contract… |
+| 2026-12-03 19:05:28 | [se7enxweb/ez_sedit](https://www.nuget.org/packages/se7enxweb%2Fez_sedit) | v0.0.0.1 | crevillo; 7x | eZ Publish extension for intuitive frontend editing Official Community Project:… |
+| 2026-12-03 19:05:29 | [archim/ordering](https://www.nuget.org/packages/archim%2Fordering) | v0.1.0 |  | Ordering archetype: event-sourced orders whose confirmation drives a fulfillmen… |
+| 2026-12-03 19:05:30 | [archim/crm](https://www.nuget.org/packages/archim%2Fcrm) | v0.1.0 |  | Customer relationship management over Party: interactions, consents, leads and… |
+| 2026-12-03 19:05:30 | [archim/personal-data](https://www.nuget.org/packages/archim%2Fpersonal-data) | v0.1.0 |  | Personal data sealed with a key per party and erased by forgetting the key (cry… |
+| 2026-12-03 19:05:30 | [archim/product-contract](https://www.nuget.org/packages/archim%2Fproduct-contract) | v0.1.0 |  | JSON Schemas of the messages of ArchIM's Product module, for contract tests of… |
+| 2026-12-03 19:05:31 | [archim/crm-contract](https://www.nuget.org/packages/archim%2Fcrm-contract) | v0.1.0 |  | JSON Schemas of the messages of ArchIM's CRM module, for contract tests of the… |
+| 2026-12-03 19:05:32 | [archim/product](https://www.nuget.org/packages/archim%2Fproduct) | v0.1.0 |  | Product archetype: versioned definitions of products and packages, with feature… |
+| 2026-12-03 19:05:33 | [archim/messaging](https://www.nuget.org/packages/archim%2Fmessaging) | v0.1.0 |  | Messaging between ArchIM modules: public events, transactional outbox, reply ad… |
+| 2026-12-03 19:05:34 | [archim/catalog](https://www.nuget.org/packages/archim%2Fcatalog) | v0.1.0 |  | Catalog for product information management: what is offered in which channel, m… |
+| 2026-12-03 19:05:35 | [archim/party-contract](https://www.nuget.org/packages/archim%2Fparty-contract) | v0.1.0 |  | JSON Schemas of the messages of ArchIM's Party module, for contract tests of th… |
+| 2026-12-03 19:05:37 | [archim/ordering-contract](https://www.nuget.org/packages/archim%2Fordering-contract) | v0.1.0 |  | JSON Schemas of the messages of ArchIM's Ordering module, for contract tests of… |
+| 2026-12-03 19:05:41 | [archim/catalog-contract](https://www.nuget.org/packages/archim%2Fcatalog-contract) | v0.1.0 |  | JSON Schemas of the messages of ArchIM's Catalog module, for contract tests of… |
+| 2026-12-03 19:05:45 | [se7enxweb/ezbbcode](https://www.nuget.org/packages/se7enxweb%2Fezbbcode) | v0.0.0.1 | crevillo; 7x | plugin for ez publish online editor. allows the use of bbcode in ezpublish via… |
+| 2026-12-03 19:05:55 | [archim/party](https://www.nuget.org/packages/archim%2Fparty) | v0.1.0 |  | Party archetype: persons and organizations, their roles, relationships, address… |
+| 2026-12-03 19:06:02 | [se7enxweb/ezcopy](https://www.nuget.org/packages/se7enxweb%2Fezcopy) | v0.0.0.1 | heliopsis; 7x | eZCopy extension for Exponential Official Community Project: usable with Expone… |
+| 2026-12-03 19:06:51 | [se7enxweb/ezexceed-site](https://www.nuget.org/packages/se7enxweb%2Fezexceed-site) | v0.0.0.1 | brookinsconsulting; 7x | ezexceed.com Official Community Project: usable with Exponential 6 after review… |
+| 2026-12-03 19:07:43 | [se7enxweb/ezless](https://www.nuget.org/packages/se7enxweb%2Fezless) | v0.1.1 | holzweg; 7x | Visit www.ezless.org for more information Official Community Project: usable wi… |
+| 2026-12-03 19:08:54 | [se7enxweb/ezs3upload](https://www.nuget.org/packages/se7enxweb%2Fezs3upload) | v0.4.7 | brookinsconsulting; 7x | eZ S3 Upload is a true eZ Publish extension that provides a simple datatype to… |
+| 2026-12-03 19:10:11 | [se7enxweb/googlesitemapgenerator](https://www.nuget.org/packages/se7enxweb%2Fgooglesitemapgenerator) | v3.0.0 | eab-dev; 7x | eZ Publish legacy extension to generate Google Sitemaps, either on the fly or u… |
+| 2026-12-03 19:10:44 | [interline/ilpedibus-ls](https://www.nuget.org/packages/interline%2Filpedibus-ls) | v0.0.0.1 | Interline; OpenContent | IlPedibus eZPublish Legacy Extension Official Community Project: usable with Ex… |
+| 2026-12-03 19:10:57 | [interline/ilpedibus_reserved_area-ls](https://www.nuget.org/packages/interline%2Filpedibus_reserved_area-ls) | v0.0.0.1 | Interline; OpenContent | IlPedibus Reserved Area eZPublish Legacy Extension Official Community Project:… |
+| 2026-12-03 19:12:00 | [se7enxweb/less_css](https://www.nuget.org/packages/se7enxweb%2Fless_css) | v0.1 | brookinsconsulting; 7x | An eZ Publish LESS extension Official Community Project: usable with Exponentia… |
+| 2026-12-03 19:12:21 | [marqius/pdftoepub](https://www.nuget.org/packages/marqius%2Fpdftoepub) | v0.1.0-beta.1 | Simple AI LLC | Turn print PDFs into reflowable EPUB 3, HTML or Markdown: chapters, notes and p… |
+| 2026-12-03 19:12:40 | [se7enxweb/mugo_memcache](https://www.nuget.org/packages/se7enxweb%2Fmugo_memcache) | v0.0.0.1 | mugoweb; 7x | Proof of Concept: stores cache-blocks and content cache in memcache Official Co… |
+| 2026-12-03 19:14:01 | [se7enxweb/nutriretrento](https://www.nuget.org/packages/se7enxweb%2Fnutriretrento) | v0.0.0.1 | OpencontentCoop; 7x | nutriretrento extension for Exponential Official Community Project: usable with… |
+| 2026-12-03 19:14:03 | [jawitold/deprecated-route-bundle](https://www.nuget.org/packages/jawitold%2Fdeprecated-route-bundle) | v1.0.0 | JaWitold | Symfony bundle that marks controller routes deprecated: RFC 9745 Deprecation +… |
+| 2026-12-03 19:14:56 | [se7enxweb/nxc_dibs](https://www.nuget.org/packages/se7enxweb%2Fnxc_dibs) | v1.0 | nxc; 7x | eZ Publish DIBS payment gateway Official Community Project: usable with Exponen… |
+| 2026-12-03 19:15:10 | [se7enxweb/nxc_dibs_gw](https://www.nuget.org/packages/se7enxweb%2Fnxc_dibs_gw) | v1.0 | nxc; 7x | eZ Publish 4.x extension: redirect gateway for DIBS integration Official Commun… |
+| 2026-12-03 19:15:23 | [se7enxweb/nxc_export](https://www.nuget.org/packages/se7enxweb%2Fnxc_export) | v1.0 | nxc; 7x | eZ Publish 4.x extension which allows to export content objects data into diffe… |
+| 2026-12-03 19:15:38 | [se7enxweb/nxc_images](https://www.nuget.org/packages/se7enxweb%2Fnxc_images) | v1.0 | nxc; 7x | nxc_images extension for Exponential Official Community Project: usable with Ex… |
+| 2026-12-03 19:15:51 | [se7enxweb/nxc_master_password](https://www.nuget.org/packages/se7enxweb%2Fnxc_master_password) | v1.0 | nxc; 7x | nxc_master_password extension for Exponential Official Community Project: usabl… |
+| 2026-12-03 19:16:04 | [se7enxweb/nxc_memcache](https://www.nuget.org/packages/se7enxweb%2Fnxc_memcache) | v0.1 | nxc; 7x | NXC Memcache eZ Publish extension Official Community Project: usable with Expon… |
+| 2026-12-03 19:16:17 | [se7enxweb/nxc_serenata](https://www.nuget.org/packages/se7enxweb%2Fnxc_serenata) | v0.1 | nxc; 7x | nxc_serenata extension for Exponential Official Community Project: usable with… |
+| 2026-12-03 19:16:29 | [nxc/nxc_social_networks](https://www.nuget.org/packages/nxc%2Fnxc_social_networks) | v1.2 | NXC Social Networks | This extension implements full eZ Publish integration with social networks. Off… |
+| 2026-12-03 19:16:43 | [se7enxweb/nxc_sso](https://www.nuget.org/packages/se7enxweb%2Fnxc_sso) | v0.1 | nxc; 7x | NXC Single Sign-On eZ Publish extension Official Community Project: usable with… |
+| 2026-12-03 19:16:54 | [se7enxweb/nxc_view_from_ga](https://www.nuget.org/packages/se7enxweb%2Fnxc_view_from_ga) | v0.0.0.1 | nxc; 7x | Update views count from google analytics Official Community Project: usable wit… |
+| 2026-12-03 19:19:24 | [se7enxweb/occpsauth](https://www.nuget.org/packages/se7enxweb%2Foccpsauth) | v0.0.0.1 | OpencontentCoop; 7x | occpsauth extension for Exponential Official Community Project: usable with Exp… |
 
 ## Data source
 
