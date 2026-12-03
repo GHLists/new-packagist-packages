@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 04:20 UTC
+## Latest list — 2026-12-03 05:21 UTC
 
-New packages created between 2026-12-03 03:21 UTC and 2026-12-03 04:20 UTC.
+New packages created between 2026-12-03 04:20 UTC and 2026-12-03 05:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-03T04-20-04-840032Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-03T05-21-09-180026Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-03 03:51:34 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.10.0 |  | Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Clau… |
-| 2026-12-03 03:56:00 | [alibabacloud/dataphin-public-20261130](https://www.nuget.org/packages/alibabacloud%2Fdataphin-public-20261130) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud dataphin-public (20261130) SDK Library for PHP |
-| 2026-12-03 04:06:57 | [travelbrisk/connect-laravel](https://www.nuget.org/packages/travelbrisk%2Fconnect-laravel) | v1.0.0 | TravelBrisk | Laravel client for the TravelBrisk Connect API |
+| 2026-12-03 04:21:05 | [mu7ic/laravel-russian-requisites](https://www.nuget.org/packages/mu7ic%2Flaravel-russian-requisites) | v1.0.0 | Mu7ic | Laravel validation rules for Russian requisites: INN, OGRN, OGRNIP, KPP, SNILS,… |
+| 2026-12-03 04:36:13 | [sudippalash/sms-gateway](https://www.nuget.org/packages/sudippalash%2Fsms-gateway) | 1.0.0 |  | Send SMS through Bangladeshi gateways (BulkSMSBD, SSL Wireless, Alpha SMS) from… |
+| 2026-12-03 04:36:37 | [kodevia/laravel-deeplink](https://www.nuget.org/packages/kodevia%2Flaravel-deeplink) | v1.0.0 |  | Reusable Laravel package for short deep links, Android App Links (assetlinks.js… |
+| 2026-12-03 04:52:30 | [klsoft/yii3-cms](https://www.nuget.org/packages/klsoft%2Fyii3-cms) | 1.0.0 |  | A content management system based on the Yii3 framework that uses the Doctrine… |
 
 ## Data source
 

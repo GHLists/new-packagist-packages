@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-03T04:21:05Z,mu7ic/laravel-russian-requisites,v1.0.0,Mu7ic,"Laravel validation rules for Russian requisites: INN, OGRN, OGRNIP, KPP, SNILS, BIK and bank accounts with check digits."
+2026-12-03T04:36:13Z,sudippalash/sms-gateway,1.0.0,,"Send SMS through Bangladeshi gateways (BulkSMSBD, SSL Wireless, Alpha SMS) from Laravel, with credentials you pass in."
+2026-12-03T04:36:37Z,kodevia/laravel-deeplink,v1.0.0,,"Reusable Laravel package for short deep links, Android App Links (assetlinks.json), iOS Universal Links (apple-app-site-association), and branded store fallbacks."
+2026-12-03T04:52:30Z,klsoft/yii3-cms,1.0.0,,A content management system based on the Yii3 framework that uses the Doctrine ORM. It can be customised using the Composer package manager.
