@@ -15,22 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 15:19 UTC
+## Latest list — 2026-12-03 16:23 UTC
 
-New packages created between 2026-12-03 14:21 UTC and 2026-12-03 15:19 UTC.
+New packages created between 2026-12-03 15:19 UTC and 2026-12-03 16:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-03T15-19-49-78724Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-03T16-23-11-819913Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-03 14:22:46 | [perturbatio/phpstan-cwe](https://www.nuget.org/packages/perturbatio%2Fphpstan-cwe) | v1.0.0 | Kris Kelly | Identify *potential* CWE (Common Weakness Enumeration) vulnerabilities in your… |
-| 2026-12-03 14:26:18 | [zwo3/fe-magiclink](https://www.nuget.org/packages/zwo3%2Ffe-magiclink) | 0.1.1 | Gregor Agnes; Markus Cousin | Passwordless frontend login for TYPO3 via magic link sent by e-mail |
-| 2026-12-03 14:29:56 | [simonet85/laravel-saspay](https://www.nuget.org/packages/simonet85%2Flaravel-saspay) | v1.0.0 | Simonet | Laravel package for the SasPay API: mobile money and card payments, payouts, wa… |
-| 2026-12-03 14:38:18 | [spyck/sonata-extension](https://www.nuget.org/packages/spyck%2Fsonata-extension) | 1.0.0 | Willem Verspyck | Sonata Extension for Symfony |
-| 2026-12-03 14:38:45 | [spyck/visualization-sonata-bundle](https://www.nuget.org/packages/spyck%2Fvisualization-sonata-bundle) | 1.0.0 | Willem Verspyck | Visualization Sonata Bundle for Symfony |
-| 2026-12-03 14:41:29 | [spyck/automation-sonata-bundle](https://www.nuget.org/packages/spyck%2Fautomation-sonata-bundle) | 1.0.0 | Willem Verspyck | Automation Sonata Bundle for Symfony |
-| 2026-12-03 15:17:37 | [clearance-rest/sdk](https://www.nuget.org/packages/clearance-rest%2Fsdk) | v0.0.1 |  | PHP SDK for clearance.rest: numbers, emails, captchas, webhooks |
-| 2026-12-03 15:17:42 | [inspector-rest/sdk](https://www.nuget.org/packages/inspector-rest%2Fsdk) | v0.0.1 | Yakup Yigit | PHP SDK for inspector.rest: records the HTTP requests your application makes (G… |
+| 2026-12-03 15:22:13 | [infrangible/m2-ai-product-feed](https://www.nuget.org/packages/infrangible%2Fm2-ai-product-feed) | 1.0.0 | Andreas Knollmann | Brings the products of the shop into ChatGPT: a product feed in the format of O… |
+| 2026-12-03 15:23:21 | [denetorus/galaxy-application-rest-api](https://www.nuget.org/packages/denetorus%2Fgalaxy-application-rest-api) | v0.1.0 |  | Runs PHP controller actions for HTTP requests and presents their results as JSO… |
+| 2026-12-03 15:33:41 | [selapay/sela-php](https://www.nuget.org/packages/selapay%2Fsela-php) | v1.1.0 |  | Sela Pay PHP library — payments and webhook verification |
+| 2026-12-03 15:38:00 | [jeffersongoncalves/filament-review-rateable](https://www.nuget.org/packages/jeffersongoncalves%2Ffilament-review-rateable) | 3.0.0 | Jefferson Gonçalves | Filament components (star rating field, column, entry and reviews relation mana… |
+| 2026-12-03 15:47:03 | [graystackit/laravel-pingen-api](https://www.nuget.org/packages/graystackit%2Flaravel-pingen-api) | v0.1.0 | GraystackIT | Laravel package for the Pingen print-and-post API and its webhooks, powered by… |
+| 2026-12-03 16:08:44 | [mihai-stana/spryker-paypal](https://www.nuget.org/packages/mihai-stana%2Fspryker-paypal) | v1.0.2 | Mihai Stana | Direct PayPal (Orders v2) payment integration for Spryker Commerce OS: Yves, Gl… |
 
 ## Data source
 

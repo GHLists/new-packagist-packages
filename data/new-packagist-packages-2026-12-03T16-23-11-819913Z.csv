@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-03T15:22:13Z,infrangible/m2-ai-product-feed,1.0.0,Andreas Knollmann,"Brings the products of the shop into ChatGPT: a product feed in the format of OpenAI for ChatGPT shopping, with variants, prices, availability and images, kept up to date by the product feed export."
+2026-12-03T15:23:21Z,denetorus/galaxy-application-rest-api,v0.1.0,,Runs PHP controller actions for HTTP requests and presents their results as JSON.
+2026-12-03T15:33:41Z,selapay/sela-php,v1.1.0,,Sela Pay PHP library — payments and webhook verification
+2026-12-03T15:38:00Z,jeffersongoncalves/filament-review-rateable,3.0.0,Jefferson Gonçalves,"Filament components (star rating field, column, entry and reviews relation manager) for codebyray/laravel-review-rateable"
+2026-12-03T15:47:03Z,graystackit/laravel-pingen-api,v0.1.0,GraystackIT,"Laravel package for the Pingen print-and-post API and its webhooks, powered by Saloon v4"
+2026-12-03T16:08:44Z,mihai-stana/spryker-paypal,v1.0.2,Mihai Stana,"Direct PayPal (Orders v2) payment integration for Spryker Commerce OS: Yves, Glue and Storefront API, OMS, webhooks, refunds, authorize/capture and PayPal Express."
