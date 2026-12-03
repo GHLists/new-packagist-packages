@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 09:22 UTC
+## Latest list — 2026-12-03 10:21 UTC
 
-New packages created between 2026-12-03 08:23 UTC and 2026-12-03 09:22 UTC.
+New packages created between 2026-12-03 09:22 UTC and 2026-12-03 10:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-03T09-22-42-195248Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-03T10-21-06-346608Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-03 08:30:58 | [klsoft/yii3-cms-site-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-site-bootstrap5) | 1.0.0 |  | The package provides a website built using the Bootstrap 5 framework and manage… |
-| 2026-12-03 08:40:00 | [coldtrick/editoria11y](https://www.nuget.org/packages/coldtrick%2Feditoria11y) | v1.0 |  | Editoria11y implementation for Elgg |
-| 2026-12-03 08:40:50 | [eugene-erg/http-provider-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Fhttp-provider-icu-i18n-translator) | 1.0.0 |  | What the HTTP translation providers of eugene-erg/icu-i18n-translator share: a… |
+| 2026-12-03 09:39:58 | [keepsuit/laravel-spyglass](https://www.nuget.org/packages/keepsuit%2Flaravel-spyglass) | v0.1.0 | Fabio Capucci | Lightweight production-safe monitoring dashboard for Laravel |
+| 2026-12-03 09:40:39 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.11.0 |  | Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Clau… |
+| 2026-12-03 09:49:11 | [etienne-scherrer/laravel-traffic](https://www.nuget.org/packages/etienne-scherrer%2Flaravel-traffic) | 1.0.0 | Etienne Scherrer | Cookie-free visitor statistics for Laravel apps. |
 
 ## Data source
 

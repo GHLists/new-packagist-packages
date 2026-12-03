@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-03T09:39:58Z,keepsuit/laravel-spyglass,v0.1.0,Fabio Capucci,Lightweight production-safe monitoring dashboard for Laravel
+2026-12-03T09:40:39Z,relay-php/relay,v1.11.0,,"Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Claude with presets, retries, fallback and RAG built in."
+2026-12-03T09:49:11Z,etienne-scherrer/laravel-traffic,1.0.0,Etienne Scherrer,Cookie-free visitor statistics for Laravel apps.
