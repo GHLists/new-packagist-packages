@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-03T12:22:15Z,digisoul/statamic-cp-branding,v1.0.1,,Digisoul branding for the Statamic Control Panel login screen
+2026-12-03T12:36:34Z,mishabachkur/laravel-once-run,v1.0.0,Misha Bachkur,"Artisan commands that run exactly once during deployment, like migrations for data"
+2026-12-03T12:39:41Z,klsoft/yii3-cms-admin-bootstrap5,1.0.0,,"This package provides the administrative part of the Yii3 CMS, which is built using the Bootstrap 5 framework"
+2026-12-03T12:42:23Z,klsoft/yii3-cms-site-bootstrap5,1.0.0,,The package provides a website built using the Bootstrap 5 framework and managed by Yii3 CMS
+2026-12-03T12:44:28Z,klsoft/yii3-cms,1.0.0,,A content management system based on the Yii3 framework that uses the Doctrine ORM. It can be customised using the Composer package manager.
+2026-12-03T12:54:39Z,vaersaagod/tortuga-client,1.0.0-alpha.1,,"Reports a Craft site's versions, packages and server state to Tortuga, Værsågod's fleet monitoring. Report only: it never changes the site."
+2026-12-03T13:11:58Z,alibabacloud/ats-20261111,1.0.0,Alibaba Cloud SDK,Alibaba Cloud ATS (20261111) SDK Library for PHP
+2026-12-03T13:15:50Z,eii/arqon-redirect,v1.0.0,Amit Haldar,SEO redirect management for Laravel and Filament.
+2026-12-03T13:18:13Z,eugene-erg/peg-parser,1.0.0,,"Parsing expression grammars (PEG) for PHP: PCRE terminals, ordered choice, lookahead, named nodes and tokens, errors with line and column"
