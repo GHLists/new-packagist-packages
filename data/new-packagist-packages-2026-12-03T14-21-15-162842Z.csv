@@ -1,0 +1,13 @@
+created_at,package,version,author,description
+2026-12-03T13:26:45Z,falconmedia/magento2-agentic-checkout,0.1.0,Henk Valk,OpenAI Agentic Commerce Protocol (ACP) agentic checkout merchant API for Magento 2 and Mage-OS
+2026-12-03T13:26:46Z,falconmedia/magento2-agentic-checkout-mollie,0.1.0,Henk Valk,Mollie hosted checkout pay URL provider for the FalconMedia ACP agentic checkout
+2026-12-03T13:36:15Z,johnnyxlemonade/framework,1.0.0,,"Modular PHP 8.3+ framework with PSR-based HTTP runtime, PSR-11 compatible DI container, provider-based bootstrap and CLI kernel."
+2026-12-03T13:38:31Z,johnnyxlemonade/cms-core,1.0.0,,Reusable public CMS route runtime for Lemonade.
+2026-12-03T13:40:17Z,johnnyxlemonade/admin-image,1.0.0,,Reusable Lemonade module image URL delivery over the Framework image pipeline.
+2026-12-03T13:42:10Z,johnnyxlemonade/email-generator,1.0.0,,A component-based HTML email generator for Lemonade Framework.
+2026-12-03T13:44:03Z,johnnyxlemonade/profiler,1.0.0,,"Request, SQL and rendering profiler for Lemonade Framework with an interactive debug toolbar and request history."
+2026-12-03T13:46:16Z,johnnyxlemonade/admin-platform,1.0.0,,Reusable Lemonade administration and module platform.
+2026-12-03T13:49:22Z,johnnyxlemonade/admin-cms-content-types,1.0.0,,Content type definitions for Lemonade CMS administration.
+2026-12-03T13:51:12Z,johnnyxlemonade/admin-cms-news,1.0.0,,Reusable localized CMS news module for Lemonade Admin.
+2026-12-03T13:52:52Z,johnnyxlemonade/admin-cms-page,1.0.0,,Hierarchical localized CMS pages for Lemonade Admin.
+2026-12-03T14:01:01Z,nubos/starterkit,v1.71.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
