@@ -15,25 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 02:22 UTC
+## Latest list — 2026-12-03 03:21 UTC
 
-New packages created between 2026-12-03 01:22 UTC and 2026-12-03 02:22 UTC.
+New packages created between 2026-12-03 02:22 UTC and 2026-12-03 03:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-03T02-22-21-348572Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-03T03-21-20-046561Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-03 01:24:18 | [artisanpack-ui/ecommerce-kanban-inertia](https://www.nuget.org/packages/artisanpack-ui%2Fecommerce-kanban-inertia) | v1.0.0 | Jacob Martella | Inertia order kanban board for the ArtisanPack UI ecommerce engine: routes, con… |
-| 2026-12-03 01:29:31 | [se7enxweb/exp_app_market](https://www.nuget.org/packages/se7enxweb%2Fexp_app_market) | v1.0.0 | 7x | The App Market of Exponential: paid apps on the store sites. One-time, subscrip… |
-| 2026-12-03 01:42:56 | [uptd-pelita/laravel-queue-monitoring](https://www.nuget.org/packages/uptd-pelita%2Flaravel-queue-monitoring) | v1.0.1 | Angga | Horizon-style queue dashboard for Laravel: monitor, inspect, retry, pause, resu… |
-| 2026-12-03 01:51:17 | [ethanbrooks5827/muse-image-prompts](https://www.nuget.org/packages/ethanbrooks5827%2Fmuse-image-prompts) | v0.1.0 | Ethan Brooks | Structured prompt template builder, aspect-ratio validator, and domain preset c… |
-| 2026-12-03 01:53:02 | [ethanbrooks5827/edittextinphoto-masks](https://www.nuget.org/packages/ethanbrooks5827%2Fedittextinphoto-masks) | v0.1.0 | Ethan Brooks | Normalized bounding-box and brush-region mask utilities for localized text repl… |
-| 2026-12-03 01:53:33 | [ethanbrooks5827/textinimage-canvas](https://www.nuget.org/packages/ethanbrooks5827%2Ftextinimage-canvas) | v0.1.0 | Ethan Brooks | Client-side HTML5 Canvas typography math: 4K offscreen scaling, curved circle-t… |
-| 2026-12-03 01:54:01 | [ethanbrooks5827/upscaylai-toolkit](https://www.nuget.org/packages/ethanbrooks5827%2Fupscaylai-toolkit) | v0.1.0 | Ethan Brooks | Model preset registry, scale factor planner, and REST/MCP helper metadata for b… |
-| 2026-12-03 01:54:32 | [ethanbrooks5827/seedmotionai-presets](https://www.nuget.org/packages/ethanbrooks5827%2Fseedmotionai-presets) | v0.1.0 | Ethan Brooks | Aspect-ratio, duration, and model capability preset utilities for browser AI im… |
-| 2026-12-03 01:55:45 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.7.3 |  | Framework-agnostic, production-ready LLM gateway client for PHP — Chinese provi… |
-| 2026-12-03 01:59:32 | [yllumi/sayagi-svelte-boilerplate](https://www.nuget.org/packages/yllumi%2Fsayagi-svelte-boilerplate) | v0.3.0 | yllumi | Webman 2 + yllumi/sayagi + Svelte 5 starter project: PHP backend, sayagi admin… |
-| 2026-12-03 02:20:31 | [se7enxweb/exp_package_registry](https://www.nuget.org/packages/se7enxweb%2Fexp_package_registry) | v1.0.0 | 7x | The Exponential package registry: a Packagist port with Composer v2 metadata, s… |
+| 2026-12-03 02:42:18 | [progalaxyelabs/stonescriptphp-accounting](https://www.nuget.org/packages/progalaxyelabs%2Fstonescriptphp-accounting) | 0.1.0 | StoneScriptPHP Team | Double-entry accounting and a fixed-asset register for StoneScriptPHP apps: cha… |
+| 2026-12-03 02:53:38 | [presentkim/pmmp-test-utils](https://www.nuget.org/packages/presentkim%2Fpmmp-test-utils) | 1.0.0 |  | PHPUnit helpers for axolotl-pm/PocketMine-MP plugins and libraries: native exte… |
+| 2026-12-03 03:08:14 | [viget/viget-google-maps-block](https://www.nuget.org/packages/viget%2Fviget-google-maps-block) | v1.0.0 | Viget | Google Maps blocks for any post type: background geocoding, clustering, search,… |
+| 2026-12-03 03:15:18 | [wuguofeng/satoken-webman](https://www.nuget.org/packages/wuguofeng%2Fsatoken-webman) | v1.0.0 | wuguofeng | A generic PHP port of Java Sa-Token with first-class webman 2.x support (reside… |
 
 ## Data source
 

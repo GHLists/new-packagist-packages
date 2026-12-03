@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-03T02:42:18Z,progalaxyelabs/stonescriptphp-accounting,0.1.0,StoneScriptPHP Team,"Double-entry accounting and a fixed-asset register for StoneScriptPHP apps: chart of accounts (Indian small-business template with GST ledgers), an immutable balanced journal, idempotent posting functions for sales, credit notes, purchases, expenses, receipts and payments, cash/bank/day books, tria…"
+2026-12-03T02:53:38Z,presentkim/pmmp-test-utils,1.0.0,,"PHPUnit helpers for axolotl-pm/PocketMine-MP plugins and libraries: native extension polyfills, a fake player, packet and class load test cases"
+2026-12-03T03:08:14Z,viget/viget-google-maps-block,v1.0.0,Viget,"Google Maps blocks for any post type: background geocoding, clustering, search, near me and an accessible results list. FacetWP optional."
+2026-12-03T03:15:18Z,wuguofeng/satoken-webman,v1.0.0,wuguofeng,"A generic PHP port of Java Sa-Token with first-class webman 2.x support (resident-memory safe, Redis backed, multi-account)."
