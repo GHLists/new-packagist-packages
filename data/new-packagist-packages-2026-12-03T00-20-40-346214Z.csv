@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-02T23:21:02Z,danilovl/page-audit-bundle,v0.0.1,,"Symfony bundle that opens every page, form and API endpoint of the application on a copy of the database and reports response time, SQL, memory and size like the profiler"
+2026-12-02T23:37:41Z,edwtorba/fire,3.1.2,,FIRE (Fast Initialization and Rebuilding of Environments): a standardized set of commands to run local Drupal environments with Lando or DDEV. Fork of fourkitchens/fire.
+2026-12-02T23:42:39Z,sandermuller/laravel-go-bridge,v0.1.0,Sander Muller,"Dispatch jobs from Laravel PHP to a Laravel Go queue worker, and handle its callbacks"
+2026-12-02T23:45:42Z,datacircle/filament,v0.1.0,Wayne Hamadi,"Find the best GTM APIs. A Filament plugin for Laravel admin panels: a dashboard widget and pages that show each API's best plans and search every plan, from Datacircle's public API. You need no API key."

@@ -15,18 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 23:20 UTC
+## Latest list — 2026-12-03 00:20 UTC
 
-New packages created between 2026-12-02 22:19 UTC and 2026-12-02 23:20 UTC.
+New packages created between 2026-12-02 23:20 UTC and 2026-12-03 00:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-02T23-20-08-691287Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-03T00-20-40-346214Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-02 22:25:46 | [wp-fail2ban/addon-cf7](https://www.nuget.org/packages/wp-fail2ban%2Faddon-cf7) | v3.0.0 | Charles Lecklider | Extends WP fail2ban to support firewall-level protection against spam detected… |
-| 2026-12-02 22:26:51 | [lakamark/image-dock-core](https://www.nuget.org/packages/lakamark%2Fimage-dock-core) | v1.0.0-alpha.1 |  | Framework-independent PHP library for storing original images, generating varia… |
-| 2026-12-02 22:47:27 | [andyhatestheworld/romanian-cnp-validator](https://www.nuget.org/packages/andyhatestheworld%2Fromanian-cnp-validator) | v1.0.0 | Andrei-Florin Opriș | Validate, parse and generate Romanian personal numeric codes (CNP). Zero depend… |
-| 2026-12-02 23:01:55 | [raneomik/nette-rate-limiter](https://www.nuget.org/packages/raneomik%2Fnette-rate-limiter) | v0.1.0 |  | 🚦 Nette Rate Limiter Extension: nette wrapper around https://github.com/symfony… |
+| 2026-12-02 23:21:02 | [danilovl/page-audit-bundle](https://www.nuget.org/packages/danilovl%2Fpage-audit-bundle) | v0.0.1 |  | Symfony bundle that opens every page, form and API endpoint of the application… |
+| 2026-12-02 23:37:41 | [edwtorba/fire](https://www.nuget.org/packages/edwtorba%2Ffire) | 3.1.2 |  | FIRE (Fast Initialization and Rebuilding of Environments): a standardized set o… |
+| 2026-12-02 23:42:39 | [sandermuller/laravel-go-bridge](https://www.nuget.org/packages/sandermuller%2Flaravel-go-bridge) | v0.1.0 | Sander Muller | Dispatch jobs from Laravel PHP to a Laravel Go queue worker, and handle its cal… |
+| 2026-12-02 23:45:42 | [datacircle/filament](https://www.nuget.org/packages/datacircle%2Ffilament) | v0.1.0 | Wayne Hamadi | Find the best GTM APIs. A Filament plugin for Laravel admin panels: a dashboard… |
 
 ## Data source
 
