@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-03T11:25:46Z,nubos/starterkit,v1.70.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-03T11:40:31Z,tualo/report-export,1.0.4,,Buchhaltungsexport für Tualo Office
+2026-12-03T11:55:22Z,denetorus/galaxy-application,v0.1.0,,Runs an application through ordered stages and returns a shared result. Use it to assemble a new entry point or transport.
+2026-12-03T12:14:52Z,klsoft/yii3-cms-admin-bootstrap5,1.0.0,,"This package provides the administrative part of the Yii3 CMS, which is built using the Bootstrap 5 framework"
+2026-12-03T12:16:01Z,klsoft/yii3-cms-site-bootstrap5,1.0.0,,The package provides a website built using the Bootstrap 5 framework and managed by Yii3 CMS
