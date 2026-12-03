@@ -1,0 +1,13 @@
+created_at,package,version,author,description
+2026-12-03T10:27:22Z,coolsam/filament-grid,v1.0.0,Sam Maosa,"An Odoo-style list grid for Filament: dense rows, inline row editing, optional columns, drag-handle reordering, grouping and editable one-to-many grids in forms."
+2026-12-03T10:31:35Z,reflag/sdk,v0.2.0,,PHP and Laravel server SDK for Reflag feature flags
+2026-12-03T10:38:35Z,toxicity/rb-tcg-playhub-api,v1.0.0,John Quairia,Eases the api usage from the tcg.ravensburgerplay.com website.
+2026-12-03T10:43:02Z,msitxpress/gateway,v1.0.0,Ms IT Xpress,"Laravel client for the Ms IT Xpress API: SMS, OTP, AI, Social and wallet."
+2026-12-03T10:49:23Z,eugene-erg/wordpress-icu-i18n-translator,1.0.0,,"WordPress plugin for eugene-erg/icu-i18n-translator: wp icu-i18n sync translates a plugin's or theme's .pot into .po, .mo and .l10n.php, keeping what people wrote in the site's database"
+2026-12-03T10:53:10Z,klsoft/yii3-cms-admin-bootstrap5,1.0.0,,"This package provides the administrative part of the Yii3 CMS, which is built using the Bootstrap 5 framework"
+2026-12-03T10:57:20Z,klsoft/yii3-cms-site-bootstrap5,1.0.0,,The package provides a website built using the Bootstrap 5 framework and managed by Yii3 CMS
+2026-12-03T10:59:28Z,absdev/laravel-modules,v1.3.0,Mark Gregory,Laravel Module Management
+2026-12-03T11:02:46Z,ben-sta/canvas-php,v1.0.1,Benjamin,"Object-oriented PHP graphics library for SVG, DXF, PNG, JPEG and PDF"
+2026-12-03T11:08:30Z,concept7/statamic-favorites,1.0.0,Jan Henk Hazelaar,"Let visitors save Statamic entries for later, without an account: favorites live in the session and render per visitor on statically cached pages."
+2026-12-03T11:10:59Z,kelcode/tooley,v0.1.0,,Official PHP SDK for the Tooley commercial API
+2026-12-03T11:14:43Z,klsoft/yii3-cms,1.0.0,,A content management system based on the Yii3 framework that uses the Doctrine ORM. It can be customised using the Composer package manager.
