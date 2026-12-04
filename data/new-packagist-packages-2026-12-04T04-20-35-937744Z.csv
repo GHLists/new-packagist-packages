@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-04T03:31:24Z,phalcon/crest,v1.0.0,,Command line application for Phalcon
+2026-12-04T03:32:23Z,evopixel/socialiteproviders-evopixel,1.0.0,EvoPixel,EvoPixel Account OAuth2 provider for Laravel Socialite
+2026-12-04T03:32:24Z,evopixel/socialiteproviders-minecraft-evopixel,1.0.0,EvoPixel,Minecraft EvoPixel OAuth2 provider for Laravel Socialite
+2026-12-04T03:48:28Z,uiskz/currency,1.0.0,Dmitriy Gritsenko,Functionality and classes related to currency converion
+2026-12-04T03:55:58Z,uiskz/ui,1.0.0,Dmitriy Gritsenko,Functionality and classes to interact with Core UI
+2026-12-04T04:17:07Z,tly-pay/bagisto,v1.0.1,TLY Pay,"Non-custodial crypto payments for Bagisto 2.4 and 2.5: USDT, USDC, BTC, ETH and more, paid straight to your own wallet"
