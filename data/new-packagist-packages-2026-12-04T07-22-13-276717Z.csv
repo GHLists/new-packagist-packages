@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-04T06:20:44Z,ziraphp/router,v0.1.0,Subhash,Attribute routing and route caching for ZiraPHP.
+2026-12-04T06:23:20Z,eugene-erg/assert-icu-i18n-translator,v0.1.0,,"Messages of eugene-erg/assert in any language, machine-translated with eugene-erg/icu-i18n-translator"
+2026-12-04T06:23:31Z,ziraphp/service-provider,v0.1.0,Subhash,Service provider auto-discovery and configuration loading for ZiraPHP.
+2026-12-04T07:03:43Z,informaticauco/simplesamlphp-module-ucowatchdog,1.0.0,Sergio Gómez,"SimpleSAMLphp 2.x module for GlitchTip/Sentry error reporting, SAML error classification, and diagnostics"

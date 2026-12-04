@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 06:20 UTC
+## Latest list — 2026-12-04 07:22 UTC
 
-New packages created between 2026-12-04 05:20 UTC and 2026-12-04 06:20 UTC.
+New packages created between 2026-12-04 06:20 UTC and 2026-12-04 07:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T06-20-13-890665Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T07-22-13-276717Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 05:41:21 | [klsoft/yii3-cms-site-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-site-bootstrap5) | 1.0.0 |  | The package provides a website built using the Bootstrap 5 framework and manage… |
-| 2026-12-04 05:46:24 | [eugene-erg/messageformat2-parser](https://www.nuget.org/packages/eugene-erg%2Fmessageformat2-parser) | 1.0.0 |  | Unicode MessageFormat 2 (MF2) for PHP: parses messages into the interchange dat… |
-| 2026-12-04 05:49:01 | [starpago/sdk](https://www.nuget.org/packages/starpago%2Fsdk) | v0.4.0 | Starpago | Merchant open API SDK (Ed25519 / RFC 9421 signing, X25519 sealed box body encry… |
-| 2026-12-04 05:56:25 | [klsoft/yii3-cms](https://www.nuget.org/packages/klsoft%2Fyii3-cms) | 1.0.0 |  | A content management system based on the Yii3 framework that uses the Doctrine… |
-| 2026-12-04 06:08:40 | [steven-qiang/yande-client](https://www.nuget.org/packages/steven-qiang%2Fyande-client) | v1.0.0 |  | Get post, tag and tag-search data from yande.re via its public JSON API |
+| 2026-12-04 06:20:44 | [ziraphp/router](https://www.nuget.org/packages/ziraphp%2Frouter) | v0.1.0 | Subhash | Attribute routing and route caching for ZiraPHP. |
+| 2026-12-04 06:23:20 | [eugene-erg/assert-icu-i18n-translator](https://www.nuget.org/packages/eugene-erg%2Fassert-icu-i18n-translator) | v0.1.0 |  | Messages of eugene-erg/assert in any language, machine-translated with eugene-e… |
+| 2026-12-04 06:23:31 | [ziraphp/service-provider](https://www.nuget.org/packages/ziraphp%2Fservice-provider) | v0.1.0 | Subhash | Service provider auto-discovery and configuration loading for ZiraPHP. |
+| 2026-12-04 07:03:43 | [informaticauco/simplesamlphp-module-ucowatchdog](https://www.nuget.org/packages/informaticauco%2Fsimplesamlphp-module-ucowatchdog) | 1.0.0 | Sergio Gómez | SimpleSAMLphp 2.x module for GlitchTip/Sentry error reporting, SAML error class… |
 
 ## Data source
 
