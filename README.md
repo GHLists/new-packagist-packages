@@ -15,21 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 09:21 UTC
+## Latest list — 2026-12-04 10:18 UTC
 
-New packages created between 2026-12-04 08:21 UTC and 2026-12-04 09:21 UTC.
+New packages created between 2026-12-04 09:21 UTC and 2026-12-04 10:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T09-21-39-619669Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T10-18-56-435518Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 08:37:55 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.17.0 |  | Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Clau… |
-| 2026-12-04 08:38:25 | [ziraphp/templating](https://www.nuget.org/packages/ziraphp%2Ftemplating) | v0.1.0 | Subhash | Twig templating for ZiraPHP: template rendering, HTML responses, route URLs and… |
-| 2026-12-04 08:45:44 | [nwnuyhs/flarum-history](https://www.nuget.org/packages/nwnuyhs%2Fflarum-history) | v1.0.0 | X Theme | Browsing history for Flarum 2: every discussion a member opens, newest first, o… |
-| 2026-12-04 08:46:00 | [patih/patih](https://www.nuget.org/packages/patih%2Fpatih) | v1.0.0 |  | Framework-agnostic decision support (SPK/MCDM) library for PHP with traceable c… |
-| 2026-12-04 08:50:58 | [ktulchu/yii2-webhook-inbox](https://www.nuget.org/packages/ktulchu%2Fyii2-webhook-inbox) | v0.1.0 |  | Transactional webhook inbox for Yii2 and MySQL |
-| 2026-12-04 08:58:03 | [ruvelo/wp-security-alerts](https://www.nuget.org/packages/ruvelo%2Fwp-security-alerts) | v1.0.0 | François Bultez | Know when WordPress, a plugin or a theme on your site turns dangerous: daily ch… |
-| 2026-12-04 09:16:53 | [small/swoole-workflow](https://www.nuget.org/packages/small%2Fswoole-workflow) | 0.0.1 | Sébastien Kus | BPMN 2.0 workflows with Small ORM and Swoole execution |
+| 2026-12-04 09:32:25 | [kellservers/kmail](https://www.nuget.org/packages/kellservers%2Fkmail) | v1.0.0 |  | A self-hostable webmail application built with Laravel. |
+| 2026-12-04 09:33:45 | [se7enxweb/ezcurlgateway](https://www.nuget.org/packages/se7enxweb%2Fezcurlgateway) | v0.0.0.1 | brookinsconsulting; 7x | A cURL-based payment gateway base class for the Exponential web shop: transpare… |
+| 2026-12-04 10:01:58 | [silveridc/api-doc](https://www.nuget.org/packages/silveridc%2Fapi-doc) | v1.0.0 |  | 基于注释的 ThinkPHP API 文档扩展，内置 React + Semi Design 调试界面，无需在项目里复制代码 |
+| 2026-12-04 10:08:56 | [klausmedia/contao-footnotes-bundle](https://www.nuget.org/packages/klausmedia%2Fcontao-footnotes-bundle) | 1.0.0 | Benny Klaus | Footnotes for text elements: insert them in the rich text editor, number them a… |
 
 ## Data source
 

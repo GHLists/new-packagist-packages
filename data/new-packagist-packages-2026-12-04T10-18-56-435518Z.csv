@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-04T09:32:25Z,kellservers/kmail,v1.0.0,,A self-hostable webmail application built with Laravel.
+2026-12-04T09:33:45Z,se7enxweb/ezcurlgateway,v0.0.0.1,brookinsconsulting; 7x,"A cURL-based payment gateway base class for the Exponential web shop: transparent, secure credit card processing for gateways such as Authorize.Net (see ezauthorize)."
+2026-12-04T10:01:58Z,silveridc/api-doc,v1.0.0,,基于注释的 ThinkPHP API 文档扩展，内置 React + Semi Design 调试界面，无需在项目里复制代码
+2026-12-04T10:08:56Z,klausmedia/contao-footnotes-bundle,1.0.0,Benny Klaus,"Footnotes for text elements: insert them in the rich text editor, number them automatically, also continuously across pages, and output them as an accessible list"
