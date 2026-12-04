@@ -15,15 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 11:20 UTC
+## Latest list — 2026-12-04 12:19 UTC
 
-New packages created between 2026-12-04 10:18 UTC and 2026-12-04 11:20 UTC.
+New packages created between 2026-12-04 11:20 UTC and 2026-12-04 12:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T11-20-05-365036Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T12-19-35-65844Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 10:34:24 | [latch/opaque](https://www.nuget.org/packages/latch%2Fopaque) | v0.1.0 |  | OPAQUE augmented Password-Authenticated Key Exchange protocol implementation (R… |
+| 2026-12-04 11:30:39 | [firith/laravel-converse-google-chat](https://www.nuget.org/packages/firith%2Flaravel-converse-google-chat) | v1.0.1 | Simon Balázs | Google Chat driver for Laravel Converse. |
+| 2026-12-04 11:42:38 | [moox/msgraph](https://www.nuget.org/packages/moox%2Fmsgraph) | 5.1 | Moox Developer | Microsoft Graph SDK integration for Laravel — connection registry, authenticate… |
+| 2026-12-04 11:42:41 | [moox/mail-outbox](https://www.nuget.org/packages/moox%2Fmail-outbox) | 5.1 | Moox Developer | Queued outbound mail with send logging, size guard, retry classification, and c… |
+| 2026-12-04 11:51:33 | [klsoft/yii3-cms-admin-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-admin-bootstrap5) | 1.0.0 |  | This package provides the administrative part of the Yii3 CMS, which is built u… |
 
 ## Data source
 

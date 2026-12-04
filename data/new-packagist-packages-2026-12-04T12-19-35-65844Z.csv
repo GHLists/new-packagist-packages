@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-04T11:30:39Z,firith/laravel-converse-google-chat,v1.0.1,Simon Balázs,Google Chat driver for Laravel Converse.
+2026-12-04T11:42:38Z,moox/msgraph,5.1,Moox Developer,"Microsoft Graph SDK integration for Laravel — connection registry, authenticated client factory, immutable-ID middleware, and Graph inbox driver."
+2026-12-04T11:42:41Z,moox/mail-outbox,5.1,Moox Developer,"Queued outbound mail with send logging, size guard, retry classification, and correlation identifiers (Moox package)."
+2026-12-04T11:51:33Z,klsoft/yii3-cms-admin-bootstrap5,1.0.0,,"This package provides the administrative part of the Yii3 CMS, which is built using the Bootstrap 5 framework"
