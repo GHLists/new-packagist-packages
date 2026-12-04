@@ -15,20 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 19:20 UTC
+## Latest list — 2026-12-04 20:19 UTC
 
-New packages created between 2026-12-04 18:18 UTC and 2026-12-04 19:20 UTC.
+New packages created between 2026-12-04 19:20 UTC and 2026-12-04 20:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T19-20-30-569641Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T20-19-18-580685Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 18:24:11 | [pwsdotru/xsd2json](https://www.nuget.org/packages/pwsdotru%2Fxsd2json) | 0.0.1 | Aleksandr Novikov | Convert XSD to JSON Schema |
-| 2026-12-04 18:25:46 | [manggcen/manggdb-backup](https://www.nuget.org/packages/manggcen%2Fmanggdb-backup) | v0.3.0 | manggcen | Backup database MySQL/MariaDB dan PostgreSQL untuk Laravel: terkompres, bisa di… |
-| 2026-12-04 18:35:28 | [ziraphp/impulse](https://www.nuget.org/packages/ziraphp%2Fimpulse) | v0.1.0 | Subhash | Server-driven Vue pages for ZiraPHP: render Vue page components from controller… |
-| 2026-12-04 18:45:53 | [debuss-a/piccolo-opentelemetry](https://www.nuget.org/packages/debuss-a%2Fpiccolo-opentelemetry) | 0.1.1 | Alexandre Debusschère | OpenTelemetry for Piccolo: traces, metrics and logs of the requests, stored pro… |
-| 2026-12-04 19:09:42 | [pfefferle/wordpress-socialspec](https://www.nuget.org/packages/pfefferle%2Fwordpress-socialspec) | 1.0.0 | Matthias Pfefferle | SocialSpec for WordPress |
-| 2026-12-04 19:12:18 | [siddiqar/filament-compact-theme](https://www.nuget.org/packages/siddiqar%2Ffilament-compact-theme) | v1.0.0 | siddiqar | Compact theme and panel defaults for Filament v5 |
+| 2026-12-04 19:21:53 | [upturnstudio/magento-boost](https://www.nuget.org/packages/upturnstudio%2Fmagento-boost) | 1.0.0 | UpturnStudio | Magento Boost: AI guidelines, agent skills and a local MCP server for coding ag… |
+| 2026-12-04 19:38:11 | [tercad/nativephp-firebase-telemetry](https://www.nuget.org/packages/tercad%2Fnativephp-firebase-telemetry) | v1.0.0 | The terCAD team | Firebase Analytics and Crashlytics for NativePHP Mobile apps, with consent-firs… |
+| 2026-12-04 20:01:58 | [opportify/laravel](https://www.nuget.org/packages/opportify%2Flaravel) | v0.1.0 | Opportify | Official Laravel package for Opportify Fraud Protection: check sign-ups and for… |
+| 2026-12-04 20:06:18 | [drupal/display_builder_uswds](https://www.nuget.org/packages/drupal%2Fdisplay_builder_uswds) | 1.0.0-alpha1 | Jean Valverde | Provide a Display Builder Demo website with USWDS. |
 
 ## Data source
 

@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-04T19:21:53Z,upturnstudio/magento-boost,1.0.0,UpturnStudio,"Magento Boost: AI guidelines, agent skills and a local MCP server for coding agents working on Magento Open Source, Mage-OS and Adobe Commerce (Hyvä and Luma)."
+2026-12-04T19:38:11Z,tercad/nativephp-firebase-telemetry,v1.0.0,The terCAD team,"Firebase Analytics and Crashlytics for NativePHP Mobile apps, with consent-first defaults"
+2026-12-04T20:01:58Z,opportify/laravel,v0.1.0,Opportify,"Official Laravel package for Opportify Fraud Protection: check sign-ups and forms for fraud and bots, with Email Insights and IP Insights for security and risk checks."
+2026-12-04T20:06:18Z,drupal/display_builder_uswds,1.0.0-alpha1,Jean Valverde,Provide a Display Builder Demo website with USWDS.
