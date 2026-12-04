@@ -15,20 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 04:20 UTC
+## Latest list — 2026-12-04 05:20 UTC
 
-New packages created between 2026-12-04 03:19 UTC and 2026-12-04 04:20 UTC.
+New packages created between 2026-12-04 04:20 UTC and 2026-12-04 05:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T04-20-35-937744Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T05-20-31-308728Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 03:31:24 | [phalcon/crest](https://www.nuget.org/packages/phalcon%2Fcrest) | v1.0.0 |  | Command line application for Phalcon |
-| 2026-12-04 03:32:23 | [evopixel/socialiteproviders-evopixel](https://www.nuget.org/packages/evopixel%2Fsocialiteproviders-evopixel) | 1.0.0 | EvoPixel | EvoPixel Account OAuth2 provider for Laravel Socialite |
-| 2026-12-04 03:32:24 | [evopixel/socialiteproviders-minecraft-evopixel](https://www.nuget.org/packages/evopixel%2Fsocialiteproviders-minecraft-evopixel) | 1.0.0 | EvoPixel | Minecraft EvoPixel OAuth2 provider for Laravel Socialite |
-| 2026-12-04 03:48:28 | [uiskz/currency](https://www.nuget.org/packages/uiskz%2Fcurrency) | 1.0.0 | Dmitriy Gritsenko | Functionality and classes related to currency converion |
-| 2026-12-04 03:55:58 | [uiskz/ui](https://www.nuget.org/packages/uiskz%2Fui) | 1.0.0 | Dmitriy Gritsenko | Functionality and classes to interact with Core UI |
-| 2026-12-04 04:17:07 | [tly-pay/bagisto](https://www.nuget.org/packages/tly-pay%2Fbagisto) | v1.0.1 | TLY Pay | Non-custodial crypto payments for Bagisto 2.4 and 2.5: USDT, USDC, BTC, ETH and… |
+| 2026-12-04 04:26:27 | [lionsmantle/reoon](https://www.nuget.org/packages/lionsmantle%2Freoon) | v1.0.0 |  | Saloon-based PHP client for the Reoon Email Verifier API |
 
 ## Data source
 
