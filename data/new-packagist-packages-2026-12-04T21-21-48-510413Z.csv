@@ -1,0 +1,16 @@
+created_at,package,version,author,description
+2026-12-04T21:00:04Z,phramecms/core,v0.1.0,,"The tiny micro-kernel of PhrameCMS — PSR-11 DI container, topological module loader, PSR-14 event bus, and AI-first operation pipeline."
+2026-12-04T21:00:42Z,phramecms/php-sdk,v0.1.0,,"Framework-agnostic PHP 8.5 PSR-18/PSR-17 SDK for the PhrameCMS Content, Config, and Schema APIs."
+2026-12-04T21:04:33Z,phramecms/database,v0.1.0,,"Portable database abstraction for PhrameCMS — connection interface, fluent query builder, schema builder, and pluggable drivers."
+2026-12-04T21:04:53Z,phramecms/routing,v0.1.0,,"PSR-7 / PSR-15 HTTP routing, middleware dispatch, and structured error handling for PhrameCMS."
+2026-12-04T21:05:13Z,phramecms/cli,v0.1.0,,"Structured, JSON-capable command-line module for PhrameCMS — auto-discovered CLI commands, generic operation execution, and deterministic exit codes."
+2026-12-04T21:07:35Z,phramecms/config,v0.1.0,,"Configuration Management (CMI) for PhrameCMS — pluggable storage, canonical JSON/YAML export, schema validation, dry-run diff, and atomic rollback."
+2026-12-04T21:07:52Z,phramecms/user,v0.1.0,,"Identity, RBAC/ABAC authorization, first-class AI Agent credentials, and persistent immutable audit logging module for PhrameCMS."
+2026-12-04T21:10:16Z,phramecms/proposal,v0.1.0,,AI-first Change Proposal Queue and Human Approval Workflow module for PhrameCMS.
+2026-12-04T21:11:47Z,phramecms/entity,v0.1.0,,"Dynamic Entity Types, Bundles, reusable Field Storage & Field Instances, pluggable Field Types, Revisions, and Editorial Workflow States for PhrameCMS."
+2026-12-04T21:15:22Z,phramecms/admin,v0.1.0,,Server-rendered Twig Admin UI module for PhrameCMS.
+2026-12-04T21:15:32Z,phramecms/api,v0.1.0,,Plug-and-play headless REST / JSON:API and dynamic OpenAPI 3.1 module for PhrameCMS.
+2026-12-04T21:15:43Z,phramecms/mcp,v0.1.0,,Native Model Context Protocol (MCP) JSON-RPC 2.0 server module for PhrameCMS.
+2026-12-04T21:18:20Z,phramecms/cms,v0.1.0,,PhrameCMS metapackage bundling phramecms/core and all official PhrameCMS modules.
+2026-12-04T21:20:03Z,augustash/wordpress-cron,1.0.0,August Ash,Runs WP-Cron from an outside scheduler: a key-guarded URL that returns at once and starts wp-cli's due events as a detached process.
+2026-12-04T21:21:06Z,phramecms/skeleton,v0.1.0,,Runnable PHP 8.5 starter project template for PhrameCMS.
