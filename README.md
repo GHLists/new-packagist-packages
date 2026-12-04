@@ -15,18 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 10:18 UTC
+## Latest list — 2026-12-04 11:20 UTC
 
-New packages created between 2026-12-04 09:21 UTC and 2026-12-04 10:18 UTC.
+New packages created between 2026-12-04 10:18 UTC and 2026-12-04 11:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T10-18-56-435518Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T11-20-05-365036Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 09:32:25 | [kellservers/kmail](https://www.nuget.org/packages/kellservers%2Fkmail) | v1.0.0 |  | A self-hostable webmail application built with Laravel. |
-| 2026-12-04 09:33:45 | [se7enxweb/ezcurlgateway](https://www.nuget.org/packages/se7enxweb%2Fezcurlgateway) | v0.0.0.1 | brookinsconsulting; 7x | A cURL-based payment gateway base class for the Exponential web shop: transpare… |
-| 2026-12-04 10:01:58 | [silveridc/api-doc](https://www.nuget.org/packages/silveridc%2Fapi-doc) | v1.0.0 |  | 基于注释的 ThinkPHP API 文档扩展，内置 React + Semi Design 调试界面，无需在项目里复制代码 |
-| 2026-12-04 10:08:56 | [klausmedia/contao-footnotes-bundle](https://www.nuget.org/packages/klausmedia%2Fcontao-footnotes-bundle) | 1.0.0 | Benny Klaus | Footnotes for text elements: insert them in the rich text editor, number them a… |
+| 2026-12-04 10:34:24 | [latch/opaque](https://www.nuget.org/packages/latch%2Fopaque) | v0.1.0 |  | OPAQUE augmented Password-Authenticated Key Exchange protocol implementation (R… |
 
 ## Data source
 

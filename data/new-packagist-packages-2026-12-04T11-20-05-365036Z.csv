@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-04T10:34:24Z,latch/opaque,v0.1.0,,OPAQUE augmented Password-Authenticated Key Exchange protocol implementation (RFC 9807)
