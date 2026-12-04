@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 02:20 UTC
+## Latest list — 2026-12-04 03:19 UTC
 
-New packages created between 2026-12-04 01:30 UTC and 2026-12-04 02:20 UTC.
+New packages created between 2026-12-04 02:20 UTC and 2026-12-04 03:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T02-20-55-079343Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T03-19-44-464023Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 01:33:56 | [susantokun/lir-starter](https://www.nuget.org/packages/susantokun%2Flir-starter) | v1.0.0 |  | Starter kit Laravel yang dipasang oleh lir-kit: Inertia, React, shadcn (Base UI… |
-| 2026-12-04 01:43:04 | [initearth/think-enums](https://www.nuget.org/packages/initearth%2Fthink-enums) | v1.0.0 | initearth | PHP 枚举增强工具，内置 ThinkPHP 8 多语言适配 |
-| 2026-12-04 01:56:55 | [uams-web/aether-passcal](https://www.nuget.org/packages/uams-web%2Faether-passcal) | v0.1.0 | UAMS Web Services; Josh Daugh… | PassCal events on UAMS Statamic sites through a server-rendered tag. |
+| 2026-12-04 02:39:23 | [oe2i/groy-package](https://www.nuget.org/packages/oe2i%2Fgroy-package) | v1.0.0 | Anthony Osawere; oe2i | Opinionated Laravel 13 package starter kit. |
+| 2026-12-04 02:50:44 | [mavsan/orchid-attach2](https://www.nuget.org/packages/mavsan%2Forchid-attach2) | v1.0.0 | Maksim Klimenko | Attach2 field for Orchid Platform: multi-file attachments with deferred deletio… |
 
 ## Data source
 
