@@ -15,19 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 16:20 UTC
+## Latest list — 2026-12-04 17:18 UTC
 
-New packages created between 2026-12-04 15:21 UTC and 2026-12-04 16:20 UTC.
+New packages created between 2026-12-04 16:20 UTC and 2026-12-04 17:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T16-20-31-091765Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T17-18-51-632543Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 15:26:39 | [rumenx/php-langid](https://www.nuget.org/packages/rumenx%2Fphp-langid) | v0.1.0 | Rumen Damyanov | Detect the main language of a text, or return a percentage split when the resul… |
-| 2026-12-04 15:42:32 | [elkuku/doctrine-mermaid-bundle](https://www.nuget.org/packages/elkuku%2Fdoctrine-mermaid-bundle) | v1.0.0 | Nikolai Plath | Generate a Mermaid ER diagram from your Doctrine entities, ready for GitHub mar… |
-| 2026-12-04 15:47:22 | [klsoft/yii3-cms-admin-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-admin-bootstrap5) | 1.0.0 |  | This package provides the administrative part of the Yii3 CMS, which is built u… |
-| 2026-12-04 16:07:08 | [nedarta/yii2-translated-behavior](https://www.nuget.org/packages/nedarta%2Fyii2-translated-behavior) | v1.4.0 | Edgars Karlsons | This extension allows you to quickly and simple enough to add translations for… |
-| 2026-12-04 16:10:29 | [cairophp/laravel](https://www.nuget.org/packages/cairophp%2Flaravel) | v0.1.0 |  | Laravel on the Cairo application server |
+| 2026-12-04 16:21:17 | [ivan-devprat/print_log](https://www.nuget.org/packages/ivan-devprat%2Fprint_log) | v1.0.1 | Ivan Devprat | print_log(): log any variable to the PHP error log, with optional type info, fo… |
+| 2026-12-04 16:35:23 | [fringebyte/laravel-bangla](https://www.nuget.org/packages/fringebyte%2Flaravel-bangla) | v1.0.1 | Md. Azizul Haque Sohel | Bangla for PHP & Laravel: Taka in lakh/crore (৳ ১৯,৬৪,০০০), amount in words (আট… |
+| 2026-12-04 17:08:56 | [adachsoft/open-api-spec-loader](https://www.nuget.org/packages/adachsoft%2Fopen-api-spec-loader) | v0.1.0 | Arkadiusz Adach | Loads OpenAPI specifications from files or HTTP URLs using PSR-18 and parses th… |
 
 ## Data source
 

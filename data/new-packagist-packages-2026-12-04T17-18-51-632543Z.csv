@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-04T16:21:17Z,ivan-devprat/print_log,v1.0.1,Ivan Devprat,"print_log(): log any variable to the PHP error log, with optional type info, for debugging."
+2026-12-04T16:35:23Z,fringebyte/laravel-bangla,v1.0.1,Md. Azizul Haque Sohel,"Bangla for PHP & Laravel: Taka in lakh/crore (৳ ১৯,৬৪,০০০), amount in words (আট লক্ষ … টাকা মাত্র), Bangla digits and dates, Bangladeshi mobile numbers."
+2026-12-04T17:08:56Z,adachsoft/open-api-spec-loader,v0.1.0,Arkadiusz Adach,Loads OpenAPI specifications from files or HTTP URLs using PSR-18 and parses them with adachsoft/open-api-reader.
