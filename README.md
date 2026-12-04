@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 00:19 UTC
+## Latest list — 2026-12-04 01:30 UTC
 
-New packages created between 2026-12-03 23:21 UTC and 2026-12-04 00:19 UTC.
+New packages created between 2026-12-04 00:19 UTC and 2026-12-04 01:30 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T00-19-35-944013Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T01-30-00-832586Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-03 23:54:38 | [ruvelo/laravel-consent](https://www.nuget.org/packages/ruvelo%2Flaravel-consent) | v1.0.0 | François Bultez | A simple cookie-consent banner for Laravel that drives Google Consent Mode v2:… |
-| 2026-12-04 00:00:43 | [ruvelo/laravel-unsubscribe](https://www.nuget.org/packages/ruvelo%2Flaravel-unsubscribe) | v1.0.0 | François Bultez | One-click unsubscribe (RFC 8058) and a simple email preferences page for Larave… |
-| 2026-12-04 00:02:31 | [ruvelo/laravel-status-page](https://www.nuget.org/packages/ruvelo%2Flaravel-status-page) | v1.0.0 | François Bultez | A public status page for Laravel: components, incidents with updates, planned m… |
-| 2026-12-04 00:06:29 | [ruvelo/laravel-social-cards](https://www.nuget.org/packages/ruvelo%2Flaravel-social-cards) | v1.0.0 | François Bultez | Share images for your Laravel pages: one Blade tag adds the Open Graph and X ca… |
+| 2026-12-04 00:43:03 | [bnussbau/trmnl-liquid-laravel](https://www.nuget.org/packages/bnussbau%2Ftrmnl-liquid-laravel) | 0.1.0 | bnussbau | TRMNL specific Liquid filters for Laravel |
+| 2026-12-04 00:52:43 | [mdgascar/malagasy-address-laravel](https://www.nuget.org/packages/mdgascar%2Fmalagasy-address-laravel) | v0.1.0 |  | Laravel validation rule, Blade directive and Eloquent cast for the codes of the… |
+| 2026-12-04 00:52:50 | [mdgascar/malagasy-address-symfony](https://www.nuget.org/packages/mdgascar%2Fmalagasy-address-symfony) | v0.1.0 |  | Symfony bundle: a validation constraint, a Twig filter and a Doctrine type for… |
+| 2026-12-04 01:11:11 | [daworks/simple-n-easy-notification-service](https://www.nuget.org/packages/daworks%2Fsimple-n-easy-notification-service) | 1.0.0 | Deokhyoung Lee | Laravel notification channels and mail transport for NAVER Cloud Simple & Easy… |
+| 2026-12-04 01:15:51 | [tinywan/webman-pgsql](https://www.nuget.org/packages/tinywan%2Fwebman-pgsql) | v1.0.0 | Tinywan | High-performance native PostgreSQL (ext-pgsql) client for Webman with automatic… |
 
 ## Data source
 

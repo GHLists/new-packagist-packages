@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-04T00:43:03Z,bnussbau/trmnl-liquid-laravel,0.1.0,bnussbau,TRMNL specific Liquid filters for Laravel
+2026-12-04T00:52:43Z,mdgascar/malagasy-address-laravel,v0.1.0,,"Laravel validation rule, Blade directive and Eloquent cast for the codes of the regions, districts, communes and fokontany of Madagascar."
+2026-12-04T00:52:50Z,mdgascar/malagasy-address-symfony,v0.1.0,,"Symfony bundle: a validation constraint, a Twig filter and a Doctrine type for the codes of the regions, districts, communes and fokontany of Madagascar."
+2026-12-04T01:11:11Z,daworks/simple-n-easy-notification-service,1.0.0,Deokhyoung Lee,"Laravel notification channels and mail transport for NAVER Cloud Simple & Easy Notification Service (SMS, LMS, MMS, AlimTalk, Brand Message, Mail)."
+2026-12-04T01:15:51Z,tinywan/webman-pgsql,v1.0.0,Tinywan,"High-performance native PostgreSQL (ext-pgsql) client for Webman with automatic named prepared statement LRU cache, auto-reconnect, and transaction support."
