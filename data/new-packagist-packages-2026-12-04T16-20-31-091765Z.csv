@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-04T15:26:39Z,rumenx/php-langid,v0.1.0,Rumen Damyanov,"Detect the main language of a text, or return a percentage split when the result is too close to call."
+2026-12-04T15:42:32Z,elkuku/doctrine-mermaid-bundle,v1.0.0,Nikolai Plath,"Generate a Mermaid ER diagram from your Doctrine entities, ready for GitHub markdown"
+2026-12-04T15:47:22Z,klsoft/yii3-cms-admin-bootstrap5,1.0.0,,"This package provides the administrative part of the Yii3 CMS, which is built using the Bootstrap 5 framework"
+2026-12-04T16:07:08Z,nedarta/yii2-translated-behavior,v1.4.0,Edgars Karlsons,This extension allows you to quickly and simple enough to add translations for any ActiveRecord models.
+2026-12-04T16:10:29Z,cairophp/laravel,v0.1.0,,Laravel on the Cairo application server
