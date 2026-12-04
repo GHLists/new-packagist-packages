@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-04T23:01:03Z,voidagency/onesignal,3.1.1,George Anderson (geoanders),"Integrates OneSignal, a push notification service."
+2026-12-04T23:01:04Z,voidagency/improved_multi_select,1.9.1,,The Improved Multi Select module improve UX by replacing default multi-select boxes with two panel list and search box.
+2026-12-04T23:01:04Z,voidagency/search_api_ai,1.0.0-alpha4,,Provides AI integrations using Search API as a backend.
+2026-12-04T23:01:42Z,voidagency/advagg,6.1.1,Mike Carper (mikeytown2); Nick Wilde (nickwilde); Other Contributors,Improved aggregation of CSS/JS files to speed up page load times.
+2026-12-04T23:01:47Z,voidagency/amp,3.10.1,,Google AMP integration

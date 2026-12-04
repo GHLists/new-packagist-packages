@@ -15,17 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 22:21 UTC
+## Latest list — 2026-12-04 23:19 UTC
 
-New packages created between 2026-12-04 21:21 UTC and 2026-12-04 22:21 UTC.
+New packages created between 2026-12-04 22:21 UTC and 2026-12-04 23:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T22-21-47-887406Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T23-19-40-116978Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 21:25:33 | [eli-cordero/charter3](https://www.nuget.org/packages/eli-cordero%2Fcharter3) | v1.0.0 | Eli Cordero | Chart.js charts for Laravel with Livewire 4 support and Flux UI styling. |
-| 2026-12-04 21:34:39 | [upturnstudio/module-payments](https://www.nuget.org/packages/upturnstudio%2Fmodule-payments) | 1.0.1 | Brideo | Multi-provider payment gateway framework for headless checkouts, with a Stripe… |
-| 2026-12-04 22:06:07 | [ringwillow/ringwillow](https://www.nuget.org/packages/ringwillow%2Fringwillow) | v1.0.1 | O2A2 LLC | Official Ringwillow SDK for PHP: phone numbers, call flows, AI voice, texting a… |
+| 2026-12-04 23:01:03 | [voidagency/onesignal](https://www.nuget.org/packages/voidagency%2Fonesignal) | 3.1.1 | George Anderson (geoanders) | Integrates OneSignal, a push notification service. |
+| 2026-12-04 23:01:04 | [voidagency/improved_multi_select](https://www.nuget.org/packages/voidagency%2Fimproved_multi_select) | 1.9.1 |  | The Improved Multi Select module improve UX by replacing default multi-select b… |
+| 2026-12-04 23:01:04 | [voidagency/search_api_ai](https://www.nuget.org/packages/voidagency%2Fsearch_api_ai) | 1.0.0-alpha4 |  | Provides AI integrations using Search API as a backend. |
+| 2026-12-04 23:01:42 | [voidagency/advagg](https://www.nuget.org/packages/voidagency%2Fadvagg) | 6.1.1 | Mike Carper (mikeytown2); Nic… | Improved aggregation of CSS/JS files to speed up page load times. |
+| 2026-12-04 23:01:47 | [voidagency/amp](https://www.nuget.org/packages/voidagency%2Famp) | 3.10.1 |  | Google AMP integration |
 
 ## Data source
 
