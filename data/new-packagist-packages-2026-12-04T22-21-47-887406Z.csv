@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-04T21:25:33Z,eli-cordero/charter3,v1.0.0,Eli Cordero,Chart.js charts for Laravel with Livewire 4 support and Flux UI styling.
+2026-12-04T21:34:39Z,upturnstudio/module-payments,1.0.1,Brideo,"Multi-provider payment gateway framework for headless checkouts, with a Stripe provider (PaymentIntents, 3-D Secure, saved cards, webhooks) exposed over REST and GraphQL."
+2026-12-04T22:06:07Z,ringwillow/ringwillow,v1.0.1,O2A2 LLC,"Official Ringwillow SDK for PHP: phone numbers, call flows, AI voice, texting and signed webhooks."
