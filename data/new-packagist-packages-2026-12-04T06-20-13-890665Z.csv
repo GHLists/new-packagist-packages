@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-04T05:41:21Z,klsoft/yii3-cms-site-bootstrap5,1.0.0,,The package provides a website built using the Bootstrap 5 framework and managed by Yii3 CMS
+2026-12-04T05:46:24Z,eugene-erg/messageformat2-parser,1.0.0,,"Unicode MessageFormat 2 (MF2) for PHP: parses messages into the interchange data model, checks data model errors, writes messages back"
+2026-12-04T05:49:01Z,starpago/sdk,v0.4.0,Starpago,"Merchant open API SDK (Ed25519 / RFC 9421 signing, X25519 sealed box body encryption)"
+2026-12-04T05:56:25Z,klsoft/yii3-cms,1.0.0,,A content management system based on the Yii3 framework that uses the Doctrine ORM. It can be customised using the Composer package manager.
+2026-12-04T06:08:40Z,steven-qiang/yande-client,v1.0.0,,"Get post, tag and tag-search data from yande.re via its public JSON API"
