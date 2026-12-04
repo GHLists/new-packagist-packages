@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 17:18 UTC
+## Latest list — 2026-12-04 18:18 UTC
 
-New packages created between 2026-12-04 16:20 UTC and 2026-12-04 17:18 UTC.
+New packages created between 2026-12-04 17:18 UTC and 2026-12-04 18:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T17-18-51-632543Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T18-18-54-604421Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 16:21:17 | [ivan-devprat/print_log](https://www.nuget.org/packages/ivan-devprat%2Fprint_log) | v1.0.1 | Ivan Devprat | print_log(): log any variable to the PHP error log, with optional type info, fo… |
-| 2026-12-04 16:35:23 | [fringebyte/laravel-bangla](https://www.nuget.org/packages/fringebyte%2Flaravel-bangla) | v1.0.1 | Md. Azizul Haque Sohel | Bangla for PHP & Laravel: Taka in lakh/crore (৳ ১৯,৬৪,০০০), amount in words (আট… |
-| 2026-12-04 17:08:56 | [adachsoft/open-api-spec-loader](https://www.nuget.org/packages/adachsoft%2Fopen-api-spec-loader) | v0.1.0 | Arkadiusz Adach | Loads OpenAPI specifications from files or HTTP URLs using PSR-18 and parses th… |
+| 2026-12-04 17:20:47 | [rasuvaeff/prompt-payload](https://www.nuget.org/packages/rasuvaeff%2Fprompt-payload) | v0.1.0 | Victor Razuvaev | Token-efficient serialization of structured data for LLM prompts: TOON, CSV, Ma… |
+| 2026-12-04 17:48:25 | [adachsoft/codegen-openapi-sdk](https://www.nuget.org/packages/adachsoft%2Fcodegen-openapi-sdk) | v0.1.1 | Arkadiusz Adach | Generates a PHP SDK (PublicApi/Internal split, PSR-18) from an OpenAPI 3 specif… |
 
 ## Data source
 

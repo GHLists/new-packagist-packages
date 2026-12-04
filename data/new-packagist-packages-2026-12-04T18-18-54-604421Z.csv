@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-04T17:20:47Z,rasuvaeff/prompt-payload,v0.1.0,Victor Razuvaev,"Token-efficient serialization of structured data for LLM prompts: TOON, CSV, Markdown tables and compact JSON with automatic format selection, plus a TOON v4.4 decoder"
+2026-12-04T17:48:25Z,adachsoft/codegen-openapi-sdk,v0.1.1,Arkadiusz Adach,"Generates a PHP SDK (PublicApi/Internal split, PSR-18) from an OpenAPI 3 specification as an adachsoft/codegen-core source."
