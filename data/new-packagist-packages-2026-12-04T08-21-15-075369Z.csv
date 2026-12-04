@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-04T07:24:06Z,mu7ic/laravel-smartcaptcha,v1.0.0,Mu7ic,"Yandex SmartCaptcha for Laravel: a validation rule, a Blade widget component and Russian and English messages."
+2026-12-04T07:28:27Z,payone-gmbh/commerce-platform-magento-2,1.0.0,,PAYONE Commerce Platform payment integration for Magento 2
+2026-12-04T07:56:39Z,cyan-wings/laravel-jwt-auth,v0.1.0,cyan-wings,"Dual-token (access + refresh) JWT authentication for Laravel with rotation, revocation and reuse detection."
+2026-12-04T07:59:51Z,wingletplatform/auth-client,v0.1.0,,Typed server-side client for Winglet.Auth authorization snapshots.
+2026-12-04T07:59:51Z,wingletplatform/client,v0.1.0,,Generic HTTP client infrastructure for Winglet and compatible microservices.
+2026-12-04T07:59:51Z,wingletplatform/identity-client,v0.1.0,Eventteri Oy,PHP client for the supported Winglet Identity session and registration operations.
+2026-12-04T08:06:35Z,jamsrpay/jamsrpay-php,v0.1.0,JamsrPay,Official zero-dependency PHP SDK for the JamsrPay cryptocurrency payment gateway.
+2026-12-04T08:09:48Z,ziraphp/orm,v0.1.0,Subhash,"PDO database layer for ZiraPHP: connections with read replicas, query builder, Active Record models, schema builder and migrations."
