@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-04T08:37:55Z,relay-php/relay,v1.17.0,,"Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Claude with presets, retries, fallback and RAG built in."
+2026-12-04T08:38:25Z,ziraphp/templating,v0.1.0,Subhash,"Twig templating for ZiraPHP: template rendering, HTML responses, route URLs and versioned assets."
+2026-12-04T08:45:44Z,nwnuyhs/flarum-history,v1.0.0,X Theme,"Browsing history for Flarum 2: every discussion a member opens, newest first, on its own page. Clear it, remove one, or pause it."
+2026-12-04T08:46:00Z,patih/patih,v1.0.0,,Framework-agnostic decision support (SPK/MCDM) library for PHP with traceable calculation steps.
+2026-12-04T08:50:58Z,ktulchu/yii2-webhook-inbox,v0.1.0,,Transactional webhook inbox for Yii2 and MySQL
+2026-12-04T08:58:03Z,ruvelo/wp-security-alerts,v1.0.0,François Bultez,"Know when WordPress, a plugin or a theme on your site turns dangerous: daily checks against Wordfence Intelligence, exploited flaws first."
+2026-12-04T09:16:53Z,small/swoole-workflow,0.0.1,Sébastien Kus,BPMN 2.0 workflows with Small ORM and Swoole execution

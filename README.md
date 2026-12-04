@@ -15,22 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 08:21 UTC
+## Latest list — 2026-12-04 09:21 UTC
 
-New packages created between 2026-12-04 07:22 UTC and 2026-12-04 08:21 UTC.
+New packages created between 2026-12-04 08:21 UTC and 2026-12-04 09:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T08-21-15-075369Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T09-21-39-619669Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 07:24:06 | [mu7ic/laravel-smartcaptcha](https://www.nuget.org/packages/mu7ic%2Flaravel-smartcaptcha) | v1.0.0 | Mu7ic | Yandex SmartCaptcha for Laravel: a validation rule, a Blade widget component an… |
-| 2026-12-04 07:28:27 | [payone-gmbh/commerce-platform-magento-2](https://www.nuget.org/packages/payone-gmbh%2Fcommerce-platform-magento-2) | 1.0.0 |  | PAYONE Commerce Platform payment integration for Magento 2 |
-| 2026-12-04 07:56:39 | [cyan-wings/laravel-jwt-auth](https://www.nuget.org/packages/cyan-wings%2Flaravel-jwt-auth) | v0.1.0 | cyan-wings | Dual-token (access + refresh) JWT authentication for Laravel with rotation, rev… |
-| 2026-12-04 07:59:51 | [wingletplatform/auth-client](https://www.nuget.org/packages/wingletplatform%2Fauth-client) | v0.1.0 |  | Typed server-side client for Winglet.Auth authorization snapshots. |
-| 2026-12-04 07:59:51 | [wingletplatform/client](https://www.nuget.org/packages/wingletplatform%2Fclient) | v0.1.0 |  | Generic HTTP client infrastructure for Winglet and compatible microservices. |
-| 2026-12-04 07:59:51 | [wingletplatform/identity-client](https://www.nuget.org/packages/wingletplatform%2Fidentity-client) | v0.1.0 | Eventteri Oy | PHP client for the supported Winglet Identity session and registration operatio… |
-| 2026-12-04 08:06:35 | [jamsrpay/jamsrpay-php](https://www.nuget.org/packages/jamsrpay%2Fjamsrpay-php) | v0.1.0 | JamsrPay | Official zero-dependency PHP SDK for the JamsrPay cryptocurrency payment gatewa… |
-| 2026-12-04 08:09:48 | [ziraphp/orm](https://www.nuget.org/packages/ziraphp%2Form) | v0.1.0 | Subhash | PDO database layer for ZiraPHP: connections with read replicas, query builder,… |
+| 2026-12-04 08:37:55 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.17.0 |  | Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Clau… |
+| 2026-12-04 08:38:25 | [ziraphp/templating](https://www.nuget.org/packages/ziraphp%2Ftemplating) | v0.1.0 | Subhash | Twig templating for ZiraPHP: template rendering, HTML responses, route URLs and… |
+| 2026-12-04 08:45:44 | [nwnuyhs/flarum-history](https://www.nuget.org/packages/nwnuyhs%2Fflarum-history) | v1.0.0 | X Theme | Browsing history for Flarum 2: every discussion a member opens, newest first, o… |
+| 2026-12-04 08:46:00 | [patih/patih](https://www.nuget.org/packages/patih%2Fpatih) | v1.0.0 |  | Framework-agnostic decision support (SPK/MCDM) library for PHP with traceable c… |
+| 2026-12-04 08:50:58 | [ktulchu/yii2-webhook-inbox](https://www.nuget.org/packages/ktulchu%2Fyii2-webhook-inbox) | v0.1.0 |  | Transactional webhook inbox for Yii2 and MySQL |
+| 2026-12-04 08:58:03 | [ruvelo/wp-security-alerts](https://www.nuget.org/packages/ruvelo%2Fwp-security-alerts) | v1.0.0 | François Bultez | Know when WordPress, a plugin or a theme on your site turns dangerous: daily ch… |
+| 2026-12-04 09:16:53 | [small/swoole-workflow](https://www.nuget.org/packages/small%2Fswoole-workflow) | 0.0.1 | Sébastien Kus | BPMN 2.0 workflows with Small ORM and Swoole execution |
 
 ## Data source
 
