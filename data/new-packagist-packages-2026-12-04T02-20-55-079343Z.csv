@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-04T01:33:56Z,susantokun/lir-starter,v1.0.0,,"Starter kit Laravel yang dipasang oleh lir-kit: Inertia, React, shadcn (Base UI), Fortify."
+2026-12-04T01:43:04Z,initearth/think-enums,v1.0.0,initearth,PHP 枚举增强工具，内置 ThinkPHP 8 多语言适配
+2026-12-04T01:56:55Z,uams-web/aether-passcal,v0.1.0,UAMS Web Services; Josh Daugherty,PassCal events on UAMS Statamic sites through a server-rendered tag.

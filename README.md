@@ -15,19 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 01:30 UTC
+## Latest list — 2026-12-04 02:20 UTC
 
-New packages created between 2026-12-04 00:19 UTC and 2026-12-04 01:30 UTC.
+New packages created between 2026-12-04 01:30 UTC and 2026-12-04 02:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T01-30-00-832586Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T02-20-55-079343Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 00:43:03 | [bnussbau/trmnl-liquid-laravel](https://www.nuget.org/packages/bnussbau%2Ftrmnl-liquid-laravel) | 0.1.0 | bnussbau | TRMNL specific Liquid filters for Laravel |
-| 2026-12-04 00:52:43 | [mdgascar/malagasy-address-laravel](https://www.nuget.org/packages/mdgascar%2Fmalagasy-address-laravel) | v0.1.0 |  | Laravel validation rule, Blade directive and Eloquent cast for the codes of the… |
-| 2026-12-04 00:52:50 | [mdgascar/malagasy-address-symfony](https://www.nuget.org/packages/mdgascar%2Fmalagasy-address-symfony) | v0.1.0 |  | Symfony bundle: a validation constraint, a Twig filter and a Doctrine type for… |
-| 2026-12-04 01:11:11 | [daworks/simple-n-easy-notification-service](https://www.nuget.org/packages/daworks%2Fsimple-n-easy-notification-service) | 1.0.0 | Deokhyoung Lee | Laravel notification channels and mail transport for NAVER Cloud Simple & Easy… |
-| 2026-12-04 01:15:51 | [tinywan/webman-pgsql](https://www.nuget.org/packages/tinywan%2Fwebman-pgsql) | v1.0.0 | Tinywan | High-performance native PostgreSQL (ext-pgsql) client for Webman with automatic… |
+| 2026-12-04 01:33:56 | [susantokun/lir-starter](https://www.nuget.org/packages/susantokun%2Flir-starter) | v1.0.0 |  | Starter kit Laravel yang dipasang oleh lir-kit: Inertia, React, shadcn (Base UI… |
+| 2026-12-04 01:43:04 | [initearth/think-enums](https://www.nuget.org/packages/initearth%2Fthink-enums) | v1.0.0 | initearth | PHP 枚举增强工具，内置 ThinkPHP 8 多语言适配 |
+| 2026-12-04 01:56:55 | [uams-web/aether-passcal](https://www.nuget.org/packages/uams-web%2Faether-passcal) | v0.1.0 | UAMS Web Services; Josh Daugh… | PassCal events on UAMS Statamic sites through a server-rendered tag. |
 
 ## Data source
 
