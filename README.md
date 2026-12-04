@@ -15,18 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 12:19 UTC
+## Latest list — 2026-12-04 13:19 UTC
 
-New packages created between 2026-12-04 11:20 UTC and 2026-12-04 12:19 UTC.
+New packages created between 2026-12-04 12:19 UTC and 2026-12-04 13:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T12-19-35-65844Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T13-19-15-637687Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 11:30:39 | [firith/laravel-converse-google-chat](https://www.nuget.org/packages/firith%2Flaravel-converse-google-chat) | v1.0.1 | Simon Balázs | Google Chat driver for Laravel Converse. |
-| 2026-12-04 11:42:38 | [moox/msgraph](https://www.nuget.org/packages/moox%2Fmsgraph) | 5.1 | Moox Developer | Microsoft Graph SDK integration for Laravel — connection registry, authenticate… |
-| 2026-12-04 11:42:41 | [moox/mail-outbox](https://www.nuget.org/packages/moox%2Fmail-outbox) | 5.1 | Moox Developer | Queued outbound mail with send logging, size guard, retry classification, and c… |
-| 2026-12-04 11:51:33 | [klsoft/yii3-cms-admin-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-admin-bootstrap5) | 1.0.0 |  | This package provides the administrative part of the Yii3 CMS, which is built u… |
+| 2026-12-04 12:21:06 | [anselmocossa/filament-help](https://www.nuget.org/packages/anselmocossa%2Ffilament-help) | v1.1.0 | Anselmo Cossa | In-panel help for Filament v4 and v5: a topics side panel, ? dots on fields, co… |
+| 2026-12-04 12:26:40 | [traineratwot/requestlog](https://www.nuget.org/packages/traineratwot%2Frequestlog) | 1.0.0 |  | Incoming and outgoing HTTP request logging for Laravel, with an optional Filame… |
+| 2026-12-04 12:35:49 | [evva/partner-sdk](https://www.nuget.org/packages/evva%2Fpartner-sdk) | v0.1.0 | Veriton Consulting SRL | Official server-side PHP SDK for the EVVA Partner Integration Platform: OAuth c… |
+| 2026-12-04 13:02:44 | [xddesigners/silverstripe-passwordless-login](https://www.nuget.org/packages/xddesigners%2Fsilverstripe-passwordless-login) | 1.0.0 | XD designers | Passwordless primary login for Silverstripe CMS using single-use one-time codes… |
 
 ## Data source
 

@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-04T12:21:06Z,anselmocossa/filament-help,v1.1.0,Anselmo Cossa,"In-panel help for Filament v4 and v5: a topics side panel, ? dots on fields, columns and actions, and guided tours, all read from markdown files."
+2026-12-04T12:26:40Z,traineratwot/requestlog,1.0.0,,"Incoming and outgoing HTTP request logging for Laravel, with an optional Filament panel."
+2026-12-04T12:35:49Z,evva/partner-sdk,v0.1.0,Veriton Consulting SRL,"Official server-side PHP SDK for the EVVA Partner Integration Platform: OAuth client credentials, REST resources, durable event feed, realtime, webhooks, Laravel integration."
+2026-12-04T13:02:44Z,xddesigners/silverstripe-passwordless-login,1.0.0,XD designers,Passwordless primary login for Silverstripe CMS using single-use one-time codes or login links delivered by e-mail. No passwords; delivery is pluggable (implement OtpDeliveryChannel to add e.g. SMS).
