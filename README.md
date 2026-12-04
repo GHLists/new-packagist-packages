@@ -15,33 +15,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 14:20 UTC
+## Latest list — 2026-12-04 15:21 UTC
 
-New packages created between 2026-12-04 13:19 UTC and 2026-12-04 14:20 UTC.
+New packages created between 2026-12-04 14:20 UTC and 2026-12-04 15:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-04T14-20-11-157529Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T15-21-37-721276Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 13:26:33 | [boldrouter/boldrouter](https://www.nuget.org/packages/boldrouter%2Fboldrouter) | v0.1.0 | GentleBulldozer (GentleDozer… | Official BoldRouter SDK for PHP: one OpenAI-compatible API for 170+ models, wit… |
-| 2026-12-04 13:27:37 | [stuttter/wp-comment-humility](https://www.nuget.org/packages/stuttter%2Fwp-comment-humility) | 0.1.2 | John James Jacoby | Move the 'Comments' menu underneath 'Posts' |
-| 2026-12-04 13:34:17 | [pereval-dating/pereval-php](https://www.nuget.org/packages/pereval-dating%2Fpereval-php) | v1.0.0 |  | PHP client for the Pereval dating network partner API |
-| 2026-12-04 13:38:09 | [pereval-dating/pereval-symfony](https://www.nuget.org/packages/pereval-dating%2Fpereval-symfony) | v1.0.0 |  | Symfony services and webhook integration for the Pereval PHP SDK |
-| 2026-12-04 13:41:24 | [ziraphp/security-basic](https://www.nuget.org/packages/ziraphp%2Fsecurity-basic) | v0.1.0 | Subhash | Basic security for ZiraPHP: CSRF protection, password hashing, input sanitising… |
-| 2026-12-04 13:44:46 | [klobanov/webman-cycle-orm](https://www.nuget.org/packages/klobanov%2Fwebman-cycle-orm) | v0.1.1 | Lobanov Kirill | Cycle ORM integration for webman: coroutine-safe Database/ORM, versioned migrat… |
-| 2026-12-04 13:46:37 | [msstc4php/vo-crypto](https://www.nuget.org/packages/msstc4php%2Fvo-crypto) | v0.1.0 | Maxim Shamaev | Value objects for cryptocurrency wallet addresses: Bitcoin, Litecoin, Bitcoin C… |
-| 2026-12-04 13:46:37 | [msstc4php/vo-einvoicing](https://www.nuget.org/packages/msstc4php%2Fvo-einvoicing) | v0.1.0 | Maxim Shamaev | Value objects for e-invoicing identifiers: Peppol participant identifiers, EN 1… |
-| 2026-12-04 13:46:37 | [msstc4php/vo-einvoicing-doctrine](https://www.nuget.org/packages/msstc4php%2Fvo-einvoicing-doctrine) | v0.1.0 | Maxim Shamaev | Doctrine ORM and MongoDB ODM types for msstc4php/vo-einvoicing. |
-| 2026-12-04 13:49:22 | [zoneless/zoneless-php](https://www.nuget.org/packages/zoneless%2Fzoneless-php) | v0.1.0 |  | PHP library for the Zoneless API |
-| 2026-12-04 13:50:14 | [alianet/well-known](https://www.nuget.org/packages/alianet%2Fwell-known) | 0.1.0 | Mariusz Kaczanowski | Offline well-known URI registry, document validation, static publishing and fra… |
-| 2026-12-04 13:51:13 | [cylab/php-scim-client](https://www.nuget.org/packages/cylab%2Fphp-scim-client) | 1.1.0 | Thibault Debatty | Client code for SCIM compatible identity providers (like Keycloak) |
-| 2026-12-04 13:53:55 | [luany/lphp](https://www.nuget.org/packages/luany%2Flphp) | v0.1.0 | António Ambrósio Ngola | Luany em Português (L4, experimental): PHP com palavras-chave em português (.lp… |
-| 2026-12-04 13:55:06 | [pereval-dating/pereval-bundle](https://www.nuget.org/packages/pereval-dating%2Fpereval-bundle) | v1.0.0 |  | Symfony bundle for the Pereval dating network partner API |
-| 2026-12-04 13:55:11 | [vampire-energy/ocpp-php](https://www.nuget.org/packages/vampire-energy%2Focpp-php) | v0.1.0 | VampireEnergy; Solution Forest | Typed PHP classes for the OCPP-J messages of OCPP 1.6, 2.0.1 and 2.1, generated… |
-| 2026-12-04 13:55:47 | [cmelda/ecomail](https://www.nuget.org/packages/cmelda%2Fecomail) | v1.0 | Jiri Smach | Typed PHP client for the Ecomail API v2 |
-| 2026-12-04 14:16:52 | [klsoft/yii3-cms-admin-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-admin-bootstrap5) | 1.0.0 |  | This package provides the administrative part of the Yii3 CMS, which is built u… |
-| 2026-12-04 14:18:47 | [hryvinskyi/magento2-delivery-services](https://www.nuget.org/packages/hryvinskyi%2Fmagento2-delivery-services) | 1.0.0 | Volodymyr Hryvinskyi | Delivery-services carrier: a catalogue of delivery services priced and schedule… |
-| 2026-12-04 14:19:00 | [hryvinskyi/magento2-delivery-services-admin-ui](https://www.nuget.org/packages/hryvinskyi%2Fmagento2-delivery-services-admin-ui) | 1.0.0 | Volodymyr Hryvinskyi | Admin surface of the delivery-services carrier: the Stores menu, and the grids… |
+| 2026-12-04 14:20:17 | [piranha-software/livewire-grid](https://www.nuget.org/packages/piranha-software%2Flivewire-grid) | 1.0.0 | George Palmer | PiranhaGrid - The small, but powerful, data grid package for Laravel Livewire |
+| 2026-12-04 14:25:56 | [hryvinskyi/magento2-delivery-services-pack](https://www.nuget.org/packages/hryvinskyi%2Fmagento2-delivery-services-pack) | 1.0.0 | Volodymyr Hryvinskyi | Delivery Services for Magento 2 in one package: the shipping carrier with its p… |
+| 2026-12-04 14:28:48 | [jeffersongoncalves/filament-domternal-editor-field](https://www.nuget.org/packages/jeffersongoncalves%2Ffilament-domternal-editor-field) | 1.0.0 |  |  |
+| 2026-12-04 14:34:24 | [klsoft/yii3-cms-entities](https://www.nuget.org/packages/klsoft%2Fyii3-cms-entities) | 1.0.0 |  | The package provides the entities required for creating websites managed by Yii… |
+| 2026-12-04 14:36:04 | [ziraphp/debugbar](https://www.nuget.org/packages/ziraphp%2Fdebugbar) | v0.1.0 | Subhash | A debug toolbar for ZiraPHP: request timing, memory, route, log messages, datab… |
+| 2026-12-04 14:36:55 | [bite/sitex](https://www.nuget.org/packages/bite%2Fsitex) | v0.1.0 | Miloš Brecher | Simple and fresh framework for easy creation of simple websites. |
+| 2026-12-04 14:46:59 | [elbanbydev/hifz](https://www.nuget.org/packages/elbanbydev%2Fhifz) | v0.3.0 |  | Hifz (حفظ) - Laravel backups you can trust: database and file backups, retentio… |
+| 2026-12-04 14:51:34 | [ziraphp/skeleton](https://www.nuget.org/packages/ziraphp%2Fskeleton) | v0.1.0 | Subhash | A starter application for ZiraPHP: routing, Twig templates, a database layer, l… |
+| 2026-12-04 14:52:39 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.75.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-04 15:00:51 | [webwizardsusa/laravel-tus](https://www.nuget.org/packages/webwizardsusa%2Flaravel-tus) | v0.1.0 | Jamie Holly | Resumable TUS uploads for Laravel: chunked uploads that survive dropped connect… |
+| 2026-12-04 15:01:59 | [nocustpay/nocustpay-php](https://www.nuget.org/packages/nocustpay%2Fnocustpay-php) | v1.0.0 |  | PHP SDK for the NoCustPay crypto payment API. |
 
 ## Data source
 

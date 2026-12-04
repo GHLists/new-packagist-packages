@@ -1,0 +1,12 @@
+created_at,package,version,author,description
+2026-12-04T14:20:17Z,piranha-software/livewire-grid,1.0.0,George Palmer,"PiranhaGrid - The small, but powerful, data grid package for Laravel Livewire"
+2026-12-04T14:25:56Z,hryvinskyi/magento2-delivery-services-pack,1.0.0,Volodymyr Hryvinskyi,"Delivery Services for Magento 2 in one package: the shipping carrier with its pricing rules and delivery dates, its API contracts and its admin screens."
+2026-12-04T14:28:48Z,jeffersongoncalves/filament-domternal-editor-field,1.0.0,,
+2026-12-04T14:34:24Z,klsoft/yii3-cms-entities,1.0.0,,The package provides the entities required for creating websites managed by Yii3 CMS
+2026-12-04T14:36:04Z,ziraphp/debugbar,v0.1.0,Subhash,"A debug toolbar for ZiraPHP: request timing, memory, route, log messages, database queries and templates on every page in debug mode."
+2026-12-04T14:36:55Z,bite/sitex,v0.1.0,Miloš Brecher,Simple and fresh framework for easy creation of simple websites.
+2026-12-04T14:46:59Z,elbanbydev/hifz,v0.3.0,,"Hifz (حفظ) - Laravel backups you can trust: database and file backups, retention, encryption, scheduling, verified restore and a pluggable destination layer (local, a second copy, FTP, any Flysystem disk). Experimental."
+2026-12-04T14:51:34Z,ziraphp/skeleton,v0.1.0,Subhash,"A starter application for ZiraPHP: routing, Twig templates, a database layer, logging, security, error pages and a debug toolbar, ready to run."
+2026-12-04T14:52:39Z,nubos/starterkit,v1.75.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-04T15:00:51Z,webwizardsusa/laravel-tus,v0.1.0,Jamie Holly,"Resumable TUS uploads for Laravel: chunked uploads that survive dropped connections and page reloads, Claimed into any disk, with a Blade component and an optional Filament field."
+2026-12-04T15:01:59Z,nocustpay/nocustpay-php,v1.0.0,,PHP SDK for the NoCustPay crypto payment API.
