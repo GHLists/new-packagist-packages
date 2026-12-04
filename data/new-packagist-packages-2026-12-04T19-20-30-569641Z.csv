@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-04T18:24:11Z,pwsdotru/xsd2json,0.0.1,Aleksandr Novikov,Convert XSD to JSON Schema
+2026-12-04T18:25:46Z,manggcen/manggdb-backup,v0.3.0,manggcen,"Backup database MySQL/MariaDB dan PostgreSQL untuk Laravel: terkompres, bisa dipassword, disimpan ke local/S3, terjadwal otomatis."
+2026-12-04T18:35:28Z,ziraphp/impulse,v0.1.0,Subhash,Server-driven Vue pages for ZiraPHP: render Vue page components from controllers and navigate between them without full page reloads.
+2026-12-04T18:45:53Z,debuss-a/piccolo-opentelemetry,0.1.1,Alexandre Debusschère,"OpenTelemetry for Piccolo: traces, metrics and logs of the requests, stored procedures and HTTP calls, exported by batch over OTLP, made for long-running PHP workers."
+2026-12-04T19:09:42Z,pfefferle/wordpress-socialspec,1.0.0,Matthias Pfefferle,SocialSpec for WordPress
+2026-12-04T19:12:18Z,siddiqar/filament-compact-theme,v1.0.0,siddiqar,Compact theme and panel defaults for Filament v5
