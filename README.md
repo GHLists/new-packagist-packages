@@ -15,16 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 23:21 UTC
+## Latest list — 2026-12-04 00:19 UTC
 
-New packages created between 2026-12-03 22:20 UTC and 2026-12-03 23:21 UTC.
+New packages created between 2026-12-03 23:21 UTC and 2026-12-04 00:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-03T23-21-43-913215Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-04T00-19-35-944013Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-03 22:21:53 | [r2soft/credenciais](https://www.nuget.org/packages/r2soft%2Fcredenciais) | 1.0.0 | R2 Soft - Informática e Softw… | R2 Soft - Cifra e decifra credenciais guardadas no banco de dados |
-| 2026-12-03 22:35:39 | [schivei/azure-artifacts](https://www.nuget.org/packages/schivei%2Fazure-artifacts) | v0.0.1 |  | Composer plugin for Azure Artifacts Universal Packages |
+| 2026-12-03 23:54:38 | [ruvelo/laravel-consent](https://www.nuget.org/packages/ruvelo%2Flaravel-consent) | v1.0.0 | François Bultez | A simple cookie-consent banner for Laravel that drives Google Consent Mode v2:… |
+| 2026-12-04 00:00:43 | [ruvelo/laravel-unsubscribe](https://www.nuget.org/packages/ruvelo%2Flaravel-unsubscribe) | v1.0.0 | François Bultez | One-click unsubscribe (RFC 8058) and a simple email preferences page for Larave… |
+| 2026-12-04 00:02:31 | [ruvelo/laravel-status-page](https://www.nuget.org/packages/ruvelo%2Flaravel-status-page) | v1.0.0 | François Bultez | A public status page for Laravel: components, incidents with updates, planned m… |
+| 2026-12-04 00:06:29 | [ruvelo/laravel-social-cards](https://www.nuget.org/packages/ruvelo%2Flaravel-social-cards) | v1.0.0 | François Bultez | Share images for your Laravel pages: one Blade tag adds the Open Graph and X ca… |
 
 ## Data source
 

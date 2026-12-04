@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-03T23:54:38Z,ruvelo/laravel-consent,v1.0.0,François Bultez,"A simple cookie-consent banner for Laravel that drives Google Consent Mode v2: accept, reject or choose, stored in a first-party cookie."
+2026-12-04T00:00:43Z,ruvelo/laravel-unsubscribe,v1.0.0,François Bultez,"One-click unsubscribe (RFC 8058) and a simple email preferences page for Laravel, as Gmail and Yahoo require of bulk senders."
+2026-12-04T00:02:31Z,ruvelo/laravel-status-page,v1.0.0,François Bultez,"A public status page for Laravel: components, incidents with updates, planned maintenance, 90 days of history, feeds and a footer badge."
+2026-12-04T00:06:29Z,ruvelo/laravel-social-cards,v1.0.0,François Bultez,"Share images for your Laravel pages: one Blade tag adds the Open Graph and X card tags, and a 1200×630 PNG is drawn from a simple template with GD. No headless browser."
