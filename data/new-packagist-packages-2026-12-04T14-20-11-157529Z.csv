@@ -1,0 +1,20 @@
+created_at,package,version,author,description
+2026-12-04T13:26:33Z,boldrouter/boldrouter,v0.1.0,GentleBulldozer (GentleDozer on X),"Official BoldRouter SDK for PHP: one OpenAI-compatible API for 170+ models, with typed routing, failover, reasoning, anonymization and caching options."
+2026-12-04T13:27:37Z,stuttter/wp-comment-humility,0.1.2,John James Jacoby,Move the 'Comments' menu underneath 'Posts'
+2026-12-04T13:34:17Z,pereval-dating/pereval-php,v1.0.0,,PHP client for the Pereval dating network partner API
+2026-12-04T13:38:09Z,pereval-dating/pereval-symfony,v1.0.0,,Symfony services and webhook integration for the Pereval PHP SDK
+2026-12-04T13:41:24Z,ziraphp/security-basic,v0.1.0,Subhash,"Basic security for ZiraPHP: CSRF protection, password hashing, input sanitising, output escaping and security headers."
+2026-12-04T13:44:46Z,klobanov/webman-cycle-orm,v0.1.1,Lobanov Kirill,"Cycle ORM integration for webman: coroutine-safe Database/ORM, versioned migrations (cycle/migrations) and an extensible SOLID architecture"
+2026-12-04T13:46:37Z,msstc4php/vo-crypto,v0.1.0,Maxim Shamaev,"Value objects for cryptocurrency wallet addresses: Bitcoin, Litecoin, Bitcoin Cash CashAddr, EVM (EIP-55), Tron, Solana, XRP and TON, each checked with its network's own checksum."
+2026-12-04T13:46:37Z,msstc4php/vo-einvoicing,v0.1.0,Maxim Shamaev,"Value objects for e-invoicing identifiers: Peppol participant identifiers, EN 16931 electronic addresses and codes, German Leitweg-ID and GEBA, Italian codice destinatario, Polish KSeF number, French addressing identifier and routing code."
+2026-12-04T13:46:37Z,msstc4php/vo-einvoicing-doctrine,v0.1.0,Maxim Shamaev,Doctrine ORM and MongoDB ODM types for msstc4php/vo-einvoicing.
+2026-12-04T13:49:22Z,zoneless/zoneless-php,v0.1.0,,PHP library for the Zoneless API
+2026-12-04T13:50:14Z,alianet/well-known,0.1.0,Mariusz Kaczanowski,"Offline well-known URI registry, document validation, static publishing and framework-neutral HTTP discovery for PHP."
+2026-12-04T13:51:13Z,cylab/php-scim-client,1.1.0,Thibault Debatty,Client code for SCIM compatible identity providers (like Keycloak)
+2026-12-04T13:53:55Z,luany/lphp,v0.1.0,António Ambrósio Ngola,"Luany em Português (L4, experimental): PHP com palavras-chave em português (.lphp), compilado para o .php ao lado."
+2026-12-04T13:55:06Z,pereval-dating/pereval-bundle,v1.0.0,,Symfony bundle for the Pereval dating network partner API
+2026-12-04T13:55:11Z,vampire-energy/ocpp-php,v0.1.0,VampireEnergy; Solution Forest,"Typed PHP classes for the OCPP-J messages of OCPP 1.6, 2.0.1 and 2.1, generated from the official JSON schemas, with JSON schema validation."
+2026-12-04T13:55:47Z,cmelda/ecomail,v1.0,Jiri Smach,Typed PHP client for the Ecomail API v2
+2026-12-04T14:16:52Z,klsoft/yii3-cms-admin-bootstrap5,1.0.0,,"This package provides the administrative part of the Yii3 CMS, which is built using the Bootstrap 5 framework"
+2026-12-04T14:18:47Z,hryvinskyi/magento2-delivery-services,1.0.0,Volodymyr Hryvinskyi,"Delivery-services carrier: a catalogue of delivery services priced and scheduled by an in-Magento rule engine, with postcode zones, cut-offs, working-day calendars and delivery promises."
+2026-12-04T14:19:00Z,hryvinskyi/magento2-delivery-services-admin-ui,1.0.0,Volodymyr Hryvinskyi,"Admin surface of the delivery-services carrier: the Stores menu, and the grids and forms that edit the catalogue of delivery services through its service contracts."
