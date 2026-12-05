@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-05T00:24:09Z,it-pack/tools-phpstan,1.0.0,,Shared PHPStan rules for the it-pack ecosystem
+2026-12-05T00:37:31Z,presentkim/big-number,0.1.0,,Immutable mantissa/exponent number for incremental games: values far beyond the PHP integer range
+2026-12-05T00:39:00Z,presentkim/libdb,0.1.0,,"Async SQL library for axolotl-pm/PocketMine-MP: typed table objects, a query DSL and raw SQL on SQLite and MySQL worker threads"
+2026-12-05T00:50:40Z,adruvo/einvoice-sk,v0.3.0,,"Slovak e-invoices (eFaktúra 2027) in PHP: create, validate and import Peppol BIS Billing 3.0 XML."

@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 00:22 UTC
+## Latest list — 2026-12-05 01:20 UTC
 
-New packages created between 2026-12-04 23:19 UTC and 2026-12-05 00:22 UTC.
+New packages created between 2026-12-05 00:22 UTC and 2026-12-05 01:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T00-22-05-226056Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T01-20-38-565399Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-04 23:42:16 | [juggernautsei/oe-module-task-manager](https://www.nuget.org/packages/juggernautsei%2Foe-module-task-manager) | v1.3.0 | Sherwin Gaddis | OpenEMR Task Manager: chart completeness tasks, missing documentation/coding re… |
-| 2026-12-05 00:06:55 | [stougeiro/router](https://www.nuget.org/packages/stougeiro%2Frouter) | v0.1.0 | stougeiro | Minimalist, high-performance router for PHP 8.3+ focused exclusively on route r… |
-| 2026-12-05 00:19:26 | [ivangrynenko/orthodox_calendar](https://www.nuget.org/packages/ivangrynenko%2Forthodox_calendar) | v1.0.0 |  | Drupal integration for the Orthodox calendar API: day and saint pages, month ca… |
+| 2026-12-05 00:24:09 | [it-pack/tools-phpstan](https://www.nuget.org/packages/it-pack%2Ftools-phpstan) | 1.0.0 |  | Shared PHPStan rules for the it-pack ecosystem |
+| 2026-12-05 00:37:31 | [presentkim/big-number](https://www.nuget.org/packages/presentkim%2Fbig-number) | 0.1.0 |  | Immutable mantissa/exponent number for incremental games: values far beyond the… |
+| 2026-12-05 00:39:00 | [presentkim/libdb](https://www.nuget.org/packages/presentkim%2Flibdb) | 0.1.0 |  | Async SQL library for axolotl-pm/PocketMine-MP: typed table objects, a query DS… |
+| 2026-12-05 00:50:40 | [adruvo/einvoice-sk](https://www.nuget.org/packages/adruvo%2Feinvoice-sk) | v0.3.0 |  | Slovak e-invoices (eFaktúra 2027) in PHP: create, validate and import Peppol BI… |
 
 ## Data source
 
