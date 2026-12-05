@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 08:19 UTC
+## Latest list — 2026-12-05 09:22 UTC
 
-New packages created between 2026-12-05 07:20 UTC and 2026-12-05 08:19 UTC.
+New packages created between 2026-12-05 08:19 UTC and 2026-12-05 09:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T08-19-51-611454Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T09-22-12-165512Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 07:49:10 | [dopic/passport-specs](https://www.nuget.org/packages/dopic%2Fpassport-specs) | v1.0.0 | Dopic Studio | Official passport, visa, and ID photo specifications for 121 countries (dimensi… |
-| 2026-12-05 07:54:27 | [adruvo/einvoice-sk](https://www.nuget.org/packages/adruvo%2Feinvoice-sk) | v0.4.0 |  | Slovak e-invoices (eFaktúra 2027) in PHP: create, validate, import and send Pep… |
+| 2026-12-05 08:56:11 | [tualo/pug-texts](https://www.nuget.org/packages/tualo%2Fpug-texts) | 1.0.1 |  | Mandantenspezifische Textbausteine für Pug mit DS-Bearbeitung |
 
 ## Data source
 
