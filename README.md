@@ -15,16 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 10:20 UTC
+## Latest list — 2026-12-05 11:20 UTC
 
-New packages created between 2026-12-05 09:22 UTC and 2026-12-05 10:20 UTC.
+New packages created between 2026-12-05 10:20 UTC and 2026-12-05 11:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T10-20-43-634962Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T11-20-44-249622Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 09:48:21 | [monstm/starkit-laravel](https://www.nuget.org/packages/monstm%2Fstarkit-laravel) | 1.0.0 |  | Starkit admin dashboard template for Laravel applications. |
-| 2026-12-05 10:15:26 | [tearoom1/kirby-altcha](https://www.nuget.org/packages/tearoom1%2Fkirby-altcha) | 0.1.0 | Mathis Koblin | Self-hosted ALTCHA spam protection for Kirby forms: proof of work instead of pu… |
+| 2026-12-05 10:25:56 | [jszd2022/filament-infolist-secret-entry](https://www.nuget.org/packages/jszd2022%2Ffilament-infolist-secret-entry) | v1.0.0 | János-Széll Dávid | A Filament infolist entry for masking, revealing, and copying secrets. |
+| 2026-12-05 10:33:26 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.76.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-05 10:55:43 | [voidagency/amp-library](https://www.nuget.org/packages/voidagency%2Famp-library) | 2.2.0 | Sidharth Kshatriya | A set of useful classes and utilities to convert html to AMP html (See https://… |
+| 2026-12-05 10:58:28 | [adachsoft/uhc-sdk](https://www.nuget.org/packages/adachsoft%2Fuhc-sdk) | v0.1.0 | Arkadiusz Adach | Typed PHP SDK (PSR-18) for the UHC (Universal Host Controller) HTTP API, genera… |
+| 2026-12-05 11:15:53 | [tearoom1/kirby-double-opt-in](https://www.nuget.org/packages/tearoom1%2Fkirby-double-opt-in) | 0.4.1 | Mathis Koblin | Newsletter signup with double opt-in for Kirby: visitors choose their lists, th… |
 
 ## Data source
 

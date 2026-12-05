@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-05T10:25:56Z,jszd2022/filament-infolist-secret-entry,v1.0.0,János-Széll Dávid,"A Filament infolist entry for masking, revealing, and copying secrets."
+2026-12-05T10:33:26Z,nubos/starterkit,v1.76.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-05T10:55:43Z,voidagency/amp-library,2.2.0,Sidharth Kshatriya,A set of useful classes and utilities to convert html to AMP html (See https://www.ampproject.org/)
+2026-12-05T10:58:28Z,adachsoft/uhc-sdk,v0.1.0,Arkadiusz Adach,"Typed PHP SDK (PSR-18) for the UHC (Universal Host Controller) HTTP API, generated from its OpenAPI specification"
+2026-12-05T11:15:53Z,tearoom1/kirby-double-opt-in,0.4.1,Mathis Koblin,"Newsletter signup with double opt-in for Kirby: visitors choose their lists, the plugin confirms by email and hands the signup to a provider (Infomaniak first)."
