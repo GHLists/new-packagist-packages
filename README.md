@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 02:20 UTC
+## Latest list — 2026-12-05 04:20 UTC
 
-New packages created between 2026-12-05 01:20 UTC and 2026-12-05 02:20 UTC.
+New packages created between 2026-12-05 03:19 UTC and 2026-12-05 04:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T02-20-03-987505Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T04-20-58-709432Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 01:25:02 | [adruvo/einvoice-sk-bundle](https://www.nuget.org/packages/adruvo%2Feinvoice-sk-bundle) | v0.3.3 |  | Symfony bundle for adruvo/einvoice-sk: Slovak e-invoices (eFaktúra 2027, Peppol… |
-| 2026-12-05 01:25:02 | [adruvo/einvoice-sk-laravel](https://www.nuget.org/packages/adruvo%2Feinvoice-sk-laravel) | v0.3.3 |  | Laravel integration of adruvo/einvoice-sk: Slovak e-invoices (eFaktúra 2027, Pe… |
+| 2026-12-05 04:13:48 | [klsoft/yii3-cms-auth-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-auth-bootstrap5) | 1.0.0 |  | This package provides the authentication part of the Yii3 CMS, which is built u… |
 
 ## Data source
 

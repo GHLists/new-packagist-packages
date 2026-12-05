@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-05T04:13:48Z,klsoft/yii3-cms-auth-bootstrap5,1.0.0,,"This package provides the authentication part of the Yii3 CMS, which is built using the Bootstrap 5 framework"
