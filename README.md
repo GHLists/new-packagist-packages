@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 11:20 UTC
+## Latest list — 2026-12-05 12:20 UTC
 
-New packages created between 2026-12-05 10:20 UTC and 2026-12-05 11:20 UTC.
+New packages created between 2026-12-05 11:20 UTC and 2026-12-05 12:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T11-20-44-249622Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T12-20-44-763116Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 10:25:56 | [jszd2022/filament-infolist-secret-entry](https://www.nuget.org/packages/jszd2022%2Ffilament-infolist-secret-entry) | v1.0.0 | János-Széll Dávid | A Filament infolist entry for masking, revealing, and copying secrets. |
-| 2026-12-05 10:33:26 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.76.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-05 10:55:43 | [voidagency/amp-library](https://www.nuget.org/packages/voidagency%2Famp-library) | 2.2.0 | Sidharth Kshatriya | A set of useful classes and utilities to convert html to AMP html (See https://… |
-| 2026-12-05 10:58:28 | [adachsoft/uhc-sdk](https://www.nuget.org/packages/adachsoft%2Fuhc-sdk) | v0.1.0 | Arkadiusz Adach | Typed PHP SDK (PSR-18) for the UHC (Universal Host Controller) HTTP API, genera… |
-| 2026-12-05 11:15:53 | [tearoom1/kirby-double-opt-in](https://www.nuget.org/packages/tearoom1%2Fkirby-double-opt-in) | 0.4.1 | Mathis Koblin | Newsletter signup with double opt-in for Kirby: visitors choose their lists, th… |
+| 2026-12-05 11:20:57 | [drzeitraum/cakestart](https://www.nuget.org/packages/drzeitraum%2Fcakestart) | v1.0.0-RC1 | Vyacheslav Kotlyarov | Lightweight CMS plugin for CakePHP |
+| 2026-12-05 11:29:57 | [libtmux/libtmux-php](https://www.nuget.org/packages/libtmux%2Flibtmux-php) | v0.0.1-alpha.1 |  | Typed snapshots, pane selections and commands for tmux. |
+| 2026-12-05 11:32:15 | [routable/routable-php](https://www.nuget.org/packages/routable%2Froutable-php) | v0.1.3 |  | PHP client for the Routable payment orchestration and card vault API. |
+| 2026-12-05 11:51:52 | [pra-j/laravel-nepal-pay](https://www.nuget.org/packages/pra-j%2Flaravel-nepal-pay) | v0.1.0 | Prajwal Khatri | Secure eSewa and Khalti payments for Laravel: server-side verification, amount… |
 
 ## Data source
 
