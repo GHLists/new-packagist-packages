@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-05T13:28:59Z,northbridgenet/xmas,1.3.0,,"Festive Christmas animations, falling snow, and holiday modal for TYPO3 v12/v13/v14"
+2026-12-05T13:47:31Z,chrisoprea/laravel-polyglot,v0.1.0,Cristian Oprea,"Move a Laravel monolith to Go and Rust one operation at a time, behind protobuf contracts, with canaries, shadow comparison and fallbacks. Designed to be removed."
+2026-12-05T13:50:59Z,yurba/cmf,1.1.0,Yurba Studio,"YurbaCMF: a lightweight, dependency-free auto-CRUD content management framework for Laravel. Plain Blade and vanilla CSS, no front-end build step."
