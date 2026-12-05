@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-05T16:20:11Z,danilovl/scheduler-ui-bundle,v0.0.1,Vladimir Danilov,A Symfony bundle that provides a dashboard and JSON API for Symfony Scheduler
+2026-12-05T16:26:03Z,spiral/rapira-bridge,0.10.0,Aleksei Gagarin,Rapira application server integration for Spiral Framework
+2026-12-05T17:16:29Z,adachsoft/codegen-openapi-astro,v0.1.0,Arkadiusz Adach,"Generates a TypeScript API client and Astro SSR pages, packaged as an Astro integration, from an OpenAPI 3 specification as an adachsoft/codegen-core source."

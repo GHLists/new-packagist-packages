@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 16:19 UTC
+## Latest list — 2026-12-05 17:21 UTC
 
-New packages created between 2026-12-05 15:20 UTC and 2026-12-05 16:19 UTC.
+New packages created between 2026-12-05 16:19 UTC and 2026-12-05 17:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T16-19-52-247283Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T17-21-31-695163Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 15:23:08 | [stougeiro/base-contract](https://www.nuget.org/packages/stougeiro%2Fbase-contract) | v0.1.0 | stougeiro | Runtime-agnostic contracts and abstract bases for modular HTTP applications. |
-| 2026-12-05 15:39:33 | [shoofai/shoofai](https://www.nuget.org/packages/shoofai%2Fshoofai) | v1.0.0 | Shoof AI | The official PHP client for the Shoof AI API: AI search, answers and recommenda… |
-| 2026-12-05 16:13:12 | [tapp/filament-mail-builder](https://www.nuget.org/packages/tapp%2Ffilament-mail-builder) | v0.1.0 | Tapp Network | Filament email template builder with structured blocks, Laravel mail sending, a… |
+| 2026-12-05 16:20:11 | [danilovl/scheduler-ui-bundle](https://www.nuget.org/packages/danilovl%2Fscheduler-ui-bundle) | v0.0.1 | Vladimir Danilov | A Symfony bundle that provides a dashboard and JSON API for Symfony Scheduler |
+| 2026-12-05 16:26:03 | [spiral/rapira-bridge](https://www.nuget.org/packages/spiral%2Frapira-bridge) | 0.10.0 | Aleksei Gagarin | Rapira application server integration for Spiral Framework |
+| 2026-12-05 17:16:29 | [adachsoft/codegen-openapi-astro](https://www.nuget.org/packages/adachsoft%2Fcodegen-openapi-astro) | v0.1.0 | Arkadiusz Adach | Generates a TypeScript API client and Astro SSR pages, packaged as an Astro int… |
 
 ## Data source
 
