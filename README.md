@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 17:21 UTC
+## Latest list — 2026-12-05 18:22 UTC
 
-New packages created between 2026-12-05 16:19 UTC and 2026-12-05 17:21 UTC.
+New packages created between 2026-12-05 17:21 UTC and 2026-12-05 18:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T17-21-31-695163Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T18-22-42-962678Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 16:20:11 | [danilovl/scheduler-ui-bundle](https://www.nuget.org/packages/danilovl%2Fscheduler-ui-bundle) | v0.0.1 | Vladimir Danilov | A Symfony bundle that provides a dashboard and JSON API for Symfony Scheduler |
-| 2026-12-05 16:26:03 | [spiral/rapira-bridge](https://www.nuget.org/packages/spiral%2Frapira-bridge) | 0.10.0 | Aleksei Gagarin | Rapira application server integration for Spiral Framework |
-| 2026-12-05 17:16:29 | [adachsoft/codegen-openapi-astro](https://www.nuget.org/packages/adachsoft%2Fcodegen-openapi-astro) | v0.1.0 | Arkadiusz Adach | Generates a TypeScript API client and Astro SSR pages, packaged as an Astro int… |
+| 2026-12-05 17:33:34 | [ssjowowo/filament-report-suite](https://www.nuget.org/packages/ssjowowo%2Ffilament-report-suite) | v1.0.0 |  | Report builder for Filament: build tabular, grouped, pivot and chart reports fr… |
+| 2026-12-05 17:42:28 | [mitinsany/routeros-client](https://www.nuget.org/packages/mitinsany%2Frouteros-client) | v14.0.0 |  | MikroTik RouterOS API client |
+| 2026-12-05 17:55:25 | [ppid-tecnologia/sdk](https://www.nuget.org/packages/ppid-tecnologia%2Fsdk) | v0.2.0 |  | SDK de servidor da PPID para PHP: token, idempotência, retentativa, dossiês, bi… |
 
 ## Data source
 

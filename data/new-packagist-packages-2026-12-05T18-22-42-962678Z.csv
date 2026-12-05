@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-05T17:33:34Z,ssjowowo/filament-report-suite,v1.0.0,,"Report builder for Filament: build tabular, grouped, pivot and chart reports from your resources, then save, share and schedule them."
+2026-12-05T17:42:28Z,mitinsany/routeros-client,v14.0.0,,MikroTik RouterOS API client
+2026-12-05T17:55:25Z,ppid-tecnologia/sdk,v0.2.0,,"SDK de servidor da PPID para PHP: token, idempotência, retentativa, dossiês, biometria e webhooks."
