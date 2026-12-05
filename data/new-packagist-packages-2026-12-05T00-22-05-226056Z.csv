@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-04T23:42:16Z,juggernautsei/oe-module-task-manager,v1.3.0,Sherwin Gaddis,"OpenEMR Task Manager: chart completeness tasks, missing documentation/coding review, bulk eSign, and procedure case log"
+2026-12-05T00:06:55Z,stougeiro/router,v0.1.0,stougeiro,"Minimalist, high-performance router for PHP 8.3+ focused exclusively on route resolution. Returns controller + variables with dual cache support (file/sqlite), PHPStan Level 9 compliance, and strict separation of responsibilities."
+2026-12-05T00:19:26Z,ivangrynenko/orthodox_calendar,v1.0.0,,"Drupal integration for the Orthodox calendar API: day and saint pages, month calendar block, icon sync and liturgical texts."
