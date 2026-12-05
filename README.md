@@ -15,18 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 12:20 UTC
+## Latest list — 2026-12-05 13:21 UTC
 
-New packages created between 2026-12-05 11:20 UTC and 2026-12-05 12:20 UTC.
+New packages created between 2026-12-05 12:20 UTC and 2026-12-05 13:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T12-20-44-763116Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T13-21-11-097955Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 11:20:57 | [drzeitraum/cakestart](https://www.nuget.org/packages/drzeitraum%2Fcakestart) | v1.0.0-RC1 | Vyacheslav Kotlyarov | Lightweight CMS plugin for CakePHP |
-| 2026-12-05 11:29:57 | [libtmux/libtmux-php](https://www.nuget.org/packages/libtmux%2Flibtmux-php) | v0.0.1-alpha.1 |  | Typed snapshots, pane selections and commands for tmux. |
-| 2026-12-05 11:32:15 | [routable/routable-php](https://www.nuget.org/packages/routable%2Froutable-php) | v0.1.3 |  | PHP client for the Routable payment orchestration and card vault API. |
-| 2026-12-05 11:51:52 | [pra-j/laravel-nepal-pay](https://www.nuget.org/packages/pra-j%2Flaravel-nepal-pay) | v0.1.0 | Prajwal Khatri | Secure eSewa and Khalti payments for Laravel: server-side verification, amount… |
+| 2026-12-05 12:28:38 | [eii/filament-field-guide](https://www.nuget.org/packages/eii%2Ffilament-field-guide) | v1.0.0 |  | Add contextual learn-more links and rich help modals to Filament form fields. |
+| 2026-12-05 12:47:29 | [pricebell/sdk](https://www.nuget.org/packages/pricebell%2Fsdk) | v0.1.0 | PriceBell | Official PHP SDK for the PriceBell Google Shopping price tracking API. |
+| 2026-12-05 12:49:16 | [ohspotted/sdk](https://www.nuget.org/packages/ohspotted%2Fsdk) | v0.1.0 | OhSpotted | Official PHP SDK for the OhSpotted LinkedIn change tracking API. |
+| 2026-12-05 12:51:31 | [inovector/xoauth](https://www.nuget.org/packages/inovector%2Fxoauth) | v0.1.0 |  | Modern PHP client for the X API (formerly Twitter): OAuth 2.0 with PKCE, token… |
+| 2026-12-05 12:57:01 | [ecomdev-uz/webhook-idempotency](https://www.nuget.org/packages/ecomdev-uz%2Fwebhook-idempotency) | v1.0.0 | Shokhrukh Ruziev | At-most-once processing of provider webhooks: claim, replay, take over stale wo… |
+| 2026-12-05 13:15:49 | [hitsteps/typo3-analytics](https://www.nuget.org/packages/hitsteps%2Ftypo3-analytics) | 1.0.0 | Hitsteps | Real-time visitor analytics and heatmaps for your TYPO3 site. |
 
 ## Data source
 

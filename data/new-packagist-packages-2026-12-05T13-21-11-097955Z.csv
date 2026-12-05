@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-05T12:28:38Z,eii/filament-field-guide,v1.0.0,,Add contextual learn-more links and rich help modals to Filament form fields.
+2026-12-05T12:47:29Z,pricebell/sdk,v0.1.0,PriceBell,Official PHP SDK for the PriceBell Google Shopping price tracking API.
+2026-12-05T12:49:16Z,ohspotted/sdk,v0.1.0,OhSpotted,Official PHP SDK for the OhSpotted LinkedIn change tracking API.
+2026-12-05T12:51:31Z,inovector/xoauth,v0.1.0,,"Modern PHP client for the X API (formerly Twitter): OAuth 2.0 with PKCE, token refresh, media upload. The successor to twitteroauth."
+2026-12-05T12:57:01Z,ecomdev-uz/webhook-idempotency,v1.0.0,Shokhrukh Ruziev,"At-most-once processing of provider webhooks: claim, replay, take over stale work. Zero dependencies, PDO storage for MySQL and SQLite."
+2026-12-05T13:15:49Z,hitsteps/typo3-analytics,1.0.0,Hitsteps,Real-time visitor analytics and heatmaps for your TYPO3 site.
