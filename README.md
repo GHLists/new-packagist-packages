@@ -15,18 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 07:20 UTC
+## Latest list — 2026-12-05 08:19 UTC
 
-New packages created between 2026-12-05 06:20 UTC and 2026-12-05 07:20 UTC.
+New packages created between 2026-12-05 07:20 UTC and 2026-12-05 08:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T07-20-20-480468Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T08-19-51-611454Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 06:37:30 | [doppar/inertia-bridge](https://www.nuget.org/packages/doppar%2Finertia-bridge) | v4.0 | Mahedi Hasan | Inertia.js server-side adapter for the Doppar framework |
-| 2026-12-05 06:40:19 | [flowabbit/flowabbit-php](https://www.nuget.org/packages/flowabbit%2Fflowabbit-php) | v1.0.0 | FLOWABBIT PTE. LTD. | Flowabbit logistics open API PHP SDK |
-| 2026-12-05 06:40:34 | [adachsoft/agent-run-tool](https://www.nuget.org/packages/adachsoft%2Fagent-run-tool) | v0.1.0 | Arkadiusz Adach | AI tool (adachsoft/ai-tool-call SPI) that lets a supervisor run host agents asy… |
-| 2026-12-05 07:01:29 | [adt/mpdf](https://www.nuget.org/packages/adt%2Fmpdf) | v1.0.0 |  | mPDF without network access - factory with safe defaults and an HTTP client tha… |
+| 2026-12-05 07:49:10 | [dopic/passport-specs](https://www.nuget.org/packages/dopic%2Fpassport-specs) | v1.0.0 | Dopic Studio | Official passport, visa, and ID photo specifications for 121 countries (dimensi… |
+| 2026-12-05 07:54:27 | [adruvo/einvoice-sk](https://www.nuget.org/packages/adruvo%2Feinvoice-sk) | v0.4.0 |  | Slovak e-invoices (eFaktúra 2027) in PHP: create, validate, import and send Pep… |
 
 ## Data source
 

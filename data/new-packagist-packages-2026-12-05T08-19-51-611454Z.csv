@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-05T07:49:10Z,dopic/passport-specs,v1.0.0,Dopic Studio,"Official passport, visa, and ID photo specifications for 121 countries (dimensions in mm/px, DPI, head ratio, and background hex) maintained by Dopic.app."
+2026-12-05T07:54:27Z,adruvo/einvoice-sk,v0.4.0,,"Slovak e-invoices (eFaktúra 2027) in PHP: create, validate, import and send Peppol BIS Billing 3.0."
