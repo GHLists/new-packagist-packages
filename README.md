@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 09:22 UTC
+## Latest list — 2026-12-05 10:20 UTC
 
-New packages created between 2026-12-05 08:19 UTC and 2026-12-05 09:22 UTC.
+New packages created between 2026-12-05 09:22 UTC and 2026-12-05 10:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T09-22-12-165512Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T10-20-43-634962Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 08:56:11 | [tualo/pug-texts](https://www.nuget.org/packages/tualo%2Fpug-texts) | 1.0.1 |  | Mandantenspezifische Textbausteine für Pug mit DS-Bearbeitung |
+| 2026-12-05 09:48:21 | [monstm/starkit-laravel](https://www.nuget.org/packages/monstm%2Fstarkit-laravel) | 1.0.0 |  | Starkit admin dashboard template for Laravel applications. |
+| 2026-12-05 10:15:26 | [tearoom1/kirby-altcha](https://www.nuget.org/packages/tearoom1%2Fkirby-altcha) | 0.1.0 | Mathis Koblin | Self-hosted ALTCHA spam protection for Kirby forms: proof of work instead of pu… |
 
 ## Data source
 

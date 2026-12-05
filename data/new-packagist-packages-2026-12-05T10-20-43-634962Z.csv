@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-05T09:48:21Z,monstm/starkit-laravel,1.0.0,,Starkit admin dashboard template for Laravel applications.
+2026-12-05T10:15:26Z,tearoom1/kirby-altcha,0.1.0,Mathis Koblin,"Self-hosted ALTCHA spam protection for Kirby forms: proof of work instead of puzzles, no third-party service, no cookies"
