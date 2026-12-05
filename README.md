@@ -15,18 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 01:20 UTC
+## Latest list — 2026-12-05 02:20 UTC
 
-New packages created between 2026-12-05 00:22 UTC and 2026-12-05 01:20 UTC.
+New packages created between 2026-12-05 01:20 UTC and 2026-12-05 02:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T01-20-38-565399Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T02-20-03-987505Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 00:24:09 | [it-pack/tools-phpstan](https://www.nuget.org/packages/it-pack%2Ftools-phpstan) | 1.0.0 |  | Shared PHPStan rules for the it-pack ecosystem |
-| 2026-12-05 00:37:31 | [presentkim/big-number](https://www.nuget.org/packages/presentkim%2Fbig-number) | 0.1.0 |  | Immutable mantissa/exponent number for incremental games: values far beyond the… |
-| 2026-12-05 00:39:00 | [presentkim/libdb](https://www.nuget.org/packages/presentkim%2Flibdb) | 0.1.0 |  | Async SQL library for axolotl-pm/PocketMine-MP: typed table objects, a query DS… |
-| 2026-12-05 00:50:40 | [adruvo/einvoice-sk](https://www.nuget.org/packages/adruvo%2Feinvoice-sk) | v0.3.0 |  | Slovak e-invoices (eFaktúra 2027) in PHP: create, validate and import Peppol BI… |
+| 2026-12-05 01:25:02 | [adruvo/einvoice-sk-bundle](https://www.nuget.org/packages/adruvo%2Feinvoice-sk-bundle) | v0.3.3 |  | Symfony bundle for adruvo/einvoice-sk: Slovak e-invoices (eFaktúra 2027, Peppol… |
+| 2026-12-05 01:25:02 | [adruvo/einvoice-sk-laravel](https://www.nuget.org/packages/adruvo%2Feinvoice-sk-laravel) | v0.3.3 |  | Laravel integration of adruvo/einvoice-sk: Slovak e-invoices (eFaktúra 2027, Pe… |
 
 ## Data source
 
