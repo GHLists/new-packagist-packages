@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 06:20 UTC
+## Latest list — 2026-12-05 07:20 UTC
 
-New packages created between 2026-12-05 05:20 UTC and 2026-12-05 06:20 UTC.
+New packages created between 2026-12-05 06:20 UTC and 2026-12-05 07:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T06-20-58-125094Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T07-20-20-480468Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 05:35:17 | [php-io-extensions/unibreak](https://www.nuget.org/packages/php-io-extensions%2Funibreak) | v0.11.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of libunibreak: Unicode line, word and grapheme breaking |
-| 2026-12-05 05:39:17 | [php-io-extensions/sheenbidi](https://www.nuget.org/packages/php-io-extensions%2Fsheenbidi) | v0.11.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of SheenBidi: the Unicode Bidirectional Algorithm, paragraph l… |
-| 2026-12-05 05:43:23 | [meraki/schema-spec](https://www.nuget.org/packages/meraki%2Fschema-spec) | v1.0.0 |  | The JSON document format of meraki/schema, defined as JSON Schema and shared by… |
+| 2026-12-05 06:37:30 | [doppar/inertia-bridge](https://www.nuget.org/packages/doppar%2Finertia-bridge) | v4.0 | Mahedi Hasan | Inertia.js server-side adapter for the Doppar framework |
+| 2026-12-05 06:40:19 | [flowabbit/flowabbit-php](https://www.nuget.org/packages/flowabbit%2Fflowabbit-php) | v1.0.0 | FLOWABBIT PTE. LTD. | Flowabbit logistics open API PHP SDK |
+| 2026-12-05 06:40:34 | [adachsoft/agent-run-tool](https://www.nuget.org/packages/adachsoft%2Fagent-run-tool) | v0.1.0 | Arkadiusz Adach | AI tool (adachsoft/ai-tool-call SPI) that lets a supervisor run host agents asy… |
+| 2026-12-05 07:01:29 | [adt/mpdf](https://www.nuget.org/packages/adt%2Fmpdf) | v1.0.0 |  | mPDF without network access - factory with safe defaults and an HTTP client tha… |
 
 ## Data source
 

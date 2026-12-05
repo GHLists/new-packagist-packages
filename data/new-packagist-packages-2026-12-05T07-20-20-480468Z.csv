@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-05T06:37:30Z,doppar/inertia-bridge,v4.0,Mahedi Hasan,Inertia.js server-side adapter for the Doppar framework
+2026-12-05T06:40:19Z,flowabbit/flowabbit-php,v1.0.0,FLOWABBIT PTE. LTD.,Flowabbit logistics open API PHP SDK
+2026-12-05T06:40:34Z,adachsoft/agent-run-tool,v0.1.0,Arkadiusz Adach,"AI tool (adachsoft/ai-tool-call SPI) that lets a supervisor run host agents asynchronously: list agents, open conversations, submit runs and poll their status and events."
+2026-12-05T07:01:29Z,adt/mpdf,v1.0.0,,mPDF without network access - factory with safe defaults and an HTTP client that fetches nothing.
