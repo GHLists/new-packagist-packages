@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 19:20 UTC
+## Latest list — 2026-12-05 20:19 UTC
 
-New packages created between 2026-12-05 18:22 UTC and 2026-12-05 19:20 UTC.
+New packages created between 2026-12-05 19:20 UTC and 2026-12-05 20:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T19-20-18-280438Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T20-19-37-566882Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 18:37:33 | [informaticauco/simplesamlphp-sandbox](https://www.nuget.org/packages/informaticauco%2Fsimplesamlphp-sandbox) | v1.0.0 |  | Disposable SimpleSAMLphp 2.x node, IdP and SP against itself, for module develo… |
-| 2026-12-05 18:54:47 | [viniciuswerneck/llm-relay](https://www.nuget.org/packages/viniciuswerneck%2Fllm-relay) | v0.1.1 | Vinicius T. Werneck | Production-grade LLM calls for Laravel: fallback between models, API key rotati… |
-| 2026-12-05 18:57:22 | [jdogo/jdogo](https://www.nuget.org/packages/jdogo%2Fjdogo) | v3.0.0 |  | JDogo: a compact, lossless text format for JSON-like data, made for LLM prompts… |
+| 2026-12-05 19:28:15 | [studeo/identity](https://www.nuget.org/packages/studeo%2Fidentity) | v0.1.0 |  | Headless authentication, roles and profiles for Laravel, built on Fortify and P… |
+| 2026-12-05 19:32:44 | [pinga-api/pinga-php](https://www.nuget.org/packages/pinga-api%2Fpinga-php) | v0.0.0 | Pinga | SDK PHP oficial do Pinga — API de email transacional (pinga.api.br). Em desenvo… |
+| 2026-12-05 20:01:16 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.77.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
 
 ## Data source
 

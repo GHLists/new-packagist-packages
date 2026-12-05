@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-05T19:28:15Z,studeo/identity,v0.1.0,,"Headless authentication, roles and profiles for Laravel, built on Fortify and Passkeys."
+2026-12-05T19:32:44Z,pinga-api/pinga-php,v0.0.0,Pinga,SDK PHP oficial do Pinga — API de email transacional (pinga.api.br). Em desenvolvimento.
+2026-12-05T20:01:16Z,nubos/starterkit,v1.77.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
