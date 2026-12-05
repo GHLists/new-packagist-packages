@@ -15,17 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 20:19 UTC
+## Latest list — 2026-12-05 21:21 UTC
 
-New packages created between 2026-12-05 19:20 UTC and 2026-12-05 20:19 UTC.
+New packages created between 2026-12-05 20:19 UTC and 2026-12-05 21:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T20-19-37-566882Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T21-21-38-892082Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 19:28:15 | [studeo/identity](https://www.nuget.org/packages/studeo%2Fidentity) | v0.1.0 |  | Headless authentication, roles and profiles for Laravel, built on Fortify and P… |
-| 2026-12-05 19:32:44 | [pinga-api/pinga-php](https://www.nuget.org/packages/pinga-api%2Fpinga-php) | v0.0.0 | Pinga | SDK PHP oficial do Pinga — API de email transacional (pinga.api.br). Em desenvo… |
-| 2026-12-05 20:01:16 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.77.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-05 20:35:54 | [vkm-apps/sotergrid](https://www.nuget.org/packages/vkm-apps%2Fsotergrid) | v1.0.1 | Vasilis Milopoulos | A Laravel package providing multilingual error pages. |
+| 2026-12-05 20:41:59 | [sario/coin-pay](https://www.nuget.org/packages/sario%2Fcoin-pay) | v1.0.0 | Ehsaan Hridoy | Self-hosted, zero-fee, non-custodial direct blockchain payment gateway for Lara… |
+| 2026-12-05 20:55:56 | [dynamikasolucoesweb/laravel-suporte-tecnico](https://www.nuget.org/packages/dynamikasolucoesweb%2Flaravel-suporte-tecnico) | v1.0.0 | Dynamika Soluções Web | Suporte Técnico da Dynamika para sistemas Laravel: chamados, avisos, manuais e… |
+| 2026-12-05 21:01:12 | [studeo/identity-inertia-vue](https://www.nuget.org/packages/studeo%2Fidentity-inertia-vue) | v0.1.0 |  | The Inertia and Vue 3 frontend of studeo/identity. |
+| 2026-12-05 21:01:13 | [studeo/blog](https://www.nuget.org/packages/studeo%2Fblog) | v0.1.0 |  | Headless blog categories, tags, posts, flat comments, reactions, reputation, an… |
+| 2026-12-05 21:01:13 | [studeo/content](https://www.nuget.org/packages/studeo%2Fcontent) | v0.1.0 |  | Headless, presentation-agnostic structured content package for Laravel. |
+| 2026-12-05 21:01:13 | [studeo/forum](https://www.nuget.org/packages/studeo%2Fforum) | v0.1.0 |  | Discussion channels, threads, root questions, answers, flat comments, best answ… |
 
 ## Data source
 

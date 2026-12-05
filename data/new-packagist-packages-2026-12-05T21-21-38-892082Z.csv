@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-05T20:35:54Z,vkm-apps/sotergrid,v1.0.1,Vasilis Milopoulos,A Laravel package providing multilingual error pages.
+2026-12-05T20:41:59Z,sario/coin-pay,v1.0.0,Ehsaan Hridoy,"Self-hosted, zero-fee, non-custodial direct blockchain payment gateway for Laravel supporting USDT (BEP-20 & TRC-20) and Litecoin (LTC) with collision-free micro-offsets and RPC failover."
+2026-12-05T20:55:56Z,dynamikasolucoesweb/laravel-suporte-tecnico,v1.0.0,Dynamika Soluções Web,"Suporte Técnico da Dynamika para sistemas Laravel: chamados, avisos, manuais e vídeo-aulas pela API da Dynamika, com rotas JSON e componentes Vue 3."
+2026-12-05T21:01:12Z,studeo/identity-inertia-vue,v0.1.0,,The Inertia and Vue 3 frontend of studeo/identity.
+2026-12-05T21:01:13Z,studeo/blog,v0.1.0,,"Headless blog categories, tags, posts, flat comments, reactions, reputation, and moderation package for Laravel."
+2026-12-05T21:01:13Z,studeo/content,v0.1.0,,"Headless, presentation-agnostic structured content package for Laravel."
+2026-12-05T21:01:13Z,studeo/forum,v0.1.0,,"Discussion channels, threads, root questions, answers, flat comments, best answer resolution, reactions, and moderation package for Laravel."
