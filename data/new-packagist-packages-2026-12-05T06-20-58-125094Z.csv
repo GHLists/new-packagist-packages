@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-05T05:35:17Z,php-io-extensions/unibreak,v0.11.0,"Project Saturn Studios, LLC","1:1 PHP bindings of libunibreak: Unicode line, word and grapheme breaking"
+2026-12-05T05:39:17Z,php-io-extensions/sheenbidi,v0.11.0,"Project Saturn Studios, LLC","1:1 PHP bindings of SheenBidi: the Unicode Bidirectional Algorithm, paragraph levels, line runs in visual order, script runs and mirrored characters"
+2026-12-05T05:43:23Z,meraki/schema-spec,v1.0.0,,"The JSON document format of meraki/schema, defined as JSON Schema and shared by every implementation."
