@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 18:22 UTC
+## Latest list — 2026-12-05 19:20 UTC
 
-New packages created between 2026-12-05 17:21 UTC and 2026-12-05 18:22 UTC.
+New packages created between 2026-12-05 18:22 UTC and 2026-12-05 19:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T18-22-42-962678Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T19-20-18-280438Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 17:33:34 | [ssjowowo/filament-report-suite](https://www.nuget.org/packages/ssjowowo%2Ffilament-report-suite) | v1.0.0 |  | Report builder for Filament: build tabular, grouped, pivot and chart reports fr… |
-| 2026-12-05 17:42:28 | [mitinsany/routeros-client](https://www.nuget.org/packages/mitinsany%2Frouteros-client) | v14.0.0 |  | MikroTik RouterOS API client |
-| 2026-12-05 17:55:25 | [ppid-tecnologia/sdk](https://www.nuget.org/packages/ppid-tecnologia%2Fsdk) | v0.2.0 |  | SDK de servidor da PPID para PHP: token, idempotência, retentativa, dossiês, bi… |
+| 2026-12-05 18:37:33 | [informaticauco/simplesamlphp-sandbox](https://www.nuget.org/packages/informaticauco%2Fsimplesamlphp-sandbox) | v1.0.0 |  | Disposable SimpleSAMLphp 2.x node, IdP and SP against itself, for module develo… |
+| 2026-12-05 18:54:47 | [viniciuswerneck/llm-relay](https://www.nuget.org/packages/viniciuswerneck%2Fllm-relay) | v0.1.1 | Vinicius T. Werneck | Production-grade LLM calls for Laravel: fallback between models, API key rotati… |
+| 2026-12-05 18:57:22 | [jdogo/jdogo](https://www.nuget.org/packages/jdogo%2Fjdogo) | v3.0.0 |  | JDogo: a compact, lossless text format for JSON-like data, made for LLM prompts… |
 
 ## Data source
 

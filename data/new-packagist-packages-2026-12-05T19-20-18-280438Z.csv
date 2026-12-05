@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-05T18:37:33Z,informaticauco/simplesamlphp-sandbox,v1.0.0,,"Disposable SimpleSAMLphp 2.x node, IdP and SP against itself, for module development and CI"
+2026-12-05T18:54:47Z,viniciuswerneck/llm-relay,v0.1.1,Vinicius T. Werneck,"Production-grade LLM calls for Laravel: fallback between models, API key rotation, cooldowns, response cache, cost tracking and a daily budget cap."
+2026-12-05T18:57:22Z,jdogo/jdogo,v3.0.0,,"JDogo: a compact, lossless text format for JSON-like data, made for LLM prompts and APIs (spec 2.3.1 codec)."
