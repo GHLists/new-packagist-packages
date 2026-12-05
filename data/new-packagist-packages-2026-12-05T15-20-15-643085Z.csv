@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-05T14:31:49Z,qwikipay/qwikipay-php,v1.0.0,,QwikiPay payments for PHP servers
+2026-12-05T14:34:33Z,fantasticmachine/craft-twig-snippets,1.0.0,,"Copy ready-made Twig snippets for sections, entry types and fields from the Craft control panel."
+2026-12-05T14:38:05Z,superslice-co/superslice-php,v0.1.0,,"Official PHP library for the Superslice API: slice 3D models on real slicer engines and get print time, filament use and a price back."
+2026-12-05T15:11:46Z,compertme/password-policy,v1.0.0,Hesham Ghoniem; CompertMe,"Framework-agnostic password policy for PHP, based on NIST SP 800-63B."

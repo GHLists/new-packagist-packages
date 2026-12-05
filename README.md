@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 14:22 UTC
+## Latest list — 2026-12-05 15:20 UTC
 
-New packages created between 2026-12-05 13:21 UTC and 2026-12-05 14:22 UTC.
+New packages created between 2026-12-05 14:22 UTC and 2026-12-05 15:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T14-22-31-657021Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T15-20-15-643085Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 13:28:59 | [northbridgenet/xmas](https://www.nuget.org/packages/northbridgenet%2Fxmas) | 1.3.0 |  | Festive Christmas animations, falling snow, and holiday modal for TYPO3 v12/v13… |
-| 2026-12-05 13:47:31 | [chrisoprea/laravel-polyglot](https://www.nuget.org/packages/chrisoprea%2Flaravel-polyglot) | v0.1.0 | Cristian Oprea | Move a Laravel monolith to Go and Rust one operation at a time, behind protobuf… |
-| 2026-12-05 13:50:59 | [yurba/cmf](https://www.nuget.org/packages/yurba%2Fcmf) | 1.1.0 | Yurba Studio | YurbaCMF: a lightweight, dependency-free auto-CRUD content management framework… |
+| 2026-12-05 14:31:49 | [qwikipay/qwikipay-php](https://www.nuget.org/packages/qwikipay%2Fqwikipay-php) | v1.0.0 |  | QwikiPay payments for PHP servers |
+| 2026-12-05 14:34:33 | [fantasticmachine/craft-twig-snippets](https://www.nuget.org/packages/fantasticmachine%2Fcraft-twig-snippets) | 1.0.0 |  | Copy ready-made Twig snippets for sections, entry types and fields from the Cra… |
+| 2026-12-05 14:38:05 | [superslice-co/superslice-php](https://www.nuget.org/packages/superslice-co%2Fsuperslice-php) | v0.1.0 |  | Official PHP library for the Superslice API: slice 3D models on real slicer eng… |
+| 2026-12-05 15:11:46 | [compertme/password-policy](https://www.nuget.org/packages/compertme%2Fpassword-policy) | v1.0.0 | Hesham Ghoniem; CompertMe | Framework-agnostic password policy for PHP, based on NIST SP 800-63B. |
 
 ## Data source
 
