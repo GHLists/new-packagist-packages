@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-05T15:23:08Z,stougeiro/base-contract,v0.1.0,stougeiro,Runtime-agnostic contracts and abstract bases for modular HTTP applications.
+2026-12-05T15:39:33Z,shoofai/shoofai,v1.0.0,Shoof AI,"The official PHP client for the Shoof AI API: AI search, answers and recommendations for online stores and content sites, in many languages."
+2026-12-05T16:13:12Z,tapp/filament-mail-builder,v0.1.0,Tapp Network,"Filament email template builder with structured blocks, Laravel mail sending, and MCP tools for agents"
