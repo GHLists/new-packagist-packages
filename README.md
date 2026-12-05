@@ -15,15 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 04:20 UTC
+## Latest list — 2026-12-05 05:20 UTC
 
-New packages created between 2026-12-05 03:19 UTC and 2026-12-05 04:20 UTC.
+New packages created between 2026-12-05 04:20 UTC and 2026-12-05 05:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-05T04-20-58-709432Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-05T05-20-06-759701Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 04:13:48 | [klsoft/yii3-cms-auth-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-auth-bootstrap5) | 1.0.0 |  | This package provides the authentication part of the Yii3 CMS, which is built u… |
+| 2026-12-05 04:33:26 | [klsoft/yii3-cms-site-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-site-bootstrap5) | 1.0.0 |  | The package provides a website built using the Bootstrap 5 framework and manage… |
+| 2026-12-05 04:37:06 | [foamycastle/readenv](https://www.nuget.org/packages/foamycastle%2Freadenv) | v0.1.0 | Aaron Sollman | A small, dependency-free library for reading .env files into a case-insensitive… |
+| 2026-12-05 04:37:39 | [oxint/oxint](https://www.nuget.org/packages/oxint%2Foxint) | v1.1.0 |  | OXINT API v1 PHP client · t.me/thatonearyan |
+| 2026-12-05 04:42:08 | [gnomedster/svgpathtools-php](https://www.nuget.org/packages/gnomedster%2Fsvgpathtools-php) | v1.0.0 | gnomedster | Native PHP port of svgpathtools: SVG path parsing, geometry and conversion. |
+| 2026-12-05 04:52:15 | [klsoft/yii3-cms](https://www.nuget.org/packages/klsoft%2Fyii3-cms) | 1.0.0 |  | A content management system based on the Yii3 framework that uses the Doctrine… |
+| 2026-12-05 05:13:08 | [php-io-extensions/glslang](https://www.nuget.org/packages/php-io-extensions%2Fglslang) | v0.11.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V |
 
 ## Data source
 

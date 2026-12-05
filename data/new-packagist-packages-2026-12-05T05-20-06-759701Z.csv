@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-05T04:33:26Z,klsoft/yii3-cms-site-bootstrap5,1.0.0,,The package provides a website built using the Bootstrap 5 framework and managed by Yii3 CMS
+2026-12-05T04:37:06Z,foamycastle/readenv,v0.1.0,Aaron Sollman,"A small, dependency-free library for reading .env files into a case-insensitive lookup object"
+2026-12-05T04:37:39Z,oxint/oxint,v1.1.0,,OXINT API v1 PHP client · t.me/thatonearyan
+2026-12-05T04:42:08Z,gnomedster/svgpathtools-php,v1.0.0,gnomedster,"Native PHP port of svgpathtools: SVG path parsing, geometry and conversion."
+2026-12-05T04:52:15Z,klsoft/yii3-cms,1.0.0,,A content management system based on the Yii3 framework that uses the Doctrine ORM. It can be customised using the Composer package manager.
+2026-12-05T05:13:08Z,php-io-extensions/glslang,v0.11.0,"Project Saturn Studios, LLC",1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V
