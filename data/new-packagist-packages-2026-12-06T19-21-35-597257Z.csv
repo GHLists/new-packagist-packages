@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-06T18:31:24Z,winternet-studio/jensenfw2,v1.0.0,Allan Jensen,"Framework of easy-to-use, commonly needed functions"
+2026-12-06T18:49:10Z,cicocash/cicopay,v1.0.1,,"CICO Pay for PHP servers: ask a customer to pay, read the status, verify webhooks"
+2026-12-06T18:54:59Z,sextanet/transbank-sandbox,0.1.0,SextaNet,Local Transbank sandbox (Webpay Plus and Oneclick) for Laravel tests
+2026-12-06T19:02:45Z,mblunck/cozy-backend,14.0.1,,Accompanying extension for the TYPO3 housekeeping presentation
+2026-12-06T19:10:01Z,shoplygg/shoply-php,v0.12.9,,"Shoply's API from your own server: every route as a method, safe retries, pages, checking webhooks, and OAuth for apps."
+2026-12-06T19:15:47Z,dev4press/wporg-php-sdk,1.0.0,,WordPress.org PHP SDK
