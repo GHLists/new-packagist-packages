@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 05:22 UTC
+## Latest list — 2026-12-06 06:20 UTC
 
-New packages created between 2026-12-06 04:19 UTC and 2026-12-06 05:22 UTC.
+New packages created between 2026-12-06 05:22 UTC and 2026-12-06 06:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T05-22-38-142412Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T06-20-58-635693Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 04:47:06 | [paypossible/sdk](https://www.nuget.org/packages/paypossible%2Fsdk) | v0.1.0 | PayPossible, Inc. | PHP client for the PayPossible V2 API. |
-| 2026-12-06 05:03:57 | [loyaltte/magento2-module](https://www.nuget.org/packages/loyaltte%2Fmagento2-module) | 0.1.0 |  | Loyaltte for Magento 2: records orders as loyalty bills and credit memos as ret… |
+| 2026-12-06 05:46:18 | [wuguofeng/webman-fortify](https://www.nuget.org/packages/wuguofeng%2Fwebman-fortify) | v1.0.0 | wuguofeng | Laravel Fortify-style headless authentication for webman 2.x: registration, log… |
+| 2026-12-06 06:06:07 | [marciopaiva/infinispan-laravel](https://www.nuget.org/packages/marciopaiva%2Finfinispan-laravel) | v0.1.0 |  | Laravel cache store, atomic locks and session driver, and a PSR-16 cache, for I… |
 
 ## Data source
 

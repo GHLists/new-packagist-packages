@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-06T05:46:18Z,wuguofeng/webman-fortify,v1.0.0,wuguofeng,"Laravel Fortify-style headless authentication for webman 2.x: registration, login, password reset, email verification, TOTP two-factor authentication, profile and password updates."
+2026-12-06T06:06:07Z,marciopaiva/infinispan-laravel,v0.1.0,,"Laravel cache store, atomic locks and session driver, and a PSR-16 cache, for Infinispan through the infinispan PHP extension"
