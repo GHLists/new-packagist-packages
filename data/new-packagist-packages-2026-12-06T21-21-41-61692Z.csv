@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-06T20:26:09Z,dazza-dev/sifen-xml-generator,v1.0.0,Andres Daza,"Paquete para generar el XML de los documentos electrónicos (Factura, Autofactura, Nota de crédito, Nota de débito y Nota de remisión) y eventos del SIFEN (Paraguay)."
+2026-12-06T20:26:10Z,dazza-dev/sifen-sender,v1.0.0,Andres Daza,Paquete para enviar documentos electrónicos y eventos a los web services del SIFEN (Paraguay).
+2026-12-06T20:26:10Z,dazza-dev/sifen-signer,v1.0.0,Andres Daza,Paquete para firmar documentos electrónicos y eventos del SIFEN (Paraguay) con XML Digital Signature.
+2026-12-06T20:26:11Z,dazza-dev/sifen-kude,v1.0.0,Andres Daza,Paquete para generar el KuDE (representación gráfica en PDF con código QR) de los documentos electrónicos del SIFEN (Paraguay).
+2026-12-06T20:36:55Z,dazza-dev/sifen-py,v1.0.0,Andres Daza,"Paquete para generar, firmar y enviar documentos electrónicos (Factura, Autofactura, Nota de crédito, Nota de débito y Nota de remisión) al SIFEN de la DNIT (Paraguay)."
+2026-12-06T20:37:29Z,dazza-dev/laravel-sifen-py,v1.0.0,Andres Daza,Paquete Laravel para facturación electrónica SIFEN (Paraguay).
+2026-12-06T20:40:29Z,timezhero/filament-email-previews,v1.0.0,TimeZHero,Preview every mailable of a Laravel app from a Filament panel
+2026-12-06T20:44:51Z,donsoft/connect,1.0.1,,"Donsoft Connect server SDK: public REST API client, webhook signature check, identity userHash."
+2026-12-06T21:08:13Z,nandordudas/result-php,v1.0.0,Nandor Dudas,"Typed Result<T, E> for PHP 8.5: generator do-notation, #[\NoDiscard], enum and class tagged errors, generics for PHPStan and Mago"
