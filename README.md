@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 01:20 UTC
+## Latest list — 2026-12-06 02:19 UTC
 
-New packages created between 2026-12-06 00:19 UTC and 2026-12-06 01:20 UTC.
+New packages created between 2026-12-06 01:20 UTC and 2026-12-06 02:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T01-20-18-988953Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T02-19-46-702474Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 00:36:24 | [callismart/background](https://www.nuget.org/packages/callismart%2Fbackground) | v1.0.0 | Callistus Nwachukwu | PHP background jobs: a job queue with pluggable storage (database, Redis, file,… |
+| 2026-12-06 01:25:02 | [malisahin89/laravel-demo-mode](https://www.nuget.org/packages/malisahin89%2Flaravel-demo-mode) | v1.0.0 | malisahin89 | Read-only demo mode for Laravel applications |
+| 2026-12-06 01:42:13 | [masilia/ibexa-form](https://www.nuget.org/packages/masilia%2Fibexa-form) | 0.1.0-beta.1 | MasiliaLabs | Forms that editors build in the Ibexa 5 admin, as a field of a content: questio… |
 
 ## Data source
 

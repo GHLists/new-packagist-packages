@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-06T01:25:02Z,malisahin89/laravel-demo-mode,v1.0.0,malisahin89,Read-only demo mode for Laravel applications
+2026-12-06T01:42:13Z,masilia/ibexa-form,0.1.0-beta.1,MasiliaLabs,"Forms that editors build in the Ibexa 5 admin, as a field of a content: questions and steps, submissions kept and exported, mail and admin notifications"
