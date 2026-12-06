@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-06T15:33:12Z,yurba/cmf,1.1.2,Yurba Studio,"YurbaCMF: a lightweight, dependency-free auto-CRUD content management framework for Laravel. Plain Blade and vanilla CSS, no front-end build step."
+2026-12-06T15:43:12Z,rnc/tiktok-shop,v0.1.0,Roumane & Companies (R&C),SDK PHP pour l'API Partner TikTok Shop : signature HMAC-SHA256 et verification des webhooks.
+2026-12-06T16:06:51Z,mohamed-haroun/laravel-zid,v0.1.0,Mohamed Haroun,"Laravel client for the Zid (زد) store API: OAuth, products, orders, customers and webhooks."
+2026-12-06T16:10:14Z,muradcade/laravel_peek,v1.0.1,Murad Cade,Send debug output from Laravel/PHP to the Peek desktop app
+2026-12-06T16:15:13Z,octoverse-id/octonomy-php,v2.0.0,,Official PHP SDK for Octonomy — multi-tenant tag management and taxonomy service.
