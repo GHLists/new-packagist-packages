@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-06T04:47:06Z,paypossible/sdk,v0.1.0,"PayPossible, Inc.",PHP client for the PayPossible V2 API.
+2026-12-06T05:03:57Z,loyaltte/magento2-module,0.1.0,,"Loyaltte for Magento 2: records orders as loyalty bills and credit memos as returns, shows points in My Account."
