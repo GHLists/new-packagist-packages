@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-05T23:25:24Z,mahoke/php-gitea-api,v1.0.0,Mahoke,A standalone Gitea REST API client for PHP
+2026-12-05T23:25:28Z,mahoke/gitea-bridge,v1.0.0,Mahoke,A Gitea API client bridge for Laravel 13
+2026-12-05T23:30:10Z,joepdooper/ivy-opencloud-api,v0.0.1-alpha,Joep Dooper,Opencloud API plugin for ivy CMS
