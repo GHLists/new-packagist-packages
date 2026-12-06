@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 13:22 UTC
+## Latest list — 2026-12-06 14:20 UTC
 
-New packages created between 2026-12-06 12:22 UTC and 2026-12-06 13:22 UTC.
+New packages created between 2026-12-06 13:22 UTC and 2026-12-06 14:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T13-22-57-377683Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T14-20-27-766985Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 12:33:10 | [sergeybruhin/laravel-telegram-gate](https://www.nuget.org/packages/sergeybruhin%2Flaravel-telegram-gate) | v0.1.2 |  | Shared Telegram transport and bot routing for Laravel storefronts |
+| 2026-12-06 14:00:29 | [paymos/statamic-paymos](https://www.nuget.org/packages/paymos%2Fstatamic-paymos) | v1.0.0 | Paymos Labs | Official Paymos non-custodial stablecoin payment addon for Statamic (USDT, USDC… |
+| 2026-12-06 14:10:26 | [paymos/yii-paymos](https://www.nuget.org/packages/paymos%2Fyii-paymos) | v1.0.0 | Paymos Labs | Official Paymos non-custodial stablecoin payment extension for Yii Framework (U… |
 
 ## Data source
 

@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-06T14:00:29Z,paymos/statamic-paymos,v1.0.0,Paymos Labs,"Official Paymos non-custodial stablecoin payment addon for Statamic (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 networks)."
+2026-12-06T14:10:26Z,paymos/yii-paymos,v1.0.0,Paymos Labs,"Official Paymos non-custodial stablecoin payment extension for Yii Framework (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 blockchains)."
