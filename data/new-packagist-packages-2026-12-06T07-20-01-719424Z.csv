@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-06T06:53:29Z,marciopaiva/infinispan-symfony,v0.1.0,,"Symfony cache adapter, session handler and lock store, with a bundle, for Infinispan through the infinispan PHP extension"

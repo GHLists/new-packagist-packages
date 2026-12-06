@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 06:20 UTC
+## Latest list — 2026-12-06 07:20 UTC
 
-New packages created between 2026-12-06 05:22 UTC and 2026-12-06 06:20 UTC.
+New packages created between 2026-12-06 06:20 UTC and 2026-12-06 07:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T06-20-58-635693Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T07-20-01-719424Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 05:46:18 | [wuguofeng/webman-fortify](https://www.nuget.org/packages/wuguofeng%2Fwebman-fortify) | v1.0.0 | wuguofeng | Laravel Fortify-style headless authentication for webman 2.x: registration, log… |
-| 2026-12-06 06:06:07 | [marciopaiva/infinispan-laravel](https://www.nuget.org/packages/marciopaiva%2Finfinispan-laravel) | v0.1.0 |  | Laravel cache store, atomic locks and session driver, and a PSR-16 cache, for I… |
+| 2026-12-06 06:53:29 | [marciopaiva/infinispan-symfony](https://www.nuget.org/packages/marciopaiva%2Finfinispan-symfony) | v0.1.0 |  | Symfony cache adapter, session handler and lock store, with a bundle, for Infin… |
 
 ## Data source
 
