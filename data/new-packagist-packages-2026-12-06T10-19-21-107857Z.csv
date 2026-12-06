@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-06T09:34:59Z,ekumanov/flarum-ext-side-threads,v1.0.2,ekumanov,"Moves a member's replies into side threads, so the members who ignore them see the forum as if they weren't there."
+2026-12-06T09:45:04Z,yangweijie/laravel-zero-ffmpeg,v9.1.0,yangweijie,"FFMpeg for Laravel Zero: transcode, HLS, DASH, frames, waveforms and more, tuned for CLI applications"
+2026-12-06T10:00:55Z,openstudio/cms-bundle,1.0.0-alpha.2,,"All-in-one CMS for Symfony applications: page tree, pages written from a brief through an AI platform, menus, forms and media. The core of the product, with its Symfony adapter; the Thelia adapter is the module thelia/cms-module."

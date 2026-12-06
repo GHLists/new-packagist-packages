@@ -15,22 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 09:19 UTC
+## Latest list — 2026-12-06 10:19 UTC
 
-New packages created between 2026-12-06 08:21 UTC and 2026-12-06 09:19 UTC.
+New packages created between 2026-12-06 09:19 UTC and 2026-12-06 10:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T09-19-52-21223Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T10-19-21-107857Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 08:37:33 | [drago-ex/drago-ui](https://www.nuget.org/packages/drago-ex%2Fdrago-ui) | v1.0.0 | Zdeněk Papučík | Ready-made Latte widgets and components based on Bootstrap. |
-| 2026-12-06 08:41:46 | [xsigns/webmodule-domain](https://www.nuget.org/packages/xsigns%2Fwebmodule-domain) | v4.0.4 |  | Domain layer Xsigns Webmodule |
-| 2026-12-06 08:41:47 | [xsigns/webmodule-application](https://www.nuget.org/packages/xsigns%2Fwebmodule-application) | v4.0.4 |  | Application layer Xsigns Webmodule |
-| 2026-12-06 08:41:47 | [xsigns/webmodule-infrastructure](https://www.nuget.org/packages/xsigns%2Fwebmodule-infrastructure) | v4.0.4 |  | Infrastructure layer Xsigns Webmodule |
-| 2026-12-06 08:42:51 | [xsigns/webmodule-core](https://www.nuget.org/packages/xsigns%2Fwebmodule-core) | v4.0.4 |  | Xsigns Webmodule Core |
-| 2026-12-06 08:45:40 | [mailcatchr/mailcatchr](https://www.nuget.org/packages/mailcatchr%2Fmailcatchr) | v1.0.0 |  | Client for the mailcatchr API: catchall test inboxes for automated email testin… |
-| 2026-12-06 08:50:52 | [watchkeeperhq/craft-watchkeeper](https://www.nuget.org/packages/watchkeeperhq%2Fcraft-watchkeeper) | v1.0.0 | Watchkeeper | Read-only Craft CMS plugin that reports update, licence and health status to Wa… |
-| 2026-12-06 09:02:32 | [rumenx/php-assign](https://www.nuget.org/packages/rumenx%2Fphp-assign) | v0.1.0 | Rumen Damyanov | Hungarian, Jonker-Volgenant, auction, and greedy solvers for the assignment pro… |
+| 2026-12-06 09:34:59 | [ekumanov/flarum-ext-side-threads](https://www.nuget.org/packages/ekumanov%2Fflarum-ext-side-threads) | v1.0.2 | ekumanov | Moves a member's replies into side threads, so the members who ignore them see… |
+| 2026-12-06 09:45:04 | [yangweijie/laravel-zero-ffmpeg](https://www.nuget.org/packages/yangweijie%2Flaravel-zero-ffmpeg) | v9.1.0 | yangweijie | FFMpeg for Laravel Zero: transcode, HLS, DASH, frames, waveforms and more, tune… |
+| 2026-12-06 10:00:55 | [openstudio/cms-bundle](https://www.nuget.org/packages/openstudio%2Fcms-bundle) | 1.0.0-alpha.2 |  | All-in-one CMS for Symfony applications: page tree, pages written from a brief… |
 
 ## Data source
 
