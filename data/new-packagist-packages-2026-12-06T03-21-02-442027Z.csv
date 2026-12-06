@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-06T02:51:27Z,mateffy/optiwire,v1.0.0,Lukas Mateffy,"Optiwire: optimistic UI updates for Laravel Livewire. Mark actions #[Optimistic] and the page updates before the server answers, with automatic rollback, undo and retry."
+2026-12-06T03:12:53Z,dr0gas/dc-poc-smoke,v0.0.1,,DC PoC

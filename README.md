@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 02:19 UTC
+## Latest list — 2026-12-06 03:21 UTC
 
-New packages created between 2026-12-06 01:20 UTC and 2026-12-06 02:19 UTC.
+New packages created between 2026-12-06 02:19 UTC and 2026-12-06 03:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T02-19-46-702474Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T03-21-02-442027Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 01:25:02 | [malisahin89/laravel-demo-mode](https://www.nuget.org/packages/malisahin89%2Flaravel-demo-mode) | v1.0.0 | malisahin89 | Read-only demo mode for Laravel applications |
-| 2026-12-06 01:42:13 | [masilia/ibexa-form](https://www.nuget.org/packages/masilia%2Fibexa-form) | 0.1.0-beta.1 | MasiliaLabs | Forms that editors build in the Ibexa 5 admin, as a field of a content: questio… |
+| 2026-12-06 02:51:27 | [mateffy/optiwire](https://www.nuget.org/packages/mateffy%2Foptiwire) | v1.0.0 | Lukas Mateffy | Optiwire: optimistic UI updates for Laravel Livewire. Mark actions #[Optimistic… |
+| 2026-12-06 03:12:53 | [dr0gas/dc-poc-smoke](https://www.nuget.org/packages/dr0gas%2Fdc-poc-smoke) | v0.0.1 |  | DC PoC |
 
 ## Data source
 
