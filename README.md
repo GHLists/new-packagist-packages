@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 11:20 UTC
+## Latest list — 2026-12-06 12:22 UTC
 
-New packages created between 2026-12-06 10:19 UTC and 2026-12-06 11:20 UTC.
+New packages created between 2026-12-06 11:20 UTC and 2026-12-06 12:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T11-20-16-725751Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T12-22-02-70745Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 10:44:12 | [parad0x/nepal-address](https://www.nuget.org/packages/parad0x%2Fnepal-address) | v1.0.0 |  | Nepal administrative divisions and cascading municipality picker for Laravel. |
-| 2026-12-06 10:52:55 | [paymos/craft-commerce](https://www.nuget.org/packages/paymos%2Fcraft-commerce) | 1.0.1 | Paymos | Official Paymos stablecoin payment gateway for Craft Commerce 5.x (USDT, USDC,… |
-| 2026-12-06 11:04:50 | [rhyru9/waffle](https://www.nuget.org/packages/rhyru9%2Fwaffle) | 0.1.0 |  | Web Application Firewall untuk PHP: deteksi serangan per parameter (SQLi, XSS,… |
-| 2026-12-06 11:11:01 | [klsoft/yii3-cms-admin-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-admin-bootstrap5) | 1.0.0 |  | This package provides the administrative part of the Yii3 CMS, which is built u… |
+| 2026-12-06 11:28:54 | [klsoft/yii3-cms-site-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-site-bootstrap5) | 1.0.0 |  | The package provides a website built using the Bootstrap 5 framework and manage… |
+| 2026-12-06 11:39:11 | [ecomdev-uz/laravel-webhook-idempotency](https://www.nuget.org/packages/ecomdev-uz%2Flaravel-webhook-idempotency) | v1.0.0 | Shokhrukh Ruziev | Laravel adapter for ecomdev-uz/webhook-idempotency providing database and Redis… |
+| 2026-12-06 12:07:11 | [kraenzle-ritter/format-validation](https://www.nuget.org/packages/kraenzle-ritter%2Fformat-validation) | v0.1.1 | Kraenzle & Ritter | Is a file what it says, and intact? Format validation and characteristics for d… |
 
 ## Data source
 

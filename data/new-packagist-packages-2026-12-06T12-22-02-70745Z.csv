@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-06T11:28:54Z,klsoft/yii3-cms-site-bootstrap5,1.0.0,,The package provides a website built using the Bootstrap 5 framework and managed by Yii3 CMS
+2026-12-06T11:39:11Z,ecomdev-uz/laravel-webhook-idempotency,v1.0.0,Shokhrukh Ruziev,"Laravel adapter for ecomdev-uz/webhook-idempotency providing database and Redis receipt stores, route middleware, Artisan pruning, and Carbon clock integration."
+2026-12-06T12:07:11Z,kraenzle-ritter/format-validation,v0.1.1,Kraenzle & Ritter,"Is a file what it says, and intact? Format validation and characteristics for digital preservation: PDF (qpdf, veraPDF, MuPDF), images, audio and video, text, office documents and packages, each with the tool of its format group."
