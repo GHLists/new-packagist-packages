@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-06T00:36:24Z,callismart/background,v1.0.0,Callistus Nwachukwu,"PHP background jobs: a job queue with pluggable storage (database, Redis, file, in-memory), a task scheduler with calendar and interval schedules, and a queue worker for cron, the command line or a web request."

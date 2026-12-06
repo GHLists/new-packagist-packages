@@ -15,17 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 00:19 UTC
+## Latest list — 2026-12-06 01:20 UTC
 
-New packages created between 2026-12-05 23:22 UTC and 2026-12-06 00:19 UTC.
+New packages created between 2026-12-06 00:19 UTC and 2026-12-06 01:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T00-19-13-343328Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T01-20-18-988953Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-05 23:25:24 | [mahoke/php-gitea-api](https://www.nuget.org/packages/mahoke%2Fphp-gitea-api) | v1.0.0 | Mahoke | A standalone Gitea REST API client for PHP |
-| 2026-12-05 23:25:28 | [mahoke/gitea-bridge](https://www.nuget.org/packages/mahoke%2Fgitea-bridge) | v1.0.0 | Mahoke | A Gitea API client bridge for Laravel 13 |
-| 2026-12-05 23:30:10 | [joepdooper/ivy-opencloud-api](https://www.nuget.org/packages/joepdooper%2Fivy-opencloud-api) | v0.0.1-alpha | Joep Dooper | Opencloud API plugin for ivy CMS |
+| 2026-12-06 00:36:24 | [callismart/background](https://www.nuget.org/packages/callismart%2Fbackground) | v1.0.0 | Callistus Nwachukwu | PHP background jobs: a job queue with pluggable storage (database, Redis, file,… |
 
 ## Data source
 
