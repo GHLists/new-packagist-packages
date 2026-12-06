@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-06T08:37:33Z,drago-ex/drago-ui,v1.0.0,Zdeněk Papučík,Ready-made Latte widgets and components based on Bootstrap.
+2026-12-06T08:41:46Z,xsigns/webmodule-domain,v4.0.4,,Domain layer Xsigns Webmodule
+2026-12-06T08:41:47Z,xsigns/webmodule-application,v4.0.4,,Application layer Xsigns Webmodule
+2026-12-06T08:41:47Z,xsigns/webmodule-infrastructure,v4.0.4,,Infrastructure layer Xsigns Webmodule
+2026-12-06T08:42:51Z,xsigns/webmodule-core,v4.0.4,,Xsigns Webmodule Core
+2026-12-06T08:45:40Z,mailcatchr/mailcatchr,v1.0.0,,Client for the mailcatchr API: catchall test inboxes for automated email testing.
+2026-12-06T08:50:52Z,watchkeeperhq/craft-watchkeeper,v1.0.0,Watchkeeper,"Read-only Craft CMS plugin that reports update, licence and health status to Watchkeeper."
+2026-12-06T09:02:32Z,rumenx/php-assign,v0.1.0,Rumen Damyanov,"Hungarian, Jonker-Volgenant, auction, and greedy solvers for the assignment problem."
