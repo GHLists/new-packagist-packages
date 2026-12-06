@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-06T10:44:12Z,parad0x/nepal-address,v1.0.0,,Nepal administrative divisions and cascading municipality picker for Laravel.
+2026-12-06T10:52:55Z,paymos/craft-commerce,1.0.1,Paymos,"Official Paymos stablecoin payment gateway for Craft Commerce 5.x (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 networks)."
+2026-12-06T11:04:50Z,rhyru9/waffle,0.1.0,,"Web Application Firewall untuk PHP: deteksi serangan per parameter (SQLi, XSS, RCE, SSRF, dll.), reputasi IP, ban otomatis, dan panel. Adapter Laravel bawaan."
+2026-12-06T11:11:01Z,klsoft/yii3-cms-admin-bootstrap5,1.0.0,,"This package provides the administrative part of the Yii3 CMS, which is built using the Bootstrap 5 framework"

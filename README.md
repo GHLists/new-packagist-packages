@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 10:19 UTC
+## Latest list — 2026-12-06 11:20 UTC
 
-New packages created between 2026-12-06 09:19 UTC and 2026-12-06 10:19 UTC.
+New packages created between 2026-12-06 10:19 UTC and 2026-12-06 11:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T10-19-21-107857Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T11-20-16-725751Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 09:34:59 | [ekumanov/flarum-ext-side-threads](https://www.nuget.org/packages/ekumanov%2Fflarum-ext-side-threads) | v1.0.2 | ekumanov | Moves a member's replies into side threads, so the members who ignore them see… |
-| 2026-12-06 09:45:04 | [yangweijie/laravel-zero-ffmpeg](https://www.nuget.org/packages/yangweijie%2Flaravel-zero-ffmpeg) | v9.1.0 | yangweijie | FFMpeg for Laravel Zero: transcode, HLS, DASH, frames, waveforms and more, tune… |
-| 2026-12-06 10:00:55 | [openstudio/cms-bundle](https://www.nuget.org/packages/openstudio%2Fcms-bundle) | 1.0.0-alpha.2 |  | All-in-one CMS for Symfony applications: page tree, pages written from a brief… |
+| 2026-12-06 10:44:12 | [parad0x/nepal-address](https://www.nuget.org/packages/parad0x%2Fnepal-address) | v1.0.0 |  | Nepal administrative divisions and cascading municipality picker for Laravel. |
+| 2026-12-06 10:52:55 | [paymos/craft-commerce](https://www.nuget.org/packages/paymos%2Fcraft-commerce) | 1.0.1 | Paymos | Official Paymos stablecoin payment gateway for Craft Commerce 5.x (USDT, USDC,… |
+| 2026-12-06 11:04:50 | [rhyru9/waffle](https://www.nuget.org/packages/rhyru9%2Fwaffle) | 0.1.0 |  | Web Application Firewall untuk PHP: deteksi serangan per parameter (SQLi, XSS,… |
+| 2026-12-06 11:11:01 | [klsoft/yii3-cms-admin-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-admin-bootstrap5) | 1.0.0 |  | This package provides the administrative part of the Yii3 CMS, which is built u… |
 
 ## Data source
 
