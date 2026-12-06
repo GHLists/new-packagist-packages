@@ -15,15 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 07:20 UTC
+## Latest list — 2026-12-06 08:21 UTC
 
-New packages created between 2026-12-06 06:20 UTC and 2026-12-06 07:20 UTC.
+New packages created between 2026-12-06 07:20 UTC and 2026-12-06 08:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T07-20-01-719424Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T08-21-04-253786Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 06:53:29 | [marciopaiva/infinispan-symfony](https://www.nuget.org/packages/marciopaiva%2Finfinispan-symfony) | v0.1.0 |  | Symfony cache adapter, session handler and lock store, with a bundle, for Infin… |
+| 2026-12-06 07:24:05 | [adamjenkins/moodle-block_sitepet](https://www.nuget.org/packages/adamjenkins%2Fmoodle-block_sitepet) | v0.2.1 |  | A Moodle block for site administrators: a virtual pet whose health shows the si… |
 
 ## Data source
 
