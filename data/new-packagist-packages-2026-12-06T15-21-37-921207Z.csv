@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-06T14:31:15Z,controleonline/healthcheck-sdk,v1.0.0,Controle Online,"Controle Online healthcheck: standard JSON contract, endpoint (plain PHP and Symfony) and self-registration in the monitors."
+2026-12-06T14:48:10Z,pinga-api/pinga-laravel,v0.1.0,Pinga,"Integração Laravel oficial da Pinga — API de email transacional (pinga.api.br): service provider, facade e transporte de email."
+2026-12-06T14:49:16Z,sunmingyang/laravel-message-pusher,v0.1.0,,SSRF-safe Laravel notification channel and queued client for self-hosted message-pusher (Bark / WeCom / Email).
+2026-12-06T15:06:55Z,compertme/laravel-password-policy,v1.0.0,Hesham Ghoniem; CompertMe,"Laravel bridge for compertme/password-policy: a NIST SP 800-63B validation rule, config and translations."
+2026-12-06T15:19:01Z,nubos/starterkit,v1.78.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."

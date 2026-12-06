@@ -15,16 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 14:20 UTC
+## Latest list — 2026-12-06 15:21 UTC
 
-New packages created between 2026-12-06 13:22 UTC and 2026-12-06 14:20 UTC.
+New packages created between 2026-12-06 14:20 UTC and 2026-12-06 15:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T14-20-27-766985Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T15-21-37-921207Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 14:00:29 | [paymos/statamic-paymos](https://www.nuget.org/packages/paymos%2Fstatamic-paymos) | v1.0.0 | Paymos Labs | Official Paymos non-custodial stablecoin payment addon for Statamic (USDT, USDC… |
-| 2026-12-06 14:10:26 | [paymos/yii-paymos](https://www.nuget.org/packages/paymos%2Fyii-paymos) | v1.0.0 | Paymos Labs | Official Paymos non-custodial stablecoin payment extension for Yii Framework (U… |
+| 2026-12-06 14:31:15 | [controleonline/healthcheck-sdk](https://www.nuget.org/packages/controleonline%2Fhealthcheck-sdk) | v1.0.0 | Controle Online | Controle Online healthcheck: standard JSON contract, endpoint (plain PHP and Sy… |
+| 2026-12-06 14:48:10 | [pinga-api/pinga-laravel](https://www.nuget.org/packages/pinga-api%2Fpinga-laravel) | v0.1.0 | Pinga | Integração Laravel oficial da Pinga — API de email transacional (pinga.api.br):… |
+| 2026-12-06 14:49:16 | [sunmingyang/laravel-message-pusher](https://www.nuget.org/packages/sunmingyang%2Flaravel-message-pusher) | v0.1.0 |  | SSRF-safe Laravel notification channel and queued client for self-hosted messag… |
+| 2026-12-06 15:06:55 | [compertme/laravel-password-policy](https://www.nuget.org/packages/compertme%2Flaravel-password-policy) | v1.0.0 | Hesham Ghoniem; CompertMe | Laravel bridge for compertme/password-policy: a NIST SP 800-63B validation rule… |
+| 2026-12-06 15:19:01 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.78.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
 
 ## Data source
 
