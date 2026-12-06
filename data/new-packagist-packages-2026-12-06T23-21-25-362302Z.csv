@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-06T22:22:27Z,floor9design/laravel-json-api-tools,1.0.0,Rick Morice,An easy to use set of JSON:API tools for the Laravel framework
+2026-12-06T22:32:01Z,axvi/wiretap-laravel,v0.1.1,axvi,"Laravel event collector for Wiretap, a self-hosted application inspector and monitoring tool"
+2026-12-06T22:32:49Z,bangpound/sns,v0.1.0,Benjamin J Doherty,AWS SNS webhook integration for Symfony Webhook and RemoteEvent components
+2026-12-06T22:50:24Z,bangpound/bloomerang-api-client,v0.1.0,Benjamin J Doherty,A client for the Bloomerang API.
+2026-12-06T23:03:42Z,arknox/arknox,v12.75.0,,The skeleton application for the Arknox Framework.
+2026-12-06T23:03:42Z,arknox/framework,v12.75.0,,"The Arknox Framework: full-stack PHP with a native machine-code compiler, turbo server and built-in AI SEO."
+2026-12-06T23:15:51Z,fundrik/core,v1.0.0,Denis Yanchevskiy,Core library for the Fundrik fundraising solution

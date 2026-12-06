@@ -15,15 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 22:21 UTC
+## Latest list — 2026-12-06 23:21 UTC
 
-New packages created between 2026-12-06 21:21 UTC and 2026-12-06 22:21 UTC.
+New packages created between 2026-12-06 22:21 UTC and 2026-12-06 23:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T22-21-58-195911Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T23-21-25-362302Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 22:09:49 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.81.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-06 22:22:27 | [floor9design/laravel-json-api-tools](https://www.nuget.org/packages/floor9design%2Flaravel-json-api-tools) | 1.0.0 | Rick Morice | An easy to use set of JSON:API tools for the Laravel framework |
+| 2026-12-06 22:32:01 | [axvi/wiretap-laravel](https://www.nuget.org/packages/axvi%2Fwiretap-laravel) | v0.1.1 | axvi | Laravel event collector for Wiretap, a self-hosted application inspector and mo… |
+| 2026-12-06 22:32:49 | [bangpound/sns](https://www.nuget.org/packages/bangpound%2Fsns) | v0.1.0 | Benjamin J Doherty | AWS SNS webhook integration for Symfony Webhook and RemoteEvent components |
+| 2026-12-06 22:50:24 | [bangpound/bloomerang-api-client](https://www.nuget.org/packages/bangpound%2Fbloomerang-api-client) | v0.1.0 | Benjamin J Doherty | A client for the Bloomerang API. |
+| 2026-12-06 23:03:42 | [arknox/arknox](https://www.nuget.org/packages/arknox%2Farknox) | v12.75.0 |  | The skeleton application for the Arknox Framework. |
+| 2026-12-06 23:03:42 | [arknox/framework](https://www.nuget.org/packages/arknox%2Fframework) | v12.75.0 |  | The Arknox Framework: full-stack PHP with a native machine-code compiler, turbo… |
+| 2026-12-06 23:15:51 | [fundrik/core](https://www.nuget.org/packages/fundrik%2Fcore) | v1.0.0 | Denis Yanchevskiy | Core library for the Fundrik fundraising solution |
 
 ## Data source
 
