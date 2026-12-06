@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-06T17:28:57Z,texyla/texyla,v1.0.0,,Universal Texy! editor and preview library.
+2026-12-06T17:31:32Z,ktulchu/yii2-temporal-analytics,v1.1.0,,Declarative historical state analytics for Yii2 and PostgreSQL
+2026-12-06T17:32:50Z,eznix86/laravel-computer,v0.1.0,Bruno Bernard,"Give AI agents a computer: one API for sandboxes, WebAssembly Linux, SSH servers, containers, cloud machines and pods."
+2026-12-06T17:50:46Z,css-inline/css-inline,0.26.0,,High-performance library for inlining CSS into HTML 'style' attributes
+2026-12-06T17:57:15Z,nubos/starterkit,v1.79.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
