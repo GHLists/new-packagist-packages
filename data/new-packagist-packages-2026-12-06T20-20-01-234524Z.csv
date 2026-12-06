@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-06T19:26:11Z,kerustudio/laravel-whatsapp-flows-crypto,v1.0.0,Keru Studios; Derrick Obedgiu,"Laravel middleware, responses, commands and testing helpers for WhatsApp Flows data endpoint encryption."
+2026-12-06T19:34:02Z,nubos/starterkit,v1.80.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-06T19:37:20Z,shoplygg/shoply-php,v0.12.10,,"Shoply's API from your own server: every route as a method, safe retries, pages, checking webhooks, and OAuth for apps."
+2026-12-06T19:53:53Z,abdur-rahaman/laravel-app-installer,v0.1.0-beta.1,Abdur Rahaman,"A production-ready, modern Laravel application installer with license verification, modular migration support, and secure installation locking for commercial Laravel applications."
