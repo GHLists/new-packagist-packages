@@ -15,19 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 16:21 UTC
+## Latest list — 2026-12-06 17:20 UTC
 
-New packages created between 2026-12-06 15:21 UTC and 2026-12-06 16:21 UTC.
+New packages created between 2026-12-06 16:21 UTC and 2026-12-06 17:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T16-21-32-003527Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T17-20-02-078542Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 15:33:12 | [yurba/cmf](https://www.nuget.org/packages/yurba%2Fcmf) | 1.1.2 | Yurba Studio | YurbaCMF: a lightweight, dependency-free auto-CRUD content management framework… |
-| 2026-12-06 15:43:12 | [rnc/tiktok-shop](https://www.nuget.org/packages/rnc%2Ftiktok-shop) | v0.1.0 | Roumane & Companies (R&C) | SDK PHP pour l'API Partner TikTok Shop : signature HMAC-SHA256 et verification… |
-| 2026-12-06 16:06:51 | [mohamed-haroun/laravel-zid](https://www.nuget.org/packages/mohamed-haroun%2Flaravel-zid) | v0.1.0 | Mohamed Haroun | Laravel client for the Zid (زد) store API: OAuth, products, orders, customers a… |
-| 2026-12-06 16:10:14 | [muradcade/laravel_peek](https://www.nuget.org/packages/muradcade%2Flaravel_peek) | v1.0.1 | Murad Cade | Send debug output from Laravel/PHP to the Peek desktop app |
-| 2026-12-06 16:15:13 | [octoverse-id/octonomy-php](https://www.nuget.org/packages/octoverse-id%2Foctonomy-php) | v2.0.0 |  | Official PHP SDK for Octonomy — multi-tenant tag management and taxonomy servic… |
+| 2026-12-06 17:05:57 | [vivace-project/migrator](https://www.nuget.org/packages/vivace-project%2Fmigrator) | v1.0.0 | Vivace contributors | Sonata to Vivace Migration Tool |
 
 ## Data source
 
