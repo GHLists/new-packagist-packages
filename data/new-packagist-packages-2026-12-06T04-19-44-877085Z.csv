@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-06T03:44:53Z,wyverent/wyverent,v1.99.99,,
+2026-12-06T03:46:53Z,pharaonic/laravel-tags,13.0.0,Moamen Eltouny (Raggi),"Polymorphic tags for Laravel Eloquent models: types, normalized names, aliases, merging, search and bulk operations, with database-enforced identity."
+2026-12-06T04:00:18Z,loyaltte/loyaltte-php,v0.1.0,,"Loyaltte server SDK for PHP: record bills and returns, look up customers, send events, sign customers in and verify webhooks."
+2026-12-06T04:09:45Z,sanvalabs/eloquent-slug,v1.0.0,Sanvalabs,Generate unique slugs for Eloquent models automatically.
