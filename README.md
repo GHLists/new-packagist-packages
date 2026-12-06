@@ -15,17 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 12:22 UTC
+## Latest list — 2026-12-06 13:22 UTC
 
-New packages created between 2026-12-06 11:20 UTC and 2026-12-06 12:22 UTC.
+New packages created between 2026-12-06 12:22 UTC and 2026-12-06 13:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-06T12-22-02-70745Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-06T13-22-57-377683Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 11:28:54 | [klsoft/yii3-cms-site-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-site-bootstrap5) | 1.0.0 |  | The package provides a website built using the Bootstrap 5 framework and manage… |
-| 2026-12-06 11:39:11 | [ecomdev-uz/laravel-webhook-idempotency](https://www.nuget.org/packages/ecomdev-uz%2Flaravel-webhook-idempotency) | v1.0.0 | Shokhrukh Ruziev | Laravel adapter for ecomdev-uz/webhook-idempotency providing database and Redis… |
-| 2026-12-06 12:07:11 | [kraenzle-ritter/format-validation](https://www.nuget.org/packages/kraenzle-ritter%2Fformat-validation) | v0.1.1 | Kraenzle & Ritter | Is a file what it says, and intact? Format validation and characteristics for d… |
+| 2026-12-06 12:33:10 | [sergeybruhin/laravel-telegram-gate](https://www.nuget.org/packages/sergeybruhin%2Flaravel-telegram-gate) | v0.1.2 |  | Shared Telegram transport and bot routing for Laravel storefronts |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-06T12:33:10Z,sergeybruhin/laravel-telegram-gate,v0.1.2,,Shared Telegram transport and bot routing for Laravel storefronts
