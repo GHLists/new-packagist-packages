@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-07T14:25:17Z,broker-api/broker-api,3.0.0,,Broker API client
+2026-12-07T14:37:05Z,yveskhalil556/launchpad,v1.0.0,yveskhalil556,"A web install wizard for Laravel apps: requirements, .env, automatic database creation, a live installation screen (key, migrations, seeders, storage link), admin account and install lock."
+2026-12-07T14:45:11Z,jooservices/reporter,v1.0.0,Viet Vu,"Framework-neutral PHP report service: definitions and lazy rows to CSV, JSONL, XLSX, ODS and PDF through replaceable exporters, engines, templates and file stores."
+2026-12-07T14:58:00Z,caoimhinjones/laravel-geometry,v1.0.0,Thai-Son Le; Jimmy Puckett,Wrapper over the geoPHP Class to make it integrate with Laravel better.
+2026-12-07T15:06:30Z,ogzcnozdmr/captcher,v1.0.1,Oğuzcan Özdemir,"Framework-agnostic, secure image CAPTCHA generator and validator for PHP."

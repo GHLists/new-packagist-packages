@@ -15,17 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 14:20 UTC
+## Latest list — 2026-12-07 15:20 UTC
 
-New packages created between 2026-12-07 13:19 UTC and 2026-12-07 14:20 UTC.
+New packages created between 2026-12-07 14:20 UTC and 2026-12-07 15:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T14-20-55-651147Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T15-20-34-89091Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 13:34:07 | [nn-framework/nn-framework](https://www.nuget.org/packages/nn-framework%2Fnn-framework) | v1.0.0 |  | Lightweight neural network framework for PHP |
-| 2026-12-07 13:49:43 | [klsoft/yii3-cms-site-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-site-bootstrap5) | 1.0.0 |  | The package provides a website built using the Bootstrap 5 framework and manage… |
-| 2026-12-07 14:12:26 | [stockwerk2/craft-site-inventory](https://www.nuget.org/packages/stockwerk2%2Fcraft-site-inventory) | 1.0.0 | Stockwerk2 | Craft CMS 3, 4 and 5: registers the site with a receiving service, proves its d… |
+| 2026-12-07 14:25:17 | [broker-api/broker-api](https://www.nuget.org/packages/broker-api%2Fbroker-api) | 3.0.0 |  | Broker API client |
+| 2026-12-07 14:37:05 | [yveskhalil556/launchpad](https://www.nuget.org/packages/yveskhalil556%2Flaunchpad) | v1.0.0 | yveskhalil556 | A web install wizard for Laravel apps: requirements, .env, automatic database c… |
+| 2026-12-07 14:45:11 | [jooservices/reporter](https://www.nuget.org/packages/jooservices%2Freporter) | v1.0.0 | Viet Vu | Framework-neutral PHP report service: definitions and lazy rows to CSV, JSONL,… |
+| 2026-12-07 14:58:00 | [caoimhinjones/laravel-geometry](https://www.nuget.org/packages/caoimhinjones%2Flaravel-geometry) | v1.0.0 | Thai-Son Le; Jimmy Puckett | Wrapper over the geoPHP Class to make it integrate with Laravel better. |
+| 2026-12-07 15:06:30 | [ogzcnozdmr/captcher](https://www.nuget.org/packages/ogzcnozdmr%2Fcaptcher) | v1.0.1 | Oğuzcan Özdemir | Framework-agnostic, secure image CAPTCHA generator and validator for PHP. |
 
 ## Data source
 
