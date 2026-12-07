@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 16:20 UTC
+## Latest list — 2026-12-07 17:20 UTC
 
-New packages created between 2026-12-07 15:20 UTC and 2026-12-07 16:20 UTC.
+New packages created between 2026-12-07 16:20 UTC and 2026-12-07 17:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T16-20-12-027531Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T17-20-16-416047Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 15:29:36 | [kariricode/queue](https://www.nuget.org/packages/kariricode%2Fqueue) | v4.0.0 | Walmir Silva | Job queue for PHP 8.4: drivers for memory and Redis, a middleware pipeline, fib… |
-| 2026-12-07 15:37:38 | [fixroom/sdk](https://www.nuget.org/packages/fixroom%2Fsdk) | 0.1.1 |  | Send a PHP app's logs and errors to a Fixroom project, with Monolog and Laravel… |
-| 2026-12-07 15:47:44 | [infrangible/m2-import-catalog-category](https://www.nuget.org/packages/infrangible%2Fm2-import-catalog-category) | 1.0.0 | Andreas Knollmann | Technical groundwork for imports of categories: updates existing categories wit… |
-| 2026-12-07 15:55:59 | [survos/ai-reducto-platform](https://www.nuget.org/packages/survos%2Fai-reducto-platform) | 2.47.5 | Tac Tacelosky; Symfony Commun… | Reducto document parsing (PDF and image OCR with layout) as a Symfony AI platfo… |
-| 2026-12-07 15:57:25 | [usualtool/ut-video](https://www.nuget.org/packages/usualtool%2Fut-video) | v1.0 |  | UT Framework AI video engine: props in, Motion Canvas headless render out |
+| 2026-12-07 16:23:19 | [nguyenthuan2412/ryu-router](https://www.nuget.org/packages/nguyenthuan2412%2Fryu-router) | v1.0.0 | nguyenthuan2412 | The fastest compiled HTTP router for PHP: routes are generated into native PHP… |
+| 2026-12-07 16:24:31 | [adachsoft/workflow-step-notification](https://www.nuget.org/packages/adachsoft%2Fworkflow-step-notification) | v0.1.0 | Arkadiusz Adach | A workflow step that dispatches notifications through an application-provided d… |
+| 2026-12-07 16:26:41 | [compressor-app/compressor-php](https://www.nuget.org/packages/compressor-app%2Fcompressor-php) | v0.1.0 | Compressor | Official PHP SDK for the Compressor API: compress, convert and resize images, v… |
+| 2026-12-07 16:26:50 | [compressor-app/compressor-laravel](https://www.nuget.org/packages/compressor-app%2Fcompressor-laravel) | v0.1.0 | Compressor | Official Laravel package for the Compressor API: compress, convert and resize i… |
 
 ## Data source
 
