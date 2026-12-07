@@ -15,32 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 20:21 UTC
+## Latest list — 2026-12-07 21:21 UTC
 
-New packages created between 2026-12-07 18:21 UTC and 2026-12-07 20:21 UTC.
+New packages created between 2026-12-07 20:21 UTC and 2026-12-07 21:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T20-21-35-349813Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T21-21-31-026334Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 18:30:50 | [ivmia/totp](https://www.nuget.org/packages/ivmia%2Ftotp) | v1.1.0 | Ivmia Teknoloji | Time-based one-time passwords (RFC 6238) in one file, no dependencies. |
-| 2026-12-07 18:51:57 | [mjkhajeh/wp-updater](https://www.nuget.org/packages/mjkhajeh%2Fwp-updater) | v1.2.0.0 | MohammadJafar Khajeh | A lightweight WordPress library for checking plugin and theme updates from a co… |
-| 2026-12-07 18:55:54 | [ondrejmirtes/nightwatch-bundle](https://www.nuget.org/packages/ondrejmirtes%2Fnightwatch-bundle) | 0.1.0 | Ondřej Mirtes | Laravel Nightwatch monitoring for Symfony applications: requests, commands, que… |
-| 2026-12-07 18:59:00 | [adt/docker-binaries](https://www.nuget.org/packages/adt%2Fdocker-binaries) | v4.0.0 | Apps Dev Team | Binaries executing commands in docker containers |
-| 2026-12-07 19:10:27 | [dpezer/silverstripe-site-health](https://www.nuget.org/packages/dpezer%2Fsilverstripe-site-health) | 1.0.0 | Darjan Pezer | Site Health screen for Silverstripe CMS 6: status checks with a health score an… |
-| 2026-12-07 19:18:35 | [assetfeed/drupal-ai-detector](https://www.nuget.org/packages/assetfeed%2Fdrupal-ai-detector) | v0.1.0 |  | A CKEditor 5 button for Drupal that checks the text for AI-written passages wit… |
-| 2026-12-07 19:18:35 | [assetfeed/kirby-ai-detector](https://www.nuget.org/packages/assetfeed%2Fkirby-ai-detector) | v0.1.0 |  | Check for AI writing in the Kirby Panel with the AssetFeed AI content detector.… |
-| 2026-12-07 19:18:35 | [assetfeed/statamic-ai-detector](https://www.nuget.org/packages/assetfeed%2Fstatamic-ai-detector) | v0.1.0 |  | A Check for AI writing button in the Statamic Bard toolbar. Marks likely AI-wri… |
-| 2026-12-07 19:23:49 | [janrikv/backlane](https://www.nuget.org/packages/janrikv%2Fbacklane) | v1.0.0 |  | A dependency-free WordPress background job queue. |
-| 2026-12-07 19:45:46 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.85.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-07 19:48:03 | [gembaticket/sdk](https://www.nuget.org/packages/gembaticket%2Fsdk) | v1.0.0 | GEMBA EOOD | GembaTicket Catalog API for PHP — events, categories, places and the feed, with… |
-| 2026-12-07 19:59:09 | [kinetis/event-sourcing](https://www.nuget.org/packages/kinetis%2Fevent-sourcing) | v1.0.0 | Alon Noy | Event-sourced aggregates for Kinetis: an EventSauce message and aggregate repos… |
-| 2026-12-07 20:04:48 | [kabinet/rbac](https://www.nuget.org/packages/kabinet%2Frbac) | v0.1.0 |  | Roles and permissions for kabinet: permissions made from the panel's resources,… |
-| 2026-12-07 20:04:53 | [kabinet/audit](https://www.nuget.org/packages/kabinet%2Faudit) | v0.1.0 |  | Audit log for kabinet: who changed which record, when and what, on the core's p… |
-| 2026-12-07 20:05:17 | [kabinet/rbac-laravel](https://www.nuget.org/packages/kabinet%2Frbac-laravel) | v0.1.0 |  | kabinet/rbac on Laravel: roles in the app's database, the roles and admins reso… |
-| 2026-12-07 20:05:22 | [kabinet/audit-laravel](https://www.nuget.org/packages/kabinet%2Faudit-laravel) | v0.1.0 |  | kabinet/audit on Laravel: its events in the app's database, through the query b… |
-| 2026-12-07 20:18:51 | [mattsqd/drupal-env-lando](https://www.nuget.org/packages/mattsqd%2Fdrupal-env-lando) | 3.0.0 | mattsqd | Use Lando with the Drupal Env project. |
-| 2026-12-07 20:20:44 | [mattsqd/drupal-env-ddev](https://www.nuget.org/packages/mattsqd%2Fdrupal-env-ddev) | 3.0.0 | mattsqd | Use DDEV with the Drupal Env project. |
+| 2026-12-07 20:22:49 | [nandordudas/plumber-php](https://www.nuget.org/packages/nandordudas%2Fplumber-php) | v0.1.0 | Nandor Dudas | A small, strictly typed PHP 8.5 micro-framework: attribute routing, middleware,… |
+| 2026-12-07 20:30:06 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.86.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-07 20:44:03 | [bulko/bulko-mailer](https://www.nuget.org/packages/bulko%2Fbulko-mailer) | v0.1.0 | Bulko | Symfony Mailer transport and Laravel mail driver for the Bulko SMTP relay (smtp… |
+| 2026-12-07 21:01:11 | [almt-labs/pulsar-messenger-bundle](https://www.nuget.org/packages/almt-labs%2Fpulsar-messenger-bundle) | v1.0.0 | Daniel Backes | Symfony Messenger transport for Apache Pulsar |
+| 2026-12-07 21:03:50 | [neotrendy/neotrendy-wp-smtp](https://www.nuget.org/packages/neotrendy%2Fneotrendy-wp-smtp) | v0.4.0 | Neotrendy s. r. o. | Sends WordPress email through SMTP configured with constants in wp-config.php.… |
+| 2026-12-07 21:05:24 | [gesnovasalud/filament-theme](https://www.nuget.org/packages/gesnovasalud%2Ffilament-theme) | v1.0.0 | Alvaro Torres | Filament theme for GesNova Salud: blue sidebar and compact desktop density. |
+| 2026-12-07 21:06:09 | [tylercaptcha/tyler-captcha](https://www.nuget.org/packages/tylercaptcha%2Ftyler-captcha) | v0.1.0 |  | Server-side verification for Tyler Captcha, the invisible captcha. |
+| 2026-12-07 21:07:33 | [fkrzski/laravel-mcp-ops](https://www.nuget.org/packages/fkrzski%2Flaravel-mcp-ops) | 0.1.0 | Filip Krzyżanowski | Read-only MCP tools that let an AI agent diagnose a Laravel app — log entries,… |
+| 2026-12-07 21:13:38 | [jasperweyne/unwasm](https://www.nuget.org/packages/jasperweyne%2Funwasm) | v0.1.0 | Jasper Weyne | Transpile WebAssembly to PHP and run it |
 
 ## Data source
 

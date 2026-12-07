@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-07T20:22:49Z,nandordudas/plumber-php,v0.1.0,Nandor Dudas,"A small, strictly typed PHP 8.5 micro-framework: attribute routing, middleware, autowiring, FrankenPHP worker mode"
+2026-12-07T20:30:06Z,nubos/starterkit,v1.86.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-07T20:44:03Z,bulko/bulko-mailer,v0.1.0,Bulko,Symfony Mailer transport and Laravel mail driver for the Bulko SMTP relay (smtp.bulko.io): bulko+smtp://USER:PASS@default
+2026-12-07T21:01:11Z,almt-labs/pulsar-messenger-bundle,v1.0.0,Daniel Backes,Symfony Messenger transport for Apache Pulsar
+2026-12-07T21:03:50Z,neotrendy/neotrendy-wp-smtp,v0.4.0,Neotrendy s. r. o.,"Sends WordPress email through SMTP configured with constants in wp-config.php. No settings screen, no password in the database."
+2026-12-07T21:05:24Z,gesnovasalud/filament-theme,v1.0.0,Alvaro Torres,Filament theme for GesNova Salud: blue sidebar and compact desktop density.
+2026-12-07T21:06:09Z,tylercaptcha/tyler-captcha,v0.1.0,,"Server-side verification for Tyler Captcha, the invisible captcha."
+2026-12-07T21:07:33Z,fkrzski/laravel-mcp-ops,0.1.0,Filip Krzyżanowski,"Read-only MCP tools that let an AI agent diagnose a Laravel app — log entries, exceptions, scheduled tasks, health, Horizon queues and requests, with personal data masked."
+2026-12-07T21:13:38Z,jasperweyne/unwasm,v0.1.0,Jasper Weyne,Transpile WebAssembly to PHP and run it
