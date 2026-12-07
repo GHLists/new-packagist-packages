@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 01:19 UTC
+## Latest list — 2026-12-07 02:19 UTC
 
-New packages created between 2026-12-07 00:20 UTC and 2026-12-07 01:19 UTC.
+New packages created between 2026-12-07 01:19 UTC and 2026-12-07 02:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T01-19-40-496693Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T02-19-24-088879Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 00:21:05 | [marjuanm/phpexcel-legacy](https://www.nuget.org/packages/marjuanm%2Fphpexcel-legacy) | V0.1.1 | marjuanm; Maarten Balliauw; M… | PHPExcel Legacy - Fork maintained for PHP 8+ compatibility |
-| 2026-12-07 00:42:35 | [kariricode/orm](https://www.nuget.org/packages/kariricode%2Form) | v5.0.0 |  | KaririCode ORM — PHP 8.4 Data Mapper: readonly entities, Unit of Work with opti… |
-| 2026-12-07 01:02:58 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.82.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-07 01:04:24 | [kariricode/normalizer](https://www.nuget.org/packages/kariricode%2Fnormalizer) | v3.2.0 | Walmir Silva | Bidirectional normalization for PHP 8.4: 17 rules that write dates, enums, UUID… |
-| 2026-12-07 01:05:10 | [zenithcms/zenith](https://www.nuget.org/packages/zenithcms%2Fzenith) | v0.1.0 | Subhash | Zenith CMS: an open-source content management system built on ZiraPHP, with the… |
+| 2026-12-07 01:26:17 | [floor9design/laravel-json-api-auth](https://www.nuget.org/packages/floor9design%2Flaravel-json-api-auth) | 1.0.1 | Rick Morice | Add easy to use JSON:API based authentication in the Laravel framework |
+| 2026-12-07 01:29:08 | [clause-eight/ato-redact](https://www.nuget.org/packages/clause-eight%2Fato-redact) | v0.2.0 |  | Masks EU personal data in log records at runtime, confirmed by check digits. Mo… |
+| 2026-12-07 01:59:42 | [alibabacloud/agenthitldata-20260810](https://www.nuget.org/packages/alibabacloud%2Fagenthitldata-20260810) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud AgentHITLData (20260810) SDK Library for PHP |
+| 2026-12-07 02:15:01 | [stougeiro/app](https://www.nuget.org/packages/stougeiro%2Fapp) | v0.1.0 | stougeiro | A small PHP 8.3 modular application foundation for shared hosting. |
 
 ## Data source
 
