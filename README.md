@@ -15,22 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 22:22 UTC
+## Latest list — 2026-12-07 23:22 UTC
 
-New packages created between 2026-12-07 21:21 UTC and 2026-12-07 22:22 UTC.
+New packages created between 2026-12-07 22:22 UTC and 2026-12-07 23:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T22-22-12-271609Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T23-22-23-705048Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 21:24:18 | [tarkontech/sivarcart](https://www.nuget.org/packages/tarkontech%2Fsivarcart) | v0.1.0 | Ronald Miranda | Tienda en linea para comercios de El Salvador |
-| 2026-12-07 21:28:24 | [bulko/mautic-bulko-bundle](https://www.nuget.org/packages/bulko%2Fmautic-bulko-bundle) | v1.0.0 | Bulko | Bulko SMTP relay for Mautic: adds the bulko+smtp mailer transport (smtp.bulko.i… |
-| 2026-12-07 21:29:09 | [deva7mad/laravel-couriers-eg](https://www.nuget.org/packages/deva7mad%2Flaravel-couriers-eg) | v0.1.1 | Ahmad Elkenany | Couriers that deliver in Egypt behind one Laravel interface: Bosta, J&T, SideUp… |
-| 2026-12-07 21:31:02 | [rapira/opentelemetry](https://www.nuget.org/packages/rapira%2Fopentelemetry) | 0.1.0 | Aleksei Gagarin | OpenTelemetry PHP SDK span exporter and header propagation getter for Rapira |
-| 2026-12-07 21:31:22 | [nicodeboer/laravel-keycloak](https://www.nuget.org/packages/nicodeboer%2Flaravel-keycloak) | v0.1.0 | Nico de Boer | Complete Keycloak integration for Laravel: OIDC web login with PKCE, stateless… |
-| 2026-12-07 21:36:02 | [lekoala/kaly-db](https://www.nuget.org/packages/lekoala%2Fkaly-db) | 0.1.0 |  | A small, strict PDO companion for native SQL and simple CRUD |
-| 2026-12-07 21:39:27 | [mapsight/pulp-laravel](https://www.nuget.org/packages/mapsight%2Fpulp-laravel) | v1.0.0 | Paul Golmann | Runs Pulp jobs from Laravel: scheduler, queue, Artisan commands as jobs, run hi… |
-| 2026-12-07 21:39:31 | [mapsight/pulp-jobs](https://www.nuget.org/packages/mapsight%2Fpulp-jobs) | v1.0.0 | Paul Golmann | Named, scheduled Pulp jobs with run history, pause/resume and console commands… |
+| 2026-12-07 22:49:21 | [mapsight/pulp-trias](https://www.nuget.org/packages/mapsight%2Fpulp-trias) | v1.0.0 | Paul Golmann | VDV 431 TRIAS 1.2 XML request builders, response parser, and Pulp parse step fo… |
+| 2026-12-07 23:02:10 | [menqz/ckeditor](https://www.nuget.org/packages/menqz%2Fckeditor) | v1.0.1 | menqz-admin | Integrate CKEDITOR into MenqzAdmin |
+| 2026-12-07 23:06:44 | [ping-localhost/path-composer-plugin-lib](https://www.nuget.org/packages/ping-localhost%2Fpath-composer-plugin-lib) | v1.0.0 |  | Publish vendor_dir and base_dir as constants |
+| 2026-12-07 23:12:00 | [kartinov/moodleartisan](https://www.nuget.org/packages/kartinov%2Fmoodleartisan) | v0.1.0 | Dimche Kartinov | Artisan-style CLI plugin scaffolding framework for Moodle 5.3+ LTS with Laravel… |
 
 ## Data source
 
