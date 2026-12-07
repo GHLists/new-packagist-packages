@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-07T13:34:07Z,nn-framework/nn-framework,v1.0.0,,Lightweight neural network framework for PHP
+2026-12-07T13:49:43Z,klsoft/yii3-cms-site-bootstrap5,1.0.0,,The package provides a website built using the Bootstrap 5 framework and managed by Yii3 CMS
+2026-12-07T14:12:26Z,stockwerk2/craft-site-inventory,1.0.0,Stockwerk2,"Craft CMS 3, 4 and 5: registers the site with a receiving service, proves its domain and sends a signed daily report of the site's inventory."

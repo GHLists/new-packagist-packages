@@ -15,20 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 13:19 UTC
+## Latest list — 2026-12-07 14:20 UTC
 
-New packages created between 2026-12-07 12:20 UTC and 2026-12-07 13:19 UTC.
+New packages created between 2026-12-07 13:19 UTC and 2026-12-07 14:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T13-19-22-86994Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T14-20-55-651147Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 12:28:02 | [plancaliber/flarum-imperial-scale](https://www.nuget.org/packages/plancaliber%2Fflarum-imperial-scale) | v1.0.0 | Clara Sutton | US residential imperial floor plan sheet scale (1/4"=1'-0" / 1/8"=1'-0") and 20… |
-| 2026-12-07 12:30:28 | [marketcanopy/sdk](https://www.nuget.org/packages/marketcanopy%2Fsdk) | v0.1.1 |  | PHP client for the Market Canopy API, generated with Kiota. |
-| 2026-12-07 12:36:23 | [ssulima/filament-sso](https://www.nuget.org/packages/ssulima%2Ffilament-sso) | v0.1.0 | Sebastian Sulima | Universal multi-provider OIDC single sign-on plugin for Filament panels. |
-| 2026-12-07 12:41:34 | [muensmedia/filament-news-feed](https://www.nuget.org/packages/muensmedia%2Ffilament-news-feed) | 0.9.0 | Josef Brennecke | This package adds a news feed to any Filament dashboard, allowing you to inform… |
-| 2026-12-07 13:03:25 | [omeka-s-contrib/omeka-s-cli-extension](https://www.nuget.org/packages/omeka-s-contrib%2Fomeka-s-cli-extension) | v0.1.0 | Frederic Lamsens | Interfaces for omeka-s-cli extension commands: commands an Omeka S module adds… |
-| 2026-12-07 13:18:21 | [ismailnakkar/laravel-throttled-requests](https://www.nuget.org/packages/ismailnakkar%2Flaravel-throttled-requests) | v0.1.0 | Ismail Nakkar | Friendly answers to Laravel's throttled requests: a form goes back with its inp… |
+| 2026-12-07 13:34:07 | [nn-framework/nn-framework](https://www.nuget.org/packages/nn-framework%2Fnn-framework) | v1.0.0 |  | Lightweight neural network framework for PHP |
+| 2026-12-07 13:49:43 | [klsoft/yii3-cms-site-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-site-bootstrap5) | 1.0.0 |  | The package provides a website built using the Bootstrap 5 framework and manage… |
+| 2026-12-07 14:12:26 | [stockwerk2/craft-site-inventory](https://www.nuget.org/packages/stockwerk2%2Fcraft-site-inventory) | 1.0.0 | Stockwerk2 | Craft CMS 3, 4 and 5: registers the site with a receiving service, proves its d… |
 
 ## Data source
 
