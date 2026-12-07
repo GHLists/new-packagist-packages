@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-07T17:23:13Z,ytgov/yg-drupal-feedback,1.0.0,,"The Government of Yukon ""Feedback as a service"" link for Drupal, as a block."
+2026-12-07T17:45:19Z,umohpyro/nuvion,v0.1.0,,Unofficial PHP client for the Nuvion API. Runs on shared hosting: no dependencies beyond json and hash.
+2026-12-07T17:49:26Z,nubos/starterkit,v1.83.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-07T17:54:13Z,arabikit/laravel-hijri,v1.0.0,Mohamed Haroun,"Umm al-Qura (Hijri) dates for Laravel: conversion both ways, Carbon casts, a validation rule, and month lengths from ICU's table instead of a hand-written one."
+2026-12-07T18:05:59Z,pwsdotru/tg-markdown-parser,1.0.0,Aleksandr Novikov,Library for parse Telegram posts and messages for restore markdown

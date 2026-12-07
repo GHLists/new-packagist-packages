@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 17:20 UTC
+## Latest list — 2026-12-07 18:21 UTC
 
-New packages created between 2026-12-07 16:20 UTC and 2026-12-07 17:20 UTC.
+New packages created between 2026-12-07 17:20 UTC and 2026-12-07 18:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T17-20-16-416047Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T18-21-20-222595Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 16:23:19 | [nguyenthuan2412/ryu-router](https://www.nuget.org/packages/nguyenthuan2412%2Fryu-router) | v1.0.0 | nguyenthuan2412 | The fastest compiled HTTP router for PHP: routes are generated into native PHP… |
-| 2026-12-07 16:24:31 | [adachsoft/workflow-step-notification](https://www.nuget.org/packages/adachsoft%2Fworkflow-step-notification) | v0.1.0 | Arkadiusz Adach | A workflow step that dispatches notifications through an application-provided d… |
-| 2026-12-07 16:26:41 | [compressor-app/compressor-php](https://www.nuget.org/packages/compressor-app%2Fcompressor-php) | v0.1.0 | Compressor | Official PHP SDK for the Compressor API: compress, convert and resize images, v… |
-| 2026-12-07 16:26:50 | [compressor-app/compressor-laravel](https://www.nuget.org/packages/compressor-app%2Fcompressor-laravel) | v0.1.0 | Compressor | Official Laravel package for the Compressor API: compress, convert and resize i… |
+| 2026-12-07 17:23:13 | [ytgov/yg-drupal-feedback](https://www.nuget.org/packages/ytgov%2Fyg-drupal-feedback) | 1.0.0 |  | The Government of Yukon "Feedback as a service" link for Drupal, as a block. |
+| 2026-12-07 17:45:19 | [umohpyro/nuvion](https://www.nuget.org/packages/umohpyro%2Fnuvion) | v0.1.0 |  | Unofficial PHP client for the Nuvion API. Runs on shared hosting: no dependenci… |
+| 2026-12-07 17:49:26 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.83.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-07 17:54:13 | [arabikit/laravel-hijri](https://www.nuget.org/packages/arabikit%2Flaravel-hijri) | v1.0.0 | Mohamed Haroun | Umm al-Qura (Hijri) dates for Laravel: conversion both ways, Carbon casts, a va… |
+| 2026-12-07 18:05:59 | [pwsdotru/tg-markdown-parser](https://www.nuget.org/packages/pwsdotru%2Ftg-markdown-parser) | 1.0.0 | Aleksandr Novikov | Library for parse Telegram posts and messages for restore markdown |
 
 ## Data source
 
