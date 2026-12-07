@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 07:20 UTC
+## Latest list — 2026-12-07 08:19 UTC
 
-New packages created between 2026-12-07 06:20 UTC and 2026-12-07 07:20 UTC.
+New packages created between 2026-12-07 07:20 UTC and 2026-12-07 08:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T07-20-35-776896Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T08-19-52-392128Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 06:49:02 | [maya719/app-ads](https://www.nuget.org/packages/maya719%2Fapp-ads) | v1.0.1 | Maya719 | Database-backed, API-managed app-ads.txt for Laravel, served dynamically at /ap… |
-| 2026-12-07 06:49:37 | [lying/vo-mapper](https://www.nuget.org/packages/lying%2Fvo-mapper) | v1.0.1 |  | A Hyperf component that maps #[Vo] annotated DTOs to and from arrays or JSON. |
+| 2026-12-07 07:54:35 | [xloid/sdk](https://www.nuget.org/packages/xloid%2Fsdk) | v0.1.0 |  | Official Xloid SDK for PHP - Login with Xloid (OAuth 2.0 / OIDC + PKCE) and Xlo… |
+| 2026-12-07 08:08:12 | [se7enxweb/sevenx-themes-react](https://www.nuget.org/packages/se7enxweb%2Fsevenx-themes-react) | v0.0.1.0 | 7x | 7x Themes : React - the design react_media for Exponential 6: the media design… |
 
 ## Data source
 

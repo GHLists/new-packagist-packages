@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-07T07:54:35Z,xloid/sdk,v0.1.0,,Official Xloid SDK for PHP - Login with Xloid (OAuth 2.0 / OIDC + PKCE) and Xloid Public APIs Client
+2026-12-07T08:08:12Z,se7enxweb/sevenx-themes-react,v0.0.1.0,7x,"7x Themes : React - the design react_media for Exponential 6: the media design rendered by React (server-side rendering in Node.js plus hydration in the browser), with its data from the Exponential API contract. Falls back to the PHP media design when the Node.js service is down."
