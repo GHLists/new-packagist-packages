@@ -15,20 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 12:20 UTC
+## Latest list — 2026-12-07 13:19 UTC
 
-New packages created between 2026-12-07 11:18 UTC and 2026-12-07 12:20 UTC.
+New packages created between 2026-12-07 12:20 UTC and 2026-12-07 13:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T12-20-52-307766Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T13-19-22-86994Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 11:19:25 | [survos/docent-bundle](https://www.nuget.org/packages/survos%2Fdocent-bundle) | 2.47.4 |  | A docent for story-contract (story.v1) documents: tours, exhibits and photo sto… |
-| 2026-12-07 11:32:15 | [mirror-and-mountain/aeris-foundations](https://www.nuget.org/packages/mirror-and-mountain%2Faeris-foundations) | v1.0.0-beta.1 |  | Extensible Laravel foundations for the Aeris site management portal. |
-| 2026-12-07 11:32:29 | [51degrees/fiftyone.pipeline.translation](https://www.nuget.org/packages/51degrees%2Ffiftyone.pipeline.translation) | 4.6.2 | 51Degrees Engineering | Generic translation engine for the 51Degrees Pipeline API. Translates upstream… |
-| 2026-12-07 11:39:10 | [make-web/yii2-turnstile](https://www.nuget.org/packages/make-web%2Fyii2-turnstile) | v1.0.0 | make-web | Cloudflare Turnstile CAPTCHA for Yii 2: form widget, model validator and server… |
-| 2026-12-07 11:56:24 | [adachsoft/workflow-step-ai-agent](https://www.nuget.org/packages/adachsoft%2Fworkflow-step-ai-agent) | v0.1.0 | Arkadiusz Adach | AI agent and prompt-template steps for AdachSoft Workflow |
-| 2026-12-07 12:07:43 | [yu-dev/language-uk_ua](https://www.nuget.org/packages/yu-dev%2Flanguage-uk_ua) | v1.0.0 | Yuriy Akishin | Ukrainian (uk_UA) language pack for Magento 2: complete storefront translation… |
+| 2026-12-07 12:28:02 | [plancaliber/flarum-imperial-scale](https://www.nuget.org/packages/plancaliber%2Fflarum-imperial-scale) | v1.0.0 | Clara Sutton | US residential imperial floor plan sheet scale (1/4"=1'-0" / 1/8"=1'-0") and 20… |
+| 2026-12-07 12:30:28 | [marketcanopy/sdk](https://www.nuget.org/packages/marketcanopy%2Fsdk) | v0.1.1 |  | PHP client for the Market Canopy API, generated with Kiota. |
+| 2026-12-07 12:36:23 | [ssulima/filament-sso](https://www.nuget.org/packages/ssulima%2Ffilament-sso) | v0.1.0 | Sebastian Sulima | Universal multi-provider OIDC single sign-on plugin for Filament panels. |
+| 2026-12-07 12:41:34 | [muensmedia/filament-news-feed](https://www.nuget.org/packages/muensmedia%2Ffilament-news-feed) | 0.9.0 | Josef Brennecke | This package adds a news feed to any Filament dashboard, allowing you to inform… |
+| 2026-12-07 13:03:25 | [omeka-s-contrib/omeka-s-cli-extension](https://www.nuget.org/packages/omeka-s-contrib%2Fomeka-s-cli-extension) | v0.1.0 | Frederic Lamsens | Interfaces for omeka-s-cli extension commands: commands an Omeka S module adds… |
+| 2026-12-07 13:18:21 | [ismailnakkar/laravel-throttled-requests](https://www.nuget.org/packages/ismailnakkar%2Flaravel-throttled-requests) | v0.1.0 | Ismail Nakkar | Friendly answers to Laravel's throttled requests: a form goes back with its inp… |
 
 ## Data source
 

@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-07T12:28:02Z,plancaliber/flarum-imperial-scale,v1.0.0,Clara Sutton,"US residential imperial floor plan sheet scale (1/4""=1'-0"" / 1/8""=1'-0"") and 2021 IRC R311.7 stair clearance helper extension for Flarum home-building communities."
+2026-12-07T12:30:28Z,marketcanopy/sdk,v0.1.1,,"PHP client for the Market Canopy API, generated with Kiota."
+2026-12-07T12:36:23Z,ssulima/filament-sso,v0.1.0,Sebastian Sulima,Universal multi-provider OIDC single sign-on plugin for Filament panels.
+2026-12-07T12:41:34Z,muensmedia/filament-news-feed,0.9.0,Josef Brennecke,"This package adds a news feed to any Filament dashboard, allowing you to inform your users of recent updates, upcoming maintenance or other interesting things they should know about."
+2026-12-07T13:03:25Z,omeka-s-contrib/omeka-s-cli-extension,v0.1.0,Frederic Lamsens,Interfaces for omeka-s-cli extension commands: commands an Omeka S module adds to omeka-s-cli
+2026-12-07T13:18:21Z,ismailnakkar/laravel-throttled-requests,v0.1.0,Ismail Nakkar,"Friendly answers to Laravel's throttled requests: a form goes back with its input and the wait in words, JSON gets the same message, the 429 page gets it too."
