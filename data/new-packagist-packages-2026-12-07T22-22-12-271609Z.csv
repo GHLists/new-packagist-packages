@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-07T21:24:18Z,tarkontech/sivarcart,v0.1.0,Ronald Miranda,Tienda en linea para comercios de El Salvador
+2026-12-07T21:28:24Z,bulko/mautic-bulko-bundle,v1.0.0,Bulko,"Bulko SMTP relay for Mautic: adds the bulko+smtp mailer transport (smtp.bulko.io) to Mautic 5, 6 and 7 email settings."
+2026-12-07T21:29:09Z,deva7mad/laravel-couriers-eg,v0.1.1,Ahmad Elkenany,"Couriers that deliver in Egypt behind one Laravel interface: Bosta, J&T, SideUp, Fincart, Speedaf, iMile, Naqel, DHL, FedEx, UPS, Aramex and more. Smart routing with fallback, config-only carriers, status learning, rate cards, signed webhooks."
+2026-12-07T21:31:02Z,rapira/opentelemetry,0.1.0,Aleksei Gagarin,OpenTelemetry PHP SDK span exporter and header propagation getter for Rapira
+2026-12-07T21:31:22Z,nicodeboer/laravel-keycloak,v0.1.0,Nico de Boer,"Complete Keycloak integration for Laravel: OIDC web login with PKCE, stateless JWT API guard, roles & scopes, token exchange, user provisioning, multi-tenancy via Keycloak Organizations and an Admin API client."
+2026-12-07T21:36:02Z,lekoala/kaly-db,0.1.0,,"A small, strict PDO companion for native SQL and simple CRUD"
+2026-12-07T21:39:27Z,mapsight/pulp-laravel,v1.0.0,Paul Golmann,"Runs Pulp jobs from Laravel: scheduler, queue, Artisan commands as jobs, run history in the database."
+2026-12-07T21:39:31Z,mapsight/pulp-jobs,v1.0.0,Paul Golmann,"Named, scheduled Pulp jobs with run history, pause/resume and console commands that work standalone, with systemd timers, Laravel and Symfony."

@@ -15,23 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 21:21 UTC
+## Latest list — 2026-12-07 22:22 UTC
 
-New packages created between 2026-12-07 20:21 UTC and 2026-12-07 21:21 UTC.
+New packages created between 2026-12-07 21:21 UTC and 2026-12-07 22:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T21-21-31-026334Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T22-22-12-271609Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 20:22:49 | [nandordudas/plumber-php](https://www.nuget.org/packages/nandordudas%2Fplumber-php) | v0.1.0 | Nandor Dudas | A small, strictly typed PHP 8.5 micro-framework: attribute routing, middleware,… |
-| 2026-12-07 20:30:06 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.86.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-07 20:44:03 | [bulko/bulko-mailer](https://www.nuget.org/packages/bulko%2Fbulko-mailer) | v0.1.0 | Bulko | Symfony Mailer transport and Laravel mail driver for the Bulko SMTP relay (smtp… |
-| 2026-12-07 21:01:11 | [almt-labs/pulsar-messenger-bundle](https://www.nuget.org/packages/almt-labs%2Fpulsar-messenger-bundle) | v1.0.0 | Daniel Backes | Symfony Messenger transport for Apache Pulsar |
-| 2026-12-07 21:03:50 | [neotrendy/neotrendy-wp-smtp](https://www.nuget.org/packages/neotrendy%2Fneotrendy-wp-smtp) | v0.4.0 | Neotrendy s. r. o. | Sends WordPress email through SMTP configured with constants in wp-config.php.… |
-| 2026-12-07 21:05:24 | [gesnovasalud/filament-theme](https://www.nuget.org/packages/gesnovasalud%2Ffilament-theme) | v1.0.0 | Alvaro Torres | Filament theme for GesNova Salud: blue sidebar and compact desktop density. |
-| 2026-12-07 21:06:09 | [tylercaptcha/tyler-captcha](https://www.nuget.org/packages/tylercaptcha%2Ftyler-captcha) | v0.1.0 |  | Server-side verification for Tyler Captcha, the invisible captcha. |
-| 2026-12-07 21:07:33 | [fkrzski/laravel-mcp-ops](https://www.nuget.org/packages/fkrzski%2Flaravel-mcp-ops) | 0.1.0 | Filip Krzyżanowski | Read-only MCP tools that let an AI agent diagnose a Laravel app — log entries,… |
-| 2026-12-07 21:13:38 | [jasperweyne/unwasm](https://www.nuget.org/packages/jasperweyne%2Funwasm) | v0.1.0 | Jasper Weyne | Transpile WebAssembly to PHP and run it |
+| 2026-12-07 21:24:18 | [tarkontech/sivarcart](https://www.nuget.org/packages/tarkontech%2Fsivarcart) | v0.1.0 | Ronald Miranda | Tienda en linea para comercios de El Salvador |
+| 2026-12-07 21:28:24 | [bulko/mautic-bulko-bundle](https://www.nuget.org/packages/bulko%2Fmautic-bulko-bundle) | v1.0.0 | Bulko | Bulko SMTP relay for Mautic: adds the bulko+smtp mailer transport (smtp.bulko.i… |
+| 2026-12-07 21:29:09 | [deva7mad/laravel-couriers-eg](https://www.nuget.org/packages/deva7mad%2Flaravel-couriers-eg) | v0.1.1 | Ahmad Elkenany | Couriers that deliver in Egypt behind one Laravel interface: Bosta, J&T, SideUp… |
+| 2026-12-07 21:31:02 | [rapira/opentelemetry](https://www.nuget.org/packages/rapira%2Fopentelemetry) | 0.1.0 | Aleksei Gagarin | OpenTelemetry PHP SDK span exporter and header propagation getter for Rapira |
+| 2026-12-07 21:31:22 | [nicodeboer/laravel-keycloak](https://www.nuget.org/packages/nicodeboer%2Flaravel-keycloak) | v0.1.0 | Nico de Boer | Complete Keycloak integration for Laravel: OIDC web login with PKCE, stateless… |
+| 2026-12-07 21:36:02 | [lekoala/kaly-db](https://www.nuget.org/packages/lekoala%2Fkaly-db) | 0.1.0 |  | A small, strict PDO companion for native SQL and simple CRUD |
+| 2026-12-07 21:39:27 | [mapsight/pulp-laravel](https://www.nuget.org/packages/mapsight%2Fpulp-laravel) | v1.0.0 | Paul Golmann | Runs Pulp jobs from Laravel: scheduler, queue, Artisan commands as jobs, run hi… |
+| 2026-12-07 21:39:31 | [mapsight/pulp-jobs](https://www.nuget.org/packages/mapsight%2Fpulp-jobs) | v1.0.0 | Paul Golmann | Named, scheduled Pulp jobs with run history, pause/resume and console commands… |
 
 ## Data source
 
