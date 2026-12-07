@@ -15,16 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 00:20 UTC
+## Latest list — 2026-12-07 01:19 UTC
 
-New packages created between 2026-12-06 23:21 UTC and 2026-12-07 00:20 UTC.
+New packages created between 2026-12-07 00:20 UTC and 2026-12-07 01:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T00-20-36-072182Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T01-19-40-496693Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-06 23:31:35 | [clouduxe/clouduxe-php](https://www.nuget.org/packages/clouduxe%2Fclouduxe-php) | v1.0.0 |  | The Clouduxe API for PHP: typed models, automatic idempotency keys and retries,… |
-| 2026-12-07 00:12:22 | [kevinkaske/pooch](https://www.nuget.org/packages/kevinkaske%2Fpooch) | v1.0.0 | Kevin Kaske | A simple lightweight MVC PHP framework |
+| 2026-12-07 00:21:05 | [marjuanm/phpexcel-legacy](https://www.nuget.org/packages/marjuanm%2Fphpexcel-legacy) | V0.1.1 | marjuanm; Maarten Balliauw; M… | PHPExcel Legacy - Fork maintained for PHP 8+ compatibility |
+| 2026-12-07 00:42:35 | [kariricode/orm](https://www.nuget.org/packages/kariricode%2Form) | v5.0.0 |  | KaririCode ORM — PHP 8.4 Data Mapper: readonly entities, Unit of Work with opti… |
+| 2026-12-07 01:02:58 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.82.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-07 01:04:24 | [kariricode/normalizer](https://www.nuget.org/packages/kariricode%2Fnormalizer) | v3.2.0 | Walmir Silva | Bidirectional normalization for PHP 8.4: 17 rules that write dates, enums, UUID… |
+| 2026-12-07 01:05:10 | [zenithcms/zenith](https://www.nuget.org/packages/zenithcms%2Fzenith) | v0.1.0 | Subhash | Zenith CMS: an open-source content management system built on ZiraPHP, with the… |
 
 ## Data source
 
