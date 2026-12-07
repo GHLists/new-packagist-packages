@@ -15,17 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 03:20 UTC
+## Latest list — 2026-12-07 04:21 UTC
 
-New packages created between 2026-12-07 02:19 UTC and 2026-12-07 03:20 UTC.
+New packages created between 2026-12-07 03:20 UTC and 2026-12-07 04:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T03-20-14-537574Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T04-21-51-209734Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 02:28:55 | [libarea/blog](https://www.nuget.org/packages/libarea%2Fblog) | v0.1 | Evgeny Konchik | Blog / mini-CMS built on the HLEB2 framework: Twig themes, EditorJS editor, plu… |
-| 2026-12-07 02:34:24 | [latticelog/latticelog](https://www.nuget.org/packages/latticelog%2Flatticelog) | v0.1.0-alpha.1 |  | LatticeLog SDK for PHP: structured logs to a local durable spool, shipped to la… |
-| 2026-12-07 02:47:24 | [tacticmedia/aurora-dsql-dbal](https://www.nuget.org/packages/tacticmedia%2Faurora-dsql-dbal) | 1.0.1 |  | Doctrine DBAL platform and schema manager for Amazon Aurora DSQL. |
+| 2026-12-07 04:15:05 | [xormania/php-xor](https://www.nuget.org/packages/xormania%2Fphp-xor) | 0.1.0 | xormania | Configurable Symfony AI and development tooling: Mago static analysis, Serena M… |
 
 ## Data source
 

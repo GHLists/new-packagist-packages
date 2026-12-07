@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-07T04:15:05Z,xormania/php-xor,0.1.0,xormania,"Configurable Symfony AI and development tooling: Mago static analysis, Serena MCP/LSP, headless browser diagnostics, and profiler/Maker/Mate workflows."
