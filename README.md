@@ -15,15 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 04:21 UTC
+## Latest list — 2026-12-07 05:20 UTC
 
-New packages created between 2026-12-07 03:20 UTC and 2026-12-07 04:21 UTC.
+New packages created between 2026-12-07 04:21 UTC and 2026-12-07 05:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T04-21-51-209734Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T05-20-43-29226Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 04:15:05 | [xormania/php-xor](https://www.nuget.org/packages/xormania%2Fphp-xor) | 0.1.0 | xormania | Configurable Symfony AI and development tooling: Mago static analysis, Serena M… |
+| 2026-12-07 04:55:42 | [impulsemail/impulsemail-php](https://www.nuget.org/packages/impulsemail%2Fimpulsemail-php) | v0.1.0 | Practical Objects, LLC dba Im… | Official zero-dependency PHP 8.1+ SDK for the ImpulseMail HTTP API and signed w… |
 
 ## Data source
 

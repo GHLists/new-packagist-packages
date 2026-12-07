@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-07T04:55:42Z,impulsemail/impulsemail-php,v0.1.0,"Practical Objects, LLC dba Impulse Hosting",Official zero-dependency PHP 8.1+ SDK for the ImpulseMail HTTP API and signed webhooks.
