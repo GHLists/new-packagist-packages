@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 06:20 UTC
+## Latest list — 2026-12-07 07:20 UTC
 
-New packages created between 2026-12-07 05:20 UTC and 2026-12-07 06:20 UTC.
+New packages created between 2026-12-07 06:20 UTC and 2026-12-07 07:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T06-20-12-216013Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T07-20-35-776896Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 05:55:49 | [dyver/sylius-dyver-plugin](https://www.nuget.org/packages/dyver%2Fsylius-dyver-plugin) | v0.1.1 |  | Connects a Sylius store to Dyver: AI product data enrichment, written back to t… |
+| 2026-12-07 06:49:02 | [maya719/app-ads](https://www.nuget.org/packages/maya719%2Fapp-ads) | v1.0.1 | Maya719 | Database-backed, API-managed app-ads.txt for Laravel, served dynamically at /ap… |
+| 2026-12-07 06:49:37 | [lying/vo-mapper](https://www.nuget.org/packages/lying%2Fvo-mapper) | v1.0.1 |  | A Hyperf component that maps #[Vo] annotated DTOs to and from arrays or JSON. |
 
 ## Data source
 

@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-07T06:49:02Z,maya719/app-ads,v1.0.1,Maya719,"Database-backed, API-managed app-ads.txt for Laravel, served dynamically at /app-ads.txt."
+2026-12-07T06:49:37Z,lying/vo-mapper,v1.0.1,,A Hyperf component that maps #[Vo] annotated DTOs to and from arrays or JSON.
