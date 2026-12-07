@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-07T08:21:56Z,mosaickit/laravel,v1.0.0,,"Declarative REST API, OpenAPI contract and admin panel for Laravel, generated from a single resource definition."
+2026-12-07T08:39:52Z,hitsteps/contao-analytics,1.0.0,Hitsteps,Real-time visitor analytics and heatmaps for your Contao website.
+2026-12-07T08:50:46Z,sandritsch91/yii2-widget-yahe,1.0.0,Sandritsch91,Yii2 input widget for yahe (Yet Another HTML Editor): a dependency-free WYSIWYG editor
+2026-12-07T08:51:27Z,plancaliber/silverstripe-imperial-scale,v1.0.0,Clara Sutton,"US residential imperial floor plan sheet scale (1/4""=1'-0"" / 1/8""=1'-0""), 2021 IRC R311.7 stair, and IRC R310 egress helper module for Silverstripe 5."
+2026-12-07T08:51:30Z,plancaliber/contao-imperial-scale-bundle,v1.0.0,Clara Sutton,"US residential imperial floor plan sheet fit (1/4""=1'-0"" / 1/8""=1'-0"") and 2021 IRC space-planning clearance helper bundle for Contao 5."
+2026-12-07T08:55:43Z,novafonts/icons,1.0.0,,"1,400+ crisp 24x24 MIT SVG icons & Web Font kit for PHP & Laravel Blade"
+2026-12-07T09:01:36Z,nesravomigarbi/teste-de-cidadania-portugal,v1.0.0,Nesra Vomigarbi,"Portuguese nationality statistics (INE acquisitions 2008-2025, Eurostat 1998-2024, Central Registry 1995-2024, IRN applications 2020-2025), CIPLE A2 exam data and the 2026 citizenship test rules as CSV."

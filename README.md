@@ -15,16 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 08:19 UTC
+## Latest list — 2026-12-07 09:20 UTC
 
-New packages created between 2026-12-07 07:20 UTC and 2026-12-07 08:19 UTC.
+New packages created between 2026-12-07 08:19 UTC and 2026-12-07 09:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T08-19-52-392128Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T09-20-22-481875Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 07:54:35 | [xloid/sdk](https://www.nuget.org/packages/xloid%2Fsdk) | v0.1.0 |  | Official Xloid SDK for PHP - Login with Xloid (OAuth 2.0 / OIDC + PKCE) and Xlo… |
-| 2026-12-07 08:08:12 | [se7enxweb/sevenx-themes-react](https://www.nuget.org/packages/se7enxweb%2Fsevenx-themes-react) | v0.0.1.0 | 7x | 7x Themes : React - the design react_media for Exponential 6: the media design… |
+| 2026-12-07 08:21:56 | [mosaickit/laravel](https://www.nuget.org/packages/mosaickit%2Flaravel) | v1.0.0 |  | Declarative REST API, OpenAPI contract and admin panel for Laravel, generated f… |
+| 2026-12-07 08:39:52 | [hitsteps/contao-analytics](https://www.nuget.org/packages/hitsteps%2Fcontao-analytics) | 1.0.0 | Hitsteps | Real-time visitor analytics and heatmaps for your Contao website. |
+| 2026-12-07 08:50:46 | [sandritsch91/yii2-widget-yahe](https://www.nuget.org/packages/sandritsch91%2Fyii2-widget-yahe) | 1.0.0 | Sandritsch91 | Yii2 input widget for yahe (Yet Another HTML Editor): a dependency-free WYSIWYG… |
+| 2026-12-07 08:51:27 | [plancaliber/silverstripe-imperial-scale](https://www.nuget.org/packages/plancaliber%2Fsilverstripe-imperial-scale) | v1.0.0 | Clara Sutton | US residential imperial floor plan sheet scale (1/4"=1'-0" / 1/8"=1'-0"), 2021… |
+| 2026-12-07 08:51:30 | [plancaliber/contao-imperial-scale-bundle](https://www.nuget.org/packages/plancaliber%2Fcontao-imperial-scale-bundle) | v1.0.0 | Clara Sutton | US residential imperial floor plan sheet fit (1/4"=1'-0" / 1/8"=1'-0") and 2021… |
+| 2026-12-07 08:55:43 | [novafonts/icons](https://www.nuget.org/packages/novafonts%2Ficons) | 1.0.0 |  | 1,400+ crisp 24x24 MIT SVG icons & Web Font kit for PHP & Laravel Blade |
+| 2026-12-07 09:01:36 | [nesravomigarbi/teste-de-cidadania-portugal](https://www.nuget.org/packages/nesravomigarbi%2Fteste-de-cidadania-portugal) | v1.0.0 | Nesra Vomigarbi | Portuguese nationality statistics (INE acquisitions 2008-2025, Eurostat 1998-20… |
 
 ## Data source
 
