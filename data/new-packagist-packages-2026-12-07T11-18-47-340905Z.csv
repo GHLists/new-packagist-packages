@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-07T10:31:22Z,pharaonic/laravel-categories,13.0.1,Moamen Eltouny (Raggi),"Hierarchical, typed categories for any Laravel Eloquent model: a closure-table tree, ordering, a primary category, translations and slugs, with database-enforced integrity."
+2026-12-07T10:32:29Z,klsoft/yii3-cms-admin-bootstrap5,1.0.0,,"This package provides the administrative part of the Yii3 CMS, which is built using the Bootstrap 5 framework"
+2026-12-07T10:35:43Z,klsoft/yii3-cms-site-bootstrap5,1.0.0,,The package provides a website built using the Bootstrap 5 framework and managed by Yii3 CMS
+2026-12-07T10:51:56Z,pteal79/document-picker,1.0.0,Peter Teal,System document picker (UIDocumentPickerViewController) for NativePHP Mobile: pick files and get local paths back via an event
+2026-12-07T10:55:24Z,pteal79/bottom-tab-bar,1.0.0,Peter Teal,"Bottom tab bar with icons for NativePHP Mobile on iPad, where iPadOS otherwise shows a text-only tab bar at the top"
+2026-12-07T11:17:44Z,adachsoft/automation-workflow-run-action,v0.1.0,Arkadiusz Adach,Adds an asynchronous workflow launch action to automation schedules.
