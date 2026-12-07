@@ -15,19 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 15:20 UTC
+## Latest list — 2026-12-07 16:20 UTC
 
-New packages created between 2026-12-07 14:20 UTC and 2026-12-07 15:20 UTC.
+New packages created between 2026-12-07 15:20 UTC and 2026-12-07 16:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T15-20-34-89091Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T16-20-12-027531Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 14:25:17 | [broker-api/broker-api](https://www.nuget.org/packages/broker-api%2Fbroker-api) | 3.0.0 |  | Broker API client |
-| 2026-12-07 14:37:05 | [yveskhalil556/launchpad](https://www.nuget.org/packages/yveskhalil556%2Flaunchpad) | v1.0.0 | yveskhalil556 | A web install wizard for Laravel apps: requirements, .env, automatic database c… |
-| 2026-12-07 14:45:11 | [jooservices/reporter](https://www.nuget.org/packages/jooservices%2Freporter) | v1.0.0 | Viet Vu | Framework-neutral PHP report service: definitions and lazy rows to CSV, JSONL,… |
-| 2026-12-07 14:58:00 | [caoimhinjones/laravel-geometry](https://www.nuget.org/packages/caoimhinjones%2Flaravel-geometry) | v1.0.0 | Thai-Son Le; Jimmy Puckett | Wrapper over the geoPHP Class to make it integrate with Laravel better. |
-| 2026-12-07 15:06:30 | [ogzcnozdmr/captcher](https://www.nuget.org/packages/ogzcnozdmr%2Fcaptcher) | v1.0.1 | Oğuzcan Özdemir | Framework-agnostic, secure image CAPTCHA generator and validator for PHP. |
+| 2026-12-07 15:29:36 | [kariricode/queue](https://www.nuget.org/packages/kariricode%2Fqueue) | v4.0.0 | Walmir Silva | Job queue for PHP 8.4: drivers for memory and Redis, a middleware pipeline, fib… |
+| 2026-12-07 15:37:38 | [fixroom/sdk](https://www.nuget.org/packages/fixroom%2Fsdk) | 0.1.1 |  | Send a PHP app's logs and errors to a Fixroom project, with Monolog and Laravel… |
+| 2026-12-07 15:47:44 | [infrangible/m2-import-catalog-category](https://www.nuget.org/packages/infrangible%2Fm2-import-catalog-category) | 1.0.0 | Andreas Knollmann | Technical groundwork for imports of categories: updates existing categories wit… |
+| 2026-12-07 15:55:59 | [survos/ai-reducto-platform](https://www.nuget.org/packages/survos%2Fai-reducto-platform) | 2.47.5 | Tac Tacelosky; Symfony Commun… | Reducto document parsing (PDF and image OCR with layout) as a Symfony AI platfo… |
+| 2026-12-07 15:57:25 | [usualtool/ut-video](https://www.nuget.org/packages/usualtool%2Fut-video) | v1.0 |  | UT Framework AI video engine: props in, Motion Canvas headless render out |
 
 ## Data source
 

@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-07T15:29:36Z,kariricode/queue,v4.0.0,Walmir Silva,"Job queue for PHP 8.4: drivers for memory and Redis, a middleware pipeline, fiber workers, batches and dead letters."
+2026-12-07T15:37:38Z,fixroom/sdk,0.1.1,,"Send a PHP app's logs and errors to a Fixroom project, with Monolog and Laravel integrations."
+2026-12-07T15:47:44Z,infrangible/m2-import-catalog-category,1.0.0,Andreas Knollmann,Technical groundwork for imports of categories: updates existing categories with all their attributes and creates missing categories by name below a parent category.
+2026-12-07T15:55:59Z,survos/ai-reducto-platform,2.47.5,Tac Tacelosky; Symfony Community,Reducto document parsing (PDF and image OCR with layout) as a Symfony AI platform bridge
+2026-12-07T15:57:25Z,usualtool/ut-video,v1.0,,"UT Framework AI video engine: props in, Motion Canvas headless render out"
