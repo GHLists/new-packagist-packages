@@ -1,0 +1,12 @@
+created_at,package,version,author,description
+2026-12-07T09:24:30Z,sario/crud-datatable,v1.0.1,Sario,"Zero-jQuery, dual-theme (Tailwind Light/Dark & Bootstrap 5) Server-Side DataTable & AJAX Modal CRUD suite for Laravel with Yajra engine, exports, sticky columns, state persistence, inline 422 validation, and Livewire 3 support."
+2026-12-07T09:25:17Z,paymos/kirby-paymos,1.0.0,Paymos Labs,"Official Paymos custodial crypto payment gateway plugin for Kirby CMS — accept 4 stablecoins (USDT, USDC, USD1, DAI) and gold-backed XAUT across 13 mainnet networks."
+2026-12-07T09:25:23Z,libarea/blog,v0.2,Evgeny Konchik,"Blog / mini-CMS built on the HLEB2 framework: Twig themes, EditorJS editor, plugin system, threaded comments, WebP image processing, admin panel."
+2026-12-07T09:26:39Z,kabinet/core,v0.1.0,,"Build business applications in Rust, PHP or Go. Customize everything in Vue. The framework-free PHP core: declarative resources and pages served over the panel's JSON protocol, behind ports an adapter implements."
+2026-12-07T09:26:49Z,kabinet/laravel,v0.1.0,,"The kabinet core on Laravel: Eloquent, policies, the queue and the app's broadcasting behind its ports, and the panel's JSON API under /kabinet."
+2026-12-07T09:49:18Z,relay-php/relay,v1.22.0,,"Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Claude with presets, retries, fallback and RAG built in."
+2026-12-07T09:50:01Z,kitus/kitus-php,v0.1.0,QD Sols,"PHP SDK for the Kitus API — EU VAT (VIES) and French company (Sirene) checks, e-invoicing"
+2026-12-07T09:55:24Z,kraenzle-ritter/markdown-to-xml,v0.1.0,,"Configurable Markdown to XML (TEI, EAD 2002, EAD3) conversion on top of league/commonmark, extensible with project-specific constructs."
+2026-12-07T09:56:47Z,rayo-sms/rayo-sms-php-sdk,v1.0.0,Rayo SMS,Official PHP SDK for the Rayo SMS Gateway API
+2026-12-07T10:07:42Z,klehm/content-blocks-media,v1.6.0,Clément Muller,"Media library for ContentBlocks: pick a file already uploaded, with folders, alt text and the pages that use it."
+2026-12-07T10:07:59Z,klehm/content-blocks-seo,v1.6.0,Clément Muller,"On-page SEO audit for ContentBlocks — heading outline, alt text, link text and paragraph length, checked on the draft page from the builder."
