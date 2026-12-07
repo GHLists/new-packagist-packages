@@ -1,0 +1,19 @@
+created_at,package,version,author,description
+2026-12-07T18:30:50Z,ivmia/totp,v1.1.0,Ivmia Teknoloji,"Time-based one-time passwords (RFC 6238) in one file, no dependencies."
+2026-12-07T18:51:57Z,mjkhajeh/wp-updater,v1.2.0.0,MohammadJafar Khajeh,A lightweight WordPress library for checking plugin and theme updates from a configurable endpoint and running versioned migrations when products are updated.
+2026-12-07T18:55:54Z,ondrejmirtes/nightwatch-bundle,0.1.0,Ondřej Mirtes,"Laravel Nightwatch monitoring for Symfony applications: requests, commands, queries, jobs, scheduled tasks, exceptions, logs, mail, outgoing requests and users."
+2026-12-07T18:59:00Z,adt/docker-binaries,v4.0.0,Apps Dev Team,Binaries executing commands in docker containers
+2026-12-07T19:10:27Z,dpezer/silverstripe-site-health,1.0.0,Darjan Pezer,Site Health screen for Silverstripe CMS 6: status checks with a health score and recommendations
+2026-12-07T19:18:35Z,assetfeed/drupal-ai-detector,v0.1.0,,A CKEditor 5 button for Drupal that checks the text for AI-written passages with the AssetFeed AI content detector and marks them beside the text.
+2026-12-07T19:18:35Z,assetfeed/kirby-ai-detector,v0.1.0,,Check for AI writing in the Kirby Panel with the AssetFeed AI content detector. The API key stays on the server.
+2026-12-07T19:18:35Z,assetfeed/statamic-ai-detector,v0.1.0,,A Check for AI writing button in the Statamic Bard toolbar. Marks likely AI-written passages beside the text with the AssetFeed AI content detector and leaves the content untouched.
+2026-12-07T19:23:49Z,janrikv/backlane,v1.0.0,,A dependency-free WordPress background job queue.
+2026-12-07T19:45:46Z,nubos/starterkit,v1.85.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-07T19:48:03Z,gembaticket/sdk,v1.0.0,GEMBA EOOD,"GembaTicket Catalog API for PHP — events, categories, places and the feed, with ETag caching and cursor iteration."
+2026-12-07T19:59:09Z,kinetis/event-sourcing,v1.0.0,Alon Noy,"Event-sourced aggregates for Kinetis: an EventSauce message and aggregate repository over the non-blocking SQL clients of kinetis/persistence, appending a stream in one multi-row INSERT guarded by a unique version key, and dispatching each recorded event to Kinetis listeners in the same transaction."
+2026-12-07T20:04:48Z,kabinet/rbac,v0.1.0,,"Roles and permissions for kabinet: permissions made from the panel's resources, actions and pages, layered in front of the framework's policies. Framework-free; its roles are stored by an adapter (kabinet/rbac-laravel)."
+2026-12-07T20:04:53Z,kabinet/audit,v0.1.0,,"Audit log for kabinet: who changed which record, when and what, on the core's public hooks. Framework-free; its events are stored by an adapter (kabinet/audit-laravel, kabinet/audit-doctrine)."
+2026-12-07T20:05:17Z,kabinet/rbac-laravel,v0.1.0,,"kabinet/rbac on Laravel: roles in the app's database, the roles and admins resources, the panel's own users, kabinet:super-admin (auto-discovered, with migrations)."
+2026-12-07T20:05:22Z,kabinet/audit-laravel,v0.1.0,,"kabinet/audit on Laravel: its events in the app's database, through the query builder (auto-discovered, with a migration)."
+2026-12-07T20:18:51Z,mattsqd/drupal-env-lando,3.0.0,mattsqd,Use Lando with the Drupal Env project.
+2026-12-07T20:20:44Z,mattsqd/drupal-env-ddev,3.0.0,mattsqd,Use DDEV with the Drupal Env project.

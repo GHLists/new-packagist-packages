@@ -15,19 +15,32 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 18:21 UTC
+## Latest list — 2026-12-07 20:21 UTC
 
-New packages created between 2026-12-07 17:20 UTC and 2026-12-07 18:21 UTC.
+New packages created between 2026-12-07 18:21 UTC and 2026-12-07 20:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T18-21-20-222595Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T20-21-35-349813Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 17:23:13 | [ytgov/yg-drupal-feedback](https://www.nuget.org/packages/ytgov%2Fyg-drupal-feedback) | 1.0.0 |  | The Government of Yukon "Feedback as a service" link for Drupal, as a block. |
-| 2026-12-07 17:45:19 | [umohpyro/nuvion](https://www.nuget.org/packages/umohpyro%2Fnuvion) | v0.1.0 |  | Unofficial PHP client for the Nuvion API. Runs on shared hosting: no dependenci… |
-| 2026-12-07 17:49:26 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.83.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-07 17:54:13 | [arabikit/laravel-hijri](https://www.nuget.org/packages/arabikit%2Flaravel-hijri) | v1.0.0 | Mohamed Haroun | Umm al-Qura (Hijri) dates for Laravel: conversion both ways, Carbon casts, a va… |
-| 2026-12-07 18:05:59 | [pwsdotru/tg-markdown-parser](https://www.nuget.org/packages/pwsdotru%2Ftg-markdown-parser) | 1.0.0 | Aleksandr Novikov | Library for parse Telegram posts and messages for restore markdown |
+| 2026-12-07 18:30:50 | [ivmia/totp](https://www.nuget.org/packages/ivmia%2Ftotp) | v1.1.0 | Ivmia Teknoloji | Time-based one-time passwords (RFC 6238) in one file, no dependencies. |
+| 2026-12-07 18:51:57 | [mjkhajeh/wp-updater](https://www.nuget.org/packages/mjkhajeh%2Fwp-updater) | v1.2.0.0 | MohammadJafar Khajeh | A lightweight WordPress library for checking plugin and theme updates from a co… |
+| 2026-12-07 18:55:54 | [ondrejmirtes/nightwatch-bundle](https://www.nuget.org/packages/ondrejmirtes%2Fnightwatch-bundle) | 0.1.0 | Ondřej Mirtes | Laravel Nightwatch monitoring for Symfony applications: requests, commands, que… |
+| 2026-12-07 18:59:00 | [adt/docker-binaries](https://www.nuget.org/packages/adt%2Fdocker-binaries) | v4.0.0 | Apps Dev Team | Binaries executing commands in docker containers |
+| 2026-12-07 19:10:27 | [dpezer/silverstripe-site-health](https://www.nuget.org/packages/dpezer%2Fsilverstripe-site-health) | 1.0.0 | Darjan Pezer | Site Health screen for Silverstripe CMS 6: status checks with a health score an… |
+| 2026-12-07 19:18:35 | [assetfeed/drupal-ai-detector](https://www.nuget.org/packages/assetfeed%2Fdrupal-ai-detector) | v0.1.0 |  | A CKEditor 5 button for Drupal that checks the text for AI-written passages wit… |
+| 2026-12-07 19:18:35 | [assetfeed/kirby-ai-detector](https://www.nuget.org/packages/assetfeed%2Fkirby-ai-detector) | v0.1.0 |  | Check for AI writing in the Kirby Panel with the AssetFeed AI content detector.… |
+| 2026-12-07 19:18:35 | [assetfeed/statamic-ai-detector](https://www.nuget.org/packages/assetfeed%2Fstatamic-ai-detector) | v0.1.0 |  | A Check for AI writing button in the Statamic Bard toolbar. Marks likely AI-wri… |
+| 2026-12-07 19:23:49 | [janrikv/backlane](https://www.nuget.org/packages/janrikv%2Fbacklane) | v1.0.0 |  | A dependency-free WordPress background job queue. |
+| 2026-12-07 19:45:46 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.85.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-07 19:48:03 | [gembaticket/sdk](https://www.nuget.org/packages/gembaticket%2Fsdk) | v1.0.0 | GEMBA EOOD | GembaTicket Catalog API for PHP — events, categories, places and the feed, with… |
+| 2026-12-07 19:59:09 | [kinetis/event-sourcing](https://www.nuget.org/packages/kinetis%2Fevent-sourcing) | v1.0.0 | Alon Noy | Event-sourced aggregates for Kinetis: an EventSauce message and aggregate repos… |
+| 2026-12-07 20:04:48 | [kabinet/rbac](https://www.nuget.org/packages/kabinet%2Frbac) | v0.1.0 |  | Roles and permissions for kabinet: permissions made from the panel's resources,… |
+| 2026-12-07 20:04:53 | [kabinet/audit](https://www.nuget.org/packages/kabinet%2Faudit) | v0.1.0 |  | Audit log for kabinet: who changed which record, when and what, on the core's p… |
+| 2026-12-07 20:05:17 | [kabinet/rbac-laravel](https://www.nuget.org/packages/kabinet%2Frbac-laravel) | v0.1.0 |  | kabinet/rbac on Laravel: roles in the app's database, the roles and admins reso… |
+| 2026-12-07 20:05:22 | [kabinet/audit-laravel](https://www.nuget.org/packages/kabinet%2Faudit-laravel) | v0.1.0 |  | kabinet/audit on Laravel: its events in the app's database, through the query b… |
+| 2026-12-07 20:18:51 | [mattsqd/drupal-env-lando](https://www.nuget.org/packages/mattsqd%2Fdrupal-env-lando) | 3.0.0 | mattsqd | Use Lando with the Drupal Env project. |
+| 2026-12-07 20:20:44 | [mattsqd/drupal-env-ddev](https://www.nuget.org/packages/mattsqd%2Fdrupal-env-ddev) | 3.0.0 | mattsqd | Use DDEV with the Drupal Env project. |
 
 ## Data source
 
