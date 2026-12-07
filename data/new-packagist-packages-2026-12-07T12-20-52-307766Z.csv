@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-07T11:19:25Z,survos/docent-bundle,2.47.4,,"A docent for story-contract (story.v1) documents: tours, exhibits and photo stories as narrated picture shows, built as OTIO timelines for otio-bundle's player."
+2026-12-07T11:32:15Z,mirror-and-mountain/aeris-foundations,v1.0.0-beta.1,,Extensible Laravel foundations for the Aeris site management portal.
+2026-12-07T11:32:29Z,51degrees/fiftyone.pipeline.translation,4.6.2,51Degrees Engineering,"Generic translation engine for the 51Degrees Pipeline API. Translates upstream property values (plain, list or weighted-list) using locale keyed translation maps, resolving the locale from request evidence."
+2026-12-07T11:39:10Z,make-web/yii2-turnstile,v1.0.0,make-web,"Cloudflare Turnstile CAPTCHA for Yii 2: form widget, model validator and server-side verifier (PSR-18)"
+2026-12-07T11:56:24Z,adachsoft/workflow-step-ai-agent,v0.1.0,Arkadiusz Adach,AI agent and prompt-template steps for AdachSoft Workflow
+2026-12-07T12:07:43Z,yu-dev/language-uk_ua,v1.0.0,Yuriy Akishin,Ukrainian (uk_UA) language pack for Magento 2: complete storefront translation with a consistent glossary.
