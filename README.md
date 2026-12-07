@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 02:19 UTC
+## Latest list — 2026-12-07 03:20 UTC
 
-New packages created between 2026-12-07 01:19 UTC and 2026-12-07 02:19 UTC.
+New packages created between 2026-12-07 02:19 UTC and 2026-12-07 03:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T02-19-24-088879Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-07T03-20-14-537574Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 01:26:17 | [floor9design/laravel-json-api-auth](https://www.nuget.org/packages/floor9design%2Flaravel-json-api-auth) | 1.0.1 | Rick Morice | Add easy to use JSON:API based authentication in the Laravel framework |
-| 2026-12-07 01:29:08 | [clause-eight/ato-redact](https://www.nuget.org/packages/clause-eight%2Fato-redact) | v0.2.0 |  | Masks EU personal data in log records at runtime, confirmed by check digits. Mo… |
-| 2026-12-07 01:59:42 | [alibabacloud/agenthitldata-20260810](https://www.nuget.org/packages/alibabacloud%2Fagenthitldata-20260810) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud AgentHITLData (20260810) SDK Library for PHP |
-| 2026-12-07 02:15:01 | [stougeiro/app](https://www.nuget.org/packages/stougeiro%2Fapp) | v0.1.0 | stougeiro | A small PHP 8.3 modular application foundation for shared hosting. |
+| 2026-12-07 02:28:55 | [libarea/blog](https://www.nuget.org/packages/libarea%2Fblog) | v0.1 | Evgeny Konchik | Blog / mini-CMS built on the HLEB2 framework: Twig themes, EditorJS editor, plu… |
+| 2026-12-07 02:34:24 | [latticelog/latticelog](https://www.nuget.org/packages/latticelog%2Flatticelog) | v0.1.0-alpha.1 |  | LatticeLog SDK for PHP: structured logs to a local durable spool, shipped to la… |
+| 2026-12-07 02:47:24 | [tacticmedia/aurora-dsql-dbal](https://www.nuget.org/packages/tacticmedia%2Faurora-dsql-dbal) | 1.0.1 |  | Doctrine DBAL platform and schema manager for Amazon Aurora DSQL. |
 
 ## Data source
 

@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-07T02:28:55Z,libarea/blog,v0.1,Evgeny Konchik,"Blog / mini-CMS built on the HLEB2 framework: Twig themes, EditorJS editor, plugin system, threaded comments, WebP image processing, admin panel."
+2026-12-07T02:34:24Z,latticelog/latticelog,v0.1.0-alpha.1,,"LatticeLog SDK for PHP: structured logs to a local durable spool, shipped to latticelog-server. PSR-3, Monolog 3 and Laravel integrations."
+2026-12-07T02:47:24Z,tacticmedia/aurora-dsql-dbal,1.0.1,,Doctrine DBAL platform and schema manager for Amazon Aurora DSQL.
