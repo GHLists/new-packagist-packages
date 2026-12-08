@@ -1,0 +1,16 @@
+created_at,package,version,author,description
+2026-12-08T07:22:26Z,storeframe/module-cachepack,0.2.2,Laurentius Judhianto,"Profile-guided prefetching for uncached page performance on Magento 2 and Mage-OS, storefront and admin: cart, checkout, account, signed-in customers, first visits and the admin panel. Learns what each page type needs and loads it in one trip, instead of hundreds of small cache and database calls.…"
+2026-12-08T07:24:03Z,presttec/laravel-modules,1.0.1,PrestTEC,Package base for managing Laravel modules.
+2026-12-08T07:37:30Z,ifsnop/dted-php,v1.1.0,,"Reader for DTED (Digital Terrain Elevation Data) levels 0, 1 and 2: elevation lookup with bilinear interpolation and fallback between levels"
+2026-12-08T07:39:54Z,kraenzle-ritter/text-extraction,v0.1.0,Kraenzle & Ritter,"The text of archival masters for digital preservation and search: a PDF's text layer (pdftotext), plain text decoded by its recorded encoding, Office and OpenDocument files, OCR of scans and images (ocrmypdf sidecar, the master read only), line-end hyphenation joined."
+2026-12-08T07:44:38Z,catlyn/admin-ui-classic-bundle,v1.0.0-beta.2,Catlyn contributors; Pimcore GmbH (original Pimcore code),Catlyn classic admin UI bundle (fork of the Pimcore Admin UI Classic Bundle 1.7)
+2026-12-08T07:44:42Z,catlyn/catlyn,v1.0.0-beta.2,Catlyn contributors; Pimcore GmbH (original Pimcore code),Catlyn - open source PIM / MDM framework (fork of Pimcore 11.5)
+2026-12-08T07:45:01Z,catlyn/workspace-bundle,v1.0.0-beta.2,,"Modern, configurable product workspace for Catlyn"
+2026-12-08T07:45:05Z,catlyn/quill-bundle,v1.0.0-beta.2,Catlyn contributors; Pimcore GmbH (original Pimcore code),Catlyn Quill WYSIWYG editor bundle (fork of the Pimcore Quill Bundle 1.0)
+2026-12-08T07:49:39Z,adachsoft/job-offer-scraper-useme,v0.1.0,Arkadiusz Adach,Useme.com job offer scraper for job offer contracts.
+2026-12-08T07:58:28Z,denetorus/galaxy-db-migration-sqlite,v0.1.0,,SQLite implementation for GalaxyDBMigration.
+2026-12-08T07:58:47Z,herayafpm/ci-react,v1.0.0,Heraya,"Inertia.js v3/v2 server-side adapter, Vite integration, and React scaffolding for CodeIgniter 4."
+2026-12-08T08:08:35Z,faizdevs/tarsier-client-laravel,v1.0.0,,Plug-and-play Zero-Trust OAuth 2.1 & DPoP Client SDK for Laravel apps connecting to TarsierSSO.
+2026-12-08T08:13:42Z,reskyu/laravel-log-summary,v1.0.0,,Summarize and group duplicate Laravel log exceptions directly in your terminal.
+2026-12-08T08:14:23Z,catlyn/demo,v1.0.0-beta.2,,"Catlyn demo: a computer store with products, variants, categories and photos, to try Catlyn"
+2026-12-08T08:14:29Z,catlyn/skeleton,v1.0.0-beta.2,,Catlyn project skeleton: an empty Catlyn PIM / MDM application to start a project from
