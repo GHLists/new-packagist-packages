@@ -15,22 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 18:18 UTC
+## Latest list — 2026-12-08 19:22 UTC
 
-New packages created between 2026-12-08 17:19 UTC and 2026-12-08 18:18 UTC.
+New packages created between 2026-12-08 18:18 UTC and 2026-12-08 19:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-08T18-18-54-107015Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-08T19-22-19-18458Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-08 17:34:06 | [itxshakil/laravel-form-shield-filament](https://www.nuget.org/packages/itxshakil%2Flaravel-form-shield-filament) | v1.0.0 | Shakil Alam | A Filament panel plugin for Form Shield: review quarantined form submissions an… |
-| 2026-12-08 17:35:37 | [shankarg/laravel-salesforce](https://www.nuget.org/packages/shankarg%2Flaravel-salesforce) | v1.1.0 | Shankar Prakash G | A Laravel package for Salesforce API integration |
-| 2026-12-08 17:43:24 | [adachsoft/event-trigger-contracts](https://www.nuget.org/packages/adachsoft%2Fevent-trigger-contracts) | v0.1.0 | Arkadiusz Adach | Framework-agnostic contracts for event-driven triggers that run actions with du… |
-| 2026-12-08 17:47:16 | [shiwano/ggen](https://www.nuget.org/packages/shiwano%2Fggen) | v0.1.5 |  | Image, video, and audio generation on the local GPU |
-| 2026-12-08 17:58:45 | [adachsoft/mailbox-events](https://www.nuget.org/packages/adachsoft%2Fmailbox-events) | v0.1.0 | Arkadiusz Adach | Converts mailbox changes into events for event-trigger integrations. |
-| 2026-12-08 18:02:08 | [adachsoft/event-trigger](https://www.nuget.org/packages/adachsoft%2Fevent-trigger) | v0.1.0 | Arkadiusz Adach | Dispatches durable events to matching triggers and runs their actions with retr… |
-| 2026-12-08 18:03:26 | [adachsoft/event-trigger-json-file](https://www.nuget.org/packages/adachsoft%2Fevent-trigger-json-file) | v0.1.0 | Arkadiusz Adach | JSON file repositories for event-trigger: triggers, event inbox and deliveries… |
-| 2026-12-08 18:06:36 | [el-choco/subforums](https://www.nuget.org/packages/el-choco%2Fsubforums) | 0.1.0-beta.1 | el-choco | A theme-adaptive subforum overview with child categories and recent discussions… |
+| 2026-12-08 18:47:36 | [kiri4tanker/k4t.indexnow](https://www.nuget.org/packages/kiri4tanker%2Fk4t.indexnow) | v1.1.1 |  | Уведомления IndexNow об изменениях страниц инфоблоков 1С-Битрикс |
+| 2026-12-08 18:56:11 | [calmfox/neos-admin-invitation-package](https://www.nuget.org/packages/calmfox%2Fneos-admin-invitation-package) | v1.0.0 | Calmfox | Invite Neos CMS backend users by e-mail instead of handing out passwords: the i… |
+| 2026-12-08 18:59:03 | [masilia/ibexa-menus](https://www.nuget.org/packages/masilia%2Fibexa-menus) | 0.1.1 | MasiliaLabs | The menus of an Ibexa site, managed in the admin (a drag-and-drop tree, languag… |
+| 2026-12-08 19:09:55 | [idfocus/oauth2-http-client-jwt](https://www.nuget.org/packages/idfocus%2Foauth2-http-client-jwt) | v0.1.0 | Sebastiaan Veldhuisen | Private key JWT client authentication for benjaminfavre/oauth2-http-client, pow… |
 
 ## Data source
 

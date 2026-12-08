@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-08T18:47:36Z,kiri4tanker/k4t.indexnow,v1.1.1,,Уведомления IndexNow об изменениях страниц инфоблоков 1С-Битрикс
+2026-12-08T18:56:11Z,calmfox/neos-admin-invitation-package,v1.0.0,Calmfox,"Invite Neos CMS backend users by e-mail instead of handing out passwords: the invitee chooses their own name and a strong password, and administrators can send a password reset link."
+2026-12-08T18:59:03Z,masilia/ibexa-menus,0.1.1,MasiliaLabs,"The menus of an Ibexa site, managed in the admin (a drag-and-drop tree, language tabs, the content picker) and rendered as KnpMenu: a field type to put a content in a menu, an API, a Kaliop step, import/export and assistant capabilities"
+2026-12-08T19:09:55Z,idfocus/oauth2-http-client-jwt,v0.1.0,Sebastiaan Veldhuisen,"Private key JWT client authentication for benjaminfavre/oauth2-http-client, powered by lcobucci/jwt."
