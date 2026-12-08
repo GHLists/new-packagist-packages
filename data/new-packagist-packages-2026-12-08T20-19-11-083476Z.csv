@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-08T19:25:33Z,ghostchat-dev/craft-ghostchat,0.1.0,GhostChat,"Adds GhostChat live chat to your Craft site: a lightweight, privacy-first chat widget. Paste your Site ID and save."
+2026-12-08T19:44:49Z,yoha/afromessage-php,v1.0.1,,A PHP SDK for the AfroMessage SMS API
+2026-12-08T19:59:19Z,componenta/file-lock,v1.0.0,,Local file synchronization with explicit lock ownership and monotonic deadlines
+2026-12-08T20:05:05Z,componenta/cqrs-queue,v1.0.0,,"Explicit, allowlisted CQRS command publication and synchronous queue consumption."
+2026-12-08T20:05:05Z,componenta/filesystem-memory,v1.0.0,,Process-local reference filesystem adapter
+2026-12-08T20:05:05Z,componenta/middleware-legacy,v1.0.0,,Explicit single-pass and double-pass adapters for PSR-15 middleware
+2026-12-08T20:08:15Z,componenta/filesystem-local,v1.0.0,,Local filesystem adapter for trusted Linux storage roots
