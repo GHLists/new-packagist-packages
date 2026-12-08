@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-08T03:32:58Z,yaarpool/nativephp-install-referrer,v0.1.0,,"Where an Android install came from, for NativePHP Mobile: the Google Play Install Referrer and the Meta Install Referrer (Facebook and Instagram app ads), read once and kept on the phone."
+2026-12-08T03:45:28Z,sanvalabs/api-response,v1.0.0,Sanvalabs,"Consistent JSON responses for Laravel APIs, including validation errors and exceptions."
+2026-12-08T03:55:13Z,areskipeniche/intershield,v1.0.1,,Interface administrativa para CodeIgniter Shield com integração ao AuditLog
+2026-12-08T03:57:22Z,adachsoft/job-offer-storage-in-memory,v0.1.0,,In-memory storage implementation for job offer contracts.

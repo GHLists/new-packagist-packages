@@ -15,18 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 03:20 UTC
+## Latest list — 2026-12-08 04:20 UTC
 
-New packages created between 2026-12-08 02:19 UTC and 2026-12-08 03:20 UTC.
+New packages created between 2026-12-08 03:20 UTC and 2026-12-08 04:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-08T03-20-18-693428Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-08T04-20-36-456226Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-08 02:44:16 | [impulsewatch/impulsewatch-php](https://www.nuget.org/packages/impulsewatch%2Fimpulsewatch-php) | v1.0.0 | Practical Objects, LLC dba Im… | Official zero-dependency PHP 8.1+ SDK for ImpulseWatch uptime monitoring, cron… |
-| 2026-12-08 02:50:56 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v1.27.0 |  | Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Clau… |
-| 2026-12-08 02:54:31 | [tojike/workerman-kcp](https://www.nuget.org/packages/tojike%2Fworkerman-kcp) | v1.0.0 | tojike | Pure PHP resident-memory KCP networking framework for Workerman with Reed-Solom… |
-| 2026-12-08 03:10:28 | [ernestdefoe/teaser](https://www.nuget.org/packages/ernestdefoe%2Fteaser) | 1.0.0 | Ernest Defoe; Link Robins | Premium discussions show non-premium users the opening lines of the first post… |
+| 2026-12-08 03:32:58 | [yaarpool/nativephp-install-referrer](https://www.nuget.org/packages/yaarpool%2Fnativephp-install-referrer) | v0.1.0 |  | Where an Android install came from, for NativePHP Mobile: the Google Play Insta… |
+| 2026-12-08 03:45:28 | [sanvalabs/api-response](https://www.nuget.org/packages/sanvalabs%2Fapi-response) | v1.0.0 | Sanvalabs | Consistent JSON responses for Laravel APIs, including validation errors and exc… |
+| 2026-12-08 03:55:13 | [areskipeniche/intershield](https://www.nuget.org/packages/areskipeniche%2Fintershield) | v1.0.1 |  | Interface administrativa para CodeIgniter Shield com integração ao AuditLog |
+| 2026-12-08 03:57:22 | [adachsoft/job-offer-storage-in-memory](https://www.nuget.org/packages/adachsoft%2Fjob-offer-storage-in-memory) | v0.1.0 |  | In-memory storage implementation for job offer contracts. |
 
 ## Data source
 
