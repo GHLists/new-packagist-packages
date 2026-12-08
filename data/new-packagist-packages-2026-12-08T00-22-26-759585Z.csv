@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-07T23:41:12Z,urgesta/outline,1.0.0,,"A table of contents for Bard and Markdown fields, with stable heading ids so the links land."
+2026-12-07T23:41:12Z,urgesta/waypost,1.0.0,,"Redirects for Statamic: exact paths, wildcards and regular expressions, kept in a flat file per site."
+2026-12-07T23:48:04Z,google/cloud-agentregistryendpoint,v0.1.0,,Google Cloud Agent Registry Endpoint Client for PHP
+2026-12-07T23:48:04Z,google/cloud-universalledger,v0.1.0,,Google Cloud Universal Ledger Client for PHP
+2026-12-08T00:00:24Z,neotrendy/neotrendy-wp-mu-loader,v0.1.0,Neotrendy s. r. o.,Loads Neotrendy WordPress must-use plugins installed by Composer into subfolders of wp-content/mu-plugins/ and shows their headers in Plugins and Site Health.

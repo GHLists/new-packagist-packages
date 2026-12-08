@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 23:22 UTC
+## Latest list — 2026-12-08 00:22 UTC
 
-New packages created between 2026-12-07 22:22 UTC and 2026-12-07 23:22 UTC.
+New packages created between 2026-12-07 23:22 UTC and 2026-12-08 00:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-07T23-22-23-705048Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-08T00-22-26-759585Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 22:49:21 | [mapsight/pulp-trias](https://www.nuget.org/packages/mapsight%2Fpulp-trias) | v1.0.0 | Paul Golmann | VDV 431 TRIAS 1.2 XML request builders, response parser, and Pulp parse step fo… |
-| 2026-12-07 23:02:10 | [menqz/ckeditor](https://www.nuget.org/packages/menqz%2Fckeditor) | v1.0.1 | menqz-admin | Integrate CKEDITOR into MenqzAdmin |
-| 2026-12-07 23:06:44 | [ping-localhost/path-composer-plugin-lib](https://www.nuget.org/packages/ping-localhost%2Fpath-composer-plugin-lib) | v1.0.0 |  | Publish vendor_dir and base_dir as constants |
-| 2026-12-07 23:12:00 | [kartinov/moodleartisan](https://www.nuget.org/packages/kartinov%2Fmoodleartisan) | v0.1.0 | Dimche Kartinov | Artisan-style CLI plugin scaffolding framework for Moodle 5.3+ LTS with Laravel… |
+| 2026-12-07 23:41:12 | [urgesta/outline](https://www.nuget.org/packages/urgesta%2Foutline) | 1.0.0 |  | A table of contents for Bard and Markdown fields, with stable heading ids so th… |
+| 2026-12-07 23:41:12 | [urgesta/waypost](https://www.nuget.org/packages/urgesta%2Fwaypost) | 1.0.0 |  | Redirects for Statamic: exact paths, wildcards and regular expressions, kept in… |
+| 2026-12-07 23:48:04 | [google/cloud-agentregistryendpoint](https://www.nuget.org/packages/google%2Fcloud-agentregistryendpoint) | v0.1.0 |  | Google Cloud Agent Registry Endpoint Client for PHP |
+| 2026-12-07 23:48:04 | [google/cloud-universalledger](https://www.nuget.org/packages/google%2Fcloud-universalledger) | v0.1.0 |  | Google Cloud Universal Ledger Client for PHP |
+| 2026-12-08 00:00:24 | [neotrendy/neotrendy-wp-mu-loader](https://www.nuget.org/packages/neotrendy%2Fneotrendy-wp-mu-loader) | v0.1.0 | Neotrendy s. r. o. | Loads Neotrendy WordPress must-use plugins installed by Composer into subfolder… |
 
 ## Data source
 
