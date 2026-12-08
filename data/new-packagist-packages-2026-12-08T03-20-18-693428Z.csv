@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-08T02:44:16Z,impulsewatch/impulsewatch-php,v1.0.0,"Practical Objects, LLC dba Impulse Hosting","Official zero-dependency PHP 8.1+ SDK for ImpulseWatch uptime monitoring, cron heartbeats, maintenance windows, and signed webhooks."
+2026-12-08T02:50:56Z,relay-php/relay,v1.27.0,,"Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Claude with presets, retries, fallback and RAG built in."
+2026-12-08T02:54:31Z,tojike/workerman-kcp,v1.0.0,tojike,"Pure PHP resident-memory KCP networking framework for Workerman with Reed-Solomon FEC, AES-GCM/CFB/XOR encryption, OOB, and kcp-go v5 wire compatibility."
+2026-12-08T03:10:28Z,ernestdefoe/teaser,1.0.0,Ernest Defoe; Link Robins,Premium discussions show non-premium users the opening lines of the first post and an editable upsell box instead of the body and replies.
