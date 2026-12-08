@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-08T05:46:16Z,adachsoft/workflow-step-job-offer,v0.1.0,Arkadiusz Adach,Reusable workflow steps and mappers for job-offer processing.
+2026-12-08T06:00:47Z,fontedeletra/nomes-personalizados,v1.0.0,Fonte de Letra,"Nome personalizado para nick: gera nomes estilosos com letras Unicode (bolha, gótica, cursiva) e molduras como ꧁ ꧂ para Free Fire, Discord e TikTok. Sem dependências."
+2026-12-08T06:12:08Z,presttec/laravel-modules,1.0.0,PrestTEC,Package base for managing Laravel modules.

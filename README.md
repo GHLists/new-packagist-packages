@@ -15,19 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 05:20 UTC
+## Latest list — 2026-12-08 06:19 UTC
 
-New packages created between 2026-12-08 04:20 UTC and 2026-12-08 05:20 UTC.
+New packages created between 2026-12-08 05:20 UTC and 2026-12-08 06:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-08T05-20-47-526447Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-08T06-19-57-136581Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-08 04:30:18 | [aisaas/connector-laravel](https://www.nuget.org/packages/aisaas%2Fconnector-laravel) | v1.0.0 |  | Connects a Laravel backend to the AI SaaS assistant: discovers your API routes… |
-| 2026-12-08 04:33:28 | [cmstechnosolutions/laravel-sms-gateway](https://www.nuget.org/packages/cmstechnosolutions%2Flaravel-sms-gateway) | v0.1.1 | CMS Techno Solutions | Send SMS from a Laravel app through the CMS Techno Solutions SMS gateway: signe… |
-| 2026-12-08 04:39:39 | [adachsoft/job-offer-storage-json](https://www.nuget.org/packages/adachsoft%2Fjob-offer-storage-json) | v0.1.0 |  | JSON file storage implementation for job offer contracts. |
-| 2026-12-08 04:48:58 | [prashantdhungana/fhir-php](https://www.nuget.org/packages/prashantdhungana%2Ffhir-php) | v0.1.0 | Prashant Sharma Dhungana | A small, framework-agnostic FHIR R4 client and toolkit for PHP: OAuth2 client c… |
-| 2026-12-08 04:53:05 | [larasopp/larasopp](https://www.nuget.org/packages/larasopp%2Flarasopp) | v2.0.0 | Sergey Serov; Oleg Abramov | Websocket events for laravel |
+| 2026-12-08 05:46:16 | [adachsoft/workflow-step-job-offer](https://www.nuget.org/packages/adachsoft%2Fworkflow-step-job-offer) | v0.1.0 | Arkadiusz Adach | Reusable workflow steps and mappers for job-offer processing. |
+| 2026-12-08 06:00:47 | [fontedeletra/nomes-personalizados](https://www.nuget.org/packages/fontedeletra%2Fnomes-personalizados) | v1.0.0 | Fonte de Letra | Nome personalizado para nick: gera nomes estilosos com letras Unicode (bolha, g… |
+| 2026-12-08 06:12:08 | [presttec/laravel-modules](https://www.nuget.org/packages/presttec%2Flaravel-modules) | 1.0.0 | PrestTEC | Package base for managing Laravel modules. |
 
 ## Data source
 
