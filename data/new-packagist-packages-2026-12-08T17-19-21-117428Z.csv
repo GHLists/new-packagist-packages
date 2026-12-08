@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-08T16:27:10Z,codeconjure/simplepay,0.1.0,,OTP SimplePay v2 protocol client — framework and Payum independent
+2026-12-08T16:29:31Z,vinoc/omni,v1.3.0,,"Official PHP SDK for the Vinoc Omni messaging API (SMS, numbers, lookups, webhooks)."
+2026-12-08T16:31:10Z,codeconjure/simplepay-payum,0.1.0,,Payum gateway for OTP SimplePay v2 — Sylius independent
+2026-12-08T16:36:12Z,codeconjure/simplepay-sylius-plugin,0.1.0,,Sylius plugin for OTP SimplePay v2 payments
+2026-12-08T16:38:26Z,nicodeboer/laravel-keycloak-mcp,V0.1.0,Nico de Boer,"Secure Laravel MCP servers with Keycloak: OAuth 2.1 protected resource metadata, audience binding, per-tool scopes, roles and organizations, step-up authorization and token exchange for downstream APIs."
+2026-12-08T16:41:48Z,componenta/number,v1.0.0,,"Strict numeric parsing, comparison and checked arithmetic for PHP."
+2026-12-08T16:47:29Z,magemailer/module-smtp,1.0.0,MageMailer,"MageMailer — Smart SMTP & Email Logger for Magento 2. Configure any SMTP provider, log every outgoing email, resend failures, and monitor delivery from the admin panel."
+2026-12-08T16:57:58Z,rubenjisan/jisanareas,v0.1.0,,Librería de áreas 3D con prioridades y permisos para PocketMine-MP 5.x (virion / Composer).
