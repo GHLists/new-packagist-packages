@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-08T11:22:01Z,sandermuller/mercalli,v0.1.0,Sander Muller,"Zoomable architecture map and incident triage for Laravel apps on Vapor and Laravel Cloud, built on LikeC4."
+2026-12-08T11:27:05Z,codebar-ag/laravel-json-body-guard,v14.0.1,Sebastian Bürgin-Fix,"Rejects JSON request bodies before Laravel decodes them, except on allow-listed paths, to stop hash-collision denial of service"
+2026-12-08T11:34:35Z,beziworld/laravel-payments,v1.0.0,Kamil Ćwiertnia,"Gateway-agnostic payments API for Laravel over Paynow, Przelewy24, PayU, Tpay, imoje, Autopay and PayPo."
+2026-12-08T11:35:28Z,fastdesign/fitypo-media,0.1.0,,fiTypo: image optimisation (fiTypo Media) and AI alt texts (fiTypo Visual AI) for TYPO3
+2026-12-08T11:42:38Z,eekes/sulu-form-builder-turnstile,v1.0.0,Ewald Vanderveken,"Cloudflare Turnstile spam check for eekes/sulu-form-builder-bundle: switch it on per form, blocked submissions land in the Spam tab"
+2026-12-08T11:43:43Z,beziworld/laravel-shipping,v1.0.0,Kamil Ćwiertnia,"Carrier-agnostic shipping layer for Laravel over the beziworld courier packages: one API for shipments, labels, tracking, pickup points and pickups."
+2026-12-08T11:45:25Z,cleyversoncosta/convertroo-laravel,v0.1.0,,"Add contacts (email, name, list and tags) to Convertroo from a Laravel application."
+2026-12-08T12:04:23Z,paymos/yii2-paymos,v1.0.0,Paymos Labs,"Official Paymos custodial crypto payment gateway extension for Yii2 — accept 4 stablecoins (USDT, USDC, USD1, DAI) and gold-backed XAUT across 13 mainnet networks."

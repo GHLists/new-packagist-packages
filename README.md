@@ -15,21 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 11:19 UTC
+## Latest list — 2026-12-08 12:20 UTC
 
-New packages created between 2026-12-08 10:19 UTC and 2026-12-08 11:19 UTC.
+New packages created between 2026-12-08 11:19 UTC and 2026-12-08 12:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-08T11-19-10-903611Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-08T12-20-42-099322Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-08 10:24:57 | [sloukapetr/fio-laravel-package](https://www.nuget.org/packages/sloukapetr%2Ffio-laravel-package) | 1.0.0 |  | Laravel package for the Fio banka API (transactions, official statements) and t… |
-| 2026-12-08 10:24:58 | [sloukapetr/bank-statements-laravel-package](https://www.nuget.org/packages/sloukapetr%2Fbank-statements-laravel-package) | 1.0.0 |  | Czech bank statement parsers (GPC/ABO, CAMT.053, MT940) for sloukapetr/bank-cor… |
-| 2026-12-08 10:32:15 | [agiledrop/moodle-local_bulk_roles_importer](https://www.nuget.org/packages/agiledrop%2Fmoodle-local_bulk_roles_importer) | v1.1.0 | Agiledrop ltd. | Import Moodle roles from XML presets and sync role definitions from a Git repos… |
-| 2026-12-08 10:42:01 | [golpilolz/csv-om](https://www.nuget.org/packages/golpilolz%2Fcsv-om) | v0.1.0 | Golpilolz and other contribut… | Object manager for CSV files |
-| 2026-12-08 10:58:04 | [raidlist/php](https://www.nuget.org/packages/raidlist%2Fphp) | v1.0.1 |  | Raidlist vote integration for plain PHP: signed tickets, vote frame, verified p… |
-| 2026-12-08 10:58:13 | [raidlist/laravel](https://www.nuget.org/packages/raidlist%2Flaravel) | v1.0.1 |  | Raidlist voting for Laravel: vote frame Blade component, verified pingbacks as… |
-| 2026-12-08 11:16:46 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.88.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-08 11:22:01 | [sandermuller/mercalli](https://www.nuget.org/packages/sandermuller%2Fmercalli) | v0.1.0 | Sander Muller | Zoomable architecture map and incident triage for Laravel apps on Vapor and Lar… |
+| 2026-12-08 11:27:05 | [codebar-ag/laravel-json-body-guard](https://www.nuget.org/packages/codebar-ag%2Flaravel-json-body-guard) | v14.0.1 | Sebastian Bürgin-Fix | Rejects JSON request bodies before Laravel decodes them, except on allow-listed… |
+| 2026-12-08 11:34:35 | [beziworld/laravel-payments](https://www.nuget.org/packages/beziworld%2Flaravel-payments) | v1.0.0 | Kamil Ćwiertnia | Gateway-agnostic payments API for Laravel over Paynow, Przelewy24, PayU, Tpay,… |
+| 2026-12-08 11:35:28 | [fastdesign/fitypo-media](https://www.nuget.org/packages/fastdesign%2Ffitypo-media) | 0.1.0 |  | fiTypo: image optimisation (fiTypo Media) and AI alt texts (fiTypo Visual AI) f… |
+| 2026-12-08 11:42:38 | [eekes/sulu-form-builder-turnstile](https://www.nuget.org/packages/eekes%2Fsulu-form-builder-turnstile) | v1.0.0 | Ewald Vanderveken | Cloudflare Turnstile spam check for eekes/sulu-form-builder-bundle: switch it o… |
+| 2026-12-08 11:43:43 | [beziworld/laravel-shipping](https://www.nuget.org/packages/beziworld%2Flaravel-shipping) | v1.0.0 | Kamil Ćwiertnia | Carrier-agnostic shipping layer for Laravel over the beziworld courier packages… |
+| 2026-12-08 11:45:25 | [cleyversoncosta/convertroo-laravel](https://www.nuget.org/packages/cleyversoncosta%2Fconvertroo-laravel) | v0.1.0 |  | Add contacts (email, name, list and tags) to Convertroo from a Laravel applicat… |
+| 2026-12-08 12:04:23 | [paymos/yii2-paymos](https://www.nuget.org/packages/paymos%2Fyii2-paymos) | v1.0.0 | Paymos Labs | Official Paymos custodial crypto payment gateway extension for Yii2 — accept 4… |
 
 ## Data source
 
