@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-08T20:22:58Z,componenta/gd-image-processor,v1.0.0,,GD implementation of the Componenta image processing contract
+2026-12-08T20:22:58Z,componenta/image-processing,v1.0.0,,Engine-independent static raster image processing contracts for Componenta
+2026-12-08T20:36:34Z,advanced-web-tools/framework,27.2.1,,"Advanced Web Tools, a PHP framework for extensible web applications."
+2026-12-08T20:39:44Z,survos/openverse-bundle,2.47.11,,Symfony integration for the Openverse media discovery client
+2026-12-08T20:39:46Z,survos/openverse-client,2.47.11,,Typed client for Openverse image and audio discovery
+2026-12-08T20:46:09Z,initearth/think-tree,v1.0.0,,通用的树型结构生成类，支持无限级分类、树形下拉框、UL 菜单、树形数组等。
+2026-12-08T21:08:57Z,mlaroy/statamic-converse,v0.1.0,Michael LaRoy,"Laravel Converse for Statamic: a control panel chat, a safety layer for write tools, and general Statamic tools"

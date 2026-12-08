@@ -15,21 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 20:19 UTC
+## Latest list — 2026-12-08 21:22 UTC
 
-New packages created between 2026-12-08 19:22 UTC and 2026-12-08 20:19 UTC.
+New packages created between 2026-12-08 20:19 UTC and 2026-12-08 21:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-08T20-19-11-083476Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-08T21-22-42-014306Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-08 19:25:33 | [ghostchat-dev/craft-ghostchat](https://www.nuget.org/packages/ghostchat-dev%2Fcraft-ghostchat) | 0.1.0 | GhostChat | Adds GhostChat live chat to your Craft site: a lightweight, privacy-first chat… |
-| 2026-12-08 19:44:49 | [yoha/afromessage-php](https://www.nuget.org/packages/yoha%2Fafromessage-php) | v1.0.1 |  | A PHP SDK for the AfroMessage SMS API |
-| 2026-12-08 19:59:19 | [componenta/file-lock](https://www.nuget.org/packages/componenta%2Ffile-lock) | v1.0.0 |  | Local file synchronization with explicit lock ownership and monotonic deadlines |
-| 2026-12-08 20:05:05 | [componenta/cqrs-queue](https://www.nuget.org/packages/componenta%2Fcqrs-queue) | v1.0.0 |  | Explicit, allowlisted CQRS command publication and synchronous queue consumptio… |
-| 2026-12-08 20:05:05 | [componenta/filesystem-memory](https://www.nuget.org/packages/componenta%2Ffilesystem-memory) | v1.0.0 |  | Process-local reference filesystem adapter |
-| 2026-12-08 20:05:05 | [componenta/middleware-legacy](https://www.nuget.org/packages/componenta%2Fmiddleware-legacy) | v1.0.0 |  | Explicit single-pass and double-pass adapters for PSR-15 middleware |
-| 2026-12-08 20:08:15 | [componenta/filesystem-local](https://www.nuget.org/packages/componenta%2Ffilesystem-local) | v1.0.0 |  | Local filesystem adapter for trusted Linux storage roots |
+| 2026-12-08 20:22:58 | [componenta/gd-image-processor](https://www.nuget.org/packages/componenta%2Fgd-image-processor) | v1.0.0 |  | GD implementation of the Componenta image processing contract |
+| 2026-12-08 20:22:58 | [componenta/image-processing](https://www.nuget.org/packages/componenta%2Fimage-processing) | v1.0.0 |  | Engine-independent static raster image processing contracts for Componenta |
+| 2026-12-08 20:36:34 | [advanced-web-tools/framework](https://www.nuget.org/packages/advanced-web-tools%2Fframework) | 27.2.1 |  | Advanced Web Tools, a PHP framework for extensible web applications. |
+| 2026-12-08 20:39:44 | [survos/openverse-bundle](https://www.nuget.org/packages/survos%2Fopenverse-bundle) | 2.47.11 |  | Symfony integration for the Openverse media discovery client |
+| 2026-12-08 20:39:46 | [survos/openverse-client](https://www.nuget.org/packages/survos%2Fopenverse-client) | 2.47.11 |  | Typed client for Openverse image and audio discovery |
+| 2026-12-08 20:46:09 | [initearth/think-tree](https://www.nuget.org/packages/initearth%2Fthink-tree) | v1.0.0 |  | 通用的树型结构生成类，支持无限级分类、树形下拉框、UL 菜单、树形数组等。 |
+| 2026-12-08 21:08:57 | [mlaroy/statamic-converse](https://www.nuget.org/packages/mlaroy%2Fstatamic-converse) | v0.1.0 | Michael LaRoy | Laravel Converse for Statamic: a control panel chat, a safety layer for write t… |
 
 ## Data source
 
