@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-08T21:26:57Z,wispr/database,v0.1.0-alpha,,"Zero-dependency PDO connections, a bound-value query builder, a schema builder and a migrator for Wispr."
+2026-12-08T21:27:34Z,flytachi/winter-ai,v1.0.0,Flytachi,"Guides for AI assistants (Claude Code, Codex, Cursor) writing Winter applications: where things go and what the framework and its packages already do."
+2026-12-08T21:31:39Z,phpspec/symfony-bridge,1.0.0,,"Fast, isolated phpspec specs for Symfony and Doctrine applications"
+2026-12-08T21:34:46Z,besmartand-pro/mypassport.network-client,v0.1.1,,Framework-independent OAuth/OIDC and GraphQL client for mypassport.network
+2026-12-08T21:38:32Z,wispr/core,v0.1.0-alpha,,A PHP 8.6 framework that describes itself in one file you can read.
+2026-12-08T22:05:09Z,wispr/app,v0.1.0-alpha,,"A Wispr application skeleton: one feature folder, one map, no magic at boot."
+2026-12-08T22:16:56Z,danilovl/profiler-sql-visualizer-bundle,v0.0.1,,"Symfony profiler panel that visualizes every SQL query of a request: animated replay on the real timeline, callers, query structure (joins, subqueries, CTE, UNION), repeated (N+1), duplicate and slow queries"
