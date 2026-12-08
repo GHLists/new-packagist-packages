@@ -1,0 +1,14 @@
+created_at,package,version,author,description
+2026-12-08T14:21:54Z,gemvc/response-json,1.0.0,Ali Khorsandfard,Default JSON HTTP response package for the GEMVC framework ecosystem implementing gemvc/response-contracts.
+2026-12-08T14:34:55Z,susantokun/lir-kit,v1.0.0,,"Email-code (OTP) sign-in, sender email settings and templates, sidebar menu editor, users and roles, tamper-evident audit log, site settings and license for Laravel + Inertia + React. Pick the parts you need."
+2026-12-08T14:41:38Z,nr/fastsitemapxml,1.0.0,Neue Rituale,"Fast multi-language sitemap.xml with sitemap index for ProcessWire, built from raw page data"
+2026-12-08T14:44:06Z,vespula/doctrine-entity-generator,0.1.0,Jon Elofson,An entity generator that creates Doctrine ORM entities and their associations by introspecting database tables.
+2026-12-08T14:46:53Z,publishpress/wordpress-license-screen,1.0.0,PublishPress,Shared Settings > License screen for PublishPress plugins.
+2026-12-08T14:55:00Z,gemvc/response-toon,1.0.0,Ali Khorsandfard,TOON (Token-Oriented Object Notation) HTTP response package for GEMVC — LLM-optimized compact payloads implementing gemvc/response-contracts.
+2026-12-08T14:55:02Z,gemvc/response-file,1.0.0,Ali Khorsandfard,File download and inline streaming HTTP response package for GEMVC (chunked SAPI + OpenSwoole sendfile) implementing gemvc/response-contracts.
+2026-12-08T14:55:04Z,gemvc/response-csv,1.0.0,Ali Khorsandfard,RFC 4180 CSV HTTP response package for GEMVC implementing gemvc/response-contracts.
+2026-12-08T14:55:06Z,gemvc/response-xml,1.0.0,Ali Khorsandfard,XML HTTP response package for GEMVC implementing gemvc/response-contracts.
+2026-12-08T14:55:08Z,gemvc/response-ai,1.0.0,Ali Khorsandfard,AI Streaming (SSE & NDJSON) HTTP response package for GEMVC (Apache/Nginx/FrankenPHP/OpenSwoole) implementing gemvc/response-contracts.
+2026-12-08T14:55:09Z,gemvc/response-grpc,1.0.0,Ali Khorsandfard,gRPC HTTP/2 length-prefixed Protobuf response package for GEMVC implementing gemvc/response-contracts.
+2026-12-08T14:58:24Z,gemvc/documentation,1.0.0,Ali Khorsandfard,"Sanitization-driven Auto-Documentation, OpenAPI 3.1, and Postman exporter for the GEMVC ecosystem supporting all gemvc/response-contracts formats (JSON, TOON, XML, CSV, HTML, File, AI Streaming, gRPC)."
+2026-12-08T15:03:44Z,agoesmeutuah/layer-gen,v1.0.0,AgoesMeutuah,Dev-only Repository & Service Layer Generator untuk Laravel (Eloquent ORM & Spatie Permission)
