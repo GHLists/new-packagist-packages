@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 06:19 UTC
+## Latest list — 2026-12-08 07:18 UTC
 
-New packages created between 2026-12-08 05:20 UTC and 2026-12-08 06:19 UTC.
+New packages created between 2026-12-08 06:19 UTC and 2026-12-08 07:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-08T06-19-57-136581Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-08T07-18-43-645882Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-08 05:46:16 | [adachsoft/workflow-step-job-offer](https://www.nuget.org/packages/adachsoft%2Fworkflow-step-job-offer) | v0.1.0 | Arkadiusz Adach | Reusable workflow steps and mappers for job-offer processing. |
-| 2026-12-08 06:00:47 | [fontedeletra/nomes-personalizados](https://www.nuget.org/packages/fontedeletra%2Fnomes-personalizados) | v1.0.0 | Fonte de Letra | Nome personalizado para nick: gera nomes estilosos com letras Unicode (bolha, g… |
-| 2026-12-08 06:12:08 | [presttec/laravel-modules](https://www.nuget.org/packages/presttec%2Flaravel-modules) | 1.0.0 | PrestTEC | Package base for managing Laravel modules. |
+| 2026-12-08 06:20:03 | [cekrekening/sdk](https://www.nuget.org/packages/cekrekening%2Fsdk) | v1.0.0 | CekRekening.cloud | Official PHP SDK for CekRekening.cloud REST API — Cek Rekening Bank (126+ Bank)… |
+| 2026-12-08 06:33:59 | [sbrodesser/update-status](https://www.nuget.org/packages/sbrodesser%2Fupdate-status) | v0.9.0 | Serjosha Brodesser | Shows the latest TYPO3 update and the remaining support period for the installe… |
+| 2026-12-08 06:45:12 | [vtinnovations/typo3-accessplus](https://www.nuget.org/packages/vtinnovations%2Ftypo3-accessplus) | v1.0.0 | V&T Innovations Team | Barrierefreiheit direkt im TYPO3-Backend: findet die Probleme deiner Website in… |
 
 ## Data source
 

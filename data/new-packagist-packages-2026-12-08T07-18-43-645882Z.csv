@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-08T06:20:03Z,cekrekening/sdk,v1.0.0,CekRekening.cloud,"Official PHP SDK for CekRekening.cloud REST API — Cek Rekening Bank (126+ Bank), 13 E-Wallet, GetContact, Resi 37 Kurir, Tagihan PPOB & ID Game."
+2026-12-08T06:33:59Z,sbrodesser/update-status,v0.9.0,Serjosha Brodesser,Shows the latest TYPO3 update and the remaining support period for the installed TYPO3 version in the backend. Provides information about releases and support periods of TYPO3 major versions via a PHP API.
+2026-12-08T06:45:12Z,vtinnovations/typo3-accessplus,v1.0.0,V&T Innovations Team,"Barrierefreiheit direkt im TYPO3-Backend: findet die Probleme deiner Website in Datenbank und echtem Frontend, schlägt Reparaturen vor (KI-Alt-Texte, ARIA-Namen, Untertitel, Einfache Sprache) und liefert die BFSG-Pflichtdokumente — mit ehrlichem Score statt Blackbox-Overlay."
