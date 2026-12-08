@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-08T09:22:49Z,suawave/module-payment,1.0.0,,Accept stablecoin payments such as USDT in Magento 2. An order is paid only after a signed callback verifies.
+2026-12-08T09:34:46Z,nubos/starterkit,v1.87.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-08T09:36:02Z,enabel/monitoring-bundle,v0.1.0,Damien LAGAE,"Errors, traces, logs and cron check-ins of Enabel Symfony applications sent to a Sentry-compatible tracker, with personal data stripped"
+2026-12-08T09:51:55Z,muqsit/fakeplayer,1.0.0,,Fake players for testing and debugging PocketMine-MP plugins.
+2026-12-08T09:58:33Z,marciopaiva/infinispan-stubs,0.5.4,,"Stubs of the infinispan PHP extension, for IDEs and static analysis."
+2026-12-08T09:59:39Z,reskyu/laravel-gdrive-db-backup,v1.0.0,reskyu,"Automated, zero-dependency MySQL/MariaDB database backups streamed directly to a Google Drive folder with retention cleanup."
+2026-12-08T10:01:15Z,disify/disify-php,v1.1.0,Disify,Official Disify SDK - Disposable email detection API
+2026-12-08T10:01:18Z,mybeast/analytics-laravel,v0.1.0,My Beast,Laravel SDK for My Beast Analytics (services.my-beast.com/analytics): counts your app's own tables once an hour and sends only totals by day.
+2026-12-08T10:05:16Z,konradmichalik/outbound-bundle,0.1.1,Konrad Michalik,Symfony bundle for php-outbound: typed API interfaces as autowired services
+2026-12-08T10:05:16Z,konradmichalik/symfony-outbound-bundle,0.1.1,Konrad Michalik,Symfony bundle for php-outbound: typed API interfaces as autowired services
