@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-08T17:34:06Z,itxshakil/laravel-form-shield-filament,v1.0.0,Shakil Alam,A Filament panel plugin for Form Shield: review quarantined form submissions and release or confirm them in one click.
+2026-12-08T17:35:37Z,shankarg/laravel-salesforce,v1.1.0,Shankar Prakash G,A Laravel package for Salesforce API integration
+2026-12-08T17:43:24Z,adachsoft/event-trigger-contracts,v0.1.0,Arkadiusz Adach,"Framework-agnostic contracts for event-driven triggers that run actions with durable, idempotent delivery."
+2026-12-08T17:47:16Z,shiwano/ggen,v0.1.5,,"Image, video, and audio generation on the local GPU"
+2026-12-08T17:58:45Z,adachsoft/mailbox-events,v0.1.0,Arkadiusz Adach,Converts mailbox changes into events for event-trigger integrations.
+2026-12-08T18:02:08Z,adachsoft/event-trigger,v0.1.0,Arkadiusz Adach,Dispatches durable events to matching triggers and runs their actions with retries and loop protection.
+2026-12-08T18:03:26Z,adachsoft/event-trigger-json-file,v0.1.0,Arkadiusz Adach,"JSON file repositories for event-trigger: triggers, event inbox and deliveries with atomic, locked writes."
+2026-12-08T18:06:36Z,el-choco/subforums,0.1.0-beta.1,el-choco,A theme-adaptive subforum overview with child categories and recent discussions for Flarum 2.
