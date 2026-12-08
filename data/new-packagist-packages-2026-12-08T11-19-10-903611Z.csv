@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-08T10:24:57Z,sloukapetr/fio-laravel-package,1.0.0,,"Laravel package for the Fio banka API (transactions, official statements) and the fio driver for sloukapetr/bank-core-laravel-package."
+2026-12-08T10:24:58Z,sloukapetr/bank-statements-laravel-package,1.0.0,,"Czech bank statement parsers (GPC/ABO, CAMT.053, MT940) for sloukapetr/bank-core-laravel-package."
+2026-12-08T10:32:15Z,agiledrop/moodle-local_bulk_roles_importer,v1.1.0,Agiledrop ltd.,Import Moodle roles from XML presets and sync role definitions from a Git repository.
+2026-12-08T10:42:01Z,golpilolz/csv-om,v0.1.0,Golpilolz and other contributors,Object manager for CSV files
+2026-12-08T10:58:04Z,raidlist/php,v1.0.1,,"Raidlist vote integration for plain PHP: signed tickets, vote frame, verified pingbacks."
+2026-12-08T10:58:13Z,raidlist/laravel,v1.0.1,,"Raidlist voting for Laravel: vote frame Blade component, verified pingbacks as events."
+2026-12-08T11:16:46Z,nubos/starterkit,v1.88.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
