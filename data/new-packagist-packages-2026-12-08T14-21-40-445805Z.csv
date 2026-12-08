@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-08T13:28:28Z,magento/magento-jwt-library,1.0.0,Florent Morselli; All contributors,JWT library (web-token/jwt-library 3.4 with security fixes backported for PHP 8.1)
+2026-12-08T13:37:09Z,zarulzubir/laravel-adminer,v7.0.1,Winnie Lin,Laravel Adminer Database Manager
+2026-12-08T13:53:12Z,lyranetwork/plugin-magento-embedded-hyva,1.0.0,,This module allows to use Lyra Embedded module with Hyvä Checkout
+2026-12-08T13:59:02Z,gemvc/response-contracts,1.0.0,Ali Khorsandfard,"Zero-dependency PHP response and auto-documentation contracts for the GEMVC ecosystem (JSON, XML, CSV, HTML, TOON, File, AI Streaming, GraphQL, gRPC)."
+2026-12-08T14:02:37Z,tobento/service-money,2.0,Tobias Strub,Money service for PHP applications.
+2026-12-08T14:12:20Z,lordsimal/cakephp-request-validation,0.1.0,Kevin Pfeifer,Validate CakePHP request data without entities or forms
+2026-12-08T14:18:29Z,disify/laravel,v1.0.0,Disify,"Laravel validation rule that rejects disposable email addresses, powered by the Disify API"

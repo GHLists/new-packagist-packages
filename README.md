@@ -15,21 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 13:22 UTC
+## Latest list — 2026-12-08 14:21 UTC
 
-New packages created between 2026-12-08 12:20 UTC and 2026-12-08 13:22 UTC.
+New packages created between 2026-12-08 13:22 UTC and 2026-12-08 14:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-08T13-22-13-036335Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-08T14-21-40-445805Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-08 12:32:58 | [nonini/icingaweb2](https://www.nuget.org/packages/nonini%2Ficingaweb2) | v0.12.0 |  | Helpers and glue for Icinga Web 2 |
-| 2026-12-08 12:43:46 | [mago-assistant/magento2-vies](https://www.nuget.org/packages/mago-assistant%2Fmagento2-vies) | v1.0.0 |  | Mago Assistant add-on: validate an EU VAT number through VIES |
-| 2026-12-08 12:57:54 | [mago-assistant/magento2-kvk](https://www.nuget.org/packages/mago-assistant%2Fmagento2-kvk) | 1.0.0 |  | Mago Assistant skill: industry (SBI), legal form and status of a Dutch company… |
-| 2026-12-08 12:59:00 | [awit/slightlycoloredbackend](https://www.nuget.org/packages/awit%2Fslightlycoloredbackend) | v0.8.0 | Andreas Werner | Slightly Colored Backend - Individual accent colors for backend module icons an… |
-| 2026-12-08 13:03:26 | [wplekhak/laravel](https://www.nuget.org/packages/wplekhak%2Flaravel) | v1.0.0 | Tech Bato Pvt. Ltd. | Publish WPLekhak articles to any Laravel website: one install command finds you… |
-| 2026-12-08 13:15:27 | [survos/slugline](https://www.nuget.org/packages/survos%2Fslugline) | 2.47.8 |  | Annotated Fountain screenplays: parse, write and lint [[key=value]] notes again… |
-| 2026-12-08 13:15:29 | [survos/slugline-bundle](https://www.nuget.org/packages/survos%2Fslugline-bundle) | 2.47.8 |  | Symfony UX Twig components that render annotated Fountain scripts (survos/slugl… |
+| 2026-12-08 13:28:28 | [magento/magento-jwt-library](https://www.nuget.org/packages/magento%2Fmagento-jwt-library) | 1.0.0 | Florent Morselli; All contrib… | JWT library (web-token/jwt-library 3.4 with security fixes backported for PHP 8… |
+| 2026-12-08 13:37:09 | [zarulzubir/laravel-adminer](https://www.nuget.org/packages/zarulzubir%2Flaravel-adminer) | v7.0.1 | Winnie Lin | Laravel Adminer Database Manager |
+| 2026-12-08 13:53:12 | [lyranetwork/plugin-magento-embedded-hyva](https://www.nuget.org/packages/lyranetwork%2Fplugin-magento-embedded-hyva) | 1.0.0 |  | This module allows to use Lyra Embedded module with Hyvä Checkout |
+| 2026-12-08 13:59:02 | [gemvc/response-contracts](https://www.nuget.org/packages/gemvc%2Fresponse-contracts) | 1.0.0 | Ali Khorsandfard | Zero-dependency PHP response and auto-documentation contracts for the GEMVC eco… |
+| 2026-12-08 14:02:37 | [tobento/service-money](https://www.nuget.org/packages/tobento%2Fservice-money) | 2.0 | Tobias Strub | Money service for PHP applications. |
+| 2026-12-08 14:12:20 | [lordsimal/cakephp-request-validation](https://www.nuget.org/packages/lordsimal%2Fcakephp-request-validation) | 0.1.0 | Kevin Pfeifer | Validate CakePHP request data without entities or forms |
+| 2026-12-08 14:18:29 | [disify/laravel](https://www.nuget.org/packages/disify%2Flaravel) | v1.0.0 | Disify | Laravel validation rule that rejects disposable email addresses, powered by the… |
 
 ## Data source
 
