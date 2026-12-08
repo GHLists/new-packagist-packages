@@ -1,0 +1,17 @@
+created_at,package,version,author,description
+2026-12-08T08:24:24Z,nandordudas/plumber-database,v0.1.0,Nandor Dudas,"A thin PDO layer for PHP 8.5 that returns Result values: MySQL, PostgreSQL and SQLite drivers, reconnects in long-lived workers"
+2026-12-08T08:24:39Z,nandordudas/plumber-frankenphp,v0.1.0,Nandor Dudas,"FrankenPHP worker runtime for nandordudas/plumber-php: boot once, serve many requests"
+2026-12-08T08:30:32Z,klsoft/yii3-cms-auth-bootstrap5,1.0.0,,"This package provides the authentication part of the Yii3 CMS, which is built using the Bootstrap 5 framework"
+2026-12-08T08:35:18Z,klsoft/yii3-cms-admin-bootstrap5,1.0.0,,"This package provides the administrative part of the Yii3 CMS, which is built using the Bootstrap 5 framework"
+2026-12-08T08:36:05Z,fastlara/framework,v13.45.0,Taylor Otwell,The performance-focused distribution of the Laravel framework.
+2026-12-08T08:36:05Z,fastlara/laravel,v13.11.0,,The starter application for FastLara.
+2026-12-08T08:36:05Z,fastlara/octane,v2.26.0,Taylor Otwell,Supercharge your Laravel application's performance.
+2026-12-08T08:36:05Z,fastlara/serializable-closure,v2.2.0,Taylor Otwell; Nuno Maduro,Optimized Laravel Serializable Closure for PHP.
+2026-12-08T08:40:10Z,klsoft/yii3-cms,1.0.0,,A content management system based on the Yii3 framework that uses the Doctrine ORM. It can be customised using the Composer package manager.
+2026-12-08T08:40:16Z,deburca/drupal-mail-filter,1.0.0,,Stops Drupal sending mail to configured recipient domains.
+2026-12-08T09:02:40Z,charm/go-template,0.1.0,Frode Børli,"Go's text/template in PHP: pipelines, range/with/define/template/block, printf and the rest of the builtins, compiled to PHP code. As Ollama's model templates use it."
+2026-12-08T09:04:30Z,3neti/x-api-jetinno,v0.1.1,,Jetinno protocol driver for x-api
+2026-12-08T09:04:31Z,3neti/x-api,v0.1.1,,Vendor integration gateway contracts and driver registry
+2026-12-08T09:07:30Z,charm/jinja,0.1.0,Frode Børli,"Jinja templates in PHP, as Hugging Face chat templates use them, verified byte for byte against Python jinja2: expressions, filters, tests, loops, macros, inheritance and include, compiled to PHP code."
+2026-12-08T09:07:51Z,skymoonsun/translation-bundle,v0.1.0,,"Symfony bundle that resolves message keys from remotely published translations (CDN, Redis, local files) and renders translated JSON API errors."
+2026-12-08T09:18:57Z,adachsoft/mailbox-local,v0.1.0,Arkadiusz Adach,A local mailbox adapter with SQLite-backed search and RFC 822 message storage.

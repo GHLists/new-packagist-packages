@@ -15,29 +15,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 08:21 UTC
+## Latest list — 2026-12-08 09:21 UTC
 
-New packages created between 2026-12-08 07:18 UTC and 2026-12-08 08:21 UTC.
+New packages created between 2026-12-08 08:21 UTC and 2026-12-08 09:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-08T08-21-19-466161Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-08T09-21-59-819437Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-08 07:22:26 | [storeframe/module-cachepack](https://www.nuget.org/packages/storeframe%2Fmodule-cachepack) | 0.2.2 | Laurentius Judhianto | Profile-guided prefetching for uncached page performance on Magento 2 and Mage-… |
-| 2026-12-08 07:24:03 | [presttec/laravel-modules](https://www.nuget.org/packages/presttec%2Flaravel-modules) | 1.0.1 | PrestTEC | Package base for managing Laravel modules. |
-| 2026-12-08 07:37:30 | [ifsnop/dted-php](https://www.nuget.org/packages/ifsnop%2Fdted-php) | v1.1.0 |  | Reader for DTED (Digital Terrain Elevation Data) levels 0, 1 and 2: elevation l… |
-| 2026-12-08 07:39:54 | [kraenzle-ritter/text-extraction](https://www.nuget.org/packages/kraenzle-ritter%2Ftext-extraction) | v0.1.0 | Kraenzle & Ritter | The text of archival masters for digital preservation and search: a PDF's text… |
-| 2026-12-08 07:44:38 | [catlyn/admin-ui-classic-bundle](https://www.nuget.org/packages/catlyn%2Fadmin-ui-classic-bundle) | v1.0.0-beta.2 | Catlyn contributors; Pimcore… | Catlyn classic admin UI bundle (fork of the Pimcore Admin UI Classic Bundle 1.7) |
-| 2026-12-08 07:44:42 | [catlyn/catlyn](https://www.nuget.org/packages/catlyn%2Fcatlyn) | v1.0.0-beta.2 | Catlyn contributors; Pimcore… | Catlyn - open source PIM / MDM framework (fork of Pimcore 11.5) |
-| 2026-12-08 07:45:01 | [catlyn/workspace-bundle](https://www.nuget.org/packages/catlyn%2Fworkspace-bundle) | v1.0.0-beta.2 |  | Modern, configurable product workspace for Catlyn |
-| 2026-12-08 07:45:05 | [catlyn/quill-bundle](https://www.nuget.org/packages/catlyn%2Fquill-bundle) | v1.0.0-beta.2 | Catlyn contributors; Pimcore… | Catlyn Quill WYSIWYG editor bundle (fork of the Pimcore Quill Bundle 1.0) |
-| 2026-12-08 07:49:39 | [adachsoft/job-offer-scraper-useme](https://www.nuget.org/packages/adachsoft%2Fjob-offer-scraper-useme) | v0.1.0 | Arkadiusz Adach | Useme.com job offer scraper for job offer contracts. |
-| 2026-12-08 07:58:28 | [denetorus/galaxy-db-migration-sqlite](https://www.nuget.org/packages/denetorus%2Fgalaxy-db-migration-sqlite) | v0.1.0 |  | SQLite implementation for GalaxyDBMigration. |
-| 2026-12-08 07:58:47 | [herayafpm/ci-react](https://www.nuget.org/packages/herayafpm%2Fci-react) | v1.0.0 | Heraya | Inertia.js v3/v2 server-side adapter, Vite integration, and React scaffolding f… |
-| 2026-12-08 08:08:35 | [faizdevs/tarsier-client-laravel](https://www.nuget.org/packages/faizdevs%2Ftarsier-client-laravel) | v1.0.0 |  | Plug-and-play Zero-Trust OAuth 2.1 & DPoP Client SDK for Laravel apps connectin… |
-| 2026-12-08 08:13:42 | [reskyu/laravel-log-summary](https://www.nuget.org/packages/reskyu%2Flaravel-log-summary) | v1.0.0 |  | Summarize and group duplicate Laravel log exceptions directly in your terminal. |
-| 2026-12-08 08:14:23 | [catlyn/demo](https://www.nuget.org/packages/catlyn%2Fdemo) | v1.0.0-beta.2 |  | Catlyn demo: a computer store with products, variants, categories and photos, t… |
-| 2026-12-08 08:14:29 | [catlyn/skeleton](https://www.nuget.org/packages/catlyn%2Fskeleton) | v1.0.0-beta.2 |  | Catlyn project skeleton: an empty Catlyn PIM / MDM application to start a proje… |
+| 2026-12-08 08:24:24 | [nandordudas/plumber-database](https://www.nuget.org/packages/nandordudas%2Fplumber-database) | v0.1.0 | Nandor Dudas | A thin PDO layer for PHP 8.5 that returns Result values: MySQL, PostgreSQL and… |
+| 2026-12-08 08:24:39 | [nandordudas/plumber-frankenphp](https://www.nuget.org/packages/nandordudas%2Fplumber-frankenphp) | v0.1.0 | Nandor Dudas | FrankenPHP worker runtime for nandordudas/plumber-php: boot once, serve many re… |
+| 2026-12-08 08:30:32 | [klsoft/yii3-cms-auth-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-auth-bootstrap5) | 1.0.0 |  | This package provides the authentication part of the Yii3 CMS, which is built u… |
+| 2026-12-08 08:35:18 | [klsoft/yii3-cms-admin-bootstrap5](https://www.nuget.org/packages/klsoft%2Fyii3-cms-admin-bootstrap5) | 1.0.0 |  | This package provides the administrative part of the Yii3 CMS, which is built u… |
+| 2026-12-08 08:36:05 | [fastlara/framework](https://www.nuget.org/packages/fastlara%2Fframework) | v13.45.0 | Taylor Otwell | The performance-focused distribution of the Laravel framework. |
+| 2026-12-08 08:36:05 | [fastlara/laravel](https://www.nuget.org/packages/fastlara%2Flaravel) | v13.11.0 |  | The starter application for FastLara. |
+| 2026-12-08 08:36:05 | [fastlara/octane](https://www.nuget.org/packages/fastlara%2Foctane) | v2.26.0 | Taylor Otwell | Supercharge your Laravel application's performance. |
+| 2026-12-08 08:36:05 | [fastlara/serializable-closure](https://www.nuget.org/packages/fastlara%2Fserializable-closure) | v2.2.0 | Taylor Otwell; Nuno Maduro | Optimized Laravel Serializable Closure for PHP. |
+| 2026-12-08 08:40:10 | [klsoft/yii3-cms](https://www.nuget.org/packages/klsoft%2Fyii3-cms) | 1.0.0 |  | A content management system based on the Yii3 framework that uses the Doctrine… |
+| 2026-12-08 08:40:16 | [deburca/drupal-mail-filter](https://www.nuget.org/packages/deburca%2Fdrupal-mail-filter) | 1.0.0 |  | Stops Drupal sending mail to configured recipient domains. |
+| 2026-12-08 09:02:40 | [charm/go-template](https://www.nuget.org/packages/charm%2Fgo-template) | 0.1.0 | Frode Børli | Go's text/template in PHP: pipelines, range/with/define/template/block, printf… |
+| 2026-12-08 09:04:30 | [3neti/x-api-jetinno](https://www.nuget.org/packages/3neti%2Fx-api-jetinno) | v0.1.1 |  | Jetinno protocol driver for x-api |
+| 2026-12-08 09:04:31 | [3neti/x-api](https://www.nuget.org/packages/3neti%2Fx-api) | v0.1.1 |  | Vendor integration gateway contracts and driver registry |
+| 2026-12-08 09:07:30 | [charm/jinja](https://www.nuget.org/packages/charm%2Fjinja) | 0.1.0 | Frode Børli | Jinja templates in PHP, as Hugging Face chat templates use them, verified byte… |
+| 2026-12-08 09:07:51 | [skymoonsun/translation-bundle](https://www.nuget.org/packages/skymoonsun%2Ftranslation-bundle) | v0.1.0 |  | Symfony bundle that resolves message keys from remotely published translations… |
+| 2026-12-08 09:18:57 | [adachsoft/mailbox-local](https://www.nuget.org/packages/adachsoft%2Fmailbox-local) | v0.1.0 | Arkadiusz Adach | A local mailbox adapter with SQLite-backed search and RFC 822 message storage. |
 
 ## Data source
 
