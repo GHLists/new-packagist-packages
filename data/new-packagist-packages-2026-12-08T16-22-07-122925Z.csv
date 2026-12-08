@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-08T15:56:05Z,farjadtahir/milepost,v1.0.0,Farjad Tahir,"Track the progress of long running work in Laravel: imports, exports, syncs, backfills and queued workflows, with retry safe counters, cancel and resume support."
+2026-12-08T16:07:33Z,foziluff/smsrason,v1.1.1,,Simple SMS sending through SmsRason (Sendline) gateway for Laravel
+2026-12-08T16:21:56Z,pharaonic/laravel-filterable,10.0.0,Moamen Eltouny (Raggi),"Model-bound, source-aware Eloquent filtering for Laravel."
