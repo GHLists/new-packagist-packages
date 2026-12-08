@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 04:20 UTC
+## Latest list — 2026-12-08 05:20 UTC
 
-New packages created between 2026-12-08 03:20 UTC and 2026-12-08 04:20 UTC.
+New packages created between 2026-12-08 04:20 UTC and 2026-12-08 05:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-08T04-20-36-456226Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-08T05-20-47-526447Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-08 03:32:58 | [yaarpool/nativephp-install-referrer](https://www.nuget.org/packages/yaarpool%2Fnativephp-install-referrer) | v0.1.0 |  | Where an Android install came from, for NativePHP Mobile: the Google Play Insta… |
-| 2026-12-08 03:45:28 | [sanvalabs/api-response](https://www.nuget.org/packages/sanvalabs%2Fapi-response) | v1.0.0 | Sanvalabs | Consistent JSON responses for Laravel APIs, including validation errors and exc… |
-| 2026-12-08 03:55:13 | [areskipeniche/intershield](https://www.nuget.org/packages/areskipeniche%2Fintershield) | v1.0.1 |  | Interface administrativa para CodeIgniter Shield com integração ao AuditLog |
-| 2026-12-08 03:57:22 | [adachsoft/job-offer-storage-in-memory](https://www.nuget.org/packages/adachsoft%2Fjob-offer-storage-in-memory) | v0.1.0 |  | In-memory storage implementation for job offer contracts. |
+| 2026-12-08 04:30:18 | [aisaas/connector-laravel](https://www.nuget.org/packages/aisaas%2Fconnector-laravel) | v1.0.0 |  | Connects a Laravel backend to the AI SaaS assistant: discovers your API routes… |
+| 2026-12-08 04:33:28 | [cmstechnosolutions/laravel-sms-gateway](https://www.nuget.org/packages/cmstechnosolutions%2Flaravel-sms-gateway) | v0.1.1 | CMS Techno Solutions | Send SMS from a Laravel app through the CMS Techno Solutions SMS gateway: signe… |
+| 2026-12-08 04:39:39 | [adachsoft/job-offer-storage-json](https://www.nuget.org/packages/adachsoft%2Fjob-offer-storage-json) | v0.1.0 |  | JSON file storage implementation for job offer contracts. |
+| 2026-12-08 04:48:58 | [prashantdhungana/fhir-php](https://www.nuget.org/packages/prashantdhungana%2Ffhir-php) | v0.1.0 | Prashant Sharma Dhungana | A small, framework-agnostic FHIR R4 client and toolkit for PHP: OAuth2 client c… |
+| 2026-12-08 04:53:05 | [larasopp/larasopp](https://www.nuget.org/packages/larasopp%2Flarasopp) | v2.0.0 | Sergey Serov; Oleg Abramov | Websocket events for laravel |
 
 ## Data source
 

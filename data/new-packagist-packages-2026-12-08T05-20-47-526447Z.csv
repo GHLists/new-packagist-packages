@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-08T04:30:18Z,aisaas/connector-laravel,v1.0.0,,Connects a Laravel backend to the AI SaaS assistant: discovers your API routes from your own route list (no OpenAPI package required) and lets the AI call them using each user's own login.
+2026-12-08T04:33:28Z,cmstechnosolutions/laravel-sms-gateway,v0.1.1,CMS Techno Solutions,"Send SMS from a Laravel app through the CMS Techno Solutions SMS gateway: signed requests, delivery reports, a notification channel and a test fake."
+2026-12-08T04:39:39Z,adachsoft/job-offer-storage-json,v0.1.0,,JSON file storage implementation for job offer contracts.
+2026-12-08T04:48:58Z,prashantdhungana/fhir-php,v0.1.0,Prashant Sharma Dhungana,"A small, framework-agnostic FHIR R4 client and toolkit for PHP: OAuth2 client credentials, safe Bundle pagination, data-type helpers, resource parsers and an Appointment builder."
+2026-12-08T04:53:05Z,larasopp/larasopp,v2.0.0,Sergey Serov; Oleg Abramov,Websocket events for laravel
