@@ -15,21 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 22:19 UTC
+## Latest list — 2026-12-08 23:20 UTC
 
-New packages created between 2026-12-08 21:22 UTC and 2026-12-08 22:19 UTC.
+New packages created between 2026-12-08 22:19 UTC and 2026-12-08 23:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-08T22-19-06-762592Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-08T23-20-45-358333Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-08 21:26:57 | [wispr/database](https://www.nuget.org/packages/wispr%2Fdatabase) | v0.1.0-alpha |  | Zero-dependency PDO connections, a bound-value query builder, a schema builder… |
-| 2026-12-08 21:27:34 | [flytachi/winter-ai](https://www.nuget.org/packages/flytachi%2Fwinter-ai) | v1.0.0 | Flytachi | Guides for AI assistants (Claude Code, Codex, Cursor) writing Winter applicatio… |
-| 2026-12-08 21:31:39 | [phpspec/symfony-bridge](https://www.nuget.org/packages/phpspec%2Fsymfony-bridge) | 1.0.0 |  | Fast, isolated phpspec specs for Symfony and Doctrine applications |
-| 2026-12-08 21:34:46 | [besmartand-pro/mypassport.network-client](https://www.nuget.org/packages/besmartand-pro%2Fmypassport.network-client) | v0.1.1 |  | Framework-independent OAuth/OIDC and GraphQL client for mypassport.network |
-| 2026-12-08 21:38:32 | [wispr/core](https://www.nuget.org/packages/wispr%2Fcore) | v0.1.0-alpha |  | A PHP 8.6 framework that describes itself in one file you can read. |
-| 2026-12-08 22:05:09 | [wispr/app](https://www.nuget.org/packages/wispr%2Fapp) | v0.1.0-alpha |  | A Wispr application skeleton: one feature folder, one map, no magic at boot. |
-| 2026-12-08 22:16:56 | [danilovl/profiler-sql-visualizer-bundle](https://www.nuget.org/packages/danilovl%2Fprofiler-sql-visualizer-bundle) | v0.0.1 |  | Symfony profiler panel that visualizes every SQL query of a request: animated r… |
+| 2026-12-08 22:33:14 | [besmartand-pro/mypassport.network-client-bundle](https://www.nuget.org/packages/besmartand-pro%2Fmypassport.network-client-bundle) | v0.1.0 |  | Symfony integration for the framework-independent mypassport PHP client |
+| 2026-12-08 22:42:13 | [besmartand-pro/mypassport.network-laravel](https://www.nuget.org/packages/besmartand-pro%2Fmypassport.network-laravel) | v0.1.0 |  | Laravel integration for the framework-independent mypassport PHP client |
+| 2026-12-08 23:14:53 | [vollborn/laravel-relational-cache](https://www.nuget.org/packages/vollborn%2Flaravel-relational-cache) | 0.0.1 | Oliver Vollborn | A redis cache implementation for Laravel |
 
 ## Data source
 
