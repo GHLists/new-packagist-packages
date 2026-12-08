@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 00:22 UTC
+## Latest list — 2026-12-08 01:21 UTC
 
-New packages created between 2026-12-07 23:22 UTC and 2026-12-08 00:22 UTC.
+New packages created between 2026-12-08 00:22 UTC and 2026-12-08 01:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-08T00-22-26-759585Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-08T01-21-12-217781Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-07 23:41:12 | [urgesta/outline](https://www.nuget.org/packages/urgesta%2Foutline) | 1.0.0 |  | A table of contents for Bard and Markdown fields, with stable heading ids so th… |
-| 2026-12-07 23:41:12 | [urgesta/waypost](https://www.nuget.org/packages/urgesta%2Fwaypost) | 1.0.0 |  | Redirects for Statamic: exact paths, wildcards and regular expressions, kept in… |
-| 2026-12-07 23:48:04 | [google/cloud-agentregistryendpoint](https://www.nuget.org/packages/google%2Fcloud-agentregistryendpoint) | v0.1.0 |  | Google Cloud Agent Registry Endpoint Client for PHP |
-| 2026-12-07 23:48:04 | [google/cloud-universalledger](https://www.nuget.org/packages/google%2Fcloud-universalledger) | v0.1.0 |  | Google Cloud Universal Ledger Client for PHP |
-| 2026-12-08 00:00:24 | [neotrendy/neotrendy-wp-mu-loader](https://www.nuget.org/packages/neotrendy%2Fneotrendy-wp-mu-loader) | v0.1.0 | Neotrendy s. r. o. | Loads Neotrendy WordPress must-use plugins installed by Composer into subfolder… |
+| 2026-12-08 00:27:34 | [ntfrnk/laravel-jwt-api-login](https://www.nuget.org/packages/ntfrnk%2Flaravel-jwt-api-login) | v0.1.1 |  | Scaffolding de autenticación JWT para APIs en Laravel. |
+| 2026-12-08 00:35:13 | [idealizetecnologia/intelipost](https://www.nuget.org/packages/idealizetecnologia%2Fintelipost) | 1.1.0 | Intelipost; leonardo volpatto | Intelipost Logistics Gateway PHP SDK |
+| 2026-12-08 00:51:07 | [neotrendy/neotrendy-wp-mu-loader](https://www.nuget.org/packages/neotrendy%2Fneotrendy-wp-mu-loader) | v0.1.0 | Neotrendy s. r. o. | Loads Neotrendy WordPress must-use plugins installed by Composer into subfolder… |
+| 2026-12-08 01:00:35 | [daddyauden/mautic-twig-email-parser](https://www.nuget.org/packages/daddyauden%2Fmautic-twig-email-parser) | 7.2.3 |  | Renders Twig syntax in email subject and body at the final pre-send stage for M… |
 
 ## Data source
 

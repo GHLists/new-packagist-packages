@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-08T00:27:34Z,ntfrnk/laravel-jwt-api-login,v0.1.1,,Scaffolding de autenticación JWT para APIs en Laravel.
+2026-12-08T00:35:13Z,idealizetecnologia/intelipost,1.1.0,Intelipost; leonardo volpatto,Intelipost Logistics Gateway PHP SDK
+2026-12-08T00:51:07Z,neotrendy/neotrendy-wp-mu-loader,v0.1.0,Neotrendy s. r. o.,Loads Neotrendy WordPress must-use plugins installed by Composer into subfolders of wp-content/mu-plugins/ and shows their headers in Plugins and Site Health.
+2026-12-08T01:00:35Z,daddyauden/mautic-twig-email-parser,7.2.3,,Renders Twig syntax in email subject and body at the final pre-send stage for Mautic
