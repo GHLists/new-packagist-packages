@@ -15,20 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 15:21 UTC
+## Latest list — 2026-12-09 16:20 UTC
 
-New packages created between 2026-12-09 14:23 UTC and 2026-12-09 15:21 UTC.
+New packages created between 2026-12-09 15:21 UTC and 2026-12-09 16:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T15-21-11-664481Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T16-20-10-230061Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 14:39:37 | [silvershop-suite/gift-wrap](https://www.nuget.org/packages/silvershop-suite%2Fgift-wrap) | 1.0.0 | Remy Vaartjes; SilverShop-Sui… | Gift options for SilverShop: an opt-in "this is a gift" block at checkout with… |
-| 2026-12-09 15:05:23 | [coworkingview/flarum-coworkingview](https://www.nuget.org/packages/coworkingview%2Fflarum-coworkingview) | v0.1.0 | CoworkingView | Flarum BBCode that links city names to coworking space and office price pages o… |
-| 2026-12-09 15:06:41 | [generoi/gds-telemetry](https://www.nuget.org/packages/generoi%2Fgds-telemetry) | v0.1.0 | Genero | Privacy-safe aggregate telemetry for WordPress sites (AI agent search, site sea… |
-| 2026-12-09 15:10:34 | [n5s/wp-block-visitor](https://www.nuget.org/packages/n5s%2Fwp-block-visitor) | 0.1.0 | Nicolas Lemoine | Traverse and transform WordPress block trees with visitors, then serialize them… |
-| 2026-12-09 15:11:08 | [qalainau/loupe-filament](https://www.nuget.org/packages/qalainau%2Floupe-filament) | v0.1.0 |  | Zero-config Loupe visual testing manifest & Pest/PHPUnit adapter for Filament P… |
-| 2026-12-09 15:11:08 | [qalainau/loupe-laravel](https://www.nuget.org/packages/qalainau%2Floupe-laravel) | v0.1.0 |  | Zero-config Loupe visual testing manifest adapter for Laravel PHP (Inertia, Liv… |
+| 2026-12-09 15:48:10 | [evopdf/next-client](https://www.nuget.org/packages/evopdf%2Fnext-client) | 15.1.0 | EVO PDF Software | EvoPdf Next client for PHP: convert HTML, Word, Excel, RTF and Markdown to PDF… |
+| 2026-12-09 15:53:46 | [yu-dev/module-liqpay-rro](https://www.nuget.org/packages/yu-dev%2Fmodule-liqpay-rro) | v1.0.0 | Yuriy Akishin | Fiscal receipts (PRRO) for LiqPay payments in Magento 2: the order items go to… |
+| 2026-12-09 15:59:15 | [solvebeam/wp-router](https://www.nuget.org/packages/solvebeam%2Fwp-router) | v1.0.0 | SolveBeam; Remco Tolsma | Lightweight router for custom URLs in WordPress plugins, built on rewrite rules… |
+| 2026-12-09 16:02:06 | [winnovative/next-client](https://www.nuget.org/packages/winnovative%2Fnext-client) | 21.1.0 | Winnovative Software | Winnovative PDF Next client for PHP: convert HTML, Word, Excel, RTF and Markdow… |
+| 2026-12-09 16:03:34 | [doppar/faultline](https://www.nuget.org/packages/doppar%2Ffaultline) | v4.0 | Mahedi Hasan | Error handling, interactive error pages and console exception output for the Do… |
+| 2026-12-09 16:10:41 | [adammpkins/commonmark-typst](https://www.nuget.org/packages/adammpkins%2Fcommonmark-typst) | v0.1.0 | Adam Perkins | A league/commonmark renderer that turns Markdown into Typst markup |
 
 ## Data source
 
