@@ -15,19 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 13:20 UTC
+## Latest list — 2026-12-09 14:23 UTC
 
-New packages created between 2026-12-09 12:19 UTC and 2026-12-09 13:20 UTC.
+New packages created between 2026-12-09 13:20 UTC and 2026-12-09 14:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T13-20-42-13169Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T14-23-15-50912Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 12:41:15 | [web-intelligence-lab/context-php-jobs](https://www.nuget.org/packages/web-intelligence-lab%2Fcontext-php-jobs) | v0.1.0 | Web Intelligence Lab | High-level job-extraction wrapper around the official Context.dev PHP SDK. Scra… |
-| 2026-12-09 12:55:39 | [marciopaiva/infinispan-psr](https://www.nuget.org/packages/marciopaiva%2Finfinispan-psr) | v0.1.0 |  | PSR-16 and PSR-6 caches and a PHP session handler for Infinispan and Red Hat Da… |
-| 2026-12-09 13:04:35 | [adachsoft/job-offer-filter-keywords](https://www.nuget.org/packages/adachsoft%2Fjob-offer-filter-keywords) | v0.1.0 | Arkadiusz Adach | Keyword-based filtering for job offers using configurable keyword providers. |
-| 2026-12-09 13:05:23 | [b10k/craft-bynder-assets](https://www.nuget.org/packages/b10k%2Fcraft-bynder-assets) | 1.0.0 | b10k | Bynder assets in Craft’s own Assets: a read-only volume kept in sync with Bynde… |
-| 2026-12-09 13:05:23 | [b10k/craft-dam](https://www.nuget.org/packages/b10k%2Fcraft-dam) | 1.0.0 | b10k | Shared core for b10k DAM connectors for Craft CMS: the asset model, the picker… |
+| 2026-12-09 13:29:09 | [infrangible/m2-import-catalog-product](https://www.nuget.org/packages/infrangible%2Fm2-import-catalog-product) | 1.0.0 | Andreas Knollmann | Technical groundwork for imports of products: creates and updates products with… |
+| 2026-12-09 13:53:25 | [chatlab/module-chatbot](https://www.nuget.org/packages/chatlab%2Fmodule-chatbot) | 1.0.0 |  | ChatLab AI chatbot for Magento 2 and Adobe Commerce: adds the ChatLab chat widg… |
+| 2026-12-09 13:53:50 | [hestec/silverstripe-travelsearch](https://www.nuget.org/packages/hestec%2Fsilverstripe-travelsearch) | 1.0.0 | Eric Hes | Travelsearch |
+| 2026-12-09 13:55:40 | [survos/cicerone-bundle](https://www.nuget.org/packages/survos%2Fcicerone-bundle) | 2.47.14 |  | Multilingual audio guides: translate a tour stop or catalog record through ling… |
+| 2026-12-09 13:55:42 | [fluffydiscord/markdown-processing](https://www.nuget.org/packages/fluffydiscord%2Fmarkdown-processing) | v0.1.0 | Rostislav Kaleta | Symfony bundle that turns web pages, emails and documents into clean markdown a… |
+| 2026-12-09 13:57:54 | [pgveil/laravel](https://www.nuget.org/packages/pgveil%2Flaravel) | v1.0.0 |  | Official Laravel package for pgveil EU Vault tokenization (Eloquent Cast), Stri… |
+| 2026-12-09 14:14:36 | [turbo/php-sensitive-word](https://www.nuget.org/packages/turbo%2Fphp-sensitive-word) | v1.0.0 |  | Standalone UTF-8 sensitive word filter |
 
 ## Data source
 

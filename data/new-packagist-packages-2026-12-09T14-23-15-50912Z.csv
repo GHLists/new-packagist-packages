@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-09T13:29:09Z,infrangible/m2-import-catalog-product,1.0.0,Andreas Knollmann,"Technical groundwork for imports of products: creates and updates products with their attributes, websites, categories, stock, prices, links, variants, bundle options, custom options and images."
+2026-12-09T13:53:25Z,chatlab/module-chatbot,1.0.0,,ChatLab AI chatbot for Magento 2 and Adobe Commerce: adds the ChatLab chat widget to the storefront.
+2026-12-09T13:53:50Z,hestec/silverstripe-travelsearch,1.0.0,Eric Hes,Travelsearch
+2026-12-09T13:55:40Z,survos/cicerone-bundle,2.47.14,,"Multilingual audio guides: translate a tour stop or catalog record through lingua (lecto) and voice it in the same character's voice on VoiceStudio, with a take cache, Whisper checks and a Listen button."
+2026-12-09T13:55:42Z,fluffydiscord/markdown-processing,v0.1.0,Rostislav Kaleta,"Symfony bundle that turns web pages, emails and documents into clean markdown and plain text."
+2026-12-09T13:57:54Z,pgveil/laravel,v1.0.0,,"Official Laravel package for pgveil EU Vault tokenization (Eloquent Cast), StrictPIIGuard schema-drift artisan checks, and PostgreSQL/MySQL masking."
+2026-12-09T14:14:36Z,turbo/php-sensitive-word,v1.0.0,,Standalone UTF-8 sensitive word filter
