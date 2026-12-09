@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-09T21:34:29Z,notonza/php-uriex,v1.0.0,Kangin Kim,Component-oriented URI manipulation for PHP.
+2026-12-09T21:49:19Z,sldx/sldx-api,v1.1.0,SLDX Tech,"SDK oficial em PHP para a SLDX API (Cotações B3, demonstrações financeiras CVM desde 2010, opções com gregas, FIIs, dividendos, câmbio e indicadores)"
+2026-12-09T22:11:28Z,cgoit/contao-tippspiel-bundle,v0.9.0,Carsten Götzinger,"Football prediction game for Contao: predictions, rankings, tables, scoring, bonus questions and stake management"

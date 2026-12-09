@@ -15,15 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 21:18 UTC
+## Latest list — 2026-12-09 22:18 UTC
 
-New packages created between 2026-12-09 20:20 UTC and 2026-12-09 21:18 UTC.
+New packages created between 2026-12-09 21:18 UTC and 2026-12-09 22:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T21-18-46-837503Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T22-18-54-04557Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 20:35:38 | [adachsoft/workflow-run-tool](https://www.nuget.org/packages/adachsoft%2Fworkflow-run-tool) | v0.1.0 | Arkadiusz Adach | Framework-neutral AI tools for inspecting, controlling, and launching workflow… |
+| 2026-12-09 21:34:29 | [notonza/php-uriex](https://www.nuget.org/packages/notonza%2Fphp-uriex) | v1.0.0 | Kangin Kim | Component-oriented URI manipulation for PHP. |
+| 2026-12-09 21:49:19 | [sldx/sldx-api](https://www.nuget.org/packages/sldx%2Fsldx-api) | v1.1.0 | SLDX Tech | SDK oficial em PHP para a SLDX API (Cotações B3, demonstrações financeiras CVM… |
+| 2026-12-09 22:11:28 | [cgoit/contao-tippspiel-bundle](https://www.nuget.org/packages/cgoit%2Fcontao-tippspiel-bundle) | v0.9.0 | Carsten Götzinger | Football prediction game for Contao: predictions, rankings, tables, scoring, bo… |
 
 ## Data source
 
