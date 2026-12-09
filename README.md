@@ -15,17 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 23:20 UTC
+## Latest list — 2026-12-09 00:22 UTC
 
-New packages created between 2026-12-08 22:19 UTC and 2026-12-08 23:20 UTC.
+New packages created between 2026-12-08 23:20 UTC and 2026-12-09 00:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-08T23-20-45-358333Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T00-22-16-60932Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-08 22:33:14 | [besmartand-pro/mypassport.network-client-bundle](https://www.nuget.org/packages/besmartand-pro%2Fmypassport.network-client-bundle) | v0.1.0 |  | Symfony integration for the framework-independent mypassport PHP client |
-| 2026-12-08 22:42:13 | [besmartand-pro/mypassport.network-laravel](https://www.nuget.org/packages/besmartand-pro%2Fmypassport.network-laravel) | v0.1.0 |  | Laravel integration for the framework-independent mypassport PHP client |
-| 2026-12-08 23:14:53 | [vollborn/laravel-relational-cache](https://www.nuget.org/packages/vollborn%2Flaravel-relational-cache) | 0.0.1 | Oliver Vollborn | A redis cache implementation for Laravel |
+| 2026-12-08 23:32:26 | [su-sws/colorbox](https://www.nuget.org/packages/su-sws%2Fcolorbox) | 1.7.0 | Jack Moore; Paul McKibben | jQuery lightbox and modal window plugin. Packaged as a Drupal library for the d… |
+| 2026-12-08 23:40:03 | [idei/usim-project](https://www.nuget.org/packages/idei%2Fusim-project) | v0.6.4 |  | USIM Laravel Base Project. |
+| 2026-12-09 00:01:49 | [ernestdefoe/encore](https://www.nuget.org/packages/ernestdefoe%2Fencore) | 1.0.0 | Ernest Defoe | Discussions that post themselves on a schedule: weekly threads, daily check-ins… |
+| 2026-12-09 00:05:22 | [ernestdefoe/pacer](https://www.nuget.org/packages/ernestdefoe%2Fpacer) | 1.0.0 | Ernest Defoe | Limit how many new discussions each member can start in a tag: N every X days,… |
+| 2026-12-09 00:07:19 | [adamblansett/laravel-ai-egress-guard](https://www.nuget.org/packages/adamblansett%2Flaravel-ai-egress-guard) | v0.1.0 | Adam Blansett | Outbound AI/LLM egress guard for Laravel: secret & PII redaction, Luhn card scr… |
+| 2026-12-09 00:17:36 | [verbb/forest](https://www.nuget.org/packages/verbb%2Fforest) | 1.0.0 | Verbb | A Craft CMS plugin that adds Twig functions, filters and tests for text, HTML,… |
 
 ## Data source
 

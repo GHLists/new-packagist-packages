@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-08T23:32:26Z,su-sws/colorbox,1.7.0,Jack Moore; Paul McKibben,jQuery lightbox and modal window plugin. Packaged as a Drupal library for the drupal/colorbox module (2.2+).
+2026-12-08T23:40:03Z,idei/usim-project,v0.6.4,,USIM Laravel Base Project.
+2026-12-09T00:01:49Z,ernestdefoe/encore,1.0.0,Ernest Defoe,"Discussions that post themselves on a schedule: weekly threads, daily check-ins, one-off announcements, posted as a moderator or a bot."
+2026-12-09T00:05:22Z,ernestdefoe/pacer,1.0.0,Ernest Defoe,"Limit how many new discussions each member can start in a tag: N every X days, more for chosen groups, with Kiosk credits to post past it."
+2026-12-09T00:07:19Z,adamblansett/laravel-ai-egress-guard,v0.1.0,Adam Blansett,"Outbound AI/LLM egress guard for Laravel: secret & PII redaction, Luhn card scrubbing, block mode, per-tenant token/USD budget caps, and Guzzle/Http::withMiddleware enforcement."
+2026-12-09T00:17:36Z,verbb/forest,1.0.0,Verbb,"A Craft CMS plugin that adds Twig functions, filters and tests for text, HTML, colours, dates, URLs and phone numbers."
