@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-09T12:41:15Z,web-intelligence-lab/context-php-jobs,v0.1.0,Web Intelligence Lab,"High-level job-extraction wrapper around the official Context.dev PHP SDK. Scrape structured job listings from any website without headless browsers, proxies or anti-bot handling."
+2026-12-09T12:55:39Z,marciopaiva/infinispan-psr,v0.1.0,,"PSR-16 and PSR-6 caches and a PHP session handler for Infinispan and Red Hat Data Grid, through the infinispan PHP extension, with no framework"
+2026-12-09T13:04:35Z,adachsoft/job-offer-filter-keywords,v0.1.0,Arkadiusz Adach,Keyword-based filtering for job offers using configurable keyword providers.
+2026-12-09T13:05:23Z,b10k/craft-bynder-assets,1.0.0,b10k,"Bynder assets in Craft’s own Assets: a read-only volume kept in sync with Bynder, served from Bynder’s CDN with on-the-fly transformations."
+2026-12-09T13:05:23Z,b10k/craft-dam,1.0.0,b10k,"Shared core for b10k DAM connectors for Craft CMS: the asset model, the picker field, transforms and Twig helpers. Install a connector such as b10k/craft-bynder-assets, not this package directly."

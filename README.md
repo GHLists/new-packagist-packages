@@ -15,21 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 12:19 UTC
+## Latest list — 2026-12-09 13:20 UTC
 
-New packages created between 2026-12-09 11:19 UTC and 2026-12-09 12:19 UTC.
+New packages created between 2026-12-09 12:19 UTC and 2026-12-09 13:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T12-19-24-846187Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T13-20-42-13169Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 11:22:04 | [jackbayliss/browser-driver](https://www.nuget.org/packages/jackbayliss%2Fbrowser-driver) | v0.1.1 | Jack Bayliss | Run Laravel Dusk and Pest browser tests up to twice as fast: a drop-in replacem… |
-| 2026-12-09 11:24:34 | [nextcloud/psalm-plugin](https://www.nuget.org/packages/nextcloud%2Fpsalm-plugin) | v1.0.1 |  | Psalm checks shared by Nextcloud server and apps |
-| 2026-12-09 11:28:45 | [vivace-project/adminlte-theme-bundle](https://www.nuget.org/packages/vivace-project%2Fadminlte-theme-bundle) | v1.0.0 | Vivace contributors | AdminLTE 4 theme (Bootstrap 5, no jQuery) for the Vivace admin |
-| 2026-12-09 11:35:06 | [dagger/clients-core](https://www.nuget.org/packages/dagger%2Fclients-core) | v1.0.0-beta.32 |  | Dagger PHP SDK core client |
-| 2026-12-09 11:39:11 | [vivace-project/demo](https://www.nuget.org/packages/vivace-project%2Fdemo) | v1.0.0 | Vivace contributors | Demo application of Vivace: the Vivace admin with Doctrine ORM, the AdminLTE th… |
-| 2026-12-09 11:45:40 | [pushinbr/pam-native-age-range](https://www.nuget.org/packages/pushinbr%2Fpam-native-age-range) | v0.1.0 |  | The app store's age range in PHP for PAM Native: Google Play Age Signals on And… |
-| 2026-12-09 11:46:50 | [mammatus/structarmed](https://www.nuget.org/packages/mammatus%2Fstructarmed) | 0.1.0 |  | 🏛️ StructArmed preset, architectures, and rules for Mammatus applications |
+| 2026-12-09 12:41:15 | [web-intelligence-lab/context-php-jobs](https://www.nuget.org/packages/web-intelligence-lab%2Fcontext-php-jobs) | v0.1.0 | Web Intelligence Lab | High-level job-extraction wrapper around the official Context.dev PHP SDK. Scra… |
+| 2026-12-09 12:55:39 | [marciopaiva/infinispan-psr](https://www.nuget.org/packages/marciopaiva%2Finfinispan-psr) | v0.1.0 |  | PSR-16 and PSR-6 caches and a PHP session handler for Infinispan and Red Hat Da… |
+| 2026-12-09 13:04:35 | [adachsoft/job-offer-filter-keywords](https://www.nuget.org/packages/adachsoft%2Fjob-offer-filter-keywords) | v0.1.0 | Arkadiusz Adach | Keyword-based filtering for job offers using configurable keyword providers. |
+| 2026-12-09 13:05:23 | [b10k/craft-bynder-assets](https://www.nuget.org/packages/b10k%2Fcraft-bynder-assets) | 1.0.0 | b10k | Bynder assets in Craft’s own Assets: a read-only volume kept in sync with Bynde… |
+| 2026-12-09 13:05:23 | [b10k/craft-dam](https://www.nuget.org/packages/b10k%2Fcraft-dam) | 1.0.0 | b10k | Shared core for b10k DAM connectors for Craft CMS: the asset model, the picker… |
 
 ## Data source
 
