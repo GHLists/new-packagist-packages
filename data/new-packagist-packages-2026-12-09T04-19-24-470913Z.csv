@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-09T03:33:50Z,smindel/silverstripe-rag,0.0.0,Andreas Piening,Silverstripe Retrieval-Augmented Generation (AI) client
+2026-12-09T03:36:33Z,jmromias/donetf,v1.0.0,,Don Framework (Donetf) — Hybrid PHP + Vanilla JS SPA Starter Framework
+2026-12-09T03:50:58Z,psikiyatri-rehberi/site-kiti,v1.0.2,Psikiyatri Rehberi,"Türkiye'deki psikolog, psikolojik danışman ve psikiyatrist web siteleri için JSON-LD şema, yasal metin (Tanıtım Yönetmeliği, KVKK) ve llms.txt üreten çekirdek. Schema.org JSON-LD, legal texts and llms.txt for psychologist and psychiatrist websites in Türkiye."

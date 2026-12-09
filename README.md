@@ -15,20 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 03:18 UTC
+## Latest list — 2026-12-09 04:19 UTC
 
-New packages created between 2026-12-09 02:19 UTC and 2026-12-09 03:18 UTC.
+New packages created between 2026-12-09 03:18 UTC and 2026-12-09 04:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T03-18-56-681311Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T04-19-24-470913Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 02:20:46 | [gemvc/response-html](https://www.nuget.org/packages/gemvc%2Fresponse-html) | 1.0.0 | Ali Khorsandfard | Opt-in HTML web page response, XSS-safe template engine, layouts, and data inje… |
-| 2026-12-09 02:58:45 | [gemvc/response-mcp](https://www.nuget.org/packages/gemvc%2Fresponse-mcp) | 1.0.1 | Ali Khorsandfard | Model Context Protocol (MCP) JSON-RPC 2.0 & Streamable HTTP (SSE) response pack… |
-| 2026-12-09 02:58:59 | [parallelogram/craft-r2](https://www.nuget.org/packages/parallelogram%2Fcraft-r2) | v0.1.0 | Parallelogram | Cloudflare R2 filesystem type for Craft CMS: keep originals and image variants… |
-| 2026-12-09 03:02:32 | [fntechgit/base-api-utils-lv](https://www.nuget.org/packages/fntechgit%2Fbase-api-utils-lv) | v1.0.0-beta.1 |  | Shared API utilities (filters, ordering, pagination) for FN Laravel + Doctrine… |
-| 2026-12-09 03:12:07 | [ggtopup/laravel-gg-pay](https://www.nuget.org/packages/ggtopup%2Flaravel-gg-pay) | v1.2.0 |  | Secure, developer-friendly Laravel SDK for GG Pay. |
-| 2026-12-09 03:15:54 | [trendyminds/statamic-toolkit](https://www.nuget.org/packages/trendyminds%2Fstatamic-toolkit) | v1.0.0 |  | Admin changes lock and database export for TrendyMinds Statamic sites |
+| 2026-12-09 03:33:50 | [smindel/silverstripe-rag](https://www.nuget.org/packages/smindel%2Fsilverstripe-rag) | 0.0.0 | Andreas Piening | Silverstripe Retrieval-Augmented Generation (AI) client |
+| 2026-12-09 03:36:33 | [jmromias/donetf](https://www.nuget.org/packages/jmromias%2Fdonetf) | v1.0.0 |  | Don Framework (Donetf) — Hybrid PHP + Vanilla JS SPA Starter Framework |
+| 2026-12-09 03:50:58 | [psikiyatri-rehberi/site-kiti](https://www.nuget.org/packages/psikiyatri-rehberi%2Fsite-kiti) | v1.0.2 | Psikiyatri Rehberi | Türkiye'deki psikolog, psikolojik danışman ve psikiyatrist web siteleri için JS… |
 
 ## Data source
 
