@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-09T10:22:42Z,mateuszmesek-magento2/module-avoid-rename-table,1.0.0-RC1,,"Decides which index tables are transferred instead of renamed by the avoid-rename-table modules, and transfers them"
+2026-12-09T10:28:04Z,ktulchu/alfabank-payment,v0.1.0,,Framework-independent Alfa-Bank acquiring REST client
+2026-12-09T10:30:33Z,haerriz/module-agentic-commerce,v5.0.1,,"Agentic storefront platform for Magento Open Source and Adobe Commerce: governed conversational access to catalog, inventory/MSI availability, pricing, product options, cart, checkout, customer account, newsletter, reviews, alerts, wishlist, orders, recommendations, CMS knowledge, GraphQL/headless/…"
+2026-12-09T10:46:35Z,adachsoft/web-traffic-symfony-bundle,v0.1.0,Arkadiusz Adach,Symfony bundle for collecting and managing API and browser traffic analytics.
+2026-12-09T10:52:46Z,alexanderpoellmann/shipping-contracts,v0.1.0,Alexander Manfred Poellmann,Small carrier-neutral shipping contracts and value objects for PHP applications.
+2026-12-09T11:00:17Z,vivace-project/admin-lock-bundle,v1.0.0,Vivace contributors,Locks records in the Vivace admin while someone is editing them
+2026-12-09T11:01:08Z,variflow/craft-builder,1.0.0,Bison Digital,"A page builder for Craft: sections, layouts and components your editors compose, on your design system (Variflow Tokens or a design file)."
+2026-12-09T11:01:08Z,variflow/craft-tokens,1.0.0,Bison Digital,"W3C design tokens in Craft: hashed CSS builds with rollback, and Twig functions to load them."

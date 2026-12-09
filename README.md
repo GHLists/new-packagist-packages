@@ -15,21 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 10:21 UTC
+## Latest list — 2026-12-09 11:19 UTC
 
-New packages created between 2026-12-09 09:21 UTC and 2026-12-09 10:21 UTC.
+New packages created between 2026-12-09 10:21 UTC and 2026-12-09 11:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T10-21-23-184032Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T11-19-19-836208Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 09:28:14 | [voyanara/yandex-disk](https://www.nuget.org/packages/voyanara%2Fyandex-disk) | v1.0.2 | Voyanara | Яндекс Диск для PHP 8.4+: SDK REST API, диск Laravel Storage::disk('yandex') и… |
-| 2026-12-09 09:30:41 | [wispr/queue](https://www.nuget.org/packages/wispr%2Fqueue) | v0.1.0-alpha |  | A small job queue for Wispr: store a job, pull it, run it, and survive a crash. |
-| 2026-12-09 09:30:44 | [wispr/api](https://www.nuget.org/packages/wispr%2Fapi) | v0.1.0-alpha |  | A stateless JSON API skeleton: routes, validation, no session, no CSRF. |
-| 2026-12-09 09:30:46 | [wispr/blog](https://www.nuget.org/packages/wispr%2Fblog) | v0.1.0-alpha.1 |  | A small publishing app on wispr/database: migrations, a repository, HTML pages. |
-| 2026-12-09 09:57:17 | [adachsoft/web-traffic-json](https://www.nuget.org/packages/adachsoft%2Fweb-traffic-json) | v0.1.0 | Arkadiusz Adach | JSON and JSON Lines storage adapters for the AdachSoft web traffic library. |
-| 2026-12-09 10:01:58 | [teneo/teneo-mautic](https://www.nuget.org/packages/teneo%2Fteneo-mautic) | v0.1.0 |  | Teneo (teneo.be, Belgian SMTP relay) as a named email transport for Mautic 5, 6… |
-| 2026-12-09 10:18:11 | [tcgunel/omniship-kargonomi](https://www.nuget.org/packages/tcgunel%2Fomniship-kargonomi) | v0.0.1 |  | Kargonomi carrier aggregator for Omniship shipping library |
+| 2026-12-09 10:22:42 | [mateuszmesek-magento2/module-avoid-rename-table](https://www.nuget.org/packages/mateuszmesek-magento2%2Fmodule-avoid-rename-table) | 1.0.0-RC1 |  | Decides which index tables are transferred instead of renamed by the avoid-rena… |
+| 2026-12-09 10:28:04 | [ktulchu/alfabank-payment](https://www.nuget.org/packages/ktulchu%2Falfabank-payment) | v0.1.0 |  | Framework-independent Alfa-Bank acquiring REST client |
+| 2026-12-09 10:30:33 | [haerriz/module-agentic-commerce](https://www.nuget.org/packages/haerriz%2Fmodule-agentic-commerce) | v5.0.1 |  | Agentic storefront platform for Magento Open Source and Adobe Commerce: governe… |
+| 2026-12-09 10:46:35 | [adachsoft/web-traffic-symfony-bundle](https://www.nuget.org/packages/adachsoft%2Fweb-traffic-symfony-bundle) | v0.1.0 | Arkadiusz Adach | Symfony bundle for collecting and managing API and browser traffic analytics. |
+| 2026-12-09 10:52:46 | [alexanderpoellmann/shipping-contracts](https://www.nuget.org/packages/alexanderpoellmann%2Fshipping-contracts) | v0.1.0 | Alexander Manfred Poellmann | Small carrier-neutral shipping contracts and value objects for PHP applications. |
+| 2026-12-09 11:00:17 | [vivace-project/admin-lock-bundle](https://www.nuget.org/packages/vivace-project%2Fadmin-lock-bundle) | v1.0.0 | Vivace contributors | Locks records in the Vivace admin while someone is editing them |
+| 2026-12-09 11:01:08 | [variflow/craft-builder](https://www.nuget.org/packages/variflow%2Fcraft-builder) | 1.0.0 | Bison Digital | A page builder for Craft: sections, layouts and components your editors compose… |
+| 2026-12-09 11:01:08 | [variflow/craft-tokens](https://www.nuget.org/packages/variflow%2Fcraft-tokens) | 1.0.0 | Bison Digital | W3C design tokens in Craft: hashed CSS builds with rollback, and Twig functions… |
 
 ## Data source
 
