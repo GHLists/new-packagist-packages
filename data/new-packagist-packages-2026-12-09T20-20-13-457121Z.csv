@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-09T19:25:34Z,stallyons/pressbridge,v2.0.0-beta.1,STALLYONS TECHNOLOGIES; Faizan Afzal,"Eloquent models for WordPress databases in Laravel and plain PHP: posts, meta, taxonomies, users, menus, WooCommerce (HPOS) and WordPress 6.8+ password logins. A maintained, Corcel-compatible successor."
+2026-12-09T19:36:20Z,petrknap/exception-helpers,1.0.0-rc1,,Exception Helpers
+2026-12-09T19:44:41Z,gaufde/kirby-pandoc-wrapper,v0.1.1,,PHP wrapper for Pandoc for Kirby plugins
+2026-12-09T19:49:47Z,upsidenl/upside-mcp,v0.3.0,Sander de Vries,"Lets clients work on their Upside website from AI apps such as Claude and ChatGPT: editor-level MCP tools, OAuth connections and a change log with undo"
+2026-12-09T20:01:11Z,infrangible/m2-import-customer,1.0.0,Andreas Knollmann,"Technical groundwork for imports of customers: creates and updates customers by e-mail address and website, with their attributes, customer group and addresses, and sends welcome mails if wanted."
+2026-12-09T20:07:29Z,shoplygg/shoply-php,v0.13.0,,"Shoply's API from your own server: every route as a method, safe retries, pages, checking webhooks, and OAuth for apps."
+2026-12-09T20:07:56Z,gebruederheitz/wp-test-support,1.0.0,/gebrüderheitz,"Run PHPUnit integration tests against real WordPress, in-process, on SQLite."
+2026-12-09T20:09:27Z,e-commit/symfony-pack,v1.0.0,,Pack Symfony regroupant les bundles et bibliothèques E-commit
