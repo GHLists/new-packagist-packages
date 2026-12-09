@@ -15,22 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 11:19 UTC
+## Latest list — 2026-12-09 12:19 UTC
 
-New packages created between 2026-12-09 10:21 UTC and 2026-12-09 11:19 UTC.
+New packages created between 2026-12-09 11:19 UTC and 2026-12-09 12:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T11-19-19-836208Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T12-19-24-846187Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 10:22:42 | [mateuszmesek-magento2/module-avoid-rename-table](https://www.nuget.org/packages/mateuszmesek-magento2%2Fmodule-avoid-rename-table) | 1.0.0-RC1 |  | Decides which index tables are transferred instead of renamed by the avoid-rena… |
-| 2026-12-09 10:28:04 | [ktulchu/alfabank-payment](https://www.nuget.org/packages/ktulchu%2Falfabank-payment) | v0.1.0 |  | Framework-independent Alfa-Bank acquiring REST client |
-| 2026-12-09 10:30:33 | [haerriz/module-agentic-commerce](https://www.nuget.org/packages/haerriz%2Fmodule-agentic-commerce) | v5.0.1 |  | Agentic storefront platform for Magento Open Source and Adobe Commerce: governe… |
-| 2026-12-09 10:46:35 | [adachsoft/web-traffic-symfony-bundle](https://www.nuget.org/packages/adachsoft%2Fweb-traffic-symfony-bundle) | v0.1.0 | Arkadiusz Adach | Symfony bundle for collecting and managing API and browser traffic analytics. |
-| 2026-12-09 10:52:46 | [alexanderpoellmann/shipping-contracts](https://www.nuget.org/packages/alexanderpoellmann%2Fshipping-contracts) | v0.1.0 | Alexander Manfred Poellmann | Small carrier-neutral shipping contracts and value objects for PHP applications. |
-| 2026-12-09 11:00:17 | [vivace-project/admin-lock-bundle](https://www.nuget.org/packages/vivace-project%2Fadmin-lock-bundle) | v1.0.0 | Vivace contributors | Locks records in the Vivace admin while someone is editing them |
-| 2026-12-09 11:01:08 | [variflow/craft-builder](https://www.nuget.org/packages/variflow%2Fcraft-builder) | 1.0.0 | Bison Digital | A page builder for Craft: sections, layouts and components your editors compose… |
-| 2026-12-09 11:01:08 | [variflow/craft-tokens](https://www.nuget.org/packages/variflow%2Fcraft-tokens) | 1.0.0 | Bison Digital | W3C design tokens in Craft: hashed CSS builds with rollback, and Twig functions… |
+| 2026-12-09 11:22:04 | [jackbayliss/browser-driver](https://www.nuget.org/packages/jackbayliss%2Fbrowser-driver) | v0.1.1 | Jack Bayliss | Run Laravel Dusk and Pest browser tests up to twice as fast: a drop-in replacem… |
+| 2026-12-09 11:24:34 | [nextcloud/psalm-plugin](https://www.nuget.org/packages/nextcloud%2Fpsalm-plugin) | v1.0.1 |  | Psalm checks shared by Nextcloud server and apps |
+| 2026-12-09 11:28:45 | [vivace-project/adminlte-theme-bundle](https://www.nuget.org/packages/vivace-project%2Fadminlte-theme-bundle) | v1.0.0 | Vivace contributors | AdminLTE 4 theme (Bootstrap 5, no jQuery) for the Vivace admin |
+| 2026-12-09 11:35:06 | [dagger/clients-core](https://www.nuget.org/packages/dagger%2Fclients-core) | v1.0.0-beta.32 |  | Dagger PHP SDK core client |
+| 2026-12-09 11:39:11 | [vivace-project/demo](https://www.nuget.org/packages/vivace-project%2Fdemo) | v1.0.0 | Vivace contributors | Demo application of Vivace: the Vivace admin with Doctrine ORM, the AdminLTE th… |
+| 2026-12-09 11:45:40 | [pushinbr/pam-native-age-range](https://www.nuget.org/packages/pushinbr%2Fpam-native-age-range) | v0.1.0 |  | The app store's age range in PHP for PAM Native: Google Play Age Signals on And… |
+| 2026-12-09 11:46:50 | [mammatus/structarmed](https://www.nuget.org/packages/mammatus%2Fstructarmed) | 0.1.0 |  | 🏛️ StructArmed preset, architectures, and rules for Mammatus applications |
 
 ## Data source
 

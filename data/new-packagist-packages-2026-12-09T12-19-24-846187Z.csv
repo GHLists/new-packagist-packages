@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-09T11:22:04Z,jackbayliss/browser-driver,v0.1.1,Jack Bayliss,"Run Laravel Dusk and Pest browser tests up to twice as fast: a drop-in replacement for ChromeDriver and Playwright, driving Chrome directly over CDP."
+2026-12-09T11:24:34Z,nextcloud/psalm-plugin,v1.0.1,,Psalm checks shared by Nextcloud server and apps
+2026-12-09T11:28:45Z,vivace-project/adminlte-theme-bundle,v1.0.0,Vivace contributors,"AdminLTE 4 theme (Bootstrap 5, no jQuery) for the Vivace admin"
+2026-12-09T11:35:06Z,dagger/clients-core,v1.0.0-beta.32,,Dagger PHP SDK core client
+2026-12-09T11:39:11Z,vivace-project/demo,v1.0.0,Vivace contributors,"Demo application of Vivace: the Vivace admin with Doctrine ORM, the AdminLTE theme, the admin lock and feature flag bundles and HtmlMin"
+2026-12-09T11:45:40Z,pushinbr/pam-native-age-range,v0.1.0,,"The app store's age range in PHP for PAM Native: Google Play Age Signals on Android, Declared Age Range on iOS 26+."
+2026-12-09T11:46:50Z,mammatus/structarmed,0.1.0,,"🏛️ StructArmed preset, architectures, and rules for Mammatus applications"
