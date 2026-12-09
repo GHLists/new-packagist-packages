@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-09T14:39:37Z,silvershop-suite/gift-wrap,1.0.0,Remy Vaartjes; SilverShop-Suite Contributors,"Gift options for SilverShop: an opt-in ""this is a gift"" block at checkout with a gift message (and optional From / To), plus CMS-managed paid gift-wrap options (name, price, preview image) charged as an untaxed order modifier. Order-level in v1; a gift receipt on the packing slip and per-item optio…"
+2026-12-09T15:05:23Z,coworkingview/flarum-coworkingview,v0.1.0,CoworkingView,Flarum BBCode that links city names to coworking space and office price pages on CoworkingView.
+2026-12-09T15:06:41Z,generoi/gds-telemetry,v0.1.0,Genero,"Privacy-safe aggregate telemetry for WordPress sites (AI agent search, site search, Gravity Forms counts) with pluggable providers"
+2026-12-09T15:10:34Z,n5s/wp-block-visitor,0.1.0,Nicolas Lemoine,"Traverse and transform WordPress block trees with visitors, then serialize them back to block markup."
+2026-12-09T15:11:08Z,qalainau/loupe-filament,v0.1.0,,Zero-config Loupe visual testing manifest & Pest/PHPUnit adapter for Filament PHP v5
+2026-12-09T15:11:08Z,qalainau/loupe-laravel,v0.1.0,,"Zero-config Loupe visual testing manifest adapter for Laravel PHP (Inertia, Livewire, Blade)"

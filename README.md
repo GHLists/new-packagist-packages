@@ -15,21 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 14:23 UTC
+## Latest list — 2026-12-09 15:21 UTC
 
-New packages created between 2026-12-09 13:20 UTC and 2026-12-09 14:23 UTC.
+New packages created between 2026-12-09 14:23 UTC and 2026-12-09 15:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T14-23-15-50912Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T15-21-11-664481Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 13:29:09 | [infrangible/m2-import-catalog-product](https://www.nuget.org/packages/infrangible%2Fm2-import-catalog-product) | 1.0.0 | Andreas Knollmann | Technical groundwork for imports of products: creates and updates products with… |
-| 2026-12-09 13:53:25 | [chatlab/module-chatbot](https://www.nuget.org/packages/chatlab%2Fmodule-chatbot) | 1.0.0 |  | ChatLab AI chatbot for Magento 2 and Adobe Commerce: adds the ChatLab chat widg… |
-| 2026-12-09 13:53:50 | [hestec/silverstripe-travelsearch](https://www.nuget.org/packages/hestec%2Fsilverstripe-travelsearch) | 1.0.0 | Eric Hes | Travelsearch |
-| 2026-12-09 13:55:40 | [survos/cicerone-bundle](https://www.nuget.org/packages/survos%2Fcicerone-bundle) | 2.47.14 |  | Multilingual audio guides: translate a tour stop or catalog record through ling… |
-| 2026-12-09 13:55:42 | [fluffydiscord/markdown-processing](https://www.nuget.org/packages/fluffydiscord%2Fmarkdown-processing) | v0.1.0 | Rostislav Kaleta | Symfony bundle that turns web pages, emails and documents into clean markdown a… |
-| 2026-12-09 13:57:54 | [pgveil/laravel](https://www.nuget.org/packages/pgveil%2Flaravel) | v1.0.0 |  | Official Laravel package for pgveil EU Vault tokenization (Eloquent Cast), Stri… |
-| 2026-12-09 14:14:36 | [turbo/php-sensitive-word](https://www.nuget.org/packages/turbo%2Fphp-sensitive-word) | v1.0.0 |  | Standalone UTF-8 sensitive word filter |
+| 2026-12-09 14:39:37 | [silvershop-suite/gift-wrap](https://www.nuget.org/packages/silvershop-suite%2Fgift-wrap) | 1.0.0 | Remy Vaartjes; SilverShop-Sui… | Gift options for SilverShop: an opt-in "this is a gift" block at checkout with… |
+| 2026-12-09 15:05:23 | [coworkingview/flarum-coworkingview](https://www.nuget.org/packages/coworkingview%2Fflarum-coworkingview) | v0.1.0 | CoworkingView | Flarum BBCode that links city names to coworking space and office price pages o… |
+| 2026-12-09 15:06:41 | [generoi/gds-telemetry](https://www.nuget.org/packages/generoi%2Fgds-telemetry) | v0.1.0 | Genero | Privacy-safe aggregate telemetry for WordPress sites (AI agent search, site sea… |
+| 2026-12-09 15:10:34 | [n5s/wp-block-visitor](https://www.nuget.org/packages/n5s%2Fwp-block-visitor) | 0.1.0 | Nicolas Lemoine | Traverse and transform WordPress block trees with visitors, then serialize them… |
+| 2026-12-09 15:11:08 | [qalainau/loupe-filament](https://www.nuget.org/packages/qalainau%2Floupe-filament) | v0.1.0 |  | Zero-config Loupe visual testing manifest & Pest/PHPUnit adapter for Filament P… |
+| 2026-12-09 15:11:08 | [qalainau/loupe-laravel](https://www.nuget.org/packages/qalainau%2Floupe-laravel) | v0.1.0 |  | Zero-config Loupe visual testing manifest adapter for Laravel PHP (Inertia, Liv… |
 
 ## Data source
 
