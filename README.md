@@ -15,15 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 06:20 UTC
+## Latest list — 2026-12-09 07:19 UTC
 
-New packages created between 2026-12-09 05:22 UTC and 2026-12-09 06:20 UTC.
+New packages created between 2026-12-09 06:20 UTC and 2026-12-09 07:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T06-20-02-167861Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T07-19-43-043466Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 06:15:49 | [avenyra/module-email-logger](https://www.nuget.org/packages/avenyra%2Fmodule-email-logger) | 1.0.0 |  | A Magento 2 module to log, intercept, and preview outgoing emails in the Admin… |
+| 2026-12-09 06:51:32 | [jacobv123/url-data](https://www.nuget.org/packages/jacobv123%2Furl-data) | v1.0.0 | Jacob Vandertuin | Serialize, compress and encode arrays into URL-safe payloads, and decode them b… |
 
 ## Data source
 

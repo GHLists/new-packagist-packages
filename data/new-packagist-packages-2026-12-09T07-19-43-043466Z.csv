@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-09T06:51:32Z,jacobv123/url-data,v1.0.0,Jacob Vandertuin,"Serialize, compress and encode arrays into URL-safe payloads, and decode them back."
