@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-09T02:20:46Z,gemvc/response-html,1.0.0,Ali Khorsandfard,"Opt-in HTML web page response, XSS-safe template engine, layouts, and data injection for GEMVC (implements gemvc/response-contracts)."
+2026-12-09T02:58:45Z,gemvc/response-mcp,1.0.1,Ali Khorsandfard,Model Context Protocol (MCP) JSON-RPC 2.0 & Streamable HTTP (SSE) response package for GEMVC (Apache/Nginx/FrankenPHP/OpenSwoole) implementing gemvc/response-contracts.
+2026-12-09T02:58:59Z,parallelogram/craft-r2,v0.1.0,Parallelogram,"Cloudflare R2 filesystem type for Craft CMS: keep originals and image variants in an R2 bucket, served from its custom domain."
+2026-12-09T03:02:32Z,fntechgit/base-api-utils-lv,v1.0.0-beta.1,,"Shared API utilities (filters, ordering, pagination) for FN Laravel + Doctrine services"
+2026-12-09T03:12:07Z,ggtopup/laravel-gg-pay,v1.2.0,,"Secure, developer-friendly Laravel SDK for GG Pay."
+2026-12-09T03:15:54Z,trendyminds/statamic-toolkit,v1.0.0,,Admin changes lock and database export for TrendyMinds Statamic sites
