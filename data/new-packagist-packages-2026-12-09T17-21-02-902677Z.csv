@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-09T16:47:26Z,codeq/video-preview-property-editor,0.1.0,Roland Schütz,Neos inspector editor that takes the preview image of a video from a frame of the video
+2026-12-09T16:51:29Z,buriti8/support,12.0.0,ARCANEDEV,Fork from arcanedev/support. ARCANEDEV Support Helpers
+2026-12-09T17:00:43Z,goodgoshstudio/return-adjusted-cpa,v0.1.0,,Model first-order acquisition cost ceilings for ecommerce campaigns after returns and refunds.
+2026-12-09T17:05:34Z,susantokun/lir-kit,v1.0.0,,"Email-code (OTP) sign-in, sender email settings and templates, sidebar menu editor, users and roles, tamper-evident audit log, site settings and license for Laravel + Inertia + React. Pick the parts you need."
+2026-12-09T17:05:34Z,susantokun/lir-starter,v1.0.0,,"Starter kit Laravel yang dipasang oleh lir-kit: Inertia, React, shadcn (Base UI), Fortify."
+2026-12-09T17:08:04Z,alibabacloud/drds-20160506,1.0.0,Alibaba Cloud SDK,Alibaba Cloud Distributed Relational Database Service (20160506) SDK Library for PHP

@@ -15,20 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 16:20 UTC
+## Latest list — 2026-12-09 17:21 UTC
 
-New packages created between 2026-12-09 15:21 UTC and 2026-12-09 16:20 UTC.
+New packages created between 2026-12-09 16:20 UTC and 2026-12-09 17:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T16-20-10-230061Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T17-21-02-902677Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 15:48:10 | [evopdf/next-client](https://www.nuget.org/packages/evopdf%2Fnext-client) | 15.1.0 | EVO PDF Software | EvoPdf Next client for PHP: convert HTML, Word, Excel, RTF and Markdown to PDF… |
-| 2026-12-09 15:53:46 | [yu-dev/module-liqpay-rro](https://www.nuget.org/packages/yu-dev%2Fmodule-liqpay-rro) | v1.0.0 | Yuriy Akishin | Fiscal receipts (PRRO) for LiqPay payments in Magento 2: the order items go to… |
-| 2026-12-09 15:59:15 | [solvebeam/wp-router](https://www.nuget.org/packages/solvebeam%2Fwp-router) | v1.0.0 | SolveBeam; Remco Tolsma | Lightweight router for custom URLs in WordPress plugins, built on rewrite rules… |
-| 2026-12-09 16:02:06 | [winnovative/next-client](https://www.nuget.org/packages/winnovative%2Fnext-client) | 21.1.0 | Winnovative Software | Winnovative PDF Next client for PHP: convert HTML, Word, Excel, RTF and Markdow… |
-| 2026-12-09 16:03:34 | [doppar/faultline](https://www.nuget.org/packages/doppar%2Ffaultline) | v4.0 | Mahedi Hasan | Error handling, interactive error pages and console exception output for the Do… |
-| 2026-12-09 16:10:41 | [adammpkins/commonmark-typst](https://www.nuget.org/packages/adammpkins%2Fcommonmark-typst) | v0.1.0 | Adam Perkins | A league/commonmark renderer that turns Markdown into Typst markup |
+| 2026-12-09 16:47:26 | [codeq/video-preview-property-editor](https://www.nuget.org/packages/codeq%2Fvideo-preview-property-editor) | 0.1.0 | Roland Schütz | Neos inspector editor that takes the preview image of a video from a frame of t… |
+| 2026-12-09 16:51:29 | [buriti8/support](https://www.nuget.org/packages/buriti8%2Fsupport) | 12.0.0 | ARCANEDEV | Fork from arcanedev/support. ARCANEDEV Support Helpers |
+| 2026-12-09 17:00:43 | [goodgoshstudio/return-adjusted-cpa](https://www.nuget.org/packages/goodgoshstudio%2Freturn-adjusted-cpa) | v0.1.0 |  | Model first-order acquisition cost ceilings for ecommerce campaigns after retur… |
+| 2026-12-09 17:05:34 | [susantokun/lir-kit](https://www.nuget.org/packages/susantokun%2Flir-kit) | v1.0.0 |  | Email-code (OTP) sign-in, sender email settings and templates, sidebar menu edi… |
+| 2026-12-09 17:05:34 | [susantokun/lir-starter](https://www.nuget.org/packages/susantokun%2Flir-starter) | v1.0.0 |  | Starter kit Laravel yang dipasang oleh lir-kit: Inertia, React, shadcn (Base UI… |
+| 2026-12-09 17:08:04 | [alibabacloud/drds-20160506](https://www.nuget.org/packages/alibabacloud%2Fdrds-20160506) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud Distributed Relational Database Service (20160506) SDK Library fo… |
 
 ## Data source
 
