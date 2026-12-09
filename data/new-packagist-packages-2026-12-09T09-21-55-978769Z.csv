@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-09T08:24:48Z,team-nifty-gmbh/nuxbe-oauth,v0.1.0,Team Nifty GmbH,OAuth 2.1 authorization server with PKCE for native and MCP clients of Flux ERP instances
+2026-12-09T08:43:30Z,webcito/bs-photo-gallery,v1.0.0,Thomas Kirsch,"A jQuery photo gallery with responsive previews, configurable transitions, and a full-size lightbox."
+2026-12-09T08:47:55Z,informaticauco/simplesamlphp-module-ucoreleasetest,v0.1.1,Sergio Gómez,"SimpleSAMLphp 2.x module that builds and runs an IdP's authproc chain for an SP, to know what it releases without a login"
+2026-12-09T08:58:14Z,adachsoft/web-traffic,v0.1.0,Arkadiusz Adach,"Framework-independent web traffic recording, aggregation, and retention services."
+2026-12-09T09:02:43Z,ignitershop/skeleton,v0.1.0,,"A new shop on IgniterShop, the e-commerce platform for CodeIgniter 4: composer create-project ignitershop/skeleton myshop"
+2026-12-09T09:14:43Z,ignitershop/ignitershop,v0.1.0,,"IgniterShop: an e-commerce platform for CodeIgniter 4 (catalog, cart, checkout, orders, invoices, payments, shipping, admin)."

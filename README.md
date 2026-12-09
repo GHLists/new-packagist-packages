@@ -15,20 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 08:20 UTC
+## Latest list — 2026-12-09 09:21 UTC
 
-New packages created between 2026-12-09 07:19 UTC and 2026-12-09 08:20 UTC.
+New packages created between 2026-12-09 08:20 UTC and 2026-12-09 09:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T08-20-05-894364Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T09-21-55-978769Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 07:41:22 | [magna-cms/launch](https://www.nuget.org/packages/magna-cms%2Flaunch) | v0.1.1 | Magna Team | A clean, editorial starter theme for Magna Pages. Light and dark palettes, syst… |
-| 2026-12-09 07:41:23 | [magna-cms/theme-studio](https://www.nuget.org/packages/magna-cms%2Ftheme-studio) | v0.1.0 | Magna Team | A dark portfolio theme for Magna Pages: serif display headings, an amber accent… |
-| 2026-12-09 07:41:24 | [magna-cms/studio-pages-kit](https://www.nuget.org/packages/magna-cms%2Fstudio-pages-kit) | v0.1.0 | Magna Team | A theme addon for Studio: restyles the Magna Pages Loop block as a card grid wi… |
-| 2026-12-09 07:44:56 | [spyck/easyadmin-extension](https://www.nuget.org/packages/spyck%2Feasyadmin-extension) | 1.0.0 | Willem Verspyck | EasyAdmin Extension for Symfony |
-| 2026-12-09 07:57:23 | [mzm/uxpmygdx](https://www.nuget.org/packages/mzm%2Fuxpmygdx) | v1.0.0 |  | Klien SOAP X-Road/UXP untuk MyGDX — hantar request ke pelbagai subsystemCode &… |
-| 2026-12-09 08:03:25 | [nzqadri/laravel-pqc](https://www.nuget.org/packages/nzqadri%2Flaravel-pqc) | v0.1.0 |  | Post-quantum cryptography for Laravel: ML-KEM / hybrid X25519+ML-KEM-768 encryp… |
+| 2026-12-09 08:24:48 | [team-nifty-gmbh/nuxbe-oauth](https://www.nuget.org/packages/team-nifty-gmbh%2Fnuxbe-oauth) | v0.1.0 | Team Nifty GmbH | OAuth 2.1 authorization server with PKCE for native and MCP clients of Flux ERP… |
+| 2026-12-09 08:43:30 | [webcito/bs-photo-gallery](https://www.nuget.org/packages/webcito%2Fbs-photo-gallery) | v1.0.0 | Thomas Kirsch | A jQuery photo gallery with responsive previews, configurable transitions, and… |
+| 2026-12-09 08:47:55 | [informaticauco/simplesamlphp-module-ucoreleasetest](https://www.nuget.org/packages/informaticauco%2Fsimplesamlphp-module-ucoreleasetest) | v0.1.1 | Sergio Gómez | SimpleSAMLphp 2.x module that builds and runs an IdP's authproc chain for an SP… |
+| 2026-12-09 08:58:14 | [adachsoft/web-traffic](https://www.nuget.org/packages/adachsoft%2Fweb-traffic) | v0.1.0 | Arkadiusz Adach | Framework-independent web traffic recording, aggregation, and retention service… |
+| 2026-12-09 09:02:43 | [ignitershop/skeleton](https://www.nuget.org/packages/ignitershop%2Fskeleton) | v0.1.0 |  | A new shop on IgniterShop, the e-commerce platform for CodeIgniter 4: composer… |
+| 2026-12-09 09:14:43 | [ignitershop/ignitershop](https://www.nuget.org/packages/ignitershop%2Fignitershop) | v0.1.0 |  | IgniterShop: an e-commerce platform for CodeIgniter 4 (catalog, cart, checkout,… |
 
 ## Data source
 
