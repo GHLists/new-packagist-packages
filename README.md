@@ -15,20 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 00:22 UTC
+## Latest list — 2026-12-09 01:21 UTC
 
-New packages created between 2026-12-08 23:20 UTC and 2026-12-09 00:22 UTC.
+New packages created between 2026-12-09 00:22 UTC and 2026-12-09 01:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T00-22-16-60932Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T01-21-53-572976Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-08 23:32:26 | [su-sws/colorbox](https://www.nuget.org/packages/su-sws%2Fcolorbox) | 1.7.0 | Jack Moore; Paul McKibben | jQuery lightbox and modal window plugin. Packaged as a Drupal library for the d… |
-| 2026-12-08 23:40:03 | [idei/usim-project](https://www.nuget.org/packages/idei%2Fusim-project) | v0.6.4 |  | USIM Laravel Base Project. |
-| 2026-12-09 00:01:49 | [ernestdefoe/encore](https://www.nuget.org/packages/ernestdefoe%2Fencore) | 1.0.0 | Ernest Defoe | Discussions that post themselves on a schedule: weekly threads, daily check-ins… |
-| 2026-12-09 00:05:22 | [ernestdefoe/pacer](https://www.nuget.org/packages/ernestdefoe%2Fpacer) | 1.0.0 | Ernest Defoe | Limit how many new discussions each member can start in a tag: N every X days,… |
-| 2026-12-09 00:07:19 | [adamblansett/laravel-ai-egress-guard](https://www.nuget.org/packages/adamblansett%2Flaravel-ai-egress-guard) | v0.1.0 | Adam Blansett | Outbound AI/LLM egress guard for Laravel: secret & PII redaction, Luhn card scr… |
-| 2026-12-09 00:17:36 | [verbb/forest](https://www.nuget.org/packages/verbb%2Fforest) | 1.0.0 | Verbb | A Craft CMS plugin that adds Twig functions, filters and tests for text, HTML,… |
+| 2026-12-09 00:27:04 | [componenta/collection](https://www.nuget.org/packages/componenta%2Fcollection) | v1.0.0 |  | Immutable, generic and optionally runtime-checked collections for PHP. |
+| 2026-12-09 00:56:36 | [componenta/lock](https://www.nuget.org/packages/componenta%2Flock) | v1.0.0 |  | Explicit lock ownership and renewable lease contracts for PHP |
+| 2026-12-09 00:56:37 | [componenta/notification](https://www.nuget.org/packages/componenta%2Fnotification) | v1.0.0 |  | Transport-independent notification routing and explicit submission outcomes. |
+| 2026-12-09 00:57:47 | [componenta/retry](https://www.nuget.org/packages/componenta%2Fretry) | v1.0.0 |  | Bounded synchronous retries with explicit outcome classification and monotonic… |
+| 2026-12-09 01:01:57 | [componenta/mail](https://www.nuget.org/packages/componenta%2Fmail) | v1.0.0 |  | Transport-independent electronic mail messages, envelopes and submission contra… |
+| 2026-12-09 01:01:57 | [componenta/state-machine](https://www.nuget.org/packages/componenta%2Fstate-machine) | v1.0.0 |  | Enum-based, stateless finite state machine with explicit guarded transitions |
+| 2026-12-09 01:10:03 | [componenta/lock-redis](https://www.nuget.org/packages/componenta%2Flock-redis) | v1.0.0 |  | Atomic shared and exclusive Redis leases for Componenta Lock |
+| 2026-12-09 01:15:24 | [iamdigitalservices/magento-fido-webauthn-passkey-two-factor-auth](https://www.nuget.org/packages/iamdigitalservices%2Fmagento-fido-webauthn-passkey-two-factor-auth) | 1.0.0 | Sixto Martin Garcia | Passkey as a provider of Magento Two-Factor Authentication: administrators conf… |
 
 ## Data source
 

@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-09T00:27:04Z,componenta/collection,v1.0.0,,"Immutable, generic and optionally runtime-checked collections for PHP."
+2026-12-09T00:56:36Z,componenta/lock,v1.0.0,,Explicit lock ownership and renewable lease contracts for PHP
+2026-12-09T00:56:37Z,componenta/notification,v1.0.0,,Transport-independent notification routing and explicit submission outcomes.
+2026-12-09T00:57:47Z,componenta/retry,v1.0.0,,Bounded synchronous retries with explicit outcome classification and monotonic time budgets
+2026-12-09T01:01:57Z,componenta/mail,v1.0.0,,"Transport-independent electronic mail messages, envelopes and submission contracts."
+2026-12-09T01:01:57Z,componenta/state-machine,v1.0.0,,"Enum-based, stateless finite state machine with explicit guarded transitions"
+2026-12-09T01:10:03Z,componenta/lock-redis,v1.0.0,,Atomic shared and exclusive Redis leases for Componenta Lock
+2026-12-09T01:15:24Z,iamdigitalservices/magento-fido-webauthn-passkey-two-factor-auth,1.0.0,Sixto Martin Garcia,Passkey as a provider of Magento Two-Factor Authentication: administrators confirm their password sign-in with one of their passkeys.
