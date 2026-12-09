@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-09T07:41:22Z,magna-cms/launch,v0.1.1,Magna Team,"A clean, editorial starter theme for Magna Pages. Light and dark palettes, system fonts and no JavaScript. Colours, content width, corner roundness and base font size are design tokens you change in the page builder's Design panel."
+2026-12-09T07:41:23Z,magna-cms/theme-studio,v0.1.0,Magna Team,"A dark portfolio theme for Magna Pages: serif display headings, an amber accent, square uppercase buttons, numbered feature lists and generous spacing. For studios, agencies and personal sites. No JavaScript."
+2026-12-09T07:41:24Z,magna-cms/studio-pages-kit,v0.1.0,Magna Team,"A theme addon for Studio: restyles the Magna Pages Loop block as a card grid with accent-coloured dates, so lists of pages look native to the theme. Needs Studio and Magna Pages."
+2026-12-09T07:44:56Z,spyck/easyadmin-extension,1.0.0,Willem Verspyck,EasyAdmin Extension for Symfony
+2026-12-09T07:57:23Z,mzm/uxpmygdx,v1.0.0,,Klien SOAP X-Road/UXP untuk MyGDX — hantar request ke pelbagai subsystemCode & serviceCode melalui connection yang boleh dikonfigurasi.
+2026-12-09T08:03:25Z,nzqadri/laravel-pqc,v0.1.0,,"Post-quantum cryptography for Laravel: ML-KEM / hybrid X25519+ML-KEM-768 encryption, ML-DSA & SLH-DSA signatures, key management, a crypto-inventory scanner and a TLS post-quantum readiness checker."
