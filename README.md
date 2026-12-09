@@ -15,17 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 04:19 UTC
+## Latest list — 2026-12-09 06:20 UTC
 
-New packages created between 2026-12-09 03:18 UTC and 2026-12-09 04:19 UTC.
+New packages created between 2026-12-09 05:22 UTC and 2026-12-09 06:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T04-19-24-470913Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T06-20-02-167861Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 03:33:50 | [smindel/silverstripe-rag](https://www.nuget.org/packages/smindel%2Fsilverstripe-rag) | 0.0.0 | Andreas Piening | Silverstripe Retrieval-Augmented Generation (AI) client |
-| 2026-12-09 03:36:33 | [jmromias/donetf](https://www.nuget.org/packages/jmromias%2Fdonetf) | v1.0.0 |  | Don Framework (Donetf) — Hybrid PHP + Vanilla JS SPA Starter Framework |
-| 2026-12-09 03:50:58 | [psikiyatri-rehberi/site-kiti](https://www.nuget.org/packages/psikiyatri-rehberi%2Fsite-kiti) | v1.0.2 | Psikiyatri Rehberi | Türkiye'deki psikolog, psikolojik danışman ve psikiyatrist web siteleri için JS… |
+| 2026-12-09 06:15:49 | [avenyra/module-email-logger](https://www.nuget.org/packages/avenyra%2Fmodule-email-logger) | 1.0.0 |  | A Magento 2 module to log, intercept, and preview outgoing emails in the Admin… |
 
 ## Data source
 

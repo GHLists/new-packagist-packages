@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-09T06:15:49Z,avenyra/module-email-logger,1.0.0,,"A Magento 2 module to log, intercept, and preview outgoing emails in the Admin panel."
