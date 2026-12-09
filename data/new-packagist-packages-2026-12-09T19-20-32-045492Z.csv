@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-09T18:27:20Z,kafka-bus/symfony-bundle,v0.1.0,Kirill Popkov,"Symfony bundle for kafka-bus: DI configuration, console commands, attributes, Commiter component and a Fake/testing layer"
