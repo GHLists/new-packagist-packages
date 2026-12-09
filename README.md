@@ -15,20 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 17:21 UTC
+## Latest list — 2026-12-09 18:21 UTC
 
-New packages created between 2026-12-09 16:20 UTC and 2026-12-09 17:21 UTC.
+New packages created between 2026-12-09 17:21 UTC and 2026-12-09 18:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T17-21-02-902677Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T18-21-15-647245Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 16:47:26 | [codeq/video-preview-property-editor](https://www.nuget.org/packages/codeq%2Fvideo-preview-property-editor) | 0.1.0 | Roland Schütz | Neos inspector editor that takes the preview image of a video from a frame of t… |
-| 2026-12-09 16:51:29 | [buriti8/support](https://www.nuget.org/packages/buriti8%2Fsupport) | 12.0.0 | ARCANEDEV | Fork from arcanedev/support. ARCANEDEV Support Helpers |
-| 2026-12-09 17:00:43 | [goodgoshstudio/return-adjusted-cpa](https://www.nuget.org/packages/goodgoshstudio%2Freturn-adjusted-cpa) | v0.1.0 |  | Model first-order acquisition cost ceilings for ecommerce campaigns after retur… |
-| 2026-12-09 17:05:34 | [susantokun/lir-kit](https://www.nuget.org/packages/susantokun%2Flir-kit) | v1.0.0 |  | Email-code (OTP) sign-in, sender email settings and templates, sidebar menu edi… |
-| 2026-12-09 17:05:34 | [susantokun/lir-starter](https://www.nuget.org/packages/susantokun%2Flir-starter) | v1.0.0 |  | Starter kit Laravel yang dipasang oleh lir-kit: Inertia, React, shadcn (Base UI… |
-| 2026-12-09 17:08:04 | [alibabacloud/drds-20160506](https://www.nuget.org/packages/alibabacloud%2Fdrds-20160506) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud Distributed Relational Database Service (20160506) SDK Library fo… |
+| 2026-12-09 17:32:26 | [piranha-software/laravel-toast](https://www.nuget.org/packages/piranha-software%2Flaravel-toast) | 1.0.0 | George Palmer | PiranhaToast - Tasty toast notifications for Laravel. |
+| 2026-12-09 17:37:26 | [bignall/wp-site-sync](https://www.nuget.org/packages/bignall%2Fwp-site-sync) | v0.1.0 | Bignall | Share content between WordPress sites: per-site keys, a keyed REST feed, and co… |
+| 2026-12-09 17:41:40 | [yu-laravel/webmcp](https://www.nuget.org/packages/yu-laravel%2Fwebmcp) | v1.0.1 | Yuriy Akishin | WebMCP tools for Laravel: describe a tool as a PHP class and AI agents in the b… |
+| 2026-12-09 17:45:14 | [uriweb/uri-magazine](https://www.nuget.org/packages/uriweb%2Furi-magazine) | v1.0.1 | URI Web Communications | A tool that adds customizations for the magazine. |
+| 2026-12-09 17:51:09 | [infrangible/m2-import-csv](https://www.nuget.org/packages/infrangible%2Fm2-import-csv) | 1.0.0 | Andreas Knollmann | Technical groundwork for imports of CSV files: reads CSV files with a header li… |
+| 2026-12-09 18:11:51 | [infrangible/m2-import-catalog-product-csv](https://www.nuget.org/packages/infrangible%2Fm2-import-catalog-product-csv) | 1.0.0 | Andreas Knollmann | Imports products from CSV files: upload in the admin or files in a folder, with… |
+| 2026-12-09 18:17:30 | [ismailnakkar/laravel-site-hosts](https://www.nuget.org/packages/ismailnakkar%2Flaravel-site-hosts) | v1.0.0 | Ismail Nakkar | The hosts one Laravel app serves, read from config in one canonical form: reque… |
 
 ## Data source
 

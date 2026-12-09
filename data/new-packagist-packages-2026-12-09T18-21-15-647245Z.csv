@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-09T17:32:26Z,piranha-software/laravel-toast,1.0.0,George Palmer,PiranhaToast - Tasty toast notifications for Laravel.
+2026-12-09T17:37:26Z,bignall/wp-site-sync,v0.1.0,Bignall,"Share content between WordPress sites: per-site keys, a keyed REST feed, and connected sites kept up to date on a schedule."
+2026-12-09T17:41:40Z,yu-laravel/webmcp,v1.0.1,Yuriy Akishin,"WebMCP tools for Laravel: describe a tool as a PHP class and AI agents in the browser can call it. Generates the registerTool() script, the JSON endpoint, validation, rate limits and declarative forms."
+2026-12-09T17:45:14Z,uriweb/uri-magazine,v1.0.1,URI Web Communications,A tool that adds customizations for the magazine.
+2026-12-09T17:51:09Z,infrangible/m2-import-csv,1.0.0,Andreas Knollmann,"Technical groundwork for imports of CSV files: reads CSV files with a header line and provides the task, the upload form and the admin pages for CSV imports."
+2026-12-09T18:11:51Z,infrangible/m2-import-catalog-product-csv,1.0.0,Andreas Knollmann,"Imports products from CSV files: upload in the admin or files in a folder, with attributes, store views, websites, categories, stock, prices, options, images, links and variants."
+2026-12-09T18:17:30Z,ismailnakkar/laravel-site-hosts,v1.0.0,Ismail Nakkar,"The hosts one Laravel app serves, read from config in one canonical form: request checks, URLs built on a named host, own-host matching and TrustHosts patterns."
