@@ -15,20 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 09:21 UTC
+## Latest list — 2026-12-09 10:21 UTC
 
-New packages created between 2026-12-09 08:20 UTC and 2026-12-09 09:21 UTC.
+New packages created between 2026-12-09 09:21 UTC and 2026-12-09 10:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T09-21-55-978769Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T10-21-23-184032Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 08:24:48 | [team-nifty-gmbh/nuxbe-oauth](https://www.nuget.org/packages/team-nifty-gmbh%2Fnuxbe-oauth) | v0.1.0 | Team Nifty GmbH | OAuth 2.1 authorization server with PKCE for native and MCP clients of Flux ERP… |
-| 2026-12-09 08:43:30 | [webcito/bs-photo-gallery](https://www.nuget.org/packages/webcito%2Fbs-photo-gallery) | v1.0.0 | Thomas Kirsch | A jQuery photo gallery with responsive previews, configurable transitions, and… |
-| 2026-12-09 08:47:55 | [informaticauco/simplesamlphp-module-ucoreleasetest](https://www.nuget.org/packages/informaticauco%2Fsimplesamlphp-module-ucoreleasetest) | v0.1.1 | Sergio Gómez | SimpleSAMLphp 2.x module that builds and runs an IdP's authproc chain for an SP… |
-| 2026-12-09 08:58:14 | [adachsoft/web-traffic](https://www.nuget.org/packages/adachsoft%2Fweb-traffic) | v0.1.0 | Arkadiusz Adach | Framework-independent web traffic recording, aggregation, and retention service… |
-| 2026-12-09 09:02:43 | [ignitershop/skeleton](https://www.nuget.org/packages/ignitershop%2Fskeleton) | v0.1.0 |  | A new shop on IgniterShop, the e-commerce platform for CodeIgniter 4: composer… |
-| 2026-12-09 09:14:43 | [ignitershop/ignitershop](https://www.nuget.org/packages/ignitershop%2Fignitershop) | v0.1.0 |  | IgniterShop: an e-commerce platform for CodeIgniter 4 (catalog, cart, checkout,… |
+| 2026-12-09 09:28:14 | [voyanara/yandex-disk](https://www.nuget.org/packages/voyanara%2Fyandex-disk) | v1.0.2 | Voyanara | Яндекс Диск для PHP 8.4+: SDK REST API, диск Laravel Storage::disk('yandex') и… |
+| 2026-12-09 09:30:41 | [wispr/queue](https://www.nuget.org/packages/wispr%2Fqueue) | v0.1.0-alpha |  | A small job queue for Wispr: store a job, pull it, run it, and survive a crash. |
+| 2026-12-09 09:30:44 | [wispr/api](https://www.nuget.org/packages/wispr%2Fapi) | v0.1.0-alpha |  | A stateless JSON API skeleton: routes, validation, no session, no CSRF. |
+| 2026-12-09 09:30:46 | [wispr/blog](https://www.nuget.org/packages/wispr%2Fblog) | v0.1.0-alpha.1 |  | A small publishing app on wispr/database: migrations, a repository, HTML pages. |
+| 2026-12-09 09:57:17 | [adachsoft/web-traffic-json](https://www.nuget.org/packages/adachsoft%2Fweb-traffic-json) | v0.1.0 | Arkadiusz Adach | JSON and JSON Lines storage adapters for the AdachSoft web traffic library. |
+| 2026-12-09 10:01:58 | [teneo/teneo-mautic](https://www.nuget.org/packages/teneo%2Fteneo-mautic) | v0.1.0 |  | Teneo (teneo.be, Belgian SMTP relay) as a named email transport for Mautic 5, 6… |
+| 2026-12-09 10:18:11 | [tcgunel/omniship-kargonomi](https://www.nuget.org/packages/tcgunel%2Fomniship-kargonomi) | v0.0.1 |  | Kargonomi carrier aggregator for Omniship shipping library |
 
 ## Data source
 

@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-09T09:28:14Z,voyanara/yandex-disk,v1.0.2,Voyanara,"Яндекс Диск для PHP 8.4+: SDK REST API, диск Laravel Storage::disk('yandex') и адаптер Flysystem v3, потоковая загрузка больших файлов, повторы при 429, ожидание асинхронных операций, публичные ссылки. Yandex Disk for PHP: REST API SDK, Laravel Storage disk and Flysystem v3 adapter with streaming u…"
+2026-12-09T09:30:41Z,wispr/queue,v0.1.0-alpha,,"A small job queue for Wispr: store a job, pull it, run it, and survive a crash."
+2026-12-09T09:30:44Z,wispr/api,v0.1.0-alpha,,"A stateless JSON API skeleton: routes, validation, no session, no CSRF."
+2026-12-09T09:30:46Z,wispr/blog,v0.1.0-alpha.1,,"A small publishing app on wispr/database: migrations, a repository, HTML pages."
+2026-12-09T09:57:17Z,adachsoft/web-traffic-json,v0.1.0,Arkadiusz Adach,JSON and JSON Lines storage adapters for the AdachSoft web traffic library.
+2026-12-09T10:01:58Z,teneo/teneo-mautic,v0.1.0,,"Teneo (teneo.be, Belgian SMTP relay) as a named email transport for Mautic 5, 6 and 7, with bounce and complaint feedback into Do Not Contact."
+2026-12-09T10:18:11Z,tcgunel/omniship-kargonomi,v0.0.1,,Kargonomi carrier aggregator for Omniship shipping library
