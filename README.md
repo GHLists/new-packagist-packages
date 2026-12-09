@@ -15,22 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 01:21 UTC
+## Latest list — 2026-12-09 02:19 UTC
 
-New packages created between 2026-12-09 00:22 UTC and 2026-12-09 01:21 UTC.
+New packages created between 2026-12-09 01:21 UTC and 2026-12-09 02:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T01-21-53-572976Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-09T02-19-10-226003Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 00:27:04 | [componenta/collection](https://www.nuget.org/packages/componenta%2Fcollection) | v1.0.0 |  | Immutable, generic and optionally runtime-checked collections for PHP. |
-| 2026-12-09 00:56:36 | [componenta/lock](https://www.nuget.org/packages/componenta%2Flock) | v1.0.0 |  | Explicit lock ownership and renewable lease contracts for PHP |
-| 2026-12-09 00:56:37 | [componenta/notification](https://www.nuget.org/packages/componenta%2Fnotification) | v1.0.0 |  | Transport-independent notification routing and explicit submission outcomes. |
-| 2026-12-09 00:57:47 | [componenta/retry](https://www.nuget.org/packages/componenta%2Fretry) | v1.0.0 |  | Bounded synchronous retries with explicit outcome classification and monotonic… |
-| 2026-12-09 01:01:57 | [componenta/mail](https://www.nuget.org/packages/componenta%2Fmail) | v1.0.0 |  | Transport-independent electronic mail messages, envelopes and submission contra… |
-| 2026-12-09 01:01:57 | [componenta/state-machine](https://www.nuget.org/packages/componenta%2Fstate-machine) | v1.0.0 |  | Enum-based, stateless finite state machine with explicit guarded transitions |
-| 2026-12-09 01:10:03 | [componenta/lock-redis](https://www.nuget.org/packages/componenta%2Flock-redis) | v1.0.0 |  | Atomic shared and exclusive Redis leases for Componenta Lock |
-| 2026-12-09 01:15:24 | [iamdigitalservices/magento-fido-webauthn-passkey-two-factor-auth](https://www.nuget.org/packages/iamdigitalservices%2Fmagento-fido-webauthn-passkey-two-factor-auth) | 1.0.0 | Sixto Martin Garcia | Passkey as a provider of Magento Two-Factor Authentication: administrators conf… |
+| 2026-12-09 01:23:30 | [componenta/mail-phpmailer](https://www.nuget.org/packages/componenta%2Fmail-phpmailer) | v1.0.0 |  | PHPMailer SMTP submission adapter for Componenta Mail. |
+| 2026-12-09 01:25:41 | [componenta/scheduler](https://www.nuget.org/packages/componenta%2Fscheduler) | v1.0.0 |  | Independent scheduling, missed-run policies and atomic occurrence staging for P… |
+| 2026-12-09 01:33:11 | [qisen/path-filter](https://www.nuget.org/packages/qisen%2Fpath-filter) | 0.0.1 | 琦森 | 按路径模式对嵌套数组做脱敏删除、整体替换与命中查询，规则编译成树后复用，耗时不随规则条数增长。 |
+| 2026-12-09 01:43:20 | [shoplygg/shoply-php](https://www.nuget.org/packages/shoplygg%2Fshoply-php) | v0.12.12 |  | Shoply's API from your own server: every route as a method, safe retries, pages… |
+| 2026-12-09 01:44:15 | [smindel/rag](https://www.nuget.org/packages/smindel%2Frag) | 1.0.0 | Andreas Piening | Generic modular Retrieval-Augmented Generation (AI) client for PHP |
+| 2026-12-09 02:11:34 | [agencelex/entra-identity](https://www.nuget.org/packages/agencelex%2Fentra-identity) | v2.0.0 | Agence Lex | Lex Identity & Access for Microsoft Entra ID - Beyond SSO. Microsoft Entra ID (… |
 
 ## Data source
 

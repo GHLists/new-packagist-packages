@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-09T01:23:30Z,componenta/mail-phpmailer,v1.0.0,,PHPMailer SMTP submission adapter for Componenta Mail.
+2026-12-09T01:25:41Z,componenta/scheduler,v1.0.0,,"Independent scheduling, missed-run policies and atomic occurrence staging for PHP"
+2026-12-09T01:33:11Z,qisen/path-filter,0.0.1,琦森,按路径模式对嵌套数组做脱敏删除、整体替换与命中查询，规则编译成树后复用，耗时不随规则条数增长。
+2026-12-09T01:43:20Z,shoplygg/shoply-php,v0.12.12,,"Shoply's API from your own server: every route as a method, safe retries, pages, checking webhooks, and OAuth for apps."
+2026-12-09T01:44:15Z,smindel/rag,1.0.0,Andreas Piening,Generic modular Retrieval-Augmented Generation (AI) client for PHP
+2026-12-09T02:11:34Z,agencelex/entra-identity,v2.0.0,Agence Lex,"Lex Identity & Access for Microsoft Entra ID - Beyond SSO. Microsoft Entra ID (Azure AD) integration for TYPO3: backend authentication, automated user provisioning, role mapping, directory synchronization, account deactivation and Sudo reauthentication."
