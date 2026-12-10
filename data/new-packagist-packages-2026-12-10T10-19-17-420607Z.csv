@@ -1,0 +1,14 @@
+created_at,package,version,author,description
+2026-12-10T09:21:24Z,del001/magento2-self-hosted-captcha,v0.0.1,,Self-hosted CAPTCHA replacement for Magento 2 native CAPTCHA using ALTCHA.
+2026-12-10T09:23:22Z,nonini/openrpc,v0.3.0,Thomas Gelf,OpenRPC Connection implementation
+2026-12-10T09:30:15Z,noor-infotech/php-gst-invoice,v0.1.0,Noor Infotech & Software Solutions,"A small, framework-free PHP library for Indian GST invoices — CGST/SGST vs IGST, HSN/SAC, rounding, and amount in words."
+2026-12-10T09:37:26Z,yuzu-ai/core,v0.2.0,Muhammad Ikram Zafar,"Yuzu AI core engine: free-first AI providers with fallback, chat API, storage and limits. Framework-free PHP."
+2026-12-10T09:37:26Z,yuzu-ai/laravel,v0.2.0,Muhammad Ikram Zafar,"Yuzu AI for Laravel: an Arabic-first AI chat assistant for your site, with its admin panel behind your own login."
+2026-12-10T09:47:54Z,dg-fuadmhnr/bilingual-core,v1.1.0,dg-fuadmhnr,Shared ID/EN parent-child translation core for dg-fuadmhnr bilingual Filament CMS packages.
+2026-12-10T09:48:00Z,tuh/opentype-shaper,v1.0.0,Naoki Nakamura,"OpenType text shaping in pure PHP, ported from HarfBuzz 12.3.2 and checked against it, for every script HarfBuzz shapes with OpenType (Indic, Thai, Lao, Khmer, Myanmar, the Universal Shaping Engine scripts, Arabic, Hebrew, Hangul, ...)"
+2026-12-10T09:48:03Z,dg-fuadmhnr/bilingual-categories,v1.2.0,dg-fuadmhnr,Multilingual (ID/EN) Categories module for Filament CMS.
+2026-12-10T09:48:10Z,dg-fuadmhnr/bilingual-posts,v1.1.0,dg-fuadmhnr,Multilingual (ID/EN) Posts module for Filament CMS.
+2026-12-10T09:48:17Z,dg-fuadmhnr/bilingual-pages,v1.2.0,dg-fuadmhnr,Multilingual (ID/EN) Pages module with dynamic template schemas for Filament CMS.
+2026-12-10T09:52:04Z,noor-infotech/php-education-csv-import,v0.1.0,Noor Infotech & Software Solutions,"A small, framework-free PHP library for validating education CSV files row by row — per-row errors with line numbers, against a schema you define."
+2026-12-10T09:52:47Z,umohpyro/nuvion-laravel,v0.1.0,,"Unofficial Laravel package for Nuvion: open banking and bank transfer payments, with verified webhooks."
+2026-12-10T10:08:09Z,elx/chatbot-connector,v1.0.3,Elx,ELX Chatbot Connector for Maho - product feed generation and order data sync for the ELX Chatbot service.
