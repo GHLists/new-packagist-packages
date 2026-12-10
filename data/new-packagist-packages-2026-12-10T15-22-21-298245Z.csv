@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-10T14:20:53Z,skyhacker/laravel-payments,v0.1.0-beta.1,,A driver-based payment processing package for Laravel.
+2026-12-10T14:23:06Z,jvmtech/node-migration-loader,1.0.1,Michel Löw,PHP loader for node-migrations
+2026-12-10T14:33:20Z,solvebeam/twinfield-fixtures,v1.0.0,Remco Tolsma,"Anonymized responses of the Twinfield SOAP and REST APIs, for the tests of the Twinfield SDKs"
+2026-12-10T14:51:07Z,dg-fuadmhnr/cms-analytics,v1.0.0,dg-fuadmhnr,"Google Analytics (GA4) dashboard page for Filament 4/5 with date-range filtering, Chart.js trends, and Shield RBAC support."
+2026-12-10T14:58:03Z,brainshahriar/laravel-llm-gateway,v1.0.0,,"A reliable, testable LLM gateway for Laravel - prompt versioning, structured output, retries, circuit breaking and cost logging."
+2026-12-10T15:12:11Z,ostrel-php/ostrel,v0.1.0,XuruDragon,Lightweight and explicit API framework built on Symfony
+2026-12-10T15:15:17Z,adachsoft/secrets-keeper-contracts,v0.1.0,Arkadiusz Adach,Framework-independent contracts and value types for secure secret-management integrations.
