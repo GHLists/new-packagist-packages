@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-10T16:21:44Z,litepageblocks/page-builder,v0.7.0-alpha.5,,Server-side helper for Lite Page Blocks pages: fills data-bound lists and data variables.
+2026-12-10T16:26:25Z,adachsoft/event-ledger-json,v0.1.0,Arkadiusz Adach,Append-only JSON Lines event ledger adapter with file locking and hash-chain support.
+2026-12-10T16:28:37Z,adachsoft/secrets-keeper-store-site-settings,v0.1.0,Arkadiusz Adach,Encrypted secret storage backed by site-settings with JSON-file ciphertext persistence.
+2026-12-10T16:29:50Z,kinetis/amphp-adapter,v1.0.0,Alon Noy,"amphp HTTP server runtime for Kinetis: one PHP process serves many requests concurrently on Revolt, with a forking supervisor for multi-core deployments."
+2026-12-10T16:32:15Z,adachsoft/secrets-keeper-sink-uhc,v0.1.0,Arkadiusz Adach,A Secrets Keeper sink for storing secrets as environment variables on UHC-managed services.
+2026-12-10T16:34:22Z,adachsoft/secrets-keeper-executor-http,v0.1.0,Arkadiusz Adach,PSR-18 HTTP operation executor for AdachSoft Secrets Keeper.
+2026-12-10T16:40:35Z,adachsoft/secrets-keeper-approval-webauthn,v0.1.0,Arkadiusz Adach,WebAuthn passkey approval verifier for Secrets Keeper access requests.

@@ -15,22 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 16:19 UTC
+## Latest list — 2026-12-10 17:20 UTC
 
-New packages created between 2026-12-10 15:22 UTC and 2026-12-10 16:19 UTC.
+New packages created between 2026-12-10 16:19 UTC and 2026-12-10 17:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T16-19-21-357231Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T17-20-56-619457Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 15:23:45 | [tkotosz/container](https://www.nuget.org/packages/tkotosz%2Fcontainer) | 0.1.0 |  | A small PSR-11 dependency injection container for PHP: autowiring, a get() PHPS… |
-| 2026-12-10 15:38:23 | [adachsoft/event-ledger-contracts](https://www.nuget.org/packages/adachsoft%2Fevent-ledger-contracts) | v0.1.1 | Arkadiusz Adach | Framework-independent event ledger contracts, value objects, and shared adapter… |
-| 2026-12-10 15:53:37 | [adachsoft/event-ledger](https://www.nuget.org/packages/adachsoft%2Fevent-ledger) | v0.1.0 | Arkadiusz Adach | In-memory event ledger with canonical SHA-256 hashing and hash-chain verificati… |
-| 2026-12-10 16:04:02 | [bitandblack/idml-creator-upgrade](https://www.nuget.org/packages/bitandblack%2Fidml-creator-upgrade) | 0.0.0 |  | Rector migration rules for Bit&Black IDML-Creator |
-| 2026-12-10 16:12:50 | [several/laravel-utm](https://www.nuget.org/packages/several%2Flaravel-utm) | v1.0.0 | Several | Capture UTM parameters and ad click IDs (gclid, fbclid, msclkid...) on first an… |
-| 2026-12-10 16:13:03 | [agnai/php-sdk](https://www.nuget.org/packages/agnai%2Fphp-sdk) | 0.1 |  | PHP SDK for Agnai 1.0.548 REST API and OpenAI-compatible endpoints |
-| 2026-12-10 16:13:10 | [imamx95/bip](https://www.nuget.org/packages/imamx95%2Fbip) | v0.1.0 | Imam MAASSOU | Toasts, alertes et dialogues animés par ressorts pour Symfony UX |
-| 2026-12-10 16:14:07 | [langsyncer/laravel](https://www.nuget.org/packages/langsyncer%2Flaravel) | v2.0.0 | Headwires | Laravel translations managed in LangSyncer: sync, live updates and a code scann… |
+| 2026-12-10 16:21:44 | [litepageblocks/page-builder](https://www.nuget.org/packages/litepageblocks%2Fpage-builder) | v0.7.0-alpha.5 |  | Server-side helper for Lite Page Blocks pages: fills data-bound lists and data… |
+| 2026-12-10 16:26:25 | [adachsoft/event-ledger-json](https://www.nuget.org/packages/adachsoft%2Fevent-ledger-json) | v0.1.0 | Arkadiusz Adach | Append-only JSON Lines event ledger adapter with file locking and hash-chain su… |
+| 2026-12-10 16:28:37 | [adachsoft/secrets-keeper-store-site-settings](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-store-site-settings) | v0.1.0 | Arkadiusz Adach | Encrypted secret storage backed by site-settings with JSON-file ciphertext pers… |
+| 2026-12-10 16:29:50 | [kinetis/amphp-adapter](https://www.nuget.org/packages/kinetis%2Famphp-adapter) | v1.0.0 | Alon Noy | amphp HTTP server runtime for Kinetis: one PHP process serves many requests con… |
+| 2026-12-10 16:32:15 | [adachsoft/secrets-keeper-sink-uhc](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-sink-uhc) | v0.1.0 | Arkadiusz Adach | A Secrets Keeper sink for storing secrets as environment variables on UHC-manag… |
+| 2026-12-10 16:34:22 | [adachsoft/secrets-keeper-executor-http](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-executor-http) | v0.1.0 | Arkadiusz Adach | PSR-18 HTTP operation executor for AdachSoft Secrets Keeper. |
+| 2026-12-10 16:40:35 | [adachsoft/secrets-keeper-approval-webauthn](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-approval-webauthn) | v0.1.0 | Arkadiusz Adach | WebAuthn passkey approval verifier for Secrets Keeper access requests. |
 
 ## Data source
 
