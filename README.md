@@ -15,20 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 19:21 UTC
+## Latest list — 2026-12-10 20:21 UTC
 
-New packages created between 2026-12-10 18:21 UTC and 2026-12-10 19:21 UTC.
+New packages created between 2026-12-10 19:21 UTC and 2026-12-10 20:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T19-21-12-121198Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T20-21-39-692339Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 18:22:22 | [tkotosz/phpstan-utility-types](https://www.nuget.org/packages/tkotosz%2Fphpstan-utility-types) | 1.0.0 |  | PHPDoc types computed from other types, for PHPStan: Exclude<T, U>, Extract<T,… |
-| 2026-12-10 18:36:31 | [mapithq/laravel](https://www.nuget.org/packages/mapithq%2Flaravel) | v0.1.1 | Abdullah Dheir | Zero-config living map of your Laravel app |
-| 2026-12-10 18:54:08 | [debuss-a/postino](https://www.nuget.org/packages/debuss-a%2Fpostino) | 0.1.0 | Alexandre Debusschère | Declarative HTTP clients for PHP: write an attribute-annotated interface, get a… |
-| 2026-12-10 19:03:28 | [cornell-custom-dev/laravel-graph-mailer](https://www.nuget.org/packages/cornell-custom-dev%2Flaravel-graph-mailer) | v0.1.0 |  | A Laravel mail transport that sends through the Microsoft Graph sendMail API |
-| 2026-12-10 19:06:28 | [adachsoft/secrets-keeper-bundle](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-bundle) | v0.1.0 | Arkadiusz Adach | A Symfony bundle that exposes the Secrets Keeper API for managing and deliverin… |
-| 2026-12-10 19:16:44 | [tkotosz/phpstan-no-throw](https://www.nuget.org/packages/tkotosz%2Fphpstan-no-throw) | 1.0.0 |  | Code that declares it throws nothing, for PHPStan: @throws void or an attribute… |
+| 2026-12-10 19:32:17 | [infrangible/m2-catalog-product-unit-price](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-unit-price) | 1.0.0 | Andreas Knollmann | Shows the unit price per kilogram, liter, meter, square or cubic meter or wash… |
+| 2026-12-10 19:32:37 | [ctors/pledge](https://www.nuget.org/packages/ctors%2Fpledge) | 2.4.0 | Tom Van Looy | OpenBSD pledge and unveil support for PHP |
+| 2026-12-10 19:42:27 | [adachsoft/secrets-keeper-sdk](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-sdk) | v0.2.0 | Arkadiusz Adach | Typed PHP SDK (PSR-18) for the Secrets Keeper API, generated from its OpenAPI s… |
+| 2026-12-10 20:04:03 | [ctrlwebinc/anonito](https://www.nuget.org/packages/ctrlwebinc%2Fanonito) | v0.1.0 | ctrlweb | Package Laravel d'anonito : anonymise la base de production sur place et restau… |
+| 2026-12-10 20:12:07 | [pushinbr/pam-native-auth-session](https://www.nuget.org/packages/pushinbr%2Fpam-native-auth-session) | v0.1.0 |  | Sign in with OAuth 2.0 and OpenID Connect providers from PHP in PAM Native: ASW… |
 
 ## Data source
 

@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-10T19:32:17Z,infrangible/m2-catalog-product-unit-price,1.0.0,Andreas Knollmann,"Shows the unit price per kilogram, liter, meter, square or cubic meter or wash load next to every product price, as German, EU and UK price indication rules require, and the contents, drained weight and number of items of food."
+2026-12-10T19:32:37Z,ctors/pledge,2.4.0,Tom Van Looy,OpenBSD pledge and unveil support for PHP
+2026-12-10T19:42:27Z,adachsoft/secrets-keeper-sdk,v0.2.0,Arkadiusz Adach,"Typed PHP SDK (PSR-18) for the Secrets Keeper API, generated from its OpenAPI specification"
+2026-12-10T20:04:03Z,ctrlwebinc/anonito,v0.1.0,ctrlweb,"Package Laravel d'anonito : anonymise la base de production sur place et restaure une copie anonymisée en local, pour les développeurs et les agents IA."
+2026-12-10T20:12:07Z,pushinbr/pam-native-auth-session,v0.1.0,,"Sign in with OAuth 2.0 and OpenID Connect providers from PHP in PAM Native: ASWebAuthenticationSession on iOS, Auth Tab and Custom Tabs on Android."
