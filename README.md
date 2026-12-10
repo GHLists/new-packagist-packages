@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 04:18 UTC
+## Latest list — 2026-12-10 05:19 UTC
 
-New packages created between 2026-12-10 03:20 UTC and 2026-12-10 04:18 UTC.
+New packages created between 2026-12-10 04:18 UTC and 2026-12-10 05:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T04-18-57-833558Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T05-19-46-991425Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 03:30:28 | [sirmekus/iwu](https://www.nuget.org/packages/sirmekus%2Fiwu) | 1.0.0 | SirMekus (Emmy Boy) | Iwu (Igbo for "law") adds an admin page to your Laravel application for running… |
-| 2026-12-10 03:30:44 | [dragivko/bandit-oauth](https://www.nuget.org/packages/dragivko%2Fbandit-oauth) | v0.1.0 |  | Pure OAuth 2.1 rules shared by the Revenue Bandit and Campaign Bandit WordPress… |
-| 2026-12-10 04:01:34 | [balancedesk/laravel-balances](https://www.nuget.org/packages/balancedesk%2Flaravel-balances) | v1.0.0 |  | Audited points, store credit and wallet operations for Laravel, built on bavix/… |
+| 2026-12-10 04:32:14 | [kusikusicms/api](https://www.nuget.org/packages/kusikusicms%2Fapi) | v13.4.0 |  | Versioned JSON API for KusikusiCMS: token and SPA auth, entities, capabilities… |
+| 2026-12-10 04:38:47 | [newgeode/detectagent](https://www.nuget.org/packages/newgeode%2Fdetectagent) | 1.0.0 | New Geode | User-Agent detection package for Laravel to detect OS, bots, clients, browsers,… |
 
 ## Data source
 
