@@ -15,18 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 08:19 UTC
+## Latest list — 2026-12-10 09:20 UTC
 
-New packages created between 2026-12-10 07:20 UTC and 2026-12-10 08:19 UTC.
+New packages created between 2026-12-10 08:19 UTC and 2026-12-10 09:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T08-19-49-152723Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T09-20-59-363097Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 07:24:36 | [hres/background-removal](https://www.nuget.org/packages/hres%2Fbackground-removal) | v1.0.1 | HRES | HRES API client for PHP: background removal, white-background product photos an… |
-| 2026-12-10 07:35:33 | [agiledrop/moodle-local_coursecatalog](https://www.nuget.org/packages/agiledrop%2Fmoodle-local_coursecatalog) | v1.3.0 | Agiledrop ltd. | Create Moodle course catalog pages that display courses from selected categorie… |
-| 2026-12-10 07:38:51 | [pegasus-media-it/tutor-learn-succeed](https://www.nuget.org/packages/pegasus-media-it%2Ftutor-learn-succeed) | v1.0.0 | Pegasus Media IT | Tutor-learn-succeed: step-by-step tutorials with text, images, video or audio a… |
-| 2026-12-10 07:43:44 | [infrangible/m2-import-catalog-rule](https://www.nuget.org/packages/infrangible%2Fm2-import-catalog-rule) | 1.0.0 | Andreas Knollmann | Technical groundwork for imports of catalog price rules: creates and updates ru… |
+| 2026-12-10 08:46:00 | [noor-infotech/php-api-response](https://www.nuget.org/packages/noor-infotech%2Fphp-api-response) | v0.1.0 | Noor Infotech & Software Solu… | A small, framework-free PHP library for consistent JSON API responses. |
 
 ## Data source
 
