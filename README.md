@@ -15,17 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 02:21 UTC
+## Latest list — 2026-12-10 03:20 UTC
 
-New packages created between 2026-12-10 01:22 UTC and 2026-12-10 02:21 UTC.
+New packages created between 2026-12-10 02:21 UTC and 2026-12-10 03:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T02-21-07-413568Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T03-20-58-995523Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 01:27:35 | [offline-agency/php-shapefile](https://www.nuget.org/packages/offline-agency%2Fphp-shapefile) | v1.0.0 | Gaspare Sganga; Offline Agency | Framework-independent PHP library to read and write ESRI Shapefiles, compatible… |
-| 2026-12-10 01:39:42 | [adrum/laravel-passport-oidc](https://www.nuget.org/packages/adrum%2Flaravel-passport-oidc) | v0.1.0 |  | OpenID Connect for Laravel Passport: ID tokens, claims by scope, discovery, use… |
-| 2026-12-10 02:12:07 | [dotbonzaga/php-utils](https://www.nuget.org/packages/dotbonzaga%2Fphp-utils) | v0.1.0 | dotbonzaga | A lightweight set of PHP utilities focused on handling repetitive, day-to-day t… |
+| 2026-12-10 03:00:39 | [bainguyendeveloper/filemanager-php](https://www.nuget.org/packages/bainguyendeveloper%2Ffilemanager-php) | v1.0.0 | Bai Nguyen | Filemanager for php, it is the connector to the File Manager, regardless of the… |
 
 ## Data source
 
