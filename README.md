@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 05:19 UTC
+## Latest list — 2026-12-10 06:19 UTC
 
-New packages created between 2026-12-10 04:18 UTC and 2026-12-10 05:19 UTC.
+New packages created between 2026-12-10 05:19 UTC and 2026-12-10 06:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T05-19-46-991425Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T06-19-40-410746Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 04:32:14 | [kusikusicms/api](https://www.nuget.org/packages/kusikusicms%2Fapi) | v13.4.0 |  | Versioned JSON API for KusikusiCMS: token and SPA auth, entities, capabilities… |
-| 2026-12-10 04:38:47 | [newgeode/detectagent](https://www.nuget.org/packages/newgeode%2Fdetectagent) | 1.0.0 | New Geode | User-Agent detection package for Laravel to detect OS, bots, clients, browsers,… |
+| 2026-12-10 05:42:31 | [whalesky-labs/wechatstore-sdk-php](https://www.nuget.org/packages/whalesky-labs%2Fwechatstore-sdk-php) | v1.0.0 |  | PHP SDK for WeChat Shop Open APIs |
+| 2026-12-10 05:44:21 | [sejongtf/converse-synology](https://www.nuget.org/packages/sejongtf%2Fconverse-synology) | 0.1.0 | Minhyung Park | Synology Chat bot driver for Laravel Converse, calling SYNO.Chat.External with… |
 
 ## Data source
 
