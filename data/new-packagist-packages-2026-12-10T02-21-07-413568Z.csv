@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-10T01:27:35Z,offline-agency/php-shapefile,v1.0.0,Gaspare Sganga; Offline Agency,"Framework-independent PHP library to read and write ESRI Shapefiles, compatible with WKT and GeoJSON. Maintained fork of gasparesganga/php-shapefile."
+2026-12-10T01:39:42Z,adrum/laravel-passport-oidc,v0.1.0,,"OpenID Connect for Laravel Passport: ID tokens, claims by scope, discovery, userinfo, RP-Initiated Logout, Back-Channel Logout and ID-JAG token exchange."
+2026-12-10T02:12:07Z,dotbonzaga/php-utils,v0.1.0,dotbonzaga,"A lightweight set of PHP utilities focused on handling repetitive, day-to-day tasks."

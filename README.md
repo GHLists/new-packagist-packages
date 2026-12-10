@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 01:22 UTC
+## Latest list — 2026-12-10 02:21 UTC
 
-New packages created between 2026-12-10 00:19 UTC and 2026-12-10 01:22 UTC.
+New packages created between 2026-12-10 01:22 UTC and 2026-12-10 02:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T01-22-14-695121Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T02-21-07-413568Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 00:45:56 | [refinephp/laravel-ai-sandbox](https://www.nuget.org/packages/refinephp%2Flaravel-ai-sandbox) | v0.1.0 | RefinePHP | A sandboxed bash tool and a persistent per-conversation workspace for Laravel A… |
-| 2026-12-10 00:54:23 | [postsyncer/postsyncer-php](https://www.nuget.org/packages/postsyncer%2Fpostsyncer-php) | v1.0.0 |  | Official PHP SDK for the PostSyncer Unified Social Media API (14 networks, head… |
-| 2026-12-10 01:02:05 | [jackfinal/env-manager](https://www.nuget.org/packages/jackfinal%2Fenv-manager) | 2.0 | jxlwqq | Env Manager for Laravel-admin |
+| 2026-12-10 01:27:35 | [offline-agency/php-shapefile](https://www.nuget.org/packages/offline-agency%2Fphp-shapefile) | v1.0.0 | Gaspare Sganga; Offline Agency | Framework-independent PHP library to read and write ESRI Shapefiles, compatible… |
+| 2026-12-10 01:39:42 | [adrum/laravel-passport-oidc](https://www.nuget.org/packages/adrum%2Flaravel-passport-oidc) | v0.1.0 |  | OpenID Connect for Laravel Passport: ID tokens, claims by scope, discovery, use… |
+| 2026-12-10 02:12:07 | [dotbonzaga/php-utils](https://www.nuget.org/packages/dotbonzaga%2Fphp-utils) | v0.1.0 | dotbonzaga | A lightweight set of PHP utilities focused on handling repetitive, day-to-day t… |
 
 ## Data source
 
