@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-10T22:37:14Z,tkotosz/turnout-pipeline,0.1.0,,"Typed two-track pipelines for PHP: values on one track, domain errors on the other, checked by PHPStan"
+2026-12-10T22:50:41Z,luigisbox/luigisbox-ai-magento2,0.1.0,,Luigi's Box AI integration for Magento 2: keeps the Luigi's Box catalog in sync with the shop

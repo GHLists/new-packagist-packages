@@ -15,22 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 22:20 UTC
+## Latest list — 2026-12-10 23:20 UTC
 
-New packages created between 2026-12-10 21:18 UTC and 2026-12-10 22:20 UTC.
+New packages created between 2026-12-10 22:20 UTC and 2026-12-10 23:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T22-20-50-355203Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T23-20-39-137818Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 21:19:54 | [pavlovich-app/phpquery](https://www.nuget.org/packages/pavlovich-app%2Fphpquery) | 1.0.0 | Oleksandr Pavlovych; didier B… | phpQuery is a server-side, chainable, CSS3 selector driven Document Object Mode… |
-| 2026-12-10 21:26:56 | [shlink/mezzio-valinor](https://www.nuget.org/packages/shlink%2Fmezzio-valinor) | v1.1.0 |  | Mezzio and Valinor integration layer: convert PSR-7 requests to well-typed data… |
-| 2026-12-10 21:32:03 | [tomorrow/forms](https://www.nuget.org/packages/tomorrow%2Fforms) | v0.1.1 | Tomorrow Studio | Front-end forms for WordPress built from ACF field groups |
-| 2026-12-10 21:50:15 | [lucaspalomba/backskin](https://www.nuget.org/packages/lucaspalomba%2Fbackskin) | v1.0.0 |  | Backend themes for October CMS 4: the engine that theme plugins require (themes… |
-| 2026-12-10 21:57:17 | [digisoul/statamic-block-clipboard](https://www.nuget.org/packages/digisoul%2Fstatamic-block-clipboard) | v1.0.0 |  | Copy a Replicator block and paste it on another page in the Statamic Control Pa… |
-| 2026-12-10 22:03:39 | [voku/portable-utf8-emoji-data](https://www.nuget.org/packages/voku%2Fportable-utf8-emoji-data) | 1.0.0 | Nicolas Grekas; Hamid Sarfraz… | Ordered emoji mappings for portable-utf8. |
-| 2026-12-10 22:03:53 | [voku/portable-ascii-mapping-data](https://www.nuget.org/packages/voku%2Fportable-ascii-mapping-data) | 1.0.0 | Lars Moelleken | Lazy Unicode transliteration banks for portable-ascii. |
-| 2026-12-10 22:18:41 | [geoto/laravel](https://www.nuget.org/packages/geoto%2Flaravel) | v1.0.0 |  | Laravel client for the Geoto API: validated Dutch addresses (BAG) by postcode +… |
+| 2026-12-10 22:37:14 | [tkotosz/turnout-pipeline](https://www.nuget.org/packages/tkotosz%2Fturnout-pipeline) | 0.1.0 |  | Typed two-track pipelines for PHP: values on one track, domain errors on the ot… |
+| 2026-12-10 22:50:41 | [luigisbox/luigisbox-ai-magento2](https://www.nuget.org/packages/luigisbox%2Fluigisbox-ai-magento2) | 0.1.0 |  | Luigi's Box AI integration for Magento 2: keeps the Luigi's Box catalog in sync… |
 
 ## Data source
 
