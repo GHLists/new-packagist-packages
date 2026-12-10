@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-10T17:22:51Z,guillebalmacedaonline/tiendanube-php-sdk,v1.1.1,,A PHP SDK for the Tienda Nube/Nuvem Shop API.
+2026-12-10T17:38:08Z,mapithq/laravel,v0.1.0,Abdullah Dheir,Zero-config living map of your Laravel app
+2026-12-10T17:40:39Z,techenby/nativephp-ring,v0.1.0,Andy Swick,"Alarms and timers that ring like the Clock app, for NativePHP Mobile. AlarmKit on iOS 26+, a full-screen alarm on Android."
+2026-12-10T17:54:14Z,tkotosz/types,1.0.0,,"Types of values as objects PHPStan reads: Type::listOf(User::class) is a Type<list<User>>, checked at run time with matches()"
+2026-12-10T17:56:47Z,solvebeam/twinfield-browse-definitions,v1.0.0,Remco Tolsma,The Twinfield browse definitions and browse fields (XML)
+2026-12-10T18:04:38Z,theshakhawat/dgepay-laravel,v1.0.0,Shakhawat,Simple DGePay payment gateway for Laravel.
+2026-12-10T18:06:47Z,tkotosz/no-throw,1.0.0,,"#[NoThrow]: an attribute declaring that code throws nothing, checked by PHPStan with tkotosz/phpstan-no-throw"
+2026-12-10T18:10:16Z,adachsoft/secrets-keeper,v0.1.0,Arkadiusz Adach,"Framework-independent core for secure, audited secret management and credential use."
+2026-12-10T18:11:27Z,souravmsh/laravel-alter,v1.0.0,,"Run one-off database changes once each, tracked per statement."

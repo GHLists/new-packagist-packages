@@ -15,21 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 17:20 UTC
+## Latest list — 2026-12-10 18:21 UTC
 
-New packages created between 2026-12-10 16:19 UTC and 2026-12-10 17:20 UTC.
+New packages created between 2026-12-10 17:20 UTC and 2026-12-10 18:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T17-20-56-619457Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T18-21-01-007523Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 16:21:44 | [litepageblocks/page-builder](https://www.nuget.org/packages/litepageblocks%2Fpage-builder) | v0.7.0-alpha.5 |  | Server-side helper for Lite Page Blocks pages: fills data-bound lists and data… |
-| 2026-12-10 16:26:25 | [adachsoft/event-ledger-json](https://www.nuget.org/packages/adachsoft%2Fevent-ledger-json) | v0.1.0 | Arkadiusz Adach | Append-only JSON Lines event ledger adapter with file locking and hash-chain su… |
-| 2026-12-10 16:28:37 | [adachsoft/secrets-keeper-store-site-settings](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-store-site-settings) | v0.1.0 | Arkadiusz Adach | Encrypted secret storage backed by site-settings with JSON-file ciphertext pers… |
-| 2026-12-10 16:29:50 | [kinetis/amphp-adapter](https://www.nuget.org/packages/kinetis%2Famphp-adapter) | v1.0.0 | Alon Noy | amphp HTTP server runtime for Kinetis: one PHP process serves many requests con… |
-| 2026-12-10 16:32:15 | [adachsoft/secrets-keeper-sink-uhc](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-sink-uhc) | v0.1.0 | Arkadiusz Adach | A Secrets Keeper sink for storing secrets as environment variables on UHC-manag… |
-| 2026-12-10 16:34:22 | [adachsoft/secrets-keeper-executor-http](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-executor-http) | v0.1.0 | Arkadiusz Adach | PSR-18 HTTP operation executor for AdachSoft Secrets Keeper. |
-| 2026-12-10 16:40:35 | [adachsoft/secrets-keeper-approval-webauthn](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-approval-webauthn) | v0.1.0 | Arkadiusz Adach | WebAuthn passkey approval verifier for Secrets Keeper access requests. |
+| 2026-12-10 17:22:51 | [guillebalmacedaonline/tiendanube-php-sdk](https://www.nuget.org/packages/guillebalmacedaonline%2Ftiendanube-php-sdk) | v1.1.1 |  | A PHP SDK for the Tienda Nube/Nuvem Shop API. |
+| 2026-12-10 17:38:08 | [mapithq/laravel](https://www.nuget.org/packages/mapithq%2Flaravel) | v0.1.0 | Abdullah Dheir | Zero-config living map of your Laravel app |
+| 2026-12-10 17:40:39 | [techenby/nativephp-ring](https://www.nuget.org/packages/techenby%2Fnativephp-ring) | v0.1.0 | Andy Swick | Alarms and timers that ring like the Clock app, for NativePHP Mobile. AlarmKit… |
+| 2026-12-10 17:54:14 | [tkotosz/types](https://www.nuget.org/packages/tkotosz%2Ftypes) | 1.0.0 |  | Types of values as objects PHPStan reads: Type::listOf(User::class) is a Type<l… |
+| 2026-12-10 17:56:47 | [solvebeam/twinfield-browse-definitions](https://www.nuget.org/packages/solvebeam%2Ftwinfield-browse-definitions) | v1.0.0 | Remco Tolsma | The Twinfield browse definitions and browse fields (XML) |
+| 2026-12-10 18:04:38 | [theshakhawat/dgepay-laravel](https://www.nuget.org/packages/theshakhawat%2Fdgepay-laravel) | v1.0.0 | Shakhawat | Simple DGePay payment gateway for Laravel. |
+| 2026-12-10 18:06:47 | [tkotosz/no-throw](https://www.nuget.org/packages/tkotosz%2Fno-throw) | 1.0.0 |  | #[NoThrow]: an attribute declaring that code throws nothing, checked by PHPStan… |
+| 2026-12-10 18:10:16 | [adachsoft/secrets-keeper](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper) | v0.1.0 | Arkadiusz Adach | Framework-independent core for secure, audited secret management and credential… |
+| 2026-12-10 18:11:27 | [souravmsh/laravel-alter](https://www.nuget.org/packages/souravmsh%2Flaravel-alter) | v1.0.0 |  | Run one-off database changes once each, tracked per statement. |
 
 ## Data source
 
