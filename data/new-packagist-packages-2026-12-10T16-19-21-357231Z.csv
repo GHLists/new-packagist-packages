@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-10T15:23:45Z,tkotosz/container,0.1.0,,"A small PSR-11 dependency injection container for PHP: autowiring, a get() PHPStan understands, errors naming the whole chain"
+2026-12-10T15:38:23Z,adachsoft/event-ledger-contracts,v0.1.1,Arkadiusz Adach,"Framework-independent event ledger contracts, value objects, and shared adapter contract tests."
+2026-12-10T15:53:37Z,adachsoft/event-ledger,v0.1.0,Arkadiusz Adach,In-memory event ledger with canonical SHA-256 hashing and hash-chain verification.
+2026-12-10T16:04:02Z,bitandblack/idml-creator-upgrade,0.0.0,,Rector migration rules for Bit&Black IDML-Creator
+2026-12-10T16:12:50Z,several/laravel-utm,v1.0.0,Several,"Capture UTM parameters and ad click IDs (gclid, fbclid, msclkid...) on first and last touch, and attach them to your Laravel lead forms."
+2026-12-10T16:13:03Z,agnai/php-sdk,0.1,,PHP SDK for Agnai 1.0.548 REST API and OpenAI-compatible endpoints
+2026-12-10T16:13:10Z,imamx95/bip,v0.1.0,Imam MAASSOU,"Toasts, alertes et dialogues animés par ressorts pour Symfony UX"
+2026-12-10T16:14:07Z,langsyncer/laravel,v2.0.0,Headwires,"Laravel translations managed in LangSyncer: sync, live updates and a code scanner for hardcoded text"

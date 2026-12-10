@@ -15,21 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 15:22 UTC
+## Latest list — 2026-12-10 16:19 UTC
 
-New packages created between 2026-12-10 14:20 UTC and 2026-12-10 15:22 UTC.
+New packages created between 2026-12-10 15:22 UTC and 2026-12-10 16:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T15-22-21-298245Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T16-19-21-357231Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 14:20:53 | [skyhacker/laravel-payments](https://www.nuget.org/packages/skyhacker%2Flaravel-payments) | v0.1.0-beta.1 |  | A driver-based payment processing package for Laravel. |
-| 2026-12-10 14:23:06 | [jvmtech/node-migration-loader](https://www.nuget.org/packages/jvmtech%2Fnode-migration-loader) | 1.0.1 | Michel Löw | PHP loader for node-migrations |
-| 2026-12-10 14:33:20 | [solvebeam/twinfield-fixtures](https://www.nuget.org/packages/solvebeam%2Ftwinfield-fixtures) | v1.0.0 | Remco Tolsma | Anonymized responses of the Twinfield SOAP and REST APIs, for the tests of the… |
-| 2026-12-10 14:51:07 | [dg-fuadmhnr/cms-analytics](https://www.nuget.org/packages/dg-fuadmhnr%2Fcms-analytics) | v1.0.0 | dg-fuadmhnr | Google Analytics (GA4) dashboard page for Filament 4/5 with date-range filterin… |
-| 2026-12-10 14:58:03 | [brainshahriar/laravel-llm-gateway](https://www.nuget.org/packages/brainshahriar%2Flaravel-llm-gateway) | v1.0.0 |  | A reliable, testable LLM gateway for Laravel - prompt versioning, structured ou… |
-| 2026-12-10 15:12:11 | [ostrel-php/ostrel](https://www.nuget.org/packages/ostrel-php%2Fostrel) | v0.1.0 | XuruDragon | Lightweight and explicit API framework built on Symfony |
-| 2026-12-10 15:15:17 | [adachsoft/secrets-keeper-contracts](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-contracts) | v0.1.0 | Arkadiusz Adach | Framework-independent contracts and value types for secure secret-management in… |
+| 2026-12-10 15:23:45 | [tkotosz/container](https://www.nuget.org/packages/tkotosz%2Fcontainer) | 0.1.0 |  | A small PSR-11 dependency injection container for PHP: autowiring, a get() PHPS… |
+| 2026-12-10 15:38:23 | [adachsoft/event-ledger-contracts](https://www.nuget.org/packages/adachsoft%2Fevent-ledger-contracts) | v0.1.1 | Arkadiusz Adach | Framework-independent event ledger contracts, value objects, and shared adapter… |
+| 2026-12-10 15:53:37 | [adachsoft/event-ledger](https://www.nuget.org/packages/adachsoft%2Fevent-ledger) | v0.1.0 | Arkadiusz Adach | In-memory event ledger with canonical SHA-256 hashing and hash-chain verificati… |
+| 2026-12-10 16:04:02 | [bitandblack/idml-creator-upgrade](https://www.nuget.org/packages/bitandblack%2Fidml-creator-upgrade) | 0.0.0 |  | Rector migration rules for Bit&Black IDML-Creator |
+| 2026-12-10 16:12:50 | [several/laravel-utm](https://www.nuget.org/packages/several%2Flaravel-utm) | v1.0.0 | Several | Capture UTM parameters and ad click IDs (gclid, fbclid, msclkid...) on first an… |
+| 2026-12-10 16:13:03 | [agnai/php-sdk](https://www.nuget.org/packages/agnai%2Fphp-sdk) | 0.1 |  | PHP SDK for Agnai 1.0.548 REST API and OpenAI-compatible endpoints |
+| 2026-12-10 16:13:10 | [imamx95/bip](https://www.nuget.org/packages/imamx95%2Fbip) | v0.1.0 | Imam MAASSOU | Toasts, alertes et dialogues animés par ressorts pour Symfony UX |
+| 2026-12-10 16:14:07 | [langsyncer/laravel](https://www.nuget.org/packages/langsyncer%2Flaravel) | v2.0.0 | Headwires | Laravel translations managed in LangSyncer: sync, live updates and a code scann… |
 
 ## Data source
 
