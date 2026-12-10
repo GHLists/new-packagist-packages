@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 06:19 UTC
+## Latest list — 2026-12-10 07:20 UTC
 
-New packages created between 2026-12-10 05:19 UTC and 2026-12-10 06:19 UTC.
+New packages created between 2026-12-10 06:19 UTC and 2026-12-10 07:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T06-19-40-410746Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T07-20-55-509448Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 05:42:31 | [whalesky-labs/wechatstore-sdk-php](https://www.nuget.org/packages/whalesky-labs%2Fwechatstore-sdk-php) | v1.0.0 |  | PHP SDK for WeChat Shop Open APIs |
-| 2026-12-10 05:44:21 | [sejongtf/converse-synology](https://www.nuget.org/packages/sejongtf%2Fconverse-synology) | 0.1.0 | Minhyung Park | Synology Chat bot driver for Laravel Converse, calling SYNO.Chat.External with… |
+| 2026-12-10 06:43:51 | [lt-25/laravel-utm-analytics](https://www.nuget.org/packages/lt-25%2Flaravel-utm-analytics) | v1.0.0 | lt-25 | Privacy-friendly, self-hosted UTM & lightweight analytics tracking for Laravel… |
 
 ## Data source
 
