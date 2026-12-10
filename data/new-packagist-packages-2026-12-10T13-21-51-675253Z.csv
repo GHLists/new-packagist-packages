@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-10T12:22:08Z,k-otp/sdk,v0.2.0,,K-OTP server SDK
+2026-12-10T12:26:16Z,dbcore/dbcore,v0.1.0,DBCore Team,DBCore for Laravel + Filament
+2026-12-10T12:58:12Z,studiometa/foehn-base-dev,0.15.0-beta.1,Studio Meta,"The development layer of a Foehn project: Pest, Mago, the WordPress stubs and their configuration files, kept up to date by studiometa/foehn-scaffold."
+2026-12-10T12:58:14Z,studiometa/foehn-base,0.15.0-beta.1,Studio Meta,"The base layer of a Foehn project: the Foehn packages, WP-CLI and the generic project files, kept up to date by studiometa/foehn-scaffold."
+2026-12-10T12:58:16Z,studiometa/foehn-scaffold,0.15.0-beta.1,Studio Meta,"Composer plugin that keeps the project files that packages ship up to date: managed, seed and merge files, in layers."
+2026-12-10T13:12:59Z,ismailnakkar/laravel-network,v1.0.0,Ismail Nakkar,"The network an IP address stands for: IPv6 by its /64, IPv4 whole, an IPv4-mapped address as its IPv4."
