@@ -15,19 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 20:21 UTC
+## Latest list — 2026-12-10 21:18 UTC
 
-New packages created between 2026-12-10 19:21 UTC and 2026-12-10 20:21 UTC.
+New packages created between 2026-12-10 20:21 UTC and 2026-12-10 21:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T20-21-39-692339Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T21-18-53-840572Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 19:32:17 | [infrangible/m2-catalog-product-unit-price](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-unit-price) | 1.0.0 | Andreas Knollmann | Shows the unit price per kilogram, liter, meter, square or cubic meter or wash… |
-| 2026-12-10 19:32:37 | [ctors/pledge](https://www.nuget.org/packages/ctors%2Fpledge) | 2.4.0 | Tom Van Looy | OpenBSD pledge and unveil support for PHP |
-| 2026-12-10 19:42:27 | [adachsoft/secrets-keeper-sdk](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-sdk) | v0.2.0 | Arkadiusz Adach | Typed PHP SDK (PSR-18) for the Secrets Keeper API, generated from its OpenAPI s… |
-| 2026-12-10 20:04:03 | [ctrlwebinc/anonito](https://www.nuget.org/packages/ctrlwebinc%2Fanonito) | v0.1.0 | ctrlweb | Package Laravel d'anonito : anonymise la base de production sur place et restau… |
-| 2026-12-10 20:12:07 | [pushinbr/pam-native-auth-session](https://www.nuget.org/packages/pushinbr%2Fpam-native-auth-session) | v0.1.0 |  | Sign in with OAuth 2.0 and OpenID Connect providers from PHP in PAM Native: ASW… |
+| 2026-12-10 20:24:19 | [workos/workos-php-workload-identity-github-actions](https://www.nuget.org/packages/workos%2Fworkos-php-workload-identity-github-actions) | v0.1.0 | WorkOS | GitHub Actions identity token provider for WorkOS workload identity federation |
+| 2026-12-10 20:25:15 | [workos/workos-php-workload-identity-gcp](https://www.nuget.org/packages/workos%2Fworkos-php-workload-identity-gcp) | v0.1.0 | WorkOS | GCP metadata server identity token provider for WorkOS workload identity federa… |
+| 2026-12-10 20:43:25 | [adachsoft/secrets-keeper-tool](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-tool) | v0.1.0 | Arkadiusz Adach | Expose Secrets Keeper access requests and grant-backed operations as an AI tool. |
+| 2026-12-10 20:46:13 | [gcgov/ollama-php](https://www.nuget.org/packages/gcgov%2Follama-php) | v1.0.0 | Garrett County Government | This is a PHP library for Ollama. Ollama is an open-source project that serves… |
+| 2026-12-10 20:59:37 | [pixelbrackets/microsite-skeleton](https://www.nuget.org/packages/pixelbrackets%2Fmicrosite-skeleton) | 1.0.0 |  | Minimal PHP starter for microsites and tiny web apps: a few example routes and… |
+| 2026-12-10 21:07:33 | [tencentcloud/nexa](https://www.nuget.org/packages/tencentcloud%2Fnexa) | 3.0.1719 | tencentcloudapi | TencentCloudApi php sdk nexa |
+| 2026-12-10 21:16:14 | [hoseininjast/laravel-security-scan](https://www.nuget.org/packages/hoseininjast%2Flaravel-security-scan) | v1.0.0 | Hosein Normohamadi | A read-only security configuration scanner for Laravel applications: php artisa… |
 
 ## Data source
 

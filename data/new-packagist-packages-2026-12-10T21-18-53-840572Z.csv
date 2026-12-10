@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-10T20:24:19Z,workos/workos-php-workload-identity-github-actions,v0.1.0,WorkOS,GitHub Actions identity token provider for WorkOS workload identity federation
+2026-12-10T20:25:15Z,workos/workos-php-workload-identity-gcp,v0.1.0,WorkOS,GCP metadata server identity token provider for WorkOS workload identity federation
+2026-12-10T20:43:25Z,adachsoft/secrets-keeper-tool,v0.1.0,Arkadiusz Adach,Expose Secrets Keeper access requests and grant-backed operations as an AI tool.
+2026-12-10T20:46:13Z,gcgov/ollama-php,v1.0.0,Garrett County Government,This is a PHP library for Ollama. Ollama is an open-source project that serves as a powerful and user-friendly platform for running LLMs on your local machine. It acts as a bridge between the complexities of LLM technology and the desire for an accessible and customizable AI experience.
+2026-12-10T20:59:37Z,pixelbrackets/microsite-skeleton,1.0.0,,"Minimal PHP starter for microsites and tiny web apps: a few example routes and a basic layout in one file, based on Slim and html5-mini-template"
+2026-12-10T21:07:33Z,tencentcloud/nexa,3.0.1719,tencentcloudapi,TencentCloudApi php sdk nexa
+2026-12-10T21:16:14Z,hoseininjast/laravel-security-scan,v1.0.0,Hosein Normohamadi,A read-only security configuration scanner for Laravel applications: php artisan security:scan.
