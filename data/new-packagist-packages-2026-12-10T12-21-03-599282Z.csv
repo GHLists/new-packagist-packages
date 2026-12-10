@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-10T11:46:31Z,dg-fuadmhnr/filament-audit-trail,v1.0.1,dg-fuadmhnr,"Audit Trail plugin for Filament with IP/User-Agent context capture, safe JSON diff infolist, and Shield RBAC support."
+2026-12-10T12:07:39Z,php-concept/component-health,v1.0.4,,Concept component — health checks (CLI + JSON /health endpoints)
+2026-12-10T12:08:23Z,php-concept/component-debug-bar,v1.0.4,,Concept component — PHP Debug Bar for HTML responses (dev)
