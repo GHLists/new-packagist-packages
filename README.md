@@ -15,23 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 18:21 UTC
+## Latest list — 2026-12-10 19:21 UTC
 
-New packages created between 2026-12-10 17:20 UTC and 2026-12-10 18:21 UTC.
+New packages created between 2026-12-10 18:21 UTC and 2026-12-10 19:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T18-21-01-007523Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T19-21-12-121198Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 17:22:51 | [guillebalmacedaonline/tiendanube-php-sdk](https://www.nuget.org/packages/guillebalmacedaonline%2Ftiendanube-php-sdk) | v1.1.1 |  | A PHP SDK for the Tienda Nube/Nuvem Shop API. |
-| 2026-12-10 17:38:08 | [mapithq/laravel](https://www.nuget.org/packages/mapithq%2Flaravel) | v0.1.0 | Abdullah Dheir | Zero-config living map of your Laravel app |
-| 2026-12-10 17:40:39 | [techenby/nativephp-ring](https://www.nuget.org/packages/techenby%2Fnativephp-ring) | v0.1.0 | Andy Swick | Alarms and timers that ring like the Clock app, for NativePHP Mobile. AlarmKit… |
-| 2026-12-10 17:54:14 | [tkotosz/types](https://www.nuget.org/packages/tkotosz%2Ftypes) | 1.0.0 |  | Types of values as objects PHPStan reads: Type::listOf(User::class) is a Type<l… |
-| 2026-12-10 17:56:47 | [solvebeam/twinfield-browse-definitions](https://www.nuget.org/packages/solvebeam%2Ftwinfield-browse-definitions) | v1.0.0 | Remco Tolsma | The Twinfield browse definitions and browse fields (XML) |
-| 2026-12-10 18:04:38 | [theshakhawat/dgepay-laravel](https://www.nuget.org/packages/theshakhawat%2Fdgepay-laravel) | v1.0.0 | Shakhawat | Simple DGePay payment gateway for Laravel. |
-| 2026-12-10 18:06:47 | [tkotosz/no-throw](https://www.nuget.org/packages/tkotosz%2Fno-throw) | 1.0.0 |  | #[NoThrow]: an attribute declaring that code throws nothing, checked by PHPStan… |
-| 2026-12-10 18:10:16 | [adachsoft/secrets-keeper](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper) | v0.1.0 | Arkadiusz Adach | Framework-independent core for secure, audited secret management and credential… |
-| 2026-12-10 18:11:27 | [souravmsh/laravel-alter](https://www.nuget.org/packages/souravmsh%2Flaravel-alter) | v1.0.0 |  | Run one-off database changes once each, tracked per statement. |
+| 2026-12-10 18:22:22 | [tkotosz/phpstan-utility-types](https://www.nuget.org/packages/tkotosz%2Fphpstan-utility-types) | 1.0.0 |  | PHPDoc types computed from other types, for PHPStan: Exclude<T, U>, Extract<T,… |
+| 2026-12-10 18:36:31 | [mapithq/laravel](https://www.nuget.org/packages/mapithq%2Flaravel) | v0.1.1 | Abdullah Dheir | Zero-config living map of your Laravel app |
+| 2026-12-10 18:54:08 | [debuss-a/postino](https://www.nuget.org/packages/debuss-a%2Fpostino) | 0.1.0 | Alexandre Debusschère | Declarative HTTP clients for PHP: write an attribute-annotated interface, get a… |
+| 2026-12-10 19:03:28 | [cornell-custom-dev/laravel-graph-mailer](https://www.nuget.org/packages/cornell-custom-dev%2Flaravel-graph-mailer) | v0.1.0 |  | A Laravel mail transport that sends through the Microsoft Graph sendMail API |
+| 2026-12-10 19:06:28 | [adachsoft/secrets-keeper-bundle](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-bundle) | v0.1.0 | Arkadiusz Adach | A Symfony bundle that exposes the Secrets Keeper API for managing and deliverin… |
+| 2026-12-10 19:16:44 | [tkotosz/phpstan-no-throw](https://www.nuget.org/packages/tkotosz%2Fphpstan-no-throw) | 1.0.0 |  | Code that declares it throws nothing, for PHPStan: @throws void or an attribute… |
 
 ## Data source
 

@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-10T18:22:22Z,tkotosz/phpstan-utility-types,1.0.0,,"PHPDoc types computed from other types, for PHPStan: Exclude<T, U>, Extract<T, U>, TemplateTypes<T, Class, 'Name'>, IntersectionOf<T>"
+2026-12-10T18:36:31Z,mapithq/laravel,v0.1.1,Abdullah Dheir,Zero-config living map of your Laravel app
+2026-12-10T18:54:08Z,debuss-a/postino,0.1.0,Alexandre Debusschère,"Declarative HTTP clients for PHP: write an attribute-annotated interface, get a PSR-18 powered implementation."
+2026-12-10T19:03:28Z,cornell-custom-dev/laravel-graph-mailer,v0.1.0,,A Laravel mail transport that sends through the Microsoft Graph sendMail API
+2026-12-10T19:06:28Z,adachsoft/secrets-keeper-bundle,v0.1.0,Arkadiusz Adach,A Symfony bundle that exposes the Secrets Keeper API for managing and delivering secrets.
+2026-12-10T19:16:44Z,tkotosz/phpstan-no-throw,1.0.0,,"Code that declares it throws nothing, for PHPStan: @throws void or an attribute, checked call by call, and DeclaredThrows<'param', T> for types that depend on it"
