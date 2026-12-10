@@ -15,15 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 23:19 UTC
+## Latest list — 2026-12-10 00:19 UTC
 
-New packages created between 2026-12-09 22:18 UTC and 2026-12-09 23:19 UTC.
+New packages created between 2026-12-09 23:19 UTC and 2026-12-10 00:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-09T23-19-00-599601Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T00-19-02-895345Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 22:21:23 | [cortad/cortad](https://www.nuget.org/packages/cortad%2Fcortad) | v1.0.0 |  | Adds Cortad Deming to an AI app. |
+| 2026-12-09 23:27:17 | [infrangible/m2-import-customer-csv](https://www.nuget.org/packages/infrangible%2Fm2-import-customer-csv) | 1.0.0 | Andreas Knollmann | Imports customers and their addresses from CSV files: upload in the admin or fi… |
+| 2026-12-09 23:51:54 | [leafs/shop](https://www.nuget.org/packages/leafs%2Fshop) | v0.1.1 |  | Shoply: an ecommerce admin and API that installs into a Leaf MVC app |
+| 2026-12-10 00:05:41 | [xdevplatform/chat-xdk](https://www.nuget.org/packages/xdevplatform%2Fchat-xdk) | v0.8.2 |  | Encryption SDK for X Chat (encrypted Direct Messages) — PHP ext-ffi bindings ov… |
+| 2026-12-10 00:08:29 | [toutye/toutye-php](https://www.nuget.org/packages/toutye%2Ftoutye-php) | v1.0.0 | Toutye | The official Toutye API library for PHP: send and receive WhatsApp messages for… |
+| 2026-12-10 00:09:44 | [savage-days/batch-pipeline](https://www.nuget.org/packages/savage-days%2Fbatch-pipeline) | v1.0.0 | Oleg Usik | Lightweight batch pipeline: per-stage batch size, fallback, completion and clea… |
 
 ## Data source
 

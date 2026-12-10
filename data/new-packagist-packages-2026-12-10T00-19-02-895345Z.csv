@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-09T23:27:17Z,infrangible/m2-import-customer-csv,1.0.0,Andreas Knollmann,"Imports customers and their addresses from CSV files: upload in the admin or files in a folder, with attributes, website, customer group, password, billing and shipping address and an optional welcome mail."
+2026-12-09T23:51:54Z,leafs/shop,v0.1.1,,Shoply: an ecommerce admin and API that installs into a Leaf MVC app
+2026-12-10T00:05:41Z,xdevplatform/chat-xdk,v0.8.2,,Encryption SDK for X Chat (encrypted Direct Messages) — PHP ext-ffi bindings over chat-xdk-core
+2026-12-10T00:08:29Z,toutye/toutye-php,v1.0.0,Toutye,The official Toutye API library for PHP: send and receive WhatsApp messages for your business.
+2026-12-10T00:09:44Z,savage-days/batch-pipeline,v1.0.0,Oleg Usik,"Lightweight batch pipeline: per-stage batch size, fallback, completion and clean-up hooks."
