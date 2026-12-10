@@ -15,21 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 21:18 UTC
+## Latest list — 2026-12-10 22:20 UTC
 
-New packages created between 2026-12-10 20:21 UTC and 2026-12-10 21:18 UTC.
+New packages created between 2026-12-10 21:18 UTC and 2026-12-10 22:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T21-18-53-840572Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T22-20-50-355203Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 20:24:19 | [workos/workos-php-workload-identity-github-actions](https://www.nuget.org/packages/workos%2Fworkos-php-workload-identity-github-actions) | v0.1.0 | WorkOS | GitHub Actions identity token provider for WorkOS workload identity federation |
-| 2026-12-10 20:25:15 | [workos/workos-php-workload-identity-gcp](https://www.nuget.org/packages/workos%2Fworkos-php-workload-identity-gcp) | v0.1.0 | WorkOS | GCP metadata server identity token provider for WorkOS workload identity federa… |
-| 2026-12-10 20:43:25 | [adachsoft/secrets-keeper-tool](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-tool) | v0.1.0 | Arkadiusz Adach | Expose Secrets Keeper access requests and grant-backed operations as an AI tool. |
-| 2026-12-10 20:46:13 | [gcgov/ollama-php](https://www.nuget.org/packages/gcgov%2Follama-php) | v1.0.0 | Garrett County Government | This is a PHP library for Ollama. Ollama is an open-source project that serves… |
-| 2026-12-10 20:59:37 | [pixelbrackets/microsite-skeleton](https://www.nuget.org/packages/pixelbrackets%2Fmicrosite-skeleton) | 1.0.0 |  | Minimal PHP starter for microsites and tiny web apps: a few example routes and… |
-| 2026-12-10 21:07:33 | [tencentcloud/nexa](https://www.nuget.org/packages/tencentcloud%2Fnexa) | 3.0.1719 | tencentcloudapi | TencentCloudApi php sdk nexa |
-| 2026-12-10 21:16:14 | [hoseininjast/laravel-security-scan](https://www.nuget.org/packages/hoseininjast%2Flaravel-security-scan) | v1.0.0 | Hosein Normohamadi | A read-only security configuration scanner for Laravel applications: php artisa… |
+| 2026-12-10 21:19:54 | [pavlovich-app/phpquery](https://www.nuget.org/packages/pavlovich-app%2Fphpquery) | 1.0.0 | Oleksandr Pavlovych; didier B… | phpQuery is a server-side, chainable, CSS3 selector driven Document Object Mode… |
+| 2026-12-10 21:26:56 | [shlink/mezzio-valinor](https://www.nuget.org/packages/shlink%2Fmezzio-valinor) | v1.1.0 |  | Mezzio and Valinor integration layer: convert PSR-7 requests to well-typed data… |
+| 2026-12-10 21:32:03 | [tomorrow/forms](https://www.nuget.org/packages/tomorrow%2Fforms) | v0.1.1 | Tomorrow Studio | Front-end forms for WordPress built from ACF field groups |
+| 2026-12-10 21:50:15 | [lucaspalomba/backskin](https://www.nuget.org/packages/lucaspalomba%2Fbackskin) | v1.0.0 |  | Backend themes for October CMS 4: the engine that theme plugins require (themes… |
+| 2026-12-10 21:57:17 | [digisoul/statamic-block-clipboard](https://www.nuget.org/packages/digisoul%2Fstatamic-block-clipboard) | v1.0.0 |  | Copy a Replicator block and paste it on another page in the Statamic Control Pa… |
+| 2026-12-10 22:03:39 | [voku/portable-utf8-emoji-data](https://www.nuget.org/packages/voku%2Fportable-utf8-emoji-data) | 1.0.0 | Nicolas Grekas; Hamid Sarfraz… | Ordered emoji mappings for portable-utf8. |
+| 2026-12-10 22:03:53 | [voku/portable-ascii-mapping-data](https://www.nuget.org/packages/voku%2Fportable-ascii-mapping-data) | 1.0.0 | Lars Moelleken | Lazy Unicode transliteration banks for portable-ascii. |
+| 2026-12-10 22:18:41 | [geoto/laravel](https://www.nuget.org/packages/geoto%2Flaravel) | v1.0.0 |  | Laravel client for the Geoto API: validated Dutch addresses (BAG) by postcode +… |
 
 ## Data source
 

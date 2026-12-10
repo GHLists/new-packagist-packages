@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-10T21:19:54Z,pavlovich-app/phpquery,1.0.0,Oleksandr Pavlovych; didier Belot; Tobiasz Cudnik,"phpQuery is a server-side, chainable, CSS3 selector driven Document Object Model (DOM) API based on jQuery JavaScript Library"
+2026-12-10T21:26:56Z,shlink/mezzio-valinor,v1.1.0,,Mezzio and Valinor integration layer: convert PSR-7 requests to well-typed data structures
+2026-12-10T21:32:03Z,tomorrow/forms,v0.1.1,Tomorrow Studio,Front-end forms for WordPress built from ACF field groups
+2026-12-10T21:50:15Z,lucaspalomba/backskin,v1.0.0,,"Backend themes for October CMS 4: the engine that theme plugins require (themes per site, custom colours, light and dark modes, Ctrl K page finder)"
+2026-12-10T21:57:17Z,digisoul/statamic-block-clipboard,v1.0.0,,Copy a Replicator block and paste it on another page in the Statamic Control Panel
+2026-12-10T22:03:39Z,voku/portable-utf8-emoji-data,1.0.0,Nicolas Grekas; Hamid Sarfraz; Lars Moelleken,Ordered emoji mappings for portable-utf8.
+2026-12-10T22:03:53Z,voku/portable-ascii-mapping-data,1.0.0,Lars Moelleken,Lazy Unicode transliteration banks for portable-ascii.
+2026-12-10T22:18:41Z,geoto/laravel,v1.0.0,,"Laravel client for the Geoto API: validated Dutch addresses (BAG) by postcode + huisnummer, autocomplete, reverse geocoding, building details, batch validation, change feed and webhooks."
