@@ -15,15 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 03:20 UTC
+## Latest list — 2026-12-10 04:18 UTC
 
-New packages created between 2026-12-10 02:21 UTC and 2026-12-10 03:20 UTC.
+New packages created between 2026-12-10 03:20 UTC and 2026-12-10 04:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T03-20-58-995523Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T04-18-57-833558Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 03:00:39 | [bainguyendeveloper/filemanager-php](https://www.nuget.org/packages/bainguyendeveloper%2Ffilemanager-php) | v1.0.0 | Bai Nguyen | Filemanager for php, it is the connector to the File Manager, regardless of the… |
+| 2026-12-10 03:30:28 | [sirmekus/iwu](https://www.nuget.org/packages/sirmekus%2Fiwu) | 1.0.0 | SirMekus (Emmy Boy) | Iwu (Igbo for "law") adds an admin page to your Laravel application for running… |
+| 2026-12-10 03:30:44 | [dragivko/bandit-oauth](https://www.nuget.org/packages/dragivko%2Fbandit-oauth) | v0.1.0 |  | Pure OAuth 2.1 rules shared by the Revenue Bandit and Campaign Bandit WordPress… |
+| 2026-12-10 04:01:34 | [balancedesk/laravel-balances](https://www.nuget.org/packages/balancedesk%2Flaravel-balances) | v1.0.0 |  | Audited points, store credit and wallet operations for Laravel, built on bavix/… |
 
 ## Data source
 

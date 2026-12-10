@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-10T03:30:28Z,sirmekus/iwu,1.0.0,SirMekus (Emmy Boy),"Iwu (Igbo for ""law"") adds an admin page to your Laravel application for running artisan commands, both one-click presets and typed commands, on hosts with no shell access. Dangerous commands are refused and every run is recorded."
+2026-12-10T03:30:44Z,dragivko/bandit-oauth,v0.1.0,,"Pure OAuth 2.1 rules shared by the Revenue Bandit and Campaign Bandit WordPress plugins: PKCE, scopes, redirect matching, discovery paths, client metadata and the client-document fetch policy."
+2026-12-10T04:01:34Z,balancedesk/laravel-balances,v1.0.0,,"Audited points, store credit and wallet operations for Laravel, built on bavix/laravel-wallet."
