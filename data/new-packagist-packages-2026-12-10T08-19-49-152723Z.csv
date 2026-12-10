@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-10T07:24:36Z,hres/background-removal,v1.0.1,HRES,"HRES API client for PHP: background removal, white-background product photos and AI scenes. Compatible with the remove.bg API."
+2026-12-10T07:35:33Z,agiledrop/moodle-local_coursecatalog,v1.3.0,Agiledrop ltd.,Create Moodle course catalog pages that display courses from selected categories.
+2026-12-10T07:38:51Z,pegasus-media-it/tutor-learn-succeed,v1.0.0,Pegasus Media IT,"Tutor-learn-succeed: step-by-step tutorials with text, images, video or audio and optional multiple-choice questions"
+2026-12-10T07:43:44Z,infrangible/m2-import-catalog-rule,1.0.0,Andreas Knollmann,"Technical groundwork for imports of catalog price rules: creates and updates rules by name, with websites, customer groups, dates, conditions and discount, and adds rules for the customer group of imported customers."
