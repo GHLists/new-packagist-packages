@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-10T00:45:56Z,refinephp/laravel-ai-sandbox,v0.1.0,RefinePHP,A sandboxed bash tool and a persistent per-conversation workspace for Laravel AI SDK agents.
+2026-12-10T00:54:23Z,postsyncer/postsyncer-php,v1.0.0,,"Official PHP SDK for the PostSyncer Unified Social Media API (14 networks, headless OAuth connect links, multi-tenant workspaces, webhooks)."
+2026-12-10T01:02:05Z,jackfinal/env-manager,2.0,jxlwqq,Env Manager for Laravel-admin

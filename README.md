@@ -15,19 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 00:19 UTC
+## Latest list — 2026-12-10 01:22 UTC
 
-New packages created between 2026-12-09 23:19 UTC and 2026-12-10 00:19 UTC.
+New packages created between 2026-12-10 00:19 UTC and 2026-12-10 01:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T00-19-02-895345Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-10T01-22-14-695121Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-09 23:27:17 | [infrangible/m2-import-customer-csv](https://www.nuget.org/packages/infrangible%2Fm2-import-customer-csv) | 1.0.0 | Andreas Knollmann | Imports customers and their addresses from CSV files: upload in the admin or fi… |
-| 2026-12-09 23:51:54 | [leafs/shop](https://www.nuget.org/packages/leafs%2Fshop) | v0.1.1 |  | Shoply: an ecommerce admin and API that installs into a Leaf MVC app |
-| 2026-12-10 00:05:41 | [xdevplatform/chat-xdk](https://www.nuget.org/packages/xdevplatform%2Fchat-xdk) | v0.8.2 |  | Encryption SDK for X Chat (encrypted Direct Messages) — PHP ext-ffi bindings ov… |
-| 2026-12-10 00:08:29 | [toutye/toutye-php](https://www.nuget.org/packages/toutye%2Ftoutye-php) | v1.0.0 | Toutye | The official Toutye API library for PHP: send and receive WhatsApp messages for… |
-| 2026-12-10 00:09:44 | [savage-days/batch-pipeline](https://www.nuget.org/packages/savage-days%2Fbatch-pipeline) | v1.0.0 | Oleg Usik | Lightweight batch pipeline: per-stage batch size, fallback, completion and clea… |
+| 2026-12-10 00:45:56 | [refinephp/laravel-ai-sandbox](https://www.nuget.org/packages/refinephp%2Flaravel-ai-sandbox) | v0.1.0 | RefinePHP | A sandboxed bash tool and a persistent per-conversation workspace for Laravel A… |
+| 2026-12-10 00:54:23 | [postsyncer/postsyncer-php](https://www.nuget.org/packages/postsyncer%2Fpostsyncer-php) | v1.0.0 |  | Official PHP SDK for the PostSyncer Unified Social Media API (14 networks, head… |
+| 2026-12-10 01:02:05 | [jackfinal/env-manager](https://www.nuget.org/packages/jackfinal%2Fenv-manager) | 2.0 | jxlwqq | Env Manager for Laravel-admin |
 
 ## Data source
 
