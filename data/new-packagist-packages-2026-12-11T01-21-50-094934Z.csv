@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-11T00:24:48Z,xaamin/mail-bounce,v1.0.0,Benjamín Martínez Mateos,"Bounce, feedback loop (ARF) and auto-reply email parser"
+2026-12-11T00:37:48Z,phpcodemonkey/composer-mirror,1.1.0,Jeremy Coates,"Globally route every Composer project through a self-hosted Packagist mirror/proxy, with no per-project composer.json changes."
+2026-12-11T01:09:41Z,0x15f/rawdog,v0.1.0,Jake Casto,Native Laravel raw expressions without facade dispatch or database connection resolution.
