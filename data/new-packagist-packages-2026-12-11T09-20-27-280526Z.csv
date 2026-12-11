@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-11T08:21:50Z,myflash-project/import-kit,v0.2.0,MyFlash,"Reusable, storage-agnostic import engine for Laravel."
+2026-12-11T08:51:13Z,stackealabs/avisa-php,v0.1.0,Stackea Labs,SDK de PHP para la API de Avisa (Stackea Labs): eventos de negocio a conversaciones de WhatsApp
+2026-12-11T08:52:01Z,myflash-project/barcode-kit,v0.1.0,MyFlash,Framework-agnostic QR code and barcode SVG generator for PHP.
+2026-12-11T08:54:06Z,klsoft/yii3-cms-demo-data,1.0.0,,This package provides demo data for the Yii3 CMS
+2026-12-11T09:01:35Z,loamhill/api-php-sdk,v1.0.2,,PHP SDK for the Loamhill crypto payment API
+2026-12-11T09:02:41Z,myflash-project/label-kit,v0.1.0,MyFlash,"Framework-agnostic A4 label sheet layout, SVG preview, and PDF renderer for PHP."

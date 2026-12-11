@@ -15,18 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 08:20 UTC
+## Latest list — 2026-12-11 09:20 UTC
 
-New packages created between 2026-12-11 07:22 UTC and 2026-12-11 08:20 UTC.
+New packages created between 2026-12-11 08:20 UTC and 2026-12-11 09:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-11T08-20-46-707558Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T09-20-27-280526Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 07:24:43 | [uxcode-fr/sender-bounce](https://www.nuget.org/packages/uxcode-fr%2Fsender-bounce) | 0.2.0 | Arnaud Lemercier | Stop sending to addresses that bounce: signed Return-Path, delivery status noti… |
-| 2026-12-11 07:55:25 | [igamingtools/igaming-tools](https://www.nuget.org/packages/igamingtools%2Figaming-tools) | v0.1.0 | iGaming Tools | PHP client for the iGaming Tools REST API: online slot specs, game studios, reg… |
-| 2026-12-11 08:02:18 | [semitexa/assistant](https://www.nuget.org/packages/semitexa%2Fassistant) | 2026.12.11.0646 | Semitexa | Semitexa Assistant - the agent layer on top of semitexa/llm: planner, skills, p… |
-| 2026-12-11 08:13:35 | [airobushotpot/stencil-print-calibration](https://www.nuget.org/packages/airobushotpot%2Fstencil-print-calibration) | v0.1.0 |  | Calculate a corrected stencil print size from a measured calibration ruler. |
+| 2026-12-11 08:21:50 | [myflash-project/import-kit](https://www.nuget.org/packages/myflash-project%2Fimport-kit) | v0.2.0 | MyFlash | Reusable, storage-agnostic import engine for Laravel. |
+| 2026-12-11 08:51:13 | [stackealabs/avisa-php](https://www.nuget.org/packages/stackealabs%2Favisa-php) | v0.1.0 | Stackea Labs | SDK de PHP para la API de Avisa (Stackea Labs): eventos de negocio a conversaci… |
+| 2026-12-11 08:52:01 | [myflash-project/barcode-kit](https://www.nuget.org/packages/myflash-project%2Fbarcode-kit) | v0.1.0 | MyFlash | Framework-agnostic QR code and barcode SVG generator for PHP. |
+| 2026-12-11 08:54:06 | [klsoft/yii3-cms-demo-data](https://www.nuget.org/packages/klsoft%2Fyii3-cms-demo-data) | 1.0.0 |  | This package provides demo data for the Yii3 CMS |
+| 2026-12-11 09:01:35 | [loamhill/api-php-sdk](https://www.nuget.org/packages/loamhill%2Fapi-php-sdk) | v1.0.2 |  | PHP SDK for the Loamhill crypto payment API |
+| 2026-12-11 09:02:41 | [myflash-project/label-kit](https://www.nuget.org/packages/myflash-project%2Flabel-kit) | v0.1.0 | MyFlash | Framework-agnostic A4 label sheet layout, SVG preview, and PDF renderer for PHP. |
 
 ## Data source
 
