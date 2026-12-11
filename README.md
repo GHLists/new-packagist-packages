@@ -15,20 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 09:20 UTC
+## Latest list — 2026-12-11 10:21 UTC
 
-New packages created between 2026-12-11 08:20 UTC and 2026-12-11 09:20 UTC.
+New packages created between 2026-12-11 09:20 UTC and 2026-12-11 10:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-11T09-20-27-280526Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T10-21-06-240781Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 08:21:50 | [myflash-project/import-kit](https://www.nuget.org/packages/myflash-project%2Fimport-kit) | v0.2.0 | MyFlash | Reusable, storage-agnostic import engine for Laravel. |
-| 2026-12-11 08:51:13 | [stackealabs/avisa-php](https://www.nuget.org/packages/stackealabs%2Favisa-php) | v0.1.0 | Stackea Labs | SDK de PHP para la API de Avisa (Stackea Labs): eventos de negocio a conversaci… |
-| 2026-12-11 08:52:01 | [myflash-project/barcode-kit](https://www.nuget.org/packages/myflash-project%2Fbarcode-kit) | v0.1.0 | MyFlash | Framework-agnostic QR code and barcode SVG generator for PHP. |
-| 2026-12-11 08:54:06 | [klsoft/yii3-cms-demo-data](https://www.nuget.org/packages/klsoft%2Fyii3-cms-demo-data) | 1.0.0 |  | This package provides demo data for the Yii3 CMS |
-| 2026-12-11 09:01:35 | [loamhill/api-php-sdk](https://www.nuget.org/packages/loamhill%2Fapi-php-sdk) | v1.0.2 |  | PHP SDK for the Loamhill crypto payment API |
-| 2026-12-11 09:02:41 | [myflash-project/label-kit](https://www.nuget.org/packages/myflash-project%2Flabel-kit) | v0.1.0 | MyFlash | Framework-agnostic A4 label sheet layout, SVG preview, and PDF renderer for PHP. |
+| 2026-12-11 09:34:28 | [n5s/wp-observability](https://www.nuget.org/packages/n5s%2Fwp-observability) | 0.1.0 | Nicolas Lemoine | OpenTelemetry traces, metrics and logs for WordPress, sent to any OTLP backend. |
+| 2026-12-11 09:34:37 | [datamoll/provider-sdk](https://www.nuget.org/packages/datamoll%2Fprovider-sdk) | v0.4.1 | Datamoll | Official Datamoll Provider API SDK for PHP backends. |
+| 2026-12-11 09:57:43 | [corecommerce/phpstan-openmage](https://www.nuget.org/packages/corecommerce%2Fphpstan-openmage) | v1.0.0 | Marco Kriechbaumer | PHPStan rules for OpenMage / Magento 1 modules: N+1 load() detection, removed c… |
+| 2026-12-11 10:00:31 | [nonini/linux-health](https://www.nuget.org/packages/nonini%2Flinux-health) | v0.3.0 | Thomas Gelf | Random collection of Linux-related health counters |
+| 2026-12-11 10:05:45 | [teris-dev/rechtstexte-bundle-for-erecht24](https://www.nuget.org/packages/teris-dev%2Frechtstexte-bundle-for-erecht24) | v1.0.0 |  | Unofficial, independent Symfony bundle for automatic push & pull of eRecht24 le… |
 
 ## Data source
 

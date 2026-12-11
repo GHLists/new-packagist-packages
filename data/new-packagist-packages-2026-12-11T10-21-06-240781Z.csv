@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-11T09:34:28Z,n5s/wp-observability,0.1.0,Nicolas Lemoine,"OpenTelemetry traces, metrics and logs for WordPress, sent to any OTLP backend."
+2026-12-11T09:34:37Z,datamoll/provider-sdk,v0.4.1,Datamoll,Official Datamoll Provider API SDK for PHP backends.
+2026-12-11T09:57:43Z,corecommerce/phpstan-openmage,v1.0.0,Marco Kriechbaumer,"PHPStan rules for OpenMage / Magento 1 modules: N+1 load() detection, removed core class and method usage, hardcoded store IDs, direct and interpolated SQL, and unguarded frontend writes."
+2026-12-11T10:00:31Z,nonini/linux-health,v0.3.0,Thomas Gelf,Random collection of Linux-related health counters
+2026-12-11T10:05:45Z,teris-dev/rechtstexte-bundle-for-erecht24,v1.0.0,,"Unofficial, independent Symfony bundle for automatic push & pull of eRecht24 legal texts (imprint, privacy policy) – single site or multi-tenant."
