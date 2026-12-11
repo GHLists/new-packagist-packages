@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-11T04:29:58Z,diepxuan/laravel-catalog,3.1.8,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-11T04:35:02Z,adems/dapur-ai,1.0.0,Ade M Saragih,"Modul AI untuk Dapur AdeMS: mesin AI yang bisa diganti (mati, layanan, lokal), alat hanya-baca dari modul, halaman Tanya"
+2026-12-11T04:35:23Z,adachsoft/payment-stripe,v0.1.0,Arkadiusz Adach,Stripe payment gateway integration for AdachSoft payment contracts.
+2026-12-11T05:03:30Z,moladoust/laravel-sms-fake,v1.0.0,,A Laravel package for faking SMS messages in automated tests.
