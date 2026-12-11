@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-11T20:25:57Z,uams-web/aether-digital-governance,v0.1.0,UAMS Web Services; Josh Daugherty,Content policy search for Statamic editors.
+2026-12-11T20:39:24Z,taknone/asyncio,v0.1.0,Tak None,A high-performance async framework for PHP supporting Swoole and Revolt loops
+2026-12-11T20:39:54Z,sypets/calendarize-protect-past-events,v1.0.0,Sybille Peters,Make it possible to exclude displayed past events from cleanup
+2026-12-11T20:43:26Z,trypoint/skeleton,v0.1.0-alpha.1,,A Point Framework application starter
+2026-12-11T20:45:53Z,sorge-it/pest-plugin-browser-cdp,v0.1.0,Stefan Sorge,"Runs Pest browser tests without Node or Playwright: PHP drives Chrome or Chromium over the Chrome DevTools Protocol. Replaces pest-plugin-browser 4.x and 5.x below 5.4, on PHP 8.4 or later, for the methods built so far; select() and check(), among others, are not built yet."
+2026-12-11T20:46:23Z,adems/pasar,1.0.0,Ade M Saragih,"Pasar AdeMS: merchant, cabang, pembuat, produk, dan catatan harga bersama untuk satu website Dapur AdeMS"
+2026-12-11T21:10:00Z,nubos/starterkit,v1.89.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."

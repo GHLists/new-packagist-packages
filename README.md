@@ -15,17 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 20:19 UTC
+## Latest list — 2026-12-11 21:20 UTC
 
-New packages created between 2026-12-11 19:20 UTC and 2026-12-11 20:19 UTC.
+New packages created between 2026-12-11 20:19 UTC and 2026-12-11 21:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-11T20-19-31-903775Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T21-20-16-645086Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 20:01:47 | [ctors/seccomp](https://www.nuget.org/packages/ctors%2Fseccomp) | 1.0.0 | Tom Van Looy | Linux seccomp-bpf and landlock support for PHP |
-| 2026-12-11 20:04:18 | [nr/imagesizerenginecolorprofile](https://www.nuget.org/packages/nr%2Fimagesizerenginecolorprofile) | 1.0.4 | Neue Rituale | ProcessWire image sizer engine that keeps embedded ICC color profiles and conve… |
-| 2026-12-11 20:08:52 | [adamhaley/prism-cms-leads](https://www.nuget.org/packages/adamhaley%2Fprism-cms-leads) | v0.1.0 | Adam Haley | Prism CMS leads: a contact form, spam filtering, AI classification and a Filame… |
+| 2026-12-11 20:25:57 | [uams-web/aether-digital-governance](https://www.nuget.org/packages/uams-web%2Faether-digital-governance) | v0.1.0 | UAMS Web Services; Josh Daugh… | Content policy search for Statamic editors. |
+| 2026-12-11 20:39:24 | [taknone/asyncio](https://www.nuget.org/packages/taknone%2Fasyncio) | v0.1.0 | Tak None | A high-performance async framework for PHP supporting Swoole and Revolt loops |
+| 2026-12-11 20:39:54 | [sypets/calendarize-protect-past-events](https://www.nuget.org/packages/sypets%2Fcalendarize-protect-past-events) | v1.0.0 | Sybille Peters | Make it possible to exclude displayed past events from cleanup |
+| 2026-12-11 20:43:26 | [trypoint/skeleton](https://www.nuget.org/packages/trypoint%2Fskeleton) | v0.1.0-alpha.1 |  | A Point Framework application starter |
+| 2026-12-11 20:45:53 | [sorge-it/pest-plugin-browser-cdp](https://www.nuget.org/packages/sorge-it%2Fpest-plugin-browser-cdp) | v0.1.0 | Stefan Sorge | Runs Pest browser tests without Node or Playwright: PHP drives Chrome or Chromi… |
+| 2026-12-11 20:46:23 | [adems/pasar](https://www.nuget.org/packages/adems%2Fpasar) | 1.0.0 | Ade M Saragih | Pasar AdeMS: merchant, cabang, pembuat, produk, dan catatan harga bersama untuk… |
+| 2026-12-11 21:10:00 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.89.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
 
 ## Data source
 
