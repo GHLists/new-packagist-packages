@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-11T20:01:47Z,ctors/seccomp,1.0.0,Tom Van Looy,Linux seccomp-bpf and landlock support for PHP
+2026-12-11T20:04:18Z,nr/imagesizerenginecolorprofile,1.0.4,Neue Rituale,ProcessWire image sizer engine that keeps embedded ICC color profiles and converts CMYK images to sRGB
+2026-12-11T20:08:52Z,adamhaley/prism-cms-leads,v0.1.0,Adam Haley,"Prism CMS leads: a contact form, spam filtering, AI classification and a Filament lead inbox for Prism CMS sites."

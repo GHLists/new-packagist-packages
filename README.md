@@ -15,19 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 19:20 UTC
+## Latest list — 2026-12-11 20:19 UTC
 
-New packages created between 2026-12-11 18:22 UTC and 2026-12-11 19:20 UTC.
+New packages created between 2026-12-11 19:20 UTC and 2026-12-11 20:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-11T19-20-09-818969Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T20-19-31-903775Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 18:22:51 | [voikit/connector](https://www.nuget.org/packages/voikit%2Fconnector) | v1.2.1 | Voikit | Connect any store, CMS, CRM or in-house system to Voikit: sync products, FAQ an… |
-| 2026-12-11 18:30:35 | [datalogix/laravel-datatable](https://www.nuget.org/packages/datalogix%2Flaravel-datatable) | v1.0.0 | Ricardo Gobbo de Souza | Server-driven data tables for Laravel and Livewire: columns, search, filters, s… |
-| 2026-12-11 18:31:03 | [charchy/send-laravel](https://www.nuget.org/packages/charchy%2Fsend-laravel) | v0.1.0 | Charchy | The official Laravel package for Charchy Send — transactional email from your o… |
-| 2026-12-11 18:32:21 | [kazio/smssender](https://www.nuget.org/packages/kazio%2Fsmssender) | v1.0.1 | Kazik Karczewski | SMS sending in text and PDU mode through an AT modem |
-| 2026-12-11 18:55:05 | [jules-mahounou/quietcount](https://www.nuget.org/packages/jules-mahounou%2Fquietcount) | v0.1.0 | Jules TODJINOU | Cookieless, privacy-friendly page view counter for PHP: daily views and unique… |
+| 2026-12-11 20:01:47 | [ctors/seccomp](https://www.nuget.org/packages/ctors%2Fseccomp) | 1.0.0 | Tom Van Looy | Linux seccomp-bpf and landlock support for PHP |
+| 2026-12-11 20:04:18 | [nr/imagesizerenginecolorprofile](https://www.nuget.org/packages/nr%2Fimagesizerenginecolorprofile) | 1.0.4 | Neue Rituale | ProcessWire image sizer engine that keeps embedded ICC color profiles and conve… |
+| 2026-12-11 20:08:52 | [adamhaley/prism-cms-leads](https://www.nuget.org/packages/adamhaley%2Fprism-cms-leads) | v0.1.0 | Adam Haley | Prism CMS leads: a contact form, spam filtering, AI classification and a Filame… |
 
 ## Data source
 
