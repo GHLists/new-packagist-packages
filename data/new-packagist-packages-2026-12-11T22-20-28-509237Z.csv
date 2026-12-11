@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-11T21:23:31Z,radiance/sdk,v0.1.0,Radiance Innovation Centers in the Philippines,"PHP SDK for Radiance apps: Radiance ID sign-in (OIDC + PKCE), Radiance Flow jobs and signed runs, Radiance Hub live lines, Radiance Board API"
+2026-12-11T21:37:27Z,ziso96/az-number-words,v1.0.0,Zülfü İsayev,"Convert numbers and money amounts to Azerbaijani words (""on iki manat əlli qəpik"")."
+2026-12-11T21:41:58Z,damienharper/auditor-eloquent-provider,1.0.0,Damien Harper,Eloquent ORM provider for the auditor audit-log library.
+2026-12-11T21:52:16Z,damienharper/auditor-laravel,1.0.0,Damien Harper,Laravel integration for the auditor audit-log library.
+2026-12-11T22:02:08Z,payluy/khqr,1.0.0,pokemon6777,Official PHP Laravel SDK for PAYLUY KHQR Payment API. Integrate ABA KHQR payments in Cambodia.
+2026-12-11T22:15:23Z,padam87/admin-bundle,v0.1.0,Adam Prager,Symfony admin bundle.

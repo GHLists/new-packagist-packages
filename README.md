@@ -15,21 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 21:20 UTC
+## Latest list — 2026-12-11 22:20 UTC
 
-New packages created between 2026-12-11 20:19 UTC and 2026-12-11 21:20 UTC.
+New packages created between 2026-12-11 21:20 UTC and 2026-12-11 22:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-11T21-20-16-645086Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T22-20-28-509237Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 20:25:57 | [uams-web/aether-digital-governance](https://www.nuget.org/packages/uams-web%2Faether-digital-governance) | v0.1.0 | UAMS Web Services; Josh Daugh… | Content policy search for Statamic editors. |
-| 2026-12-11 20:39:24 | [taknone/asyncio](https://www.nuget.org/packages/taknone%2Fasyncio) | v0.1.0 | Tak None | A high-performance async framework for PHP supporting Swoole and Revolt loops |
-| 2026-12-11 20:39:54 | [sypets/calendarize-protect-past-events](https://www.nuget.org/packages/sypets%2Fcalendarize-protect-past-events) | v1.0.0 | Sybille Peters | Make it possible to exclude displayed past events from cleanup |
-| 2026-12-11 20:43:26 | [trypoint/skeleton](https://www.nuget.org/packages/trypoint%2Fskeleton) | v0.1.0-alpha.1 |  | A Point Framework application starter |
-| 2026-12-11 20:45:53 | [sorge-it/pest-plugin-browser-cdp](https://www.nuget.org/packages/sorge-it%2Fpest-plugin-browser-cdp) | v0.1.0 | Stefan Sorge | Runs Pest browser tests without Node or Playwright: PHP drives Chrome or Chromi… |
-| 2026-12-11 20:46:23 | [adems/pasar](https://www.nuget.org/packages/adems%2Fpasar) | 1.0.0 | Ade M Saragih | Pasar AdeMS: merchant, cabang, pembuat, produk, dan catatan harga bersama untuk… |
-| 2026-12-11 21:10:00 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.89.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-11 21:23:31 | [radiance/sdk](https://www.nuget.org/packages/radiance%2Fsdk) | v0.1.0 | Radiance Innovation Centers i… | PHP SDK for Radiance apps: Radiance ID sign-in (OIDC + PKCE), Radiance Flow job… |
+| 2026-12-11 21:37:27 | [ziso96/az-number-words](https://www.nuget.org/packages/ziso96%2Faz-number-words) | v1.0.0 | Zülfü İsayev | Convert numbers and money amounts to Azerbaijani words ("on iki manat əlli qəpi… |
+| 2026-12-11 21:41:58 | [damienharper/auditor-eloquent-provider](https://www.nuget.org/packages/damienharper%2Fauditor-eloquent-provider) | 1.0.0 | Damien Harper | Eloquent ORM provider for the auditor audit-log library. |
+| 2026-12-11 21:52:16 | [damienharper/auditor-laravel](https://www.nuget.org/packages/damienharper%2Fauditor-laravel) | 1.0.0 | Damien Harper | Laravel integration for the auditor audit-log library. |
+| 2026-12-11 22:02:08 | [payluy/khqr](https://www.nuget.org/packages/payluy%2Fkhqr) | 1.0.0 | pokemon6777 | Official PHP Laravel SDK for PAYLUY KHQR Payment API. Integrate ABA KHQR paymen… |
+| 2026-12-11 22:15:23 | [padam87/admin-bundle](https://www.nuget.org/packages/padam87%2Fadmin-bundle) | v0.1.0 | Adam Prager | Symfony admin bundle. |
 
 ## Data source
 
