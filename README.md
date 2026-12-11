@@ -15,16 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 02:21 UTC
+## Latest list — 2026-12-11 04:19 UTC
 
-New packages created between 2026-12-11 01:21 UTC and 2026-12-11 02:21 UTC.
+New packages created between 2026-12-11 03:20 UTC and 2026-12-11 04:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-11T02-21-28-184055Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T04-19-29-826004Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 01:53:14 | [automattic/jetpack-chatbot](https://www.nuget.org/packages/automattic%2Fjetpack-chatbot) | v0.2.1 |  | Helpful chatbots for you and your visitors |
-| 2026-12-11 01:54:47 | [automattic/jetpack-yoast-promo](https://www.nuget.org/packages/automattic%2Fjetpack-yoast-promo) | v0.5.1 |  | Components used to promote Yoast as part of our collaboration |
+| 2026-12-11 03:31:48 | [nfse-nacional/danfse-php](https://www.nuget.org/packages/nfse-nacional%2Fdanfse-php) | v0.1.0 | a21ns1g4ts | This is my package danfse-php |
+| 2026-12-11 03:47:50 | [adammpkins/html-typst](https://www.nuget.org/packages/adammpkins%2Fhtml-typst) | v0.1.0 | Adam Perkins | A converter that turns HTML fragments into Typst markup |
+| 2026-12-11 03:55:59 | [enhavo/cms-skeleton](https://www.nuget.org/packages/enhavo%2Fcms-skeleton) | 0.15.0 |  | Project skeleton for the enhavo CMS |
+| 2026-12-11 04:19:11 | [adachsoft/payment-contracts](https://www.nuget.org/packages/adachsoft%2Fpayment-contracts) | v0.1.0 | Arkadiusz Adach | Provider-independent payment gateway contract: hosted checkout and normalized w… |
 
 ## Data source
 
