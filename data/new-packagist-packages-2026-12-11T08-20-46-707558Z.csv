@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-11T07:24:43Z,uxcode-fr/sender-bounce,0.2.0,Arnaud Lemercier,"Stop sending to addresses that bounce: signed Return-Path, delivery status notifications read from a Postfix Maildir, suppression list check before every message. Laravel and Symfony."
+2026-12-11T07:55:25Z,igamingtools/igaming-tools,v0.1.0,iGaming Tools,"PHP client for the iGaming Tools REST API: online slot specs, game studios, regulators and industry news."
+2026-12-11T08:02:18Z,semitexa/assistant,2026.12.11.0646,Semitexa,"Semitexa Assistant - the agent layer on top of semitexa/llm: planner, skills, personas and conversations"
+2026-12-11T08:13:35Z,airobushotpot/stencil-print-calibration,v0.1.0,,Calculate a corrected stencil print size from a measured calibration ruler.
