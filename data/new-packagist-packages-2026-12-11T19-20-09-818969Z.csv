@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-11T18:22:51Z,voikit/connector,v1.2.1,Voikit,"Connect any store, CMS, CRM or in-house system to Voikit: sync products, FAQ and pages into the AI assistant's knowledge, send store events to the CRM, answer live questions securely, and verify Voikit webhooks. A sync worker with a queue and a Laravel bridge included."
+2026-12-11T18:30:35Z,datalogix/laravel-datatable,v1.0.0,Ricardo Gobbo de Souza,"Server-driven data tables for Laravel and Livewire: columns, search, filters, sorting, pagination, row and bulk actions, row expansion, summaries, and CSV/XLSX export and import."
+2026-12-11T18:31:03Z,charchy/send-laravel,v0.1.0,Charchy,"The official Laravel package for Charchy Send — transactional email from your own domain: a mail transport for Mailables and notifications, an API client and facade, and verified webhooks as Laravel events."
+2026-12-11T18:32:21Z,kazio/smssender,v1.0.1,Kazik Karczewski,SMS sending in text and PDU mode through an AT modem
+2026-12-11T18:55:05Z,jules-mahounou/quietcount,v0.1.0,Jules TODJINOU,"Cookieless, privacy-friendly page view counter for PHP: daily views and unique visitors per page, no personal data stored."

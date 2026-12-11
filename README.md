@@ -15,19 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 18:22 UTC
+## Latest list — 2026-12-11 19:20 UTC
 
-New packages created between 2026-12-11 17:19 UTC and 2026-12-11 18:22 UTC.
+New packages created between 2026-12-11 18:22 UTC and 2026-12-11 19:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-11T18-22-37-612756Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T19-20-09-818969Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 17:38:09 | [sonuyadav/laravel-ai-agent](https://www.nuget.org/packages/sonuyadav%2Flaravel-ai-agent) | v0.1.0 | Sonu Yadav | Controlled AI agents for Laravel: tool calling with Claude or OpenAI, human app… |
-| 2026-12-11 17:47:26 | [gemvc/mesh-contracts](https://www.nuget.org/packages/gemvc%2Fmesh-contracts) | 0.1.0 | Ali Khorsandfard | Framework-agnostic contracts for the GEMVC Mesh. Nodes, membership, manifests,… |
-| 2026-12-11 17:59:18 | [shoplygg/shoply-php](https://www.nuget.org/packages/shoplygg%2Fshoply-php) | v0.13.7 |  | Shoply's API from your own server: every route as a method, safe retries, pages… |
-| 2026-12-11 17:59:41 | [dhyabi2/shopware-ucp-nano](https://www.nuget.org/packages/dhyabi2%2Fshopware-ucp-nano) | 0.1.0 | dhyabi2 | Registers the io.github.dhyabi2.nano UCP payment handler (pay by one confirmed… |
-| 2026-12-11 18:02:33 | [tualo/system-settings](https://www.nuget.org/packages/tualo%2Fsystem-settings) | 1.0.3 |  | Central settings with optional approval quorums for Tualo Office |
+| 2026-12-11 18:22:51 | [voikit/connector](https://www.nuget.org/packages/voikit%2Fconnector) | v1.2.1 | Voikit | Connect any store, CMS, CRM or in-house system to Voikit: sync products, FAQ an… |
+| 2026-12-11 18:30:35 | [datalogix/laravel-datatable](https://www.nuget.org/packages/datalogix%2Flaravel-datatable) | v1.0.0 | Ricardo Gobbo de Souza | Server-driven data tables for Laravel and Livewire: columns, search, filters, s… |
+| 2026-12-11 18:31:03 | [charchy/send-laravel](https://www.nuget.org/packages/charchy%2Fsend-laravel) | v0.1.0 | Charchy | The official Laravel package for Charchy Send — transactional email from your o… |
+| 2026-12-11 18:32:21 | [kazio/smssender](https://www.nuget.org/packages/kazio%2Fsmssender) | v1.0.1 | Kazik Karczewski | SMS sending in text and PDU mode through an AT modem |
+| 2026-12-11 18:55:05 | [jules-mahounou/quietcount](https://www.nuget.org/packages/jules-mahounou%2Fquietcount) | v0.1.0 | Jules TODJINOU | Cookieless, privacy-friendly page view counter for PHP: daily views and unique… |
 
 ## Data source
 
