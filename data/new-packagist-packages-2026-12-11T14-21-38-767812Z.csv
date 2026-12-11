@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-11T13:23:22Z,itypo/snow-magic,1.0.2,Roland Spiersch,Elegant and customizable snowfall animations for TYPO3 websites.
+2026-12-11T13:25:45Z,innovination/license-guard,v1.0.1,,Domain-bound license activation and enforcement for Laravel applications.
+2026-12-11T13:38:34Z,nuovacaptur/registration-roles,v1.0.0,,Allow users to select approved public groups during registration and in account settings for Flarum 2.
+2026-12-11T13:42:56Z,cobrancas/core,v0.1.1,Paulo Coura,"Cobrança avulsa por Pix e boleto para Laravel (Asaas), com webhooks idempotentes."
+2026-12-11T13:42:56Z,cobrancas/filament,v0.1.1,Paulo Coura,"Plugin Filament para o cobrancas/core: cobranças, clientes e webhooks."
+2026-12-11T13:49:28Z,nonini/log,v0.12.0,Thomas Gelf,Lightweight PSR-3 compatible logger
+2026-12-11T14:18:51Z,pdir/contao-anonymizer-bundle,1.0.0,pdir GmbH,"Anonymisiert personenbezogene Daten einer Contao-Datenbank in Entwicklungsumgebungen (Contao Core, Isotope eCommerce, Notification Center)."

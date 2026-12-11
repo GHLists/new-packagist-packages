@@ -15,19 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 13:22 UTC
+## Latest list — 2026-12-11 14:21 UTC
 
-New packages created between 2026-12-11 12:19 UTC and 2026-12-11 13:22 UTC.
+New packages created between 2026-12-11 13:22 UTC and 2026-12-11 14:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-11T13-22-18-280729Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T14-21-38-767812Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 12:23:21 | [tombroucke/otomaties-carman-client](https://www.nuget.org/packages/tombroucke%2Fotomaties-carman-client) | 1.1.0 | Tom Broucke | A client for Carman API. |
-| 2026-12-11 12:26:27 | [shoplygg/shoply-php](https://www.nuget.org/packages/shoplygg%2Fshoply-php) | v0.13.4 |  | Shoply's API from your own server: every route as a method, safe retries, pages… |
-| 2026-12-11 12:35:33 | [nonini/protocol-jsonrpc](https://www.nuget.org/packages/nonini%2Fprotocol-jsonrpc) | v0.13.0 | Thomas Gelf | JsonRPC Connection implementation |
-| 2026-12-11 13:03:08 | [koderia-creative-lab/laravel-airgate](https://www.nuget.org/packages/koderia-creative-lab%2Flaravel-airgate) | v1.0.0 | Koderia Creative Lab | A Laravel client for the Airgate payment API. |
-| 2026-12-11 13:12:08 | [nonini/systemd](https://www.nuget.org/packages/nonini%2Fsystemd) | v0.5.0 | Thomas Gelf | systemd-related library |
+| 2026-12-11 13:23:22 | [itypo/snow-magic](https://www.nuget.org/packages/itypo%2Fsnow-magic) | 1.0.2 | Roland Spiersch | Elegant and customizable snowfall animations for TYPO3 websites. |
+| 2026-12-11 13:25:45 | [innovination/license-guard](https://www.nuget.org/packages/innovination%2Flicense-guard) | v1.0.1 |  | Domain-bound license activation and enforcement for Laravel applications. |
+| 2026-12-11 13:38:34 | [nuovacaptur/registration-roles](https://www.nuget.org/packages/nuovacaptur%2Fregistration-roles) | v1.0.0 |  | Allow users to select approved public groups during registration and in account… |
+| 2026-12-11 13:42:56 | [cobrancas/core](https://www.nuget.org/packages/cobrancas%2Fcore) | v0.1.1 | Paulo Coura | Cobrança avulsa por Pix e boleto para Laravel (Asaas), com webhooks idempotente… |
+| 2026-12-11 13:42:56 | [cobrancas/filament](https://www.nuget.org/packages/cobrancas%2Ffilament) | v0.1.1 | Paulo Coura | Plugin Filament para o cobrancas/core: cobranças, clientes e webhooks. |
+| 2026-12-11 13:49:28 | [nonini/log](https://www.nuget.org/packages/nonini%2Flog) | v0.12.0 | Thomas Gelf | Lightweight PSR-3 compatible logger |
+| 2026-12-11 14:18:51 | [pdir/contao-anonymizer-bundle](https://www.nuget.org/packages/pdir%2Fcontao-anonymizer-bundle) | 1.0.0 | pdir GmbH | Anonymisiert personenbezogene Daten einer Contao-Datenbank in Entwicklungsumgeb… |
 
 ## Data source
 
