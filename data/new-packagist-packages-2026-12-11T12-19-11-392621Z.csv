@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-11T11:29:41Z,def-studio/filament-daterange,5.0.0,Fabio Ivona,A date range picker and table filter for Filament
+2026-12-11T11:34:12Z,devsitarget/sdk-eadplataforma-php,1.0.0,,SDK PHP para integração com a API da EAD Plataforma
+2026-12-11T11:42:35Z,myzik/quack,v0.2.0,,Fast OpenAPI to PHP client and model generator (native Rust binary). Drop-in config compatible with jane-php.
+2026-12-11T12:05:56Z,webservco/discogs-api-client,v0.0.1,Radu Maier,"A PHP component/library. Discogs API client: rate-limited requests with retries, and typed release and marketplace results."

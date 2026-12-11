@@ -15,21 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 11:22 UTC
+## Latest list — 2026-12-11 12:19 UTC
 
-New packages created between 2026-12-11 10:21 UTC and 2026-12-11 11:22 UTC.
+New packages created between 2026-12-11 11:22 UTC and 2026-12-11 12:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-11T11-22-19-61169Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T12-19-11-392621Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 10:31:34 | [torfs-ict/acme-bundle](https://www.nuget.org/packages/torfs-ict%2Facme-bundle) | 1.0.0 | Kristof Torfs | Automated TLS certificates for PHP and Symfony: an RFC 8555 ACME client with AR… |
-| 2026-12-11 10:40:27 | [moox/support](https://www.nuget.org/packages/moox%2Fsupport) | 5.2.0 | Moox Developer | Shared model and form traits. |
-| 2026-12-11 10:50:32 | [evgenidev/work-calendar](https://www.nuget.org/packages/evgenidev%2Fwork-calendar) | v3.0.0 | Ivanov Sergey; Miroshnichenko… | Fork of tochka-developers/work-calendar with Carbon 3 support |
-| 2026-12-11 10:53:28 | [kalakotra/silverstripe-pageanalyzer](https://www.nuget.org/packages/kalakotra%2Fsilverstripe-pageanalyzer) | 1.0.0 |  | AI-powered page content and SEO meta analyser for SilverStripe 6.1, powered by… |
-| 2026-12-11 10:57:15 | [nonini/process](https://www.nuget.org/packages/nonini%2Fprocess) | v0.6.0 | Thomas Gelf | Process-related utility classes |
-| 2026-12-11 11:03:07 | [todiai/wasla](https://www.nuget.org/packages/todiai%2Fwasla) | v0.1.1 | Todi Digital Services | Send push notifications to Android (FCM), Huawei (Push Kit) and Apple (APNs) de… |
-| 2026-12-11 11:03:10 | [skydiablo/mdns-responder](https://www.nuget.org/packages/skydiablo%2Fmdns-responder) | v0.1.0 | Volker von Hoeßlin | SkyMDNS — asynchronous mDNS responder (RFC 6762), DNS-SD announcements (RFC 676… |
+| 2026-12-11 11:29:41 | [def-studio/filament-daterange](https://www.nuget.org/packages/def-studio%2Ffilament-daterange) | 5.0.0 | Fabio Ivona | A date range picker and table filter for Filament |
+| 2026-12-11 11:34:12 | [devsitarget/sdk-eadplataforma-php](https://www.nuget.org/packages/devsitarget%2Fsdk-eadplataforma-php) | 1.0.0 |  | SDK PHP para integração com a API da EAD Plataforma |
+| 2026-12-11 11:42:35 | [myzik/quack](https://www.nuget.org/packages/myzik%2Fquack) | v0.2.0 |  | Fast OpenAPI to PHP client and model generator (native Rust binary). Drop-in co… |
+| 2026-12-11 12:05:56 | [webservco/discogs-api-client](https://www.nuget.org/packages/webservco%2Fdiscogs-api-client) | v0.0.1 | Radu Maier | A PHP component/library. Discogs API client: rate-limited requests with retries… |
 
 ## Data source
 
