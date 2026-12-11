@@ -15,17 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 17:19 UTC
+## Latest list — 2026-12-11 18:22 UTC
 
-New packages created between 2026-12-11 16:19 UTC and 2026-12-11 17:19 UTC.
+New packages created between 2026-12-11 17:19 UTC and 2026-12-11 18:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-11T17-19-36-691114Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T18-22-37-612756Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 16:22:08 | [fridzema/laravel-exact](https://www.nuget.org/packages/fridzema%2Flaravel-exact) | v0.1.0-alpha.1 | Robert Fridzema | Exact Online for Laravel: safe OAuth, encrypted tokens, rate limits and picqer'… |
-| 2026-12-11 17:01:37 | [jmfenixdev/php-motion-engine](https://www.nuget.org/packages/jmfenixdev%2Fphp-motion-engine) | v0.1.0 |  | Render seekable HTML animation to MP4: seek a JS timeline frame by frame in hea… |
-| 2026-12-11 17:01:40 | [jmfenixdev/php-motion-composition](https://www.nuget.org/packages/jmfenixdev%2Fphp-motion-composition) | v0.1.0 |  | Narrated motion-graphics videos from a composition JSON: scene timing from narr… |
+| 2026-12-11 17:38:09 | [sonuyadav/laravel-ai-agent](https://www.nuget.org/packages/sonuyadav%2Flaravel-ai-agent) | v0.1.0 | Sonu Yadav | Controlled AI agents for Laravel: tool calling with Claude or OpenAI, human app… |
+| 2026-12-11 17:47:26 | [gemvc/mesh-contracts](https://www.nuget.org/packages/gemvc%2Fmesh-contracts) | 0.1.0 | Ali Khorsandfard | Framework-agnostic contracts for the GEMVC Mesh. Nodes, membership, manifests,… |
+| 2026-12-11 17:59:18 | [shoplygg/shoply-php](https://www.nuget.org/packages/shoplygg%2Fshoply-php) | v0.13.7 |  | Shoply's API from your own server: every route as a method, safe retries, pages… |
+| 2026-12-11 17:59:41 | [dhyabi2/shopware-ucp-nano](https://www.nuget.org/packages/dhyabi2%2Fshopware-ucp-nano) | 0.1.0 | dhyabi2 | Registers the io.github.dhyabi2.nano UCP payment handler (pay by one confirmed… |
+| 2026-12-11 18:02:33 | [tualo/system-settings](https://www.nuget.org/packages/tualo%2Fsystem-settings) | 1.0.3 |  | Central settings with optional approval quorums for Tualo Office |
 
 ## Data source
 

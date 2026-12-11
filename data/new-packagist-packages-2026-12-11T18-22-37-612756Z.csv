@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-11T17:38:09Z,sonuyadav/laravel-ai-agent,v0.1.0,Sonu Yadav,"Controlled AI agents for Laravel: tool calling with Claude or OpenAI, human approval for risky actions, queued runs, limits, run logs and retention."
+2026-12-11T17:47:26Z,gemvc/mesh-contracts,0.1.0,Ali Khorsandfard,"Framework-agnostic contracts for the GEMVC Mesh. Nodes, membership, manifests, discovery, invocation, messaging, and events. No infrastructure."
+2026-12-11T17:59:18Z,shoplygg/shoply-php,v0.13.7,,"Shoply's API from your own server: every route as a method, safe retries, pages, checking webhooks, and OAuth for apps."
+2026-12-11T17:59:41Z,dhyabi2/shopware-ucp-nano,0.1.0,dhyabi2,Registers the io.github.dhyabi2.nano UCP payment handler (pay by one confirmed Nano/XNO send block) with Shopware's Agentic Commerce plugin
+2026-12-11T18:02:33Z,tualo/system-settings,1.0.3,,Central settings with optional approval quorums for Tualo Office
