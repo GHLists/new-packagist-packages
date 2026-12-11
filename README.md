@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 12:19 UTC
+## Latest list — 2026-12-11 13:22 UTC
 
-New packages created between 2026-12-11 11:22 UTC and 2026-12-11 12:19 UTC.
+New packages created between 2026-12-11 12:19 UTC and 2026-12-11 13:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-11T12-19-11-392621Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T13-22-18-280729Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 11:29:41 | [def-studio/filament-daterange](https://www.nuget.org/packages/def-studio%2Ffilament-daterange) | 5.0.0 | Fabio Ivona | A date range picker and table filter for Filament |
-| 2026-12-11 11:34:12 | [devsitarget/sdk-eadplataforma-php](https://www.nuget.org/packages/devsitarget%2Fsdk-eadplataforma-php) | 1.0.0 |  | SDK PHP para integração com a API da EAD Plataforma |
-| 2026-12-11 11:42:35 | [myzik/quack](https://www.nuget.org/packages/myzik%2Fquack) | v0.2.0 |  | Fast OpenAPI to PHP client and model generator (native Rust binary). Drop-in co… |
-| 2026-12-11 12:05:56 | [webservco/discogs-api-client](https://www.nuget.org/packages/webservco%2Fdiscogs-api-client) | v0.0.1 | Radu Maier | A PHP component/library. Discogs API client: rate-limited requests with retries… |
+| 2026-12-11 12:23:21 | [tombroucke/otomaties-carman-client](https://www.nuget.org/packages/tombroucke%2Fotomaties-carman-client) | 1.1.0 | Tom Broucke | A client for Carman API. |
+| 2026-12-11 12:26:27 | [shoplygg/shoply-php](https://www.nuget.org/packages/shoplygg%2Fshoply-php) | v0.13.4 |  | Shoply's API from your own server: every route as a method, safe retries, pages… |
+| 2026-12-11 12:35:33 | [nonini/protocol-jsonrpc](https://www.nuget.org/packages/nonini%2Fprotocol-jsonrpc) | v0.13.0 | Thomas Gelf | JsonRPC Connection implementation |
+| 2026-12-11 13:03:08 | [koderia-creative-lab/laravel-airgate](https://www.nuget.org/packages/koderia-creative-lab%2Flaravel-airgate) | v1.0.0 | Koderia Creative Lab | A Laravel client for the Airgate payment API. |
+| 2026-12-11 13:12:08 | [nonini/systemd](https://www.nuget.org/packages/nonini%2Fsystemd) | v0.5.0 | Thomas Gelf | systemd-related library |
 
 ## Data source
 
