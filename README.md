@@ -15,18 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 05:19 UTC
+## Latest list — 2026-12-11 06:21 UTC
 
-New packages created between 2026-12-11 04:19 UTC and 2026-12-11 05:19 UTC.
+New packages created between 2026-12-11 05:19 UTC and 2026-12-11 06:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-11T05-19-57-754582Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T06-21-28-779818Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 04:29:58 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.1.8 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-11 04:35:02 | [adems/dapur-ai](https://www.nuget.org/packages/adems%2Fdapur-ai) | 1.0.0 | Ade M Saragih | Modul AI untuk Dapur AdeMS: mesin AI yang bisa diganti (mati, layanan, lokal),… |
-| 2026-12-11 04:35:23 | [adachsoft/payment-stripe](https://www.nuget.org/packages/adachsoft%2Fpayment-stripe) | v0.1.0 | Arkadiusz Adach | Stripe payment gateway integration for AdachSoft payment contracts. |
-| 2026-12-11 05:03:30 | [moladoust/laravel-sms-fake](https://www.nuget.org/packages/moladoust%2Flaravel-sms-fake) | v1.0.0 |  | A Laravel package for faking SMS messages in automated tests. |
+| 2026-12-11 05:30:35 | [adachsoft/workflow-step-text-validation](https://www.nuget.org/packages/adachsoft%2Fworkflow-step-text-validation) | v0.1.0 | Arkadiusz Adach | Deterministic rule-based text validation step for AdachSoft Workflow. |
+| 2026-12-11 05:31:52 | [edgvi10/database](https://www.nuget.org/packages/edgvi10%2Fdatabase) | v0.1.1 | Eduardo Vieira | Biblioteca PHP para conexões de banco de dados (MySQL, MariaDB e SQLite) e cach… |
 
 ## Data source
 
