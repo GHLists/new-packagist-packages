@@ -15,20 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 22:20 UTC
+## Latest list — 2026-12-11 23:19 UTC
 
-New packages created between 2026-12-11 21:20 UTC and 2026-12-11 22:20 UTC.
+New packages created between 2026-12-11 22:20 UTC and 2026-12-11 23:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-11T22-20-28-509237Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T23-19-52-00473Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 21:23:31 | [radiance/sdk](https://www.nuget.org/packages/radiance%2Fsdk) | v0.1.0 | Radiance Innovation Centers i… | PHP SDK for Radiance apps: Radiance ID sign-in (OIDC + PKCE), Radiance Flow job… |
-| 2026-12-11 21:37:27 | [ziso96/az-number-words](https://www.nuget.org/packages/ziso96%2Faz-number-words) | v1.0.0 | Zülfü İsayev | Convert numbers and money amounts to Azerbaijani words ("on iki manat əlli qəpi… |
-| 2026-12-11 21:41:58 | [damienharper/auditor-eloquent-provider](https://www.nuget.org/packages/damienharper%2Fauditor-eloquent-provider) | 1.0.0 | Damien Harper | Eloquent ORM provider for the auditor audit-log library. |
-| 2026-12-11 21:52:16 | [damienharper/auditor-laravel](https://www.nuget.org/packages/damienharper%2Fauditor-laravel) | 1.0.0 | Damien Harper | Laravel integration for the auditor audit-log library. |
-| 2026-12-11 22:02:08 | [payluy/khqr](https://www.nuget.org/packages/payluy%2Fkhqr) | 1.0.0 | pokemon6777 | Official PHP Laravel SDK for PAYLUY KHQR Payment API. Integrate ABA KHQR paymen… |
-| 2026-12-11 22:15:23 | [padam87/admin-bundle](https://www.nuget.org/packages/padam87%2Fadmin-bundle) | v0.1.0 | Adam Prager | Symfony admin bundle. |
+| 2026-12-11 22:25:51 | [wkprojects/web-core](https://www.nuget.org/packages/wkprojects%2Fweb-core) | v1.0.0 |  | Shared web infrastructure for wkprojects PHP applications |
+| 2026-12-11 22:30:44 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.90.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-11 22:57:43 | [raneomik/nette-realtime-contracts](https://www.nuget.org/packages/raneomik%2Fnette-realtime-contracts) | v0.1.0 |  | Contracts shared by raneomik/nette-mercure and raneomik/nette-pwa: topic author… |
+| 2026-12-11 23:10:04 | [anectico/sdk](https://www.nuget.org/packages/anectico%2Fsdk) | v1.0.0 | Anectico | Person-centric analytics, feature flags and OpenTelemetry for PHP servers |
 
 ## Data source
 
