@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 23:20 UTC
+## Latest list — 2026-12-11 00:20 UTC
 
-New packages created between 2026-12-10 22:20 UTC and 2026-12-10 23:20 UTC.
+New packages created between 2026-12-10 23:20 UTC and 2026-12-11 00:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-10T23-20-39-137818Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-11T00-20-23-168412Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-10 22:37:14 | [tkotosz/turnout-pipeline](https://www.nuget.org/packages/tkotosz%2Fturnout-pipeline) | 0.1.0 |  | Typed two-track pipelines for PHP: values on one track, domain errors on the ot… |
-| 2026-12-10 22:50:41 | [luigisbox/luigisbox-ai-magento2](https://www.nuget.org/packages/luigisbox%2Fluigisbox-ai-magento2) | 0.1.0 |  | Luigi's Box AI integration for Magento 2: keeps the Luigi's Box catalog in sync… |
+| 2026-12-10 23:52:29 | [isent/isent](https://www.nuget.org/packages/isent%2Fisent) | v1.0.0 | isent | The official PHP SDK for the isent email API: send email, manage domains, conta… |
+| 2026-12-10 23:53:16 | [sigmaphp/sigmaphp-events](https://www.nuget.org/packages/sigmaphp%2Fsigmaphp-events) | 0.1.0 | Mohamed Yousef | Event-Dispatcher lightweight library |
 
 ## Data source
 
