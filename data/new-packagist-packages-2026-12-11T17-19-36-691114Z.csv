@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-11T16:22:08Z,fridzema/laravel-exact,v0.1.0-alpha.1,Robert Fridzema,"Exact Online for Laravel: safe OAuth, encrypted tokens, rate limits and picqer's API models"
+2026-12-11T17:01:37Z,jmfenixdev/php-motion-engine,v0.1.0,,Render seekable HTML animation to MP4: seek a JS timeline frame by frame in headless Chrome and encode with ffmpeg.
+2026-12-11T17:01:40Z,jmfenixdev/php-motion-composition,v0.1.0,,"Narrated motion-graphics videos from a composition JSON: scene timing from narration clips, music bed with ducking, WebVTT captions, and a scene kit (themes, scene types, video templates), rendered with php-motion-engine."
