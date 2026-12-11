@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-11T15:21:14Z,adachsoft/image-processing,v0.1.0,,"GD-based image processing: background removal, trimming, resizing and sprite sheet slicing."
+2026-12-11T15:23:17Z,adachsoft/workflow-step-event-trigger,v0.1.0,Arkadiusz Adach,A workflow step for publishing events through the AdachSoft event-trigger contracts.
+2026-12-11T15:27:45Z,adachsoft/mailbox-api-client,v0.1.0,Arkadiusz Adach,HTTP client for the mailbox-api service: sends e-mail through a mailbox via adachsoft/mailbox-contracts MailSenderInterface.
+2026-12-11T15:28:48Z,eugeneerg/telegram-bot-api-client-symfony,0.1.0,EugeneErg,"Symfony bundle for eugeneerg/telegram-bot-api-client: services, a webhook controller, long polling and updates as Symfony events"
+2026-12-11T15:35:45Z,fronx/laravel-one-time-codes,v1.0.0,Fronx Team,"One-time codes for Laravel: issue a short code to an address or to a model, send it through any notification channel, and verify it once."
+2026-12-11T15:41:19Z,tkotosz/cloudevents-outbox,0.1.0,,"Record CloudEvents through a transactional outbox: framework-free core, Symfony Messenger adapter, trace context carried along"
+2026-12-11T15:42:15Z,tkotosz/graphql-federation,0.1.0,,"Schema-first GraphQL Federation v2 subgraphs on webonyx/graphql-php: your SDL as written, an explicit resolver map, _service and _entities"
+2026-12-11T15:46:02Z,adachsoft/workflow-step-image,v0.1.0,,Reusable workflow steps for image processing and image generation.
+2026-12-11T15:52:06Z,namirasoft/api-release,1.5.0,Amir Abolhasani,Namira Software Corporation API Release PHP Package
+2026-12-11T15:52:55Z,eugene-erg/regex-grammar,1.0.0,,"Recursive PCRE patterns as parsers: (?(DEFINE)…), (?&name) and (?R) become a PEG grammar whose named groups are the nodes of a tree, checked against PCRE"
