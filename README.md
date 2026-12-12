@@ -15,16 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 06:21 UTC
+## Latest list — 2026-12-12 07:21 UTC
 
-New packages created between 2026-12-12 05:21 UTC and 2026-12-12 06:21 UTC.
+New packages created between 2026-12-12 06:21 UTC and 2026-12-12 07:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T06-21-37-326307Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T07-21-35-296872Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 05:41:32 | [tualo/ds-pivot-panel](https://www.nuget.org/packages/tualo%2Fds-pivot-panel) | 1.0.2 |  | Local Ext JS Classic pivot panel for Tualo datasets |
-| 2026-12-12 05:59:44 | [erfanvahabpour/api-response-viewer](https://www.nuget.org/packages/erfanvahabpour%2Fapi-response-viewer) | v0.1.0 | Erfan Vahabpour | A Laravel package for readable HTML API responses with automatic JSON content n… |
+| 2026-12-12 06:33:07 | [serusrex/number-to-words](https://www.nuget.org/packages/serusrex%2Fnumber-to-words) | v0.1.0 | SerusRex12 | Spells out numbers and currency amounts in English words, with configurable cur… |
+| 2026-12-12 07:00:14 | [lgz2688/mongo-builder](https://www.nuget.org/packages/lgz2688%2Fmongo-builder) | v1.0.0 | lgz2688 | A chainable MongoDB builder with a MySQL-like API, pluggable ID generation and… |
+| 2026-12-12 07:04:51 | [adachsoft/openai-chatgpt-auth](https://www.nuget.org/packages/adachsoft%2Fopenai-chatgpt-auth) | v0.1.0 | Arkadiusz Adach | Sign in with ChatGPT (open-source token flow) for PHP: PKCE login with a pasted… |
+| 2026-12-12 07:05:00 | [nuka9510/ffp](https://www.nuget.org/packages/nuka9510%2Fffp) | v2.0.1 |  | FrankenPHP 워커 모드 및 MVC 아키텍처를 지원하는 PHP 프레임워크 |
+| 2026-12-12 07:10:56 | [serusrex/time-picker](https://www.nuget.org/packages/serusrex%2Ftime-picker) | v0.1.0 | SerusRex12 | Laravel Blade component for <time-picker> (@serusrex/time-picker): a clock-dial… |
 
 ## Data source
 

@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-12T06:33:07Z,serusrex/number-to-words,v0.1.0,SerusRex12,"Spells out numbers and currency amounts in English words, with configurable currency, decimal style (words, fraction, or none), negatives, and no practical size limit. Optional Laravel service provider and number_to_words() helper."
+2026-12-12T07:00:14Z,lgz2688/mongo-builder,v1.0.0,lgz2688,"A chainable MongoDB builder with a MySQL-like API, pluggable ID generation and optional relational dual-write."
+2026-12-12T07:04:51Z,adachsoft/openai-chatgpt-auth,v0.1.0,Arkadiusz Adach,"Sign in with ChatGPT (open-source token flow) for PHP: PKCE login with a pasted callback URL, rotating refresh tokens, session repository and a lease-locked access token provider."
+2026-12-12T07:05:00Z,nuka9510/ffp,v2.0.1,,FrankenPHP 워커 모드 및 MVC 아키텍처를 지원하는 PHP 프레임워크
+2026-12-12T07:10:56Z,serusrex/time-picker,v0.1.0,SerusRex12,"Laravel Blade component for <time-picker> (@serusrex/time-picker): a clock-dial time picker Web Component, themeable with CSS variables, form-associated."
