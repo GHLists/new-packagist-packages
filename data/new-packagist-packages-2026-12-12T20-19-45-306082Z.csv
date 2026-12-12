@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-12T19:24:58Z,n2/github-feedback,v1.0.0,Martijn Hooimeijer,"Let users of your PHP application report feedback as GitHub issues, and see and change only their own. Includes a small GitHub issues client. No dependencies."
+2026-12-12T19:44:23Z,uams-web/aether-proofreading,v0.1.0,UAMS Web Services; Josh Daugherty,"Grammar and spell checking for Statamic Bard fields, run in the browser with Harper."

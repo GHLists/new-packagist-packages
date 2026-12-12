@@ -15,18 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 19:18 UTC
+## Latest list — 2026-12-12 20:19 UTC
 
-New packages created between 2026-12-12 18:18 UTC and 2026-12-12 19:18 UTC.
+New packages created between 2026-12-12 19:18 UTC and 2026-12-12 20:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T19-18-57-14226Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T20-19-45-306082Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 18:19:25 | [laboratory/laravel-monitoring](https://www.nuget.org/packages/laboratory%2Flaravel-monitoring) | v1.0.0 |  | Laravel client SDK for LABORATORY: exception, queue and scheduler failure repor… |
-| 2026-12-12 18:52:35 | [thorrdu/filament-state-transitions](https://www.nuget.org/packages/thorrdu%2Ffilament-state-transitions) | v0.1.0 | Thorrdu | State workflows for Filament: turn PHP enums or spatie/laravel-model-states int… |
-| 2026-12-12 18:54:28 | [adamhaley/prism-cms-blog](https://www.nuget.org/packages/adamhaley%2Fprism-cms-blog) | v0.1.0 | Adam Haley | Prism CMS blog: posts with a rich text editor, LaTeX equations rendered with Ka… |
-| 2026-12-12 19:12:58 | [spacecatninja/imager-x-aws-dit-transformer](https://www.nuget.org/packages/spacecatninja%2Fimager-x-aws-dit-transformer) | 1.0.0 | SPACECATNINJA | Dynamic Image Transformation for Amazon CloudFront (AWS DIT) transformer for Im… |
+| 2026-12-12 19:24:58 | [n2/github-feedback](https://www.nuget.org/packages/n2%2Fgithub-feedback) | v1.0.0 | Martijn Hooimeijer | Let users of your PHP application report feedback as GitHub issues, and see and… |
+| 2026-12-12 19:44:23 | [uams-web/aether-proofreading](https://www.nuget.org/packages/uams-web%2Faether-proofreading) | v0.1.0 | UAMS Web Services; Josh Daugh… | Grammar and spell checking for Statamic Bard fields, run in the browser with Ha… |
 
 ## Data source
 
