@@ -15,16 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 16:19 UTC
+## Latest list — 2026-12-12 17:22 UTC
 
-New packages created between 2026-12-12 15:21 UTC and 2026-12-12 16:19 UTC.
+New packages created between 2026-12-12 16:19 UTC and 2026-12-12 17:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T16-19-32-488677Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T17-22-00-199867Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 15:27:16 | [adachsoft/mailbox-hosting-purelymail](https://www.nuget.org/packages/adachsoft%2Fmailbox-hosting-purelymail) | v0.1.0 | Arkadiusz Adach | Purelymail adapter for the provider-independent mailbox hosting contracts. |
-| 2026-12-12 16:17:13 | [adachsoft/mailbox-hosting-tool](https://www.nuget.org/packages/adachsoft%2Fmailbox-hosting-tool) | v0.1.0 | Arkadiusz Adach | AI tool for managing mailbox hosting accounts through a host-supplied gateway. |
+| 2026-12-12 16:34:12 | [ismailnakkar/laravel-testing](https://www.nuget.org/packages/ismailnakkar%2Flaravel-testing) | v1.0.0 | Ismail Nakkar | Shared dev tooling for Laravel apps and packages: committed-database race tests… |
+| 2026-12-12 16:39:38 | [renish437/saasify-filament](https://www.nuget.org/packages/renish437%2Fsaasify-filament) | v1.0.0 | Renish Siwakoti; Renish Siwak… | Saasify for Filament 5 — a polished light and dark admin theme with a full-heig… |
+| 2026-12-12 16:56:08 | [pustipd/laravel-sso](https://www.nuget.org/packages/pustipd%2Flaravel-sso) | 1.0.0 | PUSTIPD UIN Raden Fatah Palem… | Official Laravel OAuth 2.0, OpenID Connect (OIDC + PKCE), and App-to-App SDK fo… |
 
 ## Data source
 
