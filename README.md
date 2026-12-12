@@ -15,20 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 08:21 UTC
+## Latest list — 2026-12-12 09:19 UTC
 
-New packages created between 2026-12-12 07:21 UTC and 2026-12-12 08:21 UTC.
+New packages created between 2026-12-12 08:21 UTC and 2026-12-12 09:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T08-21-22-638214Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T09-19-26-751151Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 07:37:50 | [catlyn/sso-bundle](https://www.nuget.org/packages/catlyn%2Fsso-bundle) | v1.0.1 | Vezo Labs | Single sign-on for Catlyn: Microsoft Entra ID and OpenID Connect login, role ma… |
-| 2026-12-12 07:37:54 | [catlyn/cloud-storage-bundle](https://www.nuget.org/packages/catlyn%2Fcloud-storage-bundle) | v1.0.0 | Vezo Labs | Cloud asset storage for Catlyn: keep assets, thumbnails and versions on Amazon… |
-| 2026-12-12 07:37:57 | [catlyn/ai-assistant-bundle](https://www.nuget.org/packages/catlyn%2Fai-assistant-bundle) | v1.0.0 | Vezo Labs | AI assistant for Catlyn: find, create, update and export product data by asking… |
-| 2026-12-12 07:38:01 | [catlyn/data-quality-bundle](https://www.nuget.org/packages/catlyn%2Fdata-quality-bundle) | v1.0.0 | Vezo Labs | Weighted data quality rules and scores for Catlyn data objects. |
-| 2026-12-12 08:01:22 | [latchberry/latchberry](https://www.nuget.org/packages/latchberry%2Flatchberry) | v1.0.0 |  | Official PHP SDK for Latchberry software licensing: activate and validate licen… |
-| 2026-12-12 08:13:26 | [php-concept/extension-filesystem-flysystem](https://www.nuget.org/packages/php-concept%2Fextension-filesystem-flysystem) | v3.1.5 |  | Concept Filesystem extension — Flysystem operators via named registry and defau… |
+| 2026-12-12 08:41:29 | [tillo/reporting-api-client](https://www.nuget.org/packages/tillo%2Freporting-api-client) | 99.0.0 |  | Tillo Reporting API client for programmatic access to transaction and reconcili… |
+| 2026-12-12 08:41:29 | [tillo/search-api-client](https://www.nuget.org/packages/tillo%2Fsearch-api-client) | 99.0.0 |  | Tillo Search API client for querying catalogue and product search endpoints. |
+| 2026-12-12 08:56:27 | [pdfgate/craft-pdfgate](https://www.nuget.org/packages/pdfgate%2Fcraft-pdfgate) | v1.0.0 | PDFGate | Export entries as PDF and compress, watermark or protect PDF assets from the Cr… |
 
 ## Data source
 

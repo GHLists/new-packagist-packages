@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-12T08:41:29Z,tillo/reporting-api-client,99.0.0,,Tillo Reporting API client for programmatic access to transaction and reconciliation reports.
+2026-12-12T08:41:29Z,tillo/search-api-client,99.0.0,,Tillo Search API client for querying catalogue and product search endpoints.
+2026-12-12T08:56:27Z,pdfgate/craft-pdfgate,v1.0.0,PDFGate,"Export entries as PDF and compress, watermark or protect PDF assets from the Craft control panel with the PDFGate API."
