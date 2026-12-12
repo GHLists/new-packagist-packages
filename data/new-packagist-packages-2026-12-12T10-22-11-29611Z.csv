@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-12T09:20:00Z,allsweb/nixi-epp,v1.0.0,AllsWeb,"EPP client for the .IN Registry (NIXI, operated by Tucows Registry Services): register and manage .in domains with mutual TLS. Unofficial, zero dependencies."
+2026-12-12T09:20:22Z,adachsoft/mailbox-replica,v0.1.0,Arkadiusz Adach,Provider-independent local mailbox replication with resumable synchronization and JSON-backed mapping storage.
+2026-12-12T09:23:00Z,typephp/typephp-noctud-collection,v1.0.0,,Make Noctud Collection enforce Reified generics at runtime with TypePHP
+2026-12-12T09:24:35Z,phramecms/theme,v0.3.0,,"Shared Theming & View Layer for PhrameCMS: hexagonal Twig ACL, isolated admin/site themes, hardened static asset pipeline, site.settings, and HtmlResponder."
+2026-12-12T09:37:28Z,nathan-emanuel/congressus,v0.1.0,OpenAPI; Nathan Emanuel,# Introduction The Congressus API allows you to interact with your Congressus administration. The API is RESTful and uses JSON to transport information. This documentation aims to get you started with your first requests. Make sure to read this introduction completely to know all aspects of our API…
+2026-12-12T10:08:21Z,phramecms/form,v0.3.0,,"Twig-free, HTTP-free Interactive Form Engine for PhrameCMS: schema-driven form mapping, scoped field widgets, standalone public FormProcessor, and optional phramecms/theme bridge."

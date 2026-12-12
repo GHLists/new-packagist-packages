@@ -15,17 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 09:19 UTC
+## Latest list — 2026-12-12 10:22 UTC
 
-New packages created between 2026-12-12 08:21 UTC and 2026-12-12 09:19 UTC.
+New packages created between 2026-12-12 09:19 UTC and 2026-12-12 10:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T09-19-26-751151Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T10-22-11-29611Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 08:41:29 | [tillo/reporting-api-client](https://www.nuget.org/packages/tillo%2Freporting-api-client) | 99.0.0 |  | Tillo Reporting API client for programmatic access to transaction and reconcili… |
-| 2026-12-12 08:41:29 | [tillo/search-api-client](https://www.nuget.org/packages/tillo%2Fsearch-api-client) | 99.0.0 |  | Tillo Search API client for querying catalogue and product search endpoints. |
-| 2026-12-12 08:56:27 | [pdfgate/craft-pdfgate](https://www.nuget.org/packages/pdfgate%2Fcraft-pdfgate) | v1.0.0 | PDFGate | Export entries as PDF and compress, watermark or protect PDF assets from the Cr… |
+| 2026-12-12 09:20:00 | [allsweb/nixi-epp](https://www.nuget.org/packages/allsweb%2Fnixi-epp) | v1.0.0 | AllsWeb | EPP client for the .IN Registry (NIXI, operated by Tucows Registry Services): r… |
+| 2026-12-12 09:20:22 | [adachsoft/mailbox-replica](https://www.nuget.org/packages/adachsoft%2Fmailbox-replica) | v0.1.0 | Arkadiusz Adach | Provider-independent local mailbox replication with resumable synchronization a… |
+| 2026-12-12 09:23:00 | [typephp/typephp-noctud-collection](https://www.nuget.org/packages/typephp%2Ftypephp-noctud-collection) | v1.0.0 |  | Make Noctud Collection enforce Reified generics at runtime with TypePHP |
+| 2026-12-12 09:24:35 | [phramecms/theme](https://www.nuget.org/packages/phramecms%2Ftheme) | v0.3.0 |  | Shared Theming & View Layer for PhrameCMS: hexagonal Twig ACL, isolated admin/s… |
+| 2026-12-12 09:37:28 | [nathan-emanuel/congressus](https://www.nuget.org/packages/nathan-emanuel%2Fcongressus) | v0.1.0 | OpenAPI; Nathan Emanuel | # Introduction The Congressus API allows you to interact with your Congressus a… |
+| 2026-12-12 10:08:21 | [phramecms/form](https://www.nuget.org/packages/phramecms%2Fform) | v0.3.0 |  | Twig-free, HTTP-free Interactive Form Engine for PhrameCMS: schema-driven form… |
 
 ## Data source
 
