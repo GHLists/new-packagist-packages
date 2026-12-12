@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 20:19 UTC
+## Latest list — 2026-12-12 21:19 UTC
 
-New packages created between 2026-12-12 19:18 UTC and 2026-12-12 20:19 UTC.
+New packages created between 2026-12-12 20:19 UTC and 2026-12-12 21:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T20-19-45-306082Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T21-19-49-16783Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 19:24:58 | [n2/github-feedback](https://www.nuget.org/packages/n2%2Fgithub-feedback) | v1.0.0 | Martijn Hooimeijer | Let users of your PHP application report feedback as GitHub issues, and see and… |
-| 2026-12-12 19:44:23 | [uams-web/aether-proofreading](https://www.nuget.org/packages/uams-web%2Faether-proofreading) | v0.1.0 | UAMS Web Services; Josh Daugh… | Grammar and spell checking for Statamic Bard fields, run in the browser with Ha… |
+| 2026-12-12 20:42:22 | [markocupic/contao-class-book](https://www.nuget.org/packages/markocupic%2Fcontao-class-book) | 1.0.1 | Marko Cupic | Digital class book for teachers: timetable, classes and learning groups, seatin… |
+| 2026-12-12 20:52:02 | [daepa/encdec-base](https://www.nuget.org/packages/daepa%2Fencdec-base) | 1.0.0 | Mustafa Talaeezadeh Khouzani | Base encoding and decoding |
 
 ## Data source
 
