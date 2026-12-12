@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-12T17:31:58Z,pustipd/ci3-sso,v1.0.0,PUSTIPD UIN Raden Fatah Palembang,"Official CodeIgniter 3 OAuth 2.0, OpenID Connect (OIDC + PKCE), and App-to-App SDK for SSO V2 UIN Raden Fatah Palembang."
+2026-12-12T17:33:51Z,pustipd/ci4-sso,v1.0.0,PUSTIPD UIN Raden Fatah Palembang,"Official CodeIgniter 4 OAuth 2.0, OpenID Connect (OIDC + PKCE), Filters, and App-to-App SDK for SSO V2 UIN Raden Fatah Palembang."
+2026-12-12T17:38:42Z,rabbybubun/filament-booking,v0.1.0,Md. Rabby Islam,"Calendly-style booking for Laravel + Filament: event types, availability with timezones and buffers, team round-robin, Google Calendar sync hooks, Meet/Zoom links, Stripe + bKash payment hooks, email + WhatsApp reminders, a responsive Bangla/English public booking page and an admin report page (boo…"
+2026-12-12T17:40:54Z,thefrosty/wp-api-endpoints,1.0.0,Austin Passy,A base class for lightweight WordPress API endpoints loaded from mu-plugins: each request loads only the plugins it needs.
+2026-12-12T17:42:54Z,adachsoft/agent-knowledge-lib,v0.1.0,,"Application services for agent knowledge retrieval, mutation, and status inspection."
+2026-12-12T17:47:49Z,snipershady/istat-rest-api,v1.0.1,Stefano Perrini,"Client PHP tipizzato per i web service SDMX REST dell'ISTAT (dataflow, codelist come comuni e codici ATECO, strutture e dati)."
+2026-12-12T17:48:53Z,monitorio/sdk,1.7.0,Monitor.io,Official PHP & Laravel SDK for Monitor.io
+2026-12-12T17:53:14Z,adachsoft/agent-knowledge-tool,v0.1.0,AdachSoft,AI tool adapter for the agent knowledge service contract.
