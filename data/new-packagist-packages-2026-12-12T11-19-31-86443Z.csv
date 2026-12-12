@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-12T10:37:29Z,byte8/module-plenty-horizon,1.0.0,Byte8 Ltd,"Diagnostic snapshot, explain and knowledge services for the Byte8 PlentyONE connector. Evidence source for the Horizon support assistant."
+2026-12-12T10:44:05Z,ekssl/sdk,v0.1.1,,PHP client for the EKSSL certificate OpenAPI
+2026-12-12T10:58:35Z,adachsoft/lease-lock-pdo,v0.1.0,Arkadiusz Adach,"PDO (PostgreSQL, SQLite) implementation of adachsoft/lease-lock-contracts: lease locks shared across machines through one database."
+2026-12-12T11:02:40Z,anyoauth/laravel,v0.1.0,,"AnyOAuth driver for Laravel Socialite (Google, GitHub and passwordless email)."
+2026-12-12T11:05:12Z,adachsoft/openai-chatgpt-auth-pdo,v0.1.0,Arkadiusz Adach,"PDO (PostgreSQL, SQLite) session repository for adachsoft/openai-chatgpt-auth: one ChatGPT plan session shared by every instance that uses the same database."
