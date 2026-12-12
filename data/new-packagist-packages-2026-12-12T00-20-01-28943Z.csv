@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-11T23:31:20Z,hotwyl/secure-request,v1.0.0,hotwyl,"Biblioteca PHP para sanitização de requisições/formulários e proteção contra XSS, SQL Injection, CSRF, bots (Honeypot), envios duplicados (Debounce) e reenvio ao recarregar página."
+2026-12-11T23:47:21Z,klxm/pdf,1.0.0-beta.1,Thomas Skerbis; KLXM Crossmedia GmbH,"PDF documents from HTML for REDAXO 6 with dompdf – thin, secure by default, SVG friendly (e.g. maps from klxm/maps)"
+2026-12-12T00:02:19Z,shoplygg/shoply-php,v0.13.8,,"Shoply's API from your own server: every route as a method, safe retries, pages, checking webhooks, and OAuth for apps."
