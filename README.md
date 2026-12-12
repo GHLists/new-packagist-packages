@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 05:21 UTC
+## Latest list — 2026-12-12 06:21 UTC
 
-New packages created between 2026-12-12 04:21 UTC and 2026-12-12 05:21 UTC.
+New packages created between 2026-12-12 05:21 UTC and 2026-12-12 06:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T05-21-45-271263Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T06-21-37-326307Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 05:20:38 | [rupirate/embassy](https://www.nuget.org/packages/rupirate%2Fembassy) | v0.4.0 |  | Serve Laravel pages to humans and AI agents from one source: Inertia for browse… |
+| 2026-12-12 05:41:32 | [tualo/ds-pivot-panel](https://www.nuget.org/packages/tualo%2Fds-pivot-panel) | 1.0.2 |  | Local Ext JS Classic pivot panel for Tualo datasets |
+| 2026-12-12 05:59:44 | [erfanvahabpour/api-response-viewer](https://www.nuget.org/packages/erfanvahabpour%2Fapi-response-viewer) | v0.1.0 | Erfan Vahabpour | A Laravel package for readable HTML API responses with automatic JSON content n… |
 
 ## Data source
 

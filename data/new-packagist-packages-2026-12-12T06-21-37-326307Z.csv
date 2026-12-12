@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-12T05:41:32Z,tualo/ds-pivot-panel,1.0.2,,Local Ext JS Classic pivot panel for Tualo datasets
+2026-12-12T05:59:44Z,erfanvahabpour/api-response-viewer,v0.1.0,Erfan Vahabpour,A Laravel package for readable HTML API responses with automatic JSON content negotiation.
