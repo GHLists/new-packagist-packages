@@ -15,15 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 01:19 UTC
+## Latest list — 2026-12-12 03:22 UTC
 
-New packages created between 2026-12-12 00:20 UTC and 2026-12-12 01:19 UTC.
+New packages created between 2026-12-12 02:22 UTC and 2026-12-12 03:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T01-19-25-617117Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T03-22-14-174761Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 01:00:37 | [dayal/php-router](https://www.nuget.org/packages/dayal%2Fphp-router) | v1.0.0-alpha |  | A lightweight callback-based PHP router for raw PHP projects. |
+| 2026-12-12 02:32:25 | [pushinbr/pam-native-credentials](https://www.nuget.org/packages/pushinbr%2Fpam-native-credentials) | v0.1.0 |  | Restore Credentials in PHP for PAM Native: zero-tap sign-in restoration when a… |
+| 2026-12-12 02:52:11 | [rustpdf/laravel-rustpdf](https://www.nuget.org/packages/rustpdf%2Flaravel-rustpdf) | v0.1.0 |  | HTML to PDF for Laravel, rendered by a static Rust binary (htmlpdf, on the fulg… |
+| 2026-12-12 03:15:56 | [yaps/post-yaps](https://www.nuget.org/packages/yaps%2Fpost-yaps) | v0.1.1 |  | Social media API for AI agents and developers: schedule and publish posts to Ti… |
 
 ## Data source
 

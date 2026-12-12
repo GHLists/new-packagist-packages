@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-12T02:32:25Z,pushinbr/pam-native-credentials,v0.1.0,,Restore Credentials in PHP for PAM Native: zero-tap sign-in restoration when a user moves to a new Android device.
+2026-12-12T02:52:11Z,rustpdf/laravel-rustpdf,v0.1.0,,"HTML to PDF for Laravel, rendered by a static Rust binary (htmlpdf, on the fulgur engine). A laravel-dompdf style API."
+2026-12-12T03:15:56Z,yaps/post-yaps,v0.1.1,,"Social media API for AI agents and developers: schedule and publish posts to TikTok, Instagram, LinkedIn, X (Twitter), YouTube, Facebook, Pinterest, Bluesky, Mastodon, Discord and Telegram. PHP SDK for Post Yaps."
