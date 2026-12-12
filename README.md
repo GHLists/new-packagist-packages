@@ -15,22 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 18:18 UTC
+## Latest list — 2026-12-12 19:18 UTC
 
-New packages created between 2026-12-12 17:22 UTC and 2026-12-12 18:18 UTC.
+New packages created between 2026-12-12 18:18 UTC and 2026-12-12 19:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T18-18-56-006668Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T19-18-57-14226Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 17:31:58 | [pustipd/ci3-sso](https://www.nuget.org/packages/pustipd%2Fci3-sso) | v1.0.0 | PUSTIPD UIN Raden Fatah Palem… | Official CodeIgniter 3 OAuth 2.0, OpenID Connect (OIDC + PKCE), and App-to-App… |
-| 2026-12-12 17:33:51 | [pustipd/ci4-sso](https://www.nuget.org/packages/pustipd%2Fci4-sso) | v1.0.0 | PUSTIPD UIN Raden Fatah Palem… | Official CodeIgniter 4 OAuth 2.0, OpenID Connect (OIDC + PKCE), Filters, and Ap… |
-| 2026-12-12 17:38:42 | [rabbybubun/filament-booking](https://www.nuget.org/packages/rabbybubun%2Ffilament-booking) | v0.1.0 | Md. Rabby Islam | Calendly-style booking for Laravel + Filament: event types, availability with t… |
-| 2026-12-12 17:40:54 | [thefrosty/wp-api-endpoints](https://www.nuget.org/packages/thefrosty%2Fwp-api-endpoints) | 1.0.0 | Austin Passy | A base class for lightweight WordPress API endpoints loaded from mu-plugins: ea… |
-| 2026-12-12 17:42:54 | [adachsoft/agent-knowledge-lib](https://www.nuget.org/packages/adachsoft%2Fagent-knowledge-lib) | v0.1.0 |  | Application services for agent knowledge retrieval, mutation, and status inspec… |
-| 2026-12-12 17:47:49 | [snipershady/istat-rest-api](https://www.nuget.org/packages/snipershady%2Fistat-rest-api) | v1.0.1 | Stefano Perrini | Client PHP tipizzato per i web service SDMX REST dell'ISTAT (dataflow, codelist… |
-| 2026-12-12 17:48:53 | [monitorio/sdk](https://www.nuget.org/packages/monitorio%2Fsdk) | 1.7.0 | Monitor.io | Official PHP & Laravel SDK for Monitor.io |
-| 2026-12-12 17:53:14 | [adachsoft/agent-knowledge-tool](https://www.nuget.org/packages/adachsoft%2Fagent-knowledge-tool) | v0.1.0 | AdachSoft | AI tool adapter for the agent knowledge service contract. |
+| 2026-12-12 18:19:25 | [laboratory/laravel-monitoring](https://www.nuget.org/packages/laboratory%2Flaravel-monitoring) | v1.0.0 |  | Laravel client SDK for LABORATORY: exception, queue and scheduler failure repor… |
+| 2026-12-12 18:52:35 | [thorrdu/filament-state-transitions](https://www.nuget.org/packages/thorrdu%2Ffilament-state-transitions) | v0.1.0 | Thorrdu | State workflows for Filament: turn PHP enums or spatie/laravel-model-states int… |
+| 2026-12-12 18:54:28 | [adamhaley/prism-cms-blog](https://www.nuget.org/packages/adamhaley%2Fprism-cms-blog) | v0.1.0 | Adam Haley | Prism CMS blog: posts with a rich text editor, LaTeX equations rendered with Ka… |
+| 2026-12-12 19:12:58 | [spacecatninja/imager-x-aws-dit-transformer](https://www.nuget.org/packages/spacecatninja%2Fimager-x-aws-dit-transformer) | 1.0.0 | SPACECATNINJA | Dynamic Image Transformation for Amazon CloudFront (AWS DIT) transformer for Im… |
 
 ## Data source
 

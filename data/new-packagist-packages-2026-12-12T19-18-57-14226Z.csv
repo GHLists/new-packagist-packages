@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-12T18:19:25Z,laboratory/laravel-monitoring,v1.0.0,,"Laravel client SDK for LABORATORY: exception, queue and scheduler failure reporting, request correlation, health and release tracking."
+2026-12-12T18:52:35Z,thorrdu/filament-state-transitions,v0.1.0,Thorrdu,"State workflows for Filament: turn PHP enums or spatie/laravel-model-states into badges, tabs, filters and guarded transition actions."
+2026-12-12T18:54:28Z,adamhaley/prism-cms-blog,v0.1.0,Adam Haley,"Prism CMS blog: posts with a rich text editor, LaTeX equations rendered with KaTeX, an index, article pages and an RSS feed for Prism CMS sites."
+2026-12-12T19:12:58Z,spacecatninja/imager-x-aws-dit-transformer,1.0.0,SPACECATNINJA,Dynamic Image Transformation for Amazon CloudFront (AWS DIT) transformer for Imager X
