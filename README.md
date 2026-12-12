@@ -15,19 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 11:19 UTC
+## Latest list — 2026-12-12 12:19 UTC
 
-New packages created between 2026-12-12 10:22 UTC and 2026-12-12 11:19 UTC.
+New packages created between 2026-12-12 11:19 UTC and 2026-12-12 12:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T11-19-31-86443Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T12-19-22-420284Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 10:37:29 | [byte8/module-plenty-horizon](https://www.nuget.org/packages/byte8%2Fmodule-plenty-horizon) | 1.0.0 | Byte8 Ltd | Diagnostic snapshot, explain and knowledge services for the Byte8 PlentyONE con… |
-| 2026-12-12 10:44:05 | [ekssl/sdk](https://www.nuget.org/packages/ekssl%2Fsdk) | v0.1.1 |  | PHP client for the EKSSL certificate OpenAPI |
-| 2026-12-12 10:58:35 | [adachsoft/lease-lock-pdo](https://www.nuget.org/packages/adachsoft%2Flease-lock-pdo) | v0.1.0 | Arkadiusz Adach | PDO (PostgreSQL, SQLite) implementation of adachsoft/lease-lock-contracts: leas… |
-| 2026-12-12 11:02:40 | [anyoauth/laravel](https://www.nuget.org/packages/anyoauth%2Flaravel) | v0.1.0 |  | AnyOAuth driver for Laravel Socialite (Google, GitHub and passwordless email). |
-| 2026-12-12 11:05:12 | [adachsoft/openai-chatgpt-auth-pdo](https://www.nuget.org/packages/adachsoft%2Fopenai-chatgpt-auth-pdo) | v0.1.0 | Arkadiusz Adach | PDO (PostgreSQL, SQLite) session repository for adachsoft/openai-chatgpt-auth:… |
+| 2026-12-12 11:51:14 | [qudslab/nextssl](https://www.nuget.org/packages/qudslab%2Fnextssl) | v0.0.2 | QudsLab | NextSSL (Next Superset Security Library): open archive of cryptographic algorit… |
 
 ## Data source
 
