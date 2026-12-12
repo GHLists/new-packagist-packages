@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 03:22 UTC
+## Latest list — 2026-12-12 04:21 UTC
 
-New packages created between 2026-12-12 02:22 UTC and 2026-12-12 03:22 UTC.
+New packages created between 2026-12-12 03:22 UTC and 2026-12-12 04:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T03-22-14-174761Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T04-21-08-535772Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 02:32:25 | [pushinbr/pam-native-credentials](https://www.nuget.org/packages/pushinbr%2Fpam-native-credentials) | v0.1.0 |  | Restore Credentials in PHP for PAM Native: zero-tap sign-in restoration when a… |
-| 2026-12-12 02:52:11 | [rustpdf/laravel-rustpdf](https://www.nuget.org/packages/rustpdf%2Flaravel-rustpdf) | v0.1.0 |  | HTML to PDF for Laravel, rendered by a static Rust binary (htmlpdf, on the fulg… |
-| 2026-12-12 03:15:56 | [yaps/post-yaps](https://www.nuget.org/packages/yaps%2Fpost-yaps) | v0.1.1 |  | Social media API for AI agents and developers: schedule and publish posts to Ti… |
+| 2026-12-12 03:56:33 | [nevessoftware/ns-orb](https://www.nuget.org/packages/nevessoftware%2Fns-orb) | v1.0.0 | Philip Neves | CORBA-inspired Object Request Broker (ORB) over Laravel Reverb WebSockets with… |
+| 2026-12-12 04:00:45 | [ekssl/sdk](https://www.nuget.org/packages/ekssl%2Fsdk) | v0.1.0 |  | PHP client for the EKSSL certificate OpenAPI |
 
 ## Data source
 
