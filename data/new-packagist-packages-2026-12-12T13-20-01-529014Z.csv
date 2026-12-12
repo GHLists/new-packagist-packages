@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-12T12:34:09Z,adachsoft/agent-knowledge-contract-tests,v0.1.0,,Reusable contract tests and test doubles for knowledge service implementations.
+2026-12-12T12:47:31Z,se7enxweb/sevenx_slash,v0.0.1.1,7x,"slash, the free social news engine behind slashnews.earth: the engine extension of the slash distribution for Exponential 6.0.15 (the project portal design today; sections, quotes and siteaccess tools as they are extracted), built on the diggClone engine."
+2026-12-12T12:47:37Z,se7enxweb/sevenx_themes_slash,v0.0.1.1,7x,"The slashnews design of slash, the free social news engine behind slashnews.earth: a news-for-nerds front end with firehose, Ask, Show, comments, past, quotes and category lists, for Exponential 6.0.15 with diggClone."
+2026-12-12T13:01:22Z,wepesi/zamu,v0.1.0,bim-g,"Local tracing for PHP apps: follow a browser action through its requests to what PHP did, in a dashboard on your machine."
+2026-12-12T13:09:15Z,programster/flash-data,1.0.0-alpha1,Stuart Page,"Flash data: values kept for the next request (or a number of requests), through PSR-11 with a set(), with PSR-15 middleware that ages them, and a storage driver of your choice (the session by default)."
+2026-12-12T13:12:59Z,firstlightui/quick-controls,v1.0.0-beta1,,"Control Center controls on iOS and Quick Settings tiles on Android for NativePHP Mobile, with presses that run PHP while the app is closed."

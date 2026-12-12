@@ -15,15 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 12:19 UTC
+## Latest list — 2026-12-12 13:20 UTC
 
-New packages created between 2026-12-12 11:19 UTC and 2026-12-12 12:19 UTC.
+New packages created between 2026-12-12 12:19 UTC and 2026-12-12 13:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T12-19-22-420284Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T13-20-01-529014Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 11:51:14 | [qudslab/nextssl](https://www.nuget.org/packages/qudslab%2Fnextssl) | v0.0.2 | QudsLab | NextSSL (Next Superset Security Library): open archive of cryptographic algorit… |
+| 2026-12-12 12:34:09 | [adachsoft/agent-knowledge-contract-tests](https://www.nuget.org/packages/adachsoft%2Fagent-knowledge-contract-tests) | v0.1.0 |  | Reusable contract tests and test doubles for knowledge service implementations. |
+| 2026-12-12 12:47:31 | [se7enxweb/sevenx_slash](https://www.nuget.org/packages/se7enxweb%2Fsevenx_slash) | v0.0.1.1 | 7x | slash, the free social news engine behind slashnews.earth: the engine extension… |
+| 2026-12-12 12:47:37 | [se7enxweb/sevenx_themes_slash](https://www.nuget.org/packages/se7enxweb%2Fsevenx_themes_slash) | v0.0.1.1 | 7x | The slashnews design of slash, the free social news engine behind slashnews.ear… |
+| 2026-12-12 13:01:22 | [wepesi/zamu](https://www.nuget.org/packages/wepesi%2Fzamu) | v0.1.0 | bim-g | Local tracing for PHP apps: follow a browser action through its requests to wha… |
+| 2026-12-12 13:09:15 | [programster/flash-data](https://www.nuget.org/packages/programster%2Fflash-data) | 1.0.0-alpha1 | Stuart Page | Flash data: values kept for the next request (or a number of requests), through… |
+| 2026-12-12 13:12:59 | [firstlightui/quick-controls](https://www.nuget.org/packages/firstlightui%2Fquick-controls) | v1.0.0-beta1 |  | Control Center controls on iOS and Quick Settings tiles on Android for NativePH… |
 
 ## Data source
 
