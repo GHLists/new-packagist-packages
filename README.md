@@ -15,19 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 07:21 UTC
+## Latest list — 2026-12-12 08:21 UTC
 
-New packages created between 2026-12-12 06:21 UTC and 2026-12-12 07:21 UTC.
+New packages created between 2026-12-12 07:21 UTC and 2026-12-12 08:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T07-21-35-296872Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T08-21-22-638214Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 06:33:07 | [serusrex/number-to-words](https://www.nuget.org/packages/serusrex%2Fnumber-to-words) | v0.1.0 | SerusRex12 | Spells out numbers and currency amounts in English words, with configurable cur… |
-| 2026-12-12 07:00:14 | [lgz2688/mongo-builder](https://www.nuget.org/packages/lgz2688%2Fmongo-builder) | v1.0.0 | lgz2688 | A chainable MongoDB builder with a MySQL-like API, pluggable ID generation and… |
-| 2026-12-12 07:04:51 | [adachsoft/openai-chatgpt-auth](https://www.nuget.org/packages/adachsoft%2Fopenai-chatgpt-auth) | v0.1.0 | Arkadiusz Adach | Sign in with ChatGPT (open-source token flow) for PHP: PKCE login with a pasted… |
-| 2026-12-12 07:05:00 | [nuka9510/ffp](https://www.nuget.org/packages/nuka9510%2Fffp) | v2.0.1 |  | FrankenPHP 워커 모드 및 MVC 아키텍처를 지원하는 PHP 프레임워크 |
-| 2026-12-12 07:10:56 | [serusrex/time-picker](https://www.nuget.org/packages/serusrex%2Ftime-picker) | v0.1.0 | SerusRex12 | Laravel Blade component for <time-picker> (@serusrex/time-picker): a clock-dial… |
+| 2026-12-12 07:37:50 | [catlyn/sso-bundle](https://www.nuget.org/packages/catlyn%2Fsso-bundle) | v1.0.1 | Vezo Labs | Single sign-on for Catlyn: Microsoft Entra ID and OpenID Connect login, role ma… |
+| 2026-12-12 07:37:54 | [catlyn/cloud-storage-bundle](https://www.nuget.org/packages/catlyn%2Fcloud-storage-bundle) | v1.0.0 | Vezo Labs | Cloud asset storage for Catlyn: keep assets, thumbnails and versions on Amazon… |
+| 2026-12-12 07:37:57 | [catlyn/ai-assistant-bundle](https://www.nuget.org/packages/catlyn%2Fai-assistant-bundle) | v1.0.0 | Vezo Labs | AI assistant for Catlyn: find, create, update and export product data by asking… |
+| 2026-12-12 07:38:01 | [catlyn/data-quality-bundle](https://www.nuget.org/packages/catlyn%2Fdata-quality-bundle) | v1.0.0 | Vezo Labs | Weighted data quality rules and scores for Catlyn data objects. |
+| 2026-12-12 08:01:22 | [latchberry/latchberry](https://www.nuget.org/packages/latchberry%2Flatchberry) | v1.0.0 |  | Official PHP SDK for Latchberry software licensing: activate and validate licen… |
+| 2026-12-12 08:13:26 | [php-concept/extension-filesystem-flysystem](https://www.nuget.org/packages/php-concept%2Fextension-filesystem-flysystem) | v3.1.5 |  | Concept Filesystem extension — Flysystem operators via named registry and defau… |
 
 ## Data source
 

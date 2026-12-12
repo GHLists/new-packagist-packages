@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-12T07:37:50Z,catlyn/sso-bundle,v1.0.1,Vezo Labs,"Single sign-on for Catlyn: Microsoft Entra ID and OpenID Connect login, role mapping, user provisioning and login logs."
+2026-12-12T07:37:54Z,catlyn/cloud-storage-bundle,v1.0.0,Vezo Labs,"Cloud asset storage for Catlyn: keep assets, thumbnails and versions on Amazon S3, Azure Blob Storage or Google Cloud Storage, set up from the admin"
+2026-12-12T07:37:57Z,catlyn/ai-assistant-bundle,v1.0.0,Vezo Labs,"AI assistant for Catlyn: find, create, update and export product data by asking in plain language, inside the limits an admin sets"
+2026-12-12T07:38:01Z,catlyn/data-quality-bundle,v1.0.0,Vezo Labs,Weighted data quality rules and scores for Catlyn data objects.
+2026-12-12T08:01:22Z,latchberry/latchberry,v1.0.0,,"Official PHP SDK for Latchberry software licensing: activate and validate license keys, Ed25519-signed offline leases, offline license files, server-side license management and webhook verification."
+2026-12-12T08:13:26Z,php-concept/extension-filesystem-flysystem,v3.1.5,,Concept Filesystem extension — Flysystem operators via named registry and default binding
