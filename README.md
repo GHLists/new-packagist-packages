@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 04:21 UTC
+## Latest list — 2026-12-12 05:21 UTC
 
-New packages created between 2026-12-12 03:22 UTC and 2026-12-12 04:21 UTC.
+New packages created between 2026-12-12 04:21 UTC and 2026-12-12 05:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T04-21-08-535772Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T05-21-45-271263Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 03:56:33 | [nevessoftware/ns-orb](https://www.nuget.org/packages/nevessoftware%2Fns-orb) | v1.0.0 | Philip Neves | CORBA-inspired Object Request Broker (ORB) over Laravel Reverb WebSockets with… |
-| 2026-12-12 04:00:45 | [ekssl/sdk](https://www.nuget.org/packages/ekssl%2Fsdk) | v0.1.0 |  | PHP client for the EKSSL certificate OpenAPI |
+| 2026-12-12 05:20:38 | [rupirate/embassy](https://www.nuget.org/packages/rupirate%2Fembassy) | v0.4.0 |  | Serve Laravel pages to humans and AI agents from one source: Inertia for browse… |
 
 ## Data source
 
