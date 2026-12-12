@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-12T14:37:57Z,firstlightui/widgets,v1.0.0-beta1,,"Home Screen and Lock Screen widgets on iOS and home-screen widgets on Android for NativePHP Mobile, with lock-screen privacy and buttons that run PHP while the app is closed."
+2026-12-12T14:47:37Z,adachsoft/mailbox-hosting-contracts,v0.1.0,Arkadiusz Adach,Provider-independent contracts and value types for hosted mailbox account management.
+2026-12-12T14:59:55Z,uams-web/aether-schema,v0.1.0,UAMS Web Services; Josh Daugherty,The shared schema-template engine and its resolvers for UAMS Statamic sites.
+2026-12-12T15:07:00Z,adachsoft/mailbox-hosting-contract-tests,v0.1.2,Arkadiusz Adach,Reusable PHPUnit contract tests for mailbox hosting adapters.

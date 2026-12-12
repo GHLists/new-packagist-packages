@@ -15,18 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 14:18 UTC
+## Latest list — 2026-12-12 15:21 UTC
 
-New packages created between 2026-12-12 13:20 UTC and 2026-12-12 14:18 UTC.
+New packages created between 2026-12-12 14:18 UTC and 2026-12-12 15:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T14-18-42-095791Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T15-21-00-623731Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 13:31:15 | [erighetto/comuni-italiani-php](https://www.nuget.org/packages/erighetto%2Fcomuni-italiani-php) | v1.0.2 |  | Repository PHP dei comuni italiani basato sui dati ufficiali ISTAT |
-| 2026-12-12 14:03:17 | [rabbybubun/laravel-shared-hosting](https://www.nuget.org/packages/rabbybubun%2Flaravel-shared-hosting) | v0.1.0 | Md. Rabby Islam | Production tools for running Laravel on shared hosting: release zip builder, cr… |
-| 2026-12-12 14:03:36 | [rabbybubun/filament-pos-theme](https://www.nuget.org/packages/rabbybubun%2Ffilament-pos-theme) | v0.1.0 | Md. Rabby Islam | Dense, print-ready POS/CRM theme for Filament — compact tables, sidebar & topba… |
-| 2026-12-12 14:10:41 | [rabbybubun/filament-gdpr-requests](https://www.nuget.org/packages/rabbybubun%2Ffilament-gdpr-requests) | v0.1.0 | Md. Rabby Islam | GDPR data export and erasure requests for Laravel, with an optional Filament ad… |
+| 2026-12-12 14:37:57 | [firstlightui/widgets](https://www.nuget.org/packages/firstlightui%2Fwidgets) | v1.0.0-beta1 |  | Home Screen and Lock Screen widgets on iOS and home-screen widgets on Android f… |
+| 2026-12-12 14:47:37 | [adachsoft/mailbox-hosting-contracts](https://www.nuget.org/packages/adachsoft%2Fmailbox-hosting-contracts) | v0.1.0 | Arkadiusz Adach | Provider-independent contracts and value types for hosted mailbox account manag… |
+| 2026-12-12 14:59:55 | [uams-web/aether-schema](https://www.nuget.org/packages/uams-web%2Faether-schema) | v0.1.0 | UAMS Web Services; Josh Daugh… | The shared schema-template engine and its resolvers for UAMS Statamic sites. |
+| 2026-12-12 15:07:00 | [adachsoft/mailbox-hosting-contract-tests](https://www.nuget.org/packages/adachsoft%2Fmailbox-hosting-contract-tests) | v0.1.2 | Arkadiusz Adach | Reusable PHPUnit contract tests for mailbox hosting adapters. |
 
 ## Data source
 
