@@ -15,17 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 00:20 UTC
+## Latest list — 2026-12-12 01:19 UTC
 
-New packages created between 2026-12-11 23:19 UTC and 2026-12-12 00:20 UTC.
+New packages created between 2026-12-12 00:20 UTC and 2026-12-12 01:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T00-20-01-28943Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T01-19-25-617117Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-11 23:31:20 | [hotwyl/secure-request](https://www.nuget.org/packages/hotwyl%2Fsecure-request) | v1.0.0 | hotwyl | Biblioteca PHP para sanitização de requisições/formulários e proteção contra XS… |
-| 2026-12-11 23:47:21 | [klxm/pdf](https://www.nuget.org/packages/klxm%2Fpdf) | 1.0.0-beta.1 | Thomas Skerbis; KLXM Crossmed… | PDF documents from HTML for REDAXO 6 with dompdf – thin, secure by default, SVG… |
-| 2026-12-12 00:02:19 | [shoplygg/shoply-php](https://www.nuget.org/packages/shoplygg%2Fshoply-php) | v0.13.8 |  | Shoply's API from your own server: every route as a method, safe retries, pages… |
+| 2026-12-12 01:00:37 | [dayal/php-router](https://www.nuget.org/packages/dayal%2Fphp-router) | v1.0.0-alpha |  | A lightweight callback-based PHP router for raw PHP projects. |
 
 ## Data source
 
