@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-12T13:31:15Z,erighetto/comuni-italiani-php,v1.0.2,,Repository PHP dei comuni italiani basato sui dati ufficiali ISTAT
+2026-12-12T14:03:17Z,rabbybubun/laravel-shared-hosting,v0.1.0,Md. Rabby Islam,"Production tools for running Laravel on shared hosting: release zip builder, cron queue drain, doctor checks, scheduler heartbeat and a signed one-time web installer."
+2026-12-12T14:03:36Z,rabbybubun/filament-pos-theme,v0.1.0,Md. Rabby Islam,"Dense, print-ready POS/CRM theme for Filament — compact tables, sidebar & topbar, badges, light + dark mode, and receipt/invoice print styles."
+2026-12-12T14:10:41Z,rabbybubun/filament-gdpr-requests,v0.1.0,Md. Rabby Islam,"GDPR data export and erasure requests for Laravel, with an optional Filament admin resource, deadline tracking and an audit trail."
