@@ -15,16 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 21:19 UTC
+## Latest list — 2026-12-12 22:21 UTC
 
-New packages created between 2026-12-12 20:19 UTC and 2026-12-12 21:19 UTC.
+New packages created between 2026-12-12 21:19 UTC and 2026-12-12 22:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T21-19-49-16783Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-12T22-21-23-091133Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 20:42:22 | [markocupic/contao-class-book](https://www.nuget.org/packages/markocupic%2Fcontao-class-book) | 1.0.1 | Marko Cupic | Digital class book for teachers: timetable, classes and learning groups, seatin… |
-| 2026-12-12 20:52:02 | [daepa/encdec-base](https://www.nuget.org/packages/daepa%2Fencdec-base) | 1.0.0 | Mustafa Talaeezadeh Khouzani | Base encoding and decoding |
+| 2026-12-12 21:27:03 | [larisaberdnikova/clinic-profitability-benchmarks](https://www.nuget.org/packages/larisaberdnikova%2Fclinic-profitability-benchmarks) | v1.0.1 | Dr. Larisa Berdnikova, MD | Empirical P&L benchmarks, 70%+ dental implant case acceptance formulas, front-d… |
+| 2026-12-12 21:30:09 | [smart-associates/smartwire](https://www.nuget.org/packages/smart-associates%2Fsmartwire) | v0.2.12 | Smart Associates Limited | PHP driver for IBM Netezza (NPS) through FFI over libsmartwire, the SmartWire C… |
+| 2026-12-12 21:47:10 | [kevinkaske/pooch_images](https://www.nuget.org/packages/kevinkaske%2Fpooch_images) | v0.1.0 | Kevin Kaske | Image uploads for Pooch apps: checked by content, saved under random names, wit… |
+| 2026-12-12 21:52:49 | [uams-web/aether-publishing](https://www.nuget.org/packages/uams-web%2Faether-publishing) | v0.1.0 | UAMS Web Services; Josh Daugh… | The save-time publishing workflow for UAMS Statamic sites: keeps an entry's pub… |
+| 2026-12-12 21:56:50 | [tidkula/core](https://www.nuget.org/packages/tidkula%2Fcore) | v0.0.1 | Yoveno GmbH; Tidkula contribu… | Symfony bundle that makes public temporal content, like calendars, events and s… |
+| 2026-12-12 22:02:35 | [fed/std-ui-layer2](https://www.nuget.org/packages/fed%2Fstd-ui-layer2) | 0.1.0 | fed | ewma layer2 (st fork) |
+| 2026-12-12 22:08:57 | [anclp/email-verifier](https://www.nuget.org/packages/anclp%2Femail-verifier) | v1.3.0 |  | High-performance domain-level email verification for PHP, powered by a Go share… |
+| 2026-12-12 22:15:16 | [infinovae/infinovae-php](https://www.nuget.org/packages/infinovae%2Finfinovae-php) | v0.50.0 | Régis Houssin | PHP client for the Infinovae REST API: every operation as a method, retries, id… |
 
 ## Data source
 

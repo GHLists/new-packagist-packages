@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-12T21:27:03Z,larisaberdnikova/clinic-profitability-benchmarks,v1.0.1,"Dr. Larisa Berdnikova, MD","Empirical P&L benchmarks, 70%+ dental implant case acceptance formulas, front-desk conversion models, and 25%+ EBITDA calculators for US MedSpas, dental clinics, and private practices by Dr. Larisa Berdnikova, MD (Clearwater, FL)."
+2026-12-12T21:30:09Z,smart-associates/smartwire,v0.2.12,Smart Associates Limited,"PHP driver for IBM Netezza (NPS) through FFI over libsmartwire, the SmartWire C client library. No ODBC, no PDO_ODBC bridge, no compiled PHP extension. Tested on NPS 7.2 and NPS 11.2."
+2026-12-12T21:47:10Z,kevinkaske/pooch_images,v0.1.0,Kevin Kaske,"Image uploads for Pooch apps: checked by content, saved under random names, with resized copies and srcset helpers."
+2026-12-12T21:52:49Z,uams-web/aether-publishing,v0.1.0,UAMS Web Services; Josh Daugherty,The save-time publishing workflow for UAMS Statamic sites: keeps an entry's published status in step with its visibility field and applies scheduled publishing.
+2026-12-12T21:56:50Z,tidkula/core,v0.0.1,Yoveno GmbH; Tidkula contributors,"Symfony bundle that makes public temporal content, like calendars, events and schedules, searchable"
+2026-12-12T22:02:35Z,fed/std-ui-layer2,0.1.0,fed,ewma layer2 (st fork)
+2026-12-12T22:08:57Z,anclp/email-verifier,v1.3.0,,"High-performance domain-level email verification for PHP, powered by a Go shared native library."
+2026-12-12T22:15:16Z,infinovae/infinovae-php,v0.50.0,Régis Houssin,"PHP client for the Infinovae REST API: every operation as a method, retries, idempotency, pagination, files, money and webhook verification."
