@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-13T20:21:13Z,codemode/interpreter,v0.1.0,,"Interpreter runner of code mode, contract version 1: a JavaScript interpreter in pure PHP."
+2026-12-13T20:21:13Z,codemode/laravel,v0.1.0,,"Code mode for Laravel: the config, runner manager, facade, events, answer envelope, hints and execute_code description that codemode/laravel-mcp and codemode/laravel-ai share."
+2026-12-13T20:21:13Z,codemode/laravel-mcp,v0.1.0,,Code mode for laravel/mcp: the execute_code meta-tool beside search_tools and execute_tools. The model writes one JavaScript program that calls the server's tools.
+2026-12-13T20:21:13Z,codemode/runner-cloudflare,v0.1.0,,"Cloudflare runner for code mode: runs each program in a new Cloudflare Dynamic Worker, through the loader Worker of codemode/runner-workerd."
+2026-12-13T20:26:43Z,codemode/runner-sandbox,v0.1.0,,Sandbox runner for code mode: runs a program with the static engine of codemode/runner-process in a new docker or podman container for each run.
+2026-12-13T20:35:59Z,milpa/state-machine,v0.1.0,Rodrigo Vicente - TeamX Agency,"Zero-ORM declarative state machine and state-aware query runner for Milpa entities over milpa/data RepositoryInterface — immutable graphs, terminal states, guards, OCP extensions, and typed refusal responses."
+2026-12-13T21:09:25Z,psr-discovery/clock-implementations,1.0.0,Evan Sims,"Lightweight library that discovers available PSR-20 Clock implementations by searching for a list of well-known packages that implement the relevant interface, and returns an instance of the first one that is found."
