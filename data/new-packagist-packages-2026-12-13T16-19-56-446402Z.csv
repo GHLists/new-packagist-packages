@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-13T15:26:45Z,pelso/openapi-validator-bundle,4.0.0,Kornel Balatoni,"Validate Symfony HTTP requests against OpenAPI definitions using PHP attributes, reusable validation profiles and customizable error actions."
+2026-12-13T15:34:44Z,lucifer07/zro-message-laravel,v0.1.0,,"Production-grade Laravel Queue driver and native ZROv1 PHP SDK for zromessage, with drop-in migration support for vyuldashev/laravel-queue-rabbitmq."
+2026-12-13T15:38:35Z,phramecms/logging,v0.3.0,,"Structured Monolog-backed operational logging, secret redaction, sinks, and multi-surface log diagnostics for PhrameCMS."
+2026-12-13T15:39:37Z,kawausosdk/sdk,v0.2.0,,Official zero-dependency PHP SDK for the Kawauso non-custodial privacy payment and routing API.
+2026-12-13T15:57:29Z,barbieswimcrew/symfony-toolbar-github-actions,v1.0.1,Barbieswimcrew,Symfony Web Debug Toolbar / Profiler panel that shows GitHub Actions status for your repository
+2026-12-13T16:04:47Z,webware/webware-traccio-async,1.0.0-alpha.2,Joey Smith,"Traccio debug bar for applications running on the TrueAsync server, where Tracy's shutdown rendering never reaches the response."

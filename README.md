@@ -15,17 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 15:20 UTC
+## Latest list — 2026-12-13 16:19 UTC
 
-New packages created between 2026-12-13 14:21 UTC and 2026-12-13 15:20 UTC.
+New packages created between 2026-12-13 15:20 UTC and 2026-12-13 16:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-13T15-20-51-935034Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-13T16-19-56-446402Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-13 14:31:07 | [cookiepass/cookiepass](https://www.nuget.org/packages/cookiepass%2Fcookiepass) | 1.2.4 | Cookiepass | Cookiepass-CookieBannerConsentManager - Free GDPR (DSGVO) cookie banner with ve… |
-| 2026-12-13 14:47:32 | [sillytavern/php-sdk](https://www.nuget.org/packages/sillytavern%2Fphp-sdk) | 0.1 | SillyTavern PHP SDK Contribut… | A PHP 8.1+ SDK for the SillyTavern API, with built-in CSRF and session authenti… |
-| 2026-12-13 15:06:24 | [tkotosz/personal-hub-flysystem](https://www.nuget.org/packages/tkotosz%2Fpersonal-hub-flysystem) | 0.1.0 |  | A Flysystem adapter for personal-hub's files service: a service's files through… |
+| 2026-12-13 15:26:45 | [pelso/openapi-validator-bundle](https://www.nuget.org/packages/pelso%2Fopenapi-validator-bundle) | 4.0.0 | Kornel Balatoni | Validate Symfony HTTP requests against OpenAPI definitions using PHP attributes… |
+| 2026-12-13 15:34:44 | [lucifer07/zro-message-laravel](https://www.nuget.org/packages/lucifer07%2Fzro-message-laravel) | v0.1.0 |  | Production-grade Laravel Queue driver and native ZROv1 PHP SDK for zromessage,… |
+| 2026-12-13 15:38:35 | [phramecms/logging](https://www.nuget.org/packages/phramecms%2Flogging) | v0.3.0 |  | Structured Monolog-backed operational logging, secret redaction, sinks, and mul… |
+| 2026-12-13 15:39:37 | [kawausosdk/sdk](https://www.nuget.org/packages/kawausosdk%2Fsdk) | v0.2.0 |  | Official zero-dependency PHP SDK for the Kawauso non-custodial privacy payment… |
+| 2026-12-13 15:57:29 | [barbieswimcrew/symfony-toolbar-github-actions](https://www.nuget.org/packages/barbieswimcrew%2Fsymfony-toolbar-github-actions) | v1.0.1 | Barbieswimcrew | Symfony Web Debug Toolbar / Profiler panel that shows GitHub Actions status for… |
+| 2026-12-13 16:04:47 | [webware/webware-traccio-async](https://www.nuget.org/packages/webware%2Fwebware-traccio-async) | 1.0.0-alpha.2 | Joey Smith | Traccio debug bar for applications running on the TrueAsync server, where Tracy… |
 
 ## Data source
 
