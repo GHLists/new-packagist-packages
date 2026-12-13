@@ -15,21 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 00:22 UTC
+## Latest list — 2026-12-13 01:19 UTC
 
-New packages created between 2026-12-12 23:19 UTC and 2026-12-13 00:22 UTC.
+New packages created between 2026-12-13 00:22 UTC and 2026-12-13 01:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-13T00-22-13-073Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-13T01-19-52-723924Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 23:22:52 | [gnomedster/pyembroidery-php](https://www.nuget.org/packages/gnomedster%2Fpyembroidery-php) | v1.0.0 | Ayush | Read and write DST, PES, JEF, VP3 and other embroidery files in PHP |
-| 2026-12-12 23:33:35 | [spiralweb/spiralweb-laravel](https://www.nuget.org/packages/spiralweb%2Fspiralweb-laravel) | v1.1.0 |  | Reusable generic Laravel 12 CRUD template based on the Laravel and Breeze-style… |
-| 2026-12-12 23:39:37 | [freddymx/laravel-tackle-remote](https://www.nuget.org/packages/freddymx%2Flaravel-tackle-remote) | v0.2.0 | Alfredo Pineda; Jordan Dalton | A browser UI for Laravel Tackle — drive your in-app AI coding agent from any de… |
-| 2026-12-12 23:39:39 | [freddymx/tackle-codex](https://www.nuget.org/packages/freddymx%2Ftackle-codex) | v0.2.0 | Alfredo Pineda; Jordan Dalton | OpenAI Codex provider for Laravel Tackle — run your in-app AI coding agent on C… |
-| 2026-12-12 23:39:41 | [freddymx/tackle-grok](https://www.nuget.org/packages/freddymx%2Ftackle-grok) | v0.2.0 | Alfredo Pineda; Jordan Dalton | Grok provider for Laravel Tackle — run your in-app AI coding agent on your grok… |
-| 2026-12-12 23:39:42 | [freddymx/tackle-grokbot](https://www.nuget.org/packages/freddymx%2Ftackle-grokbot) | v0.2.0 | Alfredo Pineda; Jordan Dalton | Named webhook automations and delivery history for Laravel Tackle. |
-| 2026-12-12 23:41:39 | [freddymx/laravel-tackle](https://www.nuget.org/packages/freddymx%2Flaravel-tackle) | v2.0.0 | Alfredo Pineda; Jordan Dalton | An AI agent harness for Laravel — the runtime layer that lets agents read code,… |
+| 2026-12-13 00:54:34 | [smallpdf-us/pdf-tools](https://www.nuget.org/packages/smallpdf-us%2Fpdf-tools) | v0.1.0 | SmallPDF.us | Rotate PDF pages and add AES-256 opening passwords locally from PHP with QPDF. |
+| 2026-12-13 00:56:47 | [kariricode/error-handling](https://www.nuget.org/packages/kariricode%2Ferror-handling) | v1.0.0 | Walmir Silva | The process-level net of KaririCode: uncaught exceptions, PHP errors turned int… |
 
 ## Data source
 
