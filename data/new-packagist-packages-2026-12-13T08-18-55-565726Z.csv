@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-13T07:47:05Z,ismailnakkar/laravel-length-of-time,v1.0.0,Ismail Nakkar,"A length of time a person reads, in Carbon's words in their language: two units, days at most, a life never said longer, a wait never said shorter."

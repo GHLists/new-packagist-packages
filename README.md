@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 07:22 UTC
+## Latest list — 2026-12-13 08:18 UTC
 
-New packages created between 2026-12-13 06:19 UTC and 2026-12-13 07:22 UTC.
+New packages created between 2026-12-13 07:22 UTC and 2026-12-13 08:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-13T07-22-12-666754Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-13T08-18-55-565726Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-13 06:30:51 | [se7enxweb/exppackagestats](https://www.nuget.org/packages/se7enxweb%2Fexppackagestats) | v1.0.0 | 7x | Package download statistics for Exponential: every npm package of a maintainer… |
-| 2026-12-13 06:35:39 | [cpt-treeds/seat-pi-management](https://www.nuget.org/packages/cpt-treeds%2Fseat-pi-management) | 0.1.0 | Cpt Treeds | Corporation and alliance Planetary Industry management for SeAT 5 |
+| 2026-12-13 07:47:05 | [ismailnakkar/laravel-length-of-time](https://www.nuget.org/packages/ismailnakkar%2Flaravel-length-of-time) | v1.0.0 | Ismail Nakkar | A length of time a person reads, in Carbon's words in their language: two units… |
 
 ## Data source
 
