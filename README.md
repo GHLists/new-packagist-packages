@@ -15,18 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 11:20 UTC
+## Latest list — 2026-12-13 12:21 UTC
 
-New packages created between 2026-12-13 10:20 UTC and 2026-12-13 11:20 UTC.
+New packages created between 2026-12-13 11:20 UTC and 2026-12-13 12:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-13T11-20-08-875557Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-13T12-21-43-676893Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-13 10:23:46 | [leaflow/flarum-cloud](https://www.nuget.org/packages/leaflow%2Fflarum-cloud) | v1.0.0 |  | Independent Leaflow recommendations and content moderation for Flarum. |
-| 2026-12-13 11:00:03 | [licentra/laravel](https://www.nuget.org/packages/licentra%2Flaravel) | v1.0.0 |  | Issue, revoke and manage Licentra licenses from a Laravel storefront. |
-| 2026-12-13 11:04:15 | [filagora/filagora-mcp](https://www.nuget.org/packages/filagora%2Ffilagora-mcp) | v0.1.0 |  | A read-only MCP server for Filagora forums: AI assistants search and read publi… |
-| 2026-12-13 11:09:05 | [adachsoft/codegen-contract-http](https://www.nuget.org/packages/adachsoft%2Fcodegen-contract-http) | v0.1.0 | Arkadiusz Adach | Generate PSR-18 HTTP clients and servers from PHP service contracts. |
+| 2026-12-13 11:48:40 | [williamug/maxi-editor](https://www.nuget.org/packages/williamug%2Fmaxi-editor) | v3.1.0 | William Asaba | MaxiEditor for Laravel: a rich text editor that works with Livewire and Blade f… |
 
 ## Data source
 
