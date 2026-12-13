@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 18:21 UTC
+## Latest list — 2026-12-13 19:22 UTC
 
-New packages created between 2026-12-13 17:21 UTC and 2026-12-13 18:21 UTC.
+New packages created between 2026-12-13 18:21 UTC and 2026-12-13 19:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-13T18-21-08-440526Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-13T19-22-26-929859Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-13 17:41:33 | [velixs/lazyui](https://www.nuget.org/packages/velixs%2Flazyui) | v1.0.0 | Ilsyaa | Beautifully designed Laravel Blade, Tailwind CSS v4, and Vanilla JS components,… |
+| 2026-12-13 18:22:40 | [gemvc/mesh-registry](https://www.nuget.org/packages/gemvc%2Fmesh-registry) | 0.1.0 | Ali Khorsandfard | Authenticated service registration and verified discovery for GEMVC Mesh. |
+| 2026-12-13 18:40:32 | [abdur-rahaman/laravel-pagebuilder](https://www.nuget.org/packages/abdur-rahaman%2Flaravel-pagebuilder) | 1.2.0 | Abdur Rahaman | Elementor-style visual page builder for Laravel applications |
 
 ## Data source
 
