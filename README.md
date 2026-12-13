@@ -15,15 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 08:18 UTC
+## Latest list — 2026-12-13 09:20 UTC
 
-New packages created between 2026-12-13 07:22 UTC and 2026-12-13 08:18 UTC.
+New packages created between 2026-12-13 08:18 UTC and 2026-12-13 09:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-13T08-18-55-565726Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-13T09-20-30-119447Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-13 07:47:05 | [ismailnakkar/laravel-length-of-time](https://www.nuget.org/packages/ismailnakkar%2Flaravel-length-of-time) | v1.0.0 | Ismail Nakkar | A length of time a person reads, in Carbon's words in their language: two units… |
+| 2026-12-13 08:54:44 | [buildwithnam/filament-b2b-pricing](https://www.nuget.org/packages/buildwithnam%2Ffilament-b2b-pricing) | v0.1.0 | Nam Hoang | Model-agnostic B2B pricing for Laravel and Filament: customer groups, price lis… |
 
 ## Data source
 

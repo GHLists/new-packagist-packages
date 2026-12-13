@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-13T08:54:44Z,buildwithnam/filament-b2b-pricing,v0.1.0,Nam Hoang,"Model-agnostic B2B pricing for Laravel and Filament: customer groups, price lists, quantity tiers, MOQ, and deterministic price resolution."
