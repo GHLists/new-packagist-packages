@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 04:18 UTC
+## Latest list — 2026-12-13 05:21 UTC
 
-New packages created between 2026-12-13 03:18 UTC and 2026-12-13 04:18 UTC.
+New packages created between 2026-12-13 04:18 UTC and 2026-12-13 05:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-13T04-18-49-177359Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-13T05-21-46-135594Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-13 03:33:45 | [ironlined/magento-readiness](https://www.nuget.org/packages/ironlined%2Fmagento-readiness) | v1.0.0 |  | Offline Magento Open Source 2.4.9 migration preflight for dependency constraint… |
-| 2026-12-13 03:43:08 | [duyler/yaml](https://www.nuget.org/packages/duyler%2Fyaml) | 1.0.0 | Mikhail Ilinsky | YAML 1.2.2 parser with strict typing |
-| 2026-12-13 03:50:29 | [badrush/librenms-grapher](https://www.nuget.org/packages/badrush%2Flibrenms-grapher) | v0.1.1 | BadRush | Clean NOC TV traffic dashboard and custom graph builder plugin for LibreNMS (v2… |
+| 2026-12-13 04:36:20 | [cpt-treeds/seat-ratting-tracker](https://www.nuget.org/packages/cpt-treeds%2Fseat-ratting-tracker) | 0.3.0 |  | SeAT 5 ratting bounty and NPC kill statistics |
+| 2026-12-13 04:53:24 | [finatic/server-sdk](https://www.nuget.org/packages/finatic%2Fserver-sdk) | v0.1.0 | Finatic | Finatic server SDK for PHP: sessions, Connect portal URLs, account data, orders… |
 
 ## Data source
 

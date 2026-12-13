@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-13T04:36:20Z,cpt-treeds/seat-ratting-tracker,0.3.0,,SeAT 5 ratting bounty and NPC kill statistics
+2026-12-13T04:53:24Z,finatic/server-sdk,v0.1.0,Finatic,"Finatic server SDK for PHP: sessions, Connect portal URLs, account data, orders and webhook verification."
