@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-13T22:53:06Z,digisysalpha/laravel-webhook-idempotency,v0.2.0,Ahmed Memon,"Idempotency guard for Laravel webhook endpoints: dedupes retried webhook deliveries by a stable key, with pluggable storage."
