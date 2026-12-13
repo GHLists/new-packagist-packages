@@ -15,15 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 09:20 UTC
+## Latest list — 2026-12-13 10:20 UTC
 
-New packages created between 2026-12-13 08:18 UTC and 2026-12-13 09:20 UTC.
+New packages created between 2026-12-13 09:20 UTC and 2026-12-13 10:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-13T09-20-30-119447Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-13T10-20-04-31279Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-13 08:54:44 | [buildwithnam/filament-b2b-pricing](https://www.nuget.org/packages/buildwithnam%2Ffilament-b2b-pricing) | v0.1.0 | Nam Hoang | Model-agnostic B2B pricing for Laravel and Filament: customer groups, price lis… |
+| 2026-12-13 09:24:14 | [qahnaarln/laravel-contract-lens](https://www.nuget.org/packages/qahnaarln%2Flaravel-contract-lens) | v1.0.0 |  | Static Laravel contracts with HTTP test verification |
+| 2026-12-13 09:56:37 | [alkinbg/novora-user-center-bundle](https://www.nuget.org/packages/alkinbg%2Fnovora-user-center-bundle) | v1.0.0 | ChatGPT (OpenAI); Alkin | A configurable user administration center for existing Symfony applications. |
+| 2026-12-13 09:58:31 | [opensend/laravel](https://www.nuget.org/packages/opensend%2Flaravel) | v1.0.0 | OpenSend | OpenSend for Laravel: send your application's mail through OpenSend, call the A… |
 
 ## Data source
 

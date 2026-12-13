@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-13T09:24:14Z,qahnaarln/laravel-contract-lens,v1.0.0,,Static Laravel contracts with HTTP test verification
+2026-12-13T09:56:37Z,alkinbg/novora-user-center-bundle,v1.0.0,ChatGPT (OpenAI); Alkin,A configurable user administration center for existing Symfony applications.
+2026-12-13T09:58:31Z,opensend/laravel,v1.0.0,OpenSend,"OpenSend for Laravel: send your application's mail through OpenSend, call the API, and receive its webhooks as events."
