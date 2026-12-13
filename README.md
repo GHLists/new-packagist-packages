@@ -15,18 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 06:19 UTC
+## Latest list — 2026-12-13 07:22 UTC
 
-New packages created between 2026-12-13 05:21 UTC and 2026-12-13 06:19 UTC.
+New packages created between 2026-12-13 06:19 UTC and 2026-12-13 07:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-13T06-19-07-332261Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-13T07-22-12-666754Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-13 05:28:57 | [ispa-tech/element-blade](https://www.nuget.org/packages/ispa-tech%2Felement-blade) | v2.0.0-alpha.2 |  | iSPA Element for Laravel Blade: the element components as anonymous Blade compo… |
-| 2026-12-13 05:54:15 | [adachsoft/workflow-layout-contracts](https://www.nuget.org/packages/adachsoft%2Fworkflow-layout-contracts) | v0.1.0 | Arkadiusz Adach | Presentation contracts and validated documents for workflow graphs |
-| 2026-12-13 05:57:59 | [adachsoft/workflow-layout](https://www.nuget.org/packages/adachsoft%2Fworkflow-layout) | v0.1.0 | Arkadiusz Adach | Reconcile shared and personal graph layouts with current workflow definitions |
-| 2026-12-13 06:00:22 | [adachsoft/workflow-layout-json](https://www.nuget.org/packages/adachsoft%2Fworkflow-layout-json) | v0.1.0 | Arkadiusz Adach | Atomic JSON storage for workflow graph layouts |
+| 2026-12-13 06:30:51 | [se7enxweb/exppackagestats](https://www.nuget.org/packages/se7enxweb%2Fexppackagestats) | v1.0.0 | 7x | Package download statistics for Exponential: every npm package of a maintainer… |
+| 2026-12-13 06:35:39 | [cpt-treeds/seat-pi-management](https://www.nuget.org/packages/cpt-treeds%2Fseat-pi-management) | 0.1.0 | Cpt Treeds | Corporation and alliance Planetary Industry management for SeAT 5 |
 
 ## Data source
 
