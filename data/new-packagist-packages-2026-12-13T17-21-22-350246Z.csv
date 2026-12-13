@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-13T16:24:15Z,larabase/money,0.1.0,,"Gestion budgétaire personnelle : catégories, personnes, récurrents et transactions prévu/réel."
+2026-12-13T16:27:13Z,tkotosz/turnout,0.1.0,,"A web framework on Turnout's typed two-track pipelines: an application as one pipeline from request to response, console commands as pipelines (Symfony Console), a kernel and a container for projects, and its tools: serve, export, and view (with tkotosz/turnout-viewer)"
+2026-12-13T16:33:36Z,hitsteps/silverstripe-analytics,v1.0.0,Hitsteps,Real-time visitor analytics and heatmaps for Silverstripe CMS.
+2026-12-13T16:36:51Z,tkotosz/turnout-skeleton,0.1.0,,A new Turnout application: composer create-project tkotosz/turnout-skeleton my-api
+2026-12-13T16:39:02Z,tkotosz/turnout-demo,0.1.0,,"A small users API built with Turnout: use cases as pipelines, request input, sign-in with sessions and tokens, content negotiation, a log that can fail"
+2026-12-13T16:46:40Z,greyandgreentech/crowd-laravel,v0.0.1,Grey and Green Tech,"A Laravel integration for Crowd, a centralized user activity monitoring and analytics platform."
+2026-12-13T16:48:31Z,gemvc/mesh-http,0.1.0,Ali Khorsandfard,Authenticated synchronous HTTP transport for GEMVC Mesh.
+2026-12-13T16:58:53Z,logicarray/pulse9,v1.0.0,LogicArray,"Client for the Pulse9 Control API: calls, recordings, extensions, queues, chat, webhooks and app control (PSR-18)."
