@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-13T05:28:57Z,ispa-tech/element-blade,v2.0.0-alpha.2,,"iSPA Element for Laravel Blade: the element components as anonymous Blade components, with Alpine.js behavior."
+2026-12-13T05:54:15Z,adachsoft/workflow-layout-contracts,v0.1.0,Arkadiusz Adach,Presentation contracts and validated documents for workflow graphs
+2026-12-13T05:57:59Z,adachsoft/workflow-layout,v0.1.0,Arkadiusz Adach,Reconcile shared and personal graph layouts with current workflow definitions
+2026-12-13T06:00:22Z,adachsoft/workflow-layout-json,v0.1.0,Arkadiusz Adach,Atomic JSON storage for workflow graph layouts
