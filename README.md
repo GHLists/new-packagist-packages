@@ -15,16 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 01:19 UTC
+## Latest list — 2026-12-13 03:18 UTC
 
-New packages created between 2026-12-13 00:22 UTC and 2026-12-13 01:19 UTC.
+New packages created between 2026-12-13 02:20 UTC and 2026-12-13 03:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-13T01-19-52-723924Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-13T03-18-54-039865Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-13 00:54:34 | [smallpdf-us/pdf-tools](https://www.nuget.org/packages/smallpdf-us%2Fpdf-tools) | v0.1.0 | SmallPDF.us | Rotate PDF pages and add AES-256 opening passwords locally from PHP with QPDF. |
-| 2026-12-13 00:56:47 | [kariricode/error-handling](https://www.nuget.org/packages/kariricode%2Ferror-handling) | v1.0.0 | Walmir Silva | The process-level net of KaririCode: uncaught exceptions, PHP errors turned int… |
+| 2026-12-13 02:32:51 | [xoops/seeder](https://www.nuget.org/packages/xoops%2Fseeder) | v0.5.0-alpha.1 |  | Deterministic sample datasets for disposable XOOPS 2.7 installations |
+| 2026-12-13 02:51:07 | [codemode/codemode](https://www.nuget.org/packages/codemode%2Fcodemode) | v0.1.0 |  | Code mode contract version 1: the interfaces, value classes and helpers that ev… |
+| 2026-12-13 02:51:14 | [keitaoouchi/firestore-opentelemetry](https://www.nuget.org/packages/keitaoouchi%2Ffirestore-opentelemetry) | v0.1.0 |  | OpenTelemetry auto-instrumentation for the Google Cloud Firestore PHP client |
 
 ## Data source
 

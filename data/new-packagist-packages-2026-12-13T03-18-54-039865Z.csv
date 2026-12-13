@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-13T02:32:51Z,xoops/seeder,v0.5.0-alpha.1,,Deterministic sample datasets for disposable XOOPS 2.7 installations
+2026-12-13T02:51:07Z,codemode/codemode,v0.1.0,,"Code mode contract version 1: the interfaces, value classes and helpers that every runner and host uses, the reference harness and the conformance suite."
+2026-12-13T02:51:14Z,keitaoouchi/firestore-opentelemetry,v0.1.0,,OpenTelemetry auto-instrumentation for the Google Cloud Firestore PHP client
