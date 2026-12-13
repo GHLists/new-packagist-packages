@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 10:20 UTC
+## Latest list — 2026-12-13 11:20 UTC
 
-New packages created between 2026-12-13 09:20 UTC and 2026-12-13 10:20 UTC.
+New packages created between 2026-12-13 10:20 UTC and 2026-12-13 11:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-13T10-20-04-31279Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-13T11-20-08-875557Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-13 09:24:14 | [qahnaarln/laravel-contract-lens](https://www.nuget.org/packages/qahnaarln%2Flaravel-contract-lens) | v1.0.0 |  | Static Laravel contracts with HTTP test verification |
-| 2026-12-13 09:56:37 | [alkinbg/novora-user-center-bundle](https://www.nuget.org/packages/alkinbg%2Fnovora-user-center-bundle) | v1.0.0 | ChatGPT (OpenAI); Alkin | A configurable user administration center for existing Symfony applications. |
-| 2026-12-13 09:58:31 | [opensend/laravel](https://www.nuget.org/packages/opensend%2Flaravel) | v1.0.0 | OpenSend | OpenSend for Laravel: send your application's mail through OpenSend, call the A… |
+| 2026-12-13 10:23:46 | [leaflow/flarum-cloud](https://www.nuget.org/packages/leaflow%2Fflarum-cloud) | v1.0.0 |  | Independent Leaflow recommendations and content moderation for Flarum. |
+| 2026-12-13 11:00:03 | [licentra/laravel](https://www.nuget.org/packages/licentra%2Flaravel) | v1.0.0 |  | Issue, revoke and manage Licentra licenses from a Laravel storefront. |
+| 2026-12-13 11:04:15 | [filagora/filagora-mcp](https://www.nuget.org/packages/filagora%2Ffilagora-mcp) | v0.1.0 |  | A read-only MCP server for Filagora forums: AI assistants search and read publi… |
+| 2026-12-13 11:09:05 | [adachsoft/codegen-contract-http](https://www.nuget.org/packages/adachsoft%2Fcodegen-contract-http) | v0.1.0 | Arkadiusz Adach | Generate PSR-18 HTTP clients and servers from PHP service contracts. |
 
 ## Data source
 

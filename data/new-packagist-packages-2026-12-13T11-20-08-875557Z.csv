@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-13T10:23:46Z,leaflow/flarum-cloud,v1.0.0,,Independent Leaflow recommendations and content moderation for Flarum.
+2026-12-13T11:00:03Z,licentra/laravel,v1.0.0,,"Issue, revoke and manage Licentra licenses from a Laravel storefront."
+2026-12-13T11:04:15Z,filagora/filagora-mcp,v0.1.0,,A read-only MCP server for Filagora forums: AI assistants search and read public threads and link back to them.
+2026-12-13T11:09:05Z,adachsoft/codegen-contract-http,v0.1.0,Arkadiusz Adach,Generate PSR-18 HTTP clients and servers from PHP service contracts.
