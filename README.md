@@ -15,16 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 23:19 UTC
+## Latest list — 2026-12-13 00:22 UTC
 
-New packages created between 2026-12-12 22:21 UTC and 2026-12-12 23:19 UTC.
+New packages created between 2026-12-12 23:19 UTC and 2026-12-13 00:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-12T23-19-21-166934Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-13T00-22-13-073Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-12 22:27:11 | [tourertravel/partner-php](https://www.nuget.org/packages/tourertravel%2Fpartner-php) | v0.1.0 |  | PHP client for the Tourer Travel Partner API (HMAC-SHA256 signed requests, webh… |
-| 2026-12-12 23:07:58 | [ang3/php-etl-engine](https://www.nuget.org/packages/ang3%2Fphp-etl-engine) | v0.1.0 | Joanis ROUANET | Configuration-driven ETL engine normalizing data row by row, with a constant me… |
+| 2026-12-12 23:22:52 | [gnomedster/pyembroidery-php](https://www.nuget.org/packages/gnomedster%2Fpyembroidery-php) | v1.0.0 | Ayush | Read and write DST, PES, JEF, VP3 and other embroidery files in PHP |
+| 2026-12-12 23:33:35 | [spiralweb/spiralweb-laravel](https://www.nuget.org/packages/spiralweb%2Fspiralweb-laravel) | v1.1.0 |  | Reusable generic Laravel 12 CRUD template based on the Laravel and Breeze-style… |
+| 2026-12-12 23:39:37 | [freddymx/laravel-tackle-remote](https://www.nuget.org/packages/freddymx%2Flaravel-tackle-remote) | v0.2.0 | Alfredo Pineda; Jordan Dalton | A browser UI for Laravel Tackle — drive your in-app AI coding agent from any de… |
+| 2026-12-12 23:39:39 | [freddymx/tackle-codex](https://www.nuget.org/packages/freddymx%2Ftackle-codex) | v0.2.0 | Alfredo Pineda; Jordan Dalton | OpenAI Codex provider for Laravel Tackle — run your in-app AI coding agent on C… |
+| 2026-12-12 23:39:41 | [freddymx/tackle-grok](https://www.nuget.org/packages/freddymx%2Ftackle-grok) | v0.2.0 | Alfredo Pineda; Jordan Dalton | Grok provider for Laravel Tackle — run your in-app AI coding agent on your grok… |
+| 2026-12-12 23:39:42 | [freddymx/tackle-grokbot](https://www.nuget.org/packages/freddymx%2Ftackle-grokbot) | v0.2.0 | Alfredo Pineda; Jordan Dalton | Named webhook automations and delivery history for Laravel Tackle. |
+| 2026-12-12 23:41:39 | [freddymx/laravel-tackle](https://www.nuget.org/packages/freddymx%2Flaravel-tackle) | v2.0.0 | Alfredo Pineda; Jordan Dalton | An AI agent harness for Laravel — the runtime layer that lets agents read code,… |
 
 ## Data source
 

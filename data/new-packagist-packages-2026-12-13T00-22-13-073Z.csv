@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-12T23:22:52Z,gnomedster/pyembroidery-php,v1.0.0,Ayush,"Read and write DST, PES, JEF, VP3 and other embroidery files in PHP"
+2026-12-12T23:33:35Z,spiralweb/spiralweb-laravel,v1.1.0,,Reusable generic Laravel 12 CRUD template based on the Laravel and Breeze-style application structure.
+2026-12-12T23:39:37Z,freddymx/laravel-tackle-remote,v0.2.0,Alfredo Pineda; Jordan Dalton,"A browser UI for Laravel Tackle — drive your in-app AI coding agent from any device, including your phone."
+2026-12-12T23:39:39Z,freddymx/tackle-codex,v0.2.0,Alfredo Pineda; Jordan Dalton,"OpenAI Codex provider for Laravel Tackle — run your in-app AI coding agent on Codex models, with your ChatGPT subscription or an API key."
+2026-12-12T23:39:41Z,freddymx/tackle-grok,v0.2.0,Alfredo Pineda; Jordan Dalton,"Grok provider for Laravel Tackle — run your in-app AI coding agent on your grok.com subscription via the Grok CLI's sign-in, or an xAI API key."
+2026-12-12T23:39:42Z,freddymx/tackle-grokbot,v0.2.0,Alfredo Pineda; Jordan Dalton,Named webhook automations and delivery history for Laravel Tackle.
+2026-12-12T23:41:39Z,freddymx/laravel-tackle,v2.0.0,Alfredo Pineda; Jordan Dalton,"An AI agent harness for Laravel — the runtime layer that lets agents read code, run tools and tests, and take action inside your app, with safety boundaries enforced in PHP."
