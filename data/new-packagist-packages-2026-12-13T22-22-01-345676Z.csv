@@ -1,0 +1,14 @@
+created_at,package,version,author,description
+2026-12-13T21:21:46Z,compressor-app/compressor-filament,v0.1.0,Compressor,"Official Filament plugin for the Compressor API: compress uploaded files, queue compression from tables and show the quota of the account."
+2026-12-13T21:21:49Z,compressor-app/compressor-statamic,v0.1.0,Compressor,"Official Statamic addon for the Compressor API: compress images, video, audio and documents in asset containers."
+2026-12-13T21:25:03Z,hex-ecommerce/module-fix-image-resize-queue,1.0.0,,"Corrige a fila de redimensionamento de imagem do admin do Magento 2, agendando o resize com o nome de arquivo persistido na galeria em vez do nome temporário anterior à movimentação."
+2026-12-13T21:30:26Z,shoplygg/shoply-php,v0.13.10,,"Shoply's API from your own server: every route as a method, safe retries, pages, checking webhooks, and OAuth for apps."
+2026-12-13T21:41:54Z,adachsoft/pay-per-call-x402,v0.1.0,Arkadiusz Adach,x402 payment adapter for pay-per-call PHP applications
+2026-12-13T21:42:05Z,duncanelfrink/rdw-php,v1.0.0,Duncan Elfrink,"Lichtgewicht PHP-library voor de open data van de RDW: kentekens valideren, opmaken en voertuiggegevens ophalen."
+2026-12-13T21:46:08Z,hex-ecommerce/module-fix-duplicate-missing-media,1.0.0,,Permite duplicar produto no admin do Magento 2 mesmo quando a galeria de mídia referencia arquivos ausentes em pub/media/catalog/product.
+2026-12-13T21:46:10Z,hotwyl/debug-toolkit,v1.0.5,William Camargo,"Componente PHP para depuração, logs seguros e monitoramento de aplicações, sem dependências externas."
+2026-12-13T21:46:24Z,gemvc/mesh-sync,0.1.0,Ali Khorsandfard,"Decentralized, event-driven Registry synchronization for GEMVC Mesh."
+2026-12-13T21:46:48Z,hex-ecommerce/module-hide-password-expiry-notice,1.0.0,,Remove o aviso fixo de expiração de senha do admin do Magento 2 sem alterar a política de expiração.
+2026-12-13T21:56:18Z,seedhanie28/dqgrid,2026.12.12,Dani Anggoro P,"jQuery data grid with virtual scrolling, pivoting, grouping, subtotals, summaries, styled XLSX export, and PHP framework bridges."
+2026-12-13T21:56:51Z,asathler/anatel-library,0.1.0,Anderson Sathler Moreira Ribeiro,Library to emulate a framework conceiving functionalities to Anatel's PHP projects.
+2026-12-13T21:58:59Z,hex-ecommerce/module-core-web-vitals,1.1.0,,"Coleta e exibe Core Web Vitals do Magento 2: métricas de navegador de visitantes reais, com armazenamento próprio, retenção por cron, fila opcional e painel no admin."
