@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-13T19:26:15Z,copytop/neos-crypto-widgets,v0.1.0,copy.top,"Live crypto widgets for Neos CMS: the coins top traders are buying, a trader leaderboard, Hyperliquid markets and a trader's latest trades. One content element, no account or key needed."
+2026-12-13T19:42:30Z,afcanop/dompdf,v3.2.1,The Dompdf Community,"Fork of dompdf, a CSS 2.1 compliant HTML to PDF converter, with CSS Flexbox and CSS Grid support"
+2026-12-13T19:42:41Z,adachsoft/pay-per-call-contracts,v0.1.0,Arkadiusz Adach,Protocol- and transport-independent contracts for pay-per-call (HTTP 402) payments.
+2026-12-13T19:44:31Z,psr-discovery/simple-cache-implementations,1.0.0,Evan Sims,"Lightweight library that discovers available PSR-16 Simple Cache implementations by searching for a list of well-known packages that implement the relevant interface, and returns an instance of the first one that is found."
+2026-12-13T19:47:16Z,bhaveshkapre19/custom-php-mvc-framework,v1.0.1,,MTB (My Technical Blog) - Modernized PHP 8.3 Custom MVC Framework
+2026-12-13T19:53:19Z,damienharper/auditor-mcp,1.0.0,Damien Harper,"Read-only MCP (Model Context Protocol) server for the auditor audit log: lets an assistant investigate who changed what, and when."
+2026-12-13T20:08:24Z,nubos/starterkit,v1.91.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."

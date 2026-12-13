@@ -15,16 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 19:22 UTC
+## Latest list — 2026-12-13 20:20 UTC
 
-New packages created between 2026-12-13 18:21 UTC and 2026-12-13 19:22 UTC.
+New packages created between 2026-12-13 19:22 UTC and 2026-12-13 20:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-13T19-22-26-929859Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-13T20-20-02-898735Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-13 18:22:40 | [gemvc/mesh-registry](https://www.nuget.org/packages/gemvc%2Fmesh-registry) | 0.1.0 | Ali Khorsandfard | Authenticated service registration and verified discovery for GEMVC Mesh. |
-| 2026-12-13 18:40:32 | [abdur-rahaman/laravel-pagebuilder](https://www.nuget.org/packages/abdur-rahaman%2Flaravel-pagebuilder) | 1.2.0 | Abdur Rahaman | Elementor-style visual page builder for Laravel applications |
+| 2026-12-13 19:26:15 | [copytop/neos-crypto-widgets](https://www.nuget.org/packages/copytop%2Fneos-crypto-widgets) | v0.1.0 | copy.top | Live crypto widgets for Neos CMS: the coins top traders are buying, a trader le… |
+| 2026-12-13 19:42:30 | [afcanop/dompdf](https://www.nuget.org/packages/afcanop%2Fdompdf) | v3.2.1 | The Dompdf Community | Fork of dompdf, a CSS 2.1 compliant HTML to PDF converter, with CSS Flexbox and… |
+| 2026-12-13 19:42:41 | [adachsoft/pay-per-call-contracts](https://www.nuget.org/packages/adachsoft%2Fpay-per-call-contracts) | v0.1.0 | Arkadiusz Adach | Protocol- and transport-independent contracts for pay-per-call (HTTP 402) payme… |
+| 2026-12-13 19:44:31 | [psr-discovery/simple-cache-implementations](https://www.nuget.org/packages/psr-discovery%2Fsimple-cache-implementations) | 1.0.0 | Evan Sims | Lightweight library that discovers available PSR-16 Simple Cache implementation… |
+| 2026-12-13 19:47:16 | [bhaveshkapre19/custom-php-mvc-framework](https://www.nuget.org/packages/bhaveshkapre19%2Fcustom-php-mvc-framework) | v1.0.1 |  | MTB (My Technical Blog) - Modernized PHP 8.3 Custom MVC Framework |
+| 2026-12-13 19:53:19 | [damienharper/auditor-mcp](https://www.nuget.org/packages/damienharper%2Fauditor-mcp) | 1.0.0 | Damien Harper | Read-only MCP (Model Context Protocol) server for the auditor audit log: lets a… |
+| 2026-12-13 20:08:24 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.91.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
 
 ## Data source
 
