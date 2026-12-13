@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-13T12:26:08Z,gemvc/mesh-identity,0.1.2,Ali Khorsandfard,"RS256 enrollment, membership, and workload authentication for GEMVC Mesh. No HTTP transport."
+2026-12-13T12:50:23Z,tetranyble/approval,v1.0.0-rc.1,,Reusable approval workflow engine using Ports and Adapters architecture with Laravel persistence adapters.
+2026-12-13T12:53:26Z,elmenofy/laravel-hijri-egypt,v1.0.0,Mahmoud Elmenofy,"Umm al-Qura (Hijri) calendar conversion and Egyptian public holidays for Laravel: both-way date conversion, Arabic month names, Blade directives and a validation rule, with no ext-intl or ext-calendar requirement."
+2026-12-13T13:03:57Z,adachsoft/agent-knowledge-http-client,v0.1.0,Arkadiusz Adach,PSR-18 HTTP client for the AdachSoft agent knowledge service contract.
