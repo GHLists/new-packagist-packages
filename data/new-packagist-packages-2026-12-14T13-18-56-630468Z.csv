@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-14T12:51:20Z,nubos/starterkit,v1.92.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-14T12:52:02Z,watza/data-hub-php-adapter-bundle,v0.1,Henri Faust,"Pimcore Data Hub adapter that runs PHP export code stored in Data Hub configurations, with API clients and object selection."
+2026-12-14T13:08:24Z,sanvalabs/bd-locations,v1.0.0,Sanvalabs,"Bangladesh divisions, districts and upazilas for Laravel, with Bangla names, Eloquent models and dropdown API routes."
