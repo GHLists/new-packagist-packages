@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-14T18:21:57Z,davix/module-clerk-hyva,1.0.0,Davix,"Hyvä compatibility for the Clerk.io Magento 2 extension (clerk/magento2). Tracking, live search and Powerstep without jQuery or RequireJS."
+2026-12-14T18:27:13Z,google/protobuf-ext,v5.37.0,,Protocol Buffers PHP Extension
+2026-12-14T19:03:54Z,foamycastle/counter,0.1.1,,A library of objects that count

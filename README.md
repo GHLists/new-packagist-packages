@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 18:19 UTC
+## Latest list — 2026-12-14 19:19 UTC
 
-New packages created between 2026-12-14 17:20 UTC and 2026-12-14 18:19 UTC.
+New packages created between 2026-12-14 18:19 UTC and 2026-12-14 19:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T18-19-34-831315Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T19-19-47-566757Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 17:32:00 | [klsoft/yii3-doctrine-app](https://www.nuget.org/packages/klsoft%2Fyii3-doctrine-app) | 1.0.0 |  | A Yii3 web application template that uses the Doctrine ORM |
-| 2026-12-14 18:08:47 | [ceresaconsultoria/sdk-php-melhorenvio](https://www.nuget.org/packages/ceresaconsultoria%2Fsdk-php-melhorenvio) | v1.0.0 | Vinícius Tessmann; Weslley | SDK PHP das Apis da Melhor Envio |
-| 2026-12-14 18:09:14 | [yagnang-vyas/laravel-query-budget](https://www.nuget.org/packages/yagnang-vyas%2Flaravel-query-budget) | v0.1.0 | Yagnang Vyas | Query budgets for Laravel: assert query counts, duplicates and N+1 patterns in… |
-| 2026-12-14 18:15:12 | [shish/phpstan-psr16-cache-key](https://www.nuget.org/packages/shish%2Fphpstan-psr16-cache-key) | v0.0.0 | Shish | PHPStan rules which check that PSR-16 cache keys are valid |
+| 2026-12-14 18:21:57 | [davix/module-clerk-hyva](https://www.nuget.org/packages/davix%2Fmodule-clerk-hyva) | 1.0.0 | Davix | Hyvä compatibility for the Clerk.io Magento 2 extension (clerk/magento2). Track… |
+| 2026-12-14 18:27:13 | [google/protobuf-ext](https://www.nuget.org/packages/google%2Fprotobuf-ext) | v5.37.0 |  | Protocol Buffers PHP Extension |
+| 2026-12-14 19:03:54 | [foamycastle/counter](https://www.nuget.org/packages/foamycastle%2Fcounter) | 0.1.1 |  | A library of objects that count |
 
 ## Data source
 
