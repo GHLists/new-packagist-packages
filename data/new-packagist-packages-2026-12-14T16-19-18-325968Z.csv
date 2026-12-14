@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-14T15:20:48Z,motownict/ux-datepicker,v0.1.0,Motown ICT,"A themeable date picker that enhances a native date input: Stimulus controller, stylesheet and Twig component for Symfony UX."
+2026-12-14T15:20:48Z,motownict/ux-dropdown,v0.1.0,Motown ICT,"A themeable dropdown that enhances a native select: Stimulus controller, stylesheet and Twig component for Symfony UX."
+2026-12-14T15:37:09Z,mizbanha/filament-media-library,v2.0.0,Mizbanha,"A complete media library for Filament with folders, tags, uploads, image editing, conversions and access control."
+2026-12-14T15:40:34Z,ostrel-php/eyrie,v0.1.0,XuruDragon,"LINQ-style ORM for PHP: typed queries written as closures, translated to SQL"

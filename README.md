@@ -15,21 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 15:20 UTC
+## Latest list — 2026-12-14 16:19 UTC
 
-New packages created between 2026-12-14 14:21 UTC and 2026-12-14 15:20 UTC.
+New packages created between 2026-12-14 15:20 UTC and 2026-12-14 16:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T15-20-40-621453Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T16-19-18-325968Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 14:37:07 | [copytop/typo3-crypto-widgets](https://www.nuget.org/packages/copytop%2Ftypo3-crypto-widgets) | v0.1.0 | copy.top | Live crypto widgets from copy.top for TYPO3: the coins top traders are buying,… |
-| 2026-12-14 14:42:27 | [alexandrebulete/ddd-site-bundle](https://www.nuget.org/packages/alexandrebulete%2Fddd-site-bundle) | 1.1.0 | Alexandre Bulete | What a site says about itself (name, tagline, logo, declared fields, texts arou… |
-| 2026-12-14 14:56:13 | [sergeyapavlov/php-fork-join](https://www.nuget.org/packages/sergeyapavlov%2Fphp-fork-join) | v0.1.0 | SergeyAPavlov | Synchronous fork-join for PHP: every task is a separate fork with its own resul… |
-| 2026-12-14 15:01:48 | [ekumanov/flarum-ext-menu-dot](https://www.nuget.org/packages/ekumanov%2Fflarum-ext-menu-dot) | v1.0.0 | ekumanov | Makes the dot on the mobile menu button trustworthy: unread notifications, open… |
-| 2026-12-14 15:05:50 | [rasuvaeff/hongbao](https://www.nuget.org/packages/rasuvaeff%2Fhongbao) | v1.0.0 | Victor Razuvaev | WeChat-style red envelope (hongbao, lucky money) splitter with an exact-sum gua… |
-| 2026-12-14 15:08:23 | [ekumanov/flarum-ext-grouped-notifications](https://www.nuget.org/packages/ekumanov%2Fflarum-ext-grouped-notifications) | v1.0.0 | ekumanov | Shows everyone behind a grouped notification ("Anna, Bob and 3 others liked you… |
-| 2026-12-14 15:12:59 | [klsoft/yii3-swoole](https://www.nuget.org/packages/klsoft%2Fyii3-swoole) | 1.0.0 |  | The package provides the Swoole HTTP server for the Yii3 application |
+| 2026-12-14 15:20:48 | [motownict/ux-datepicker](https://www.nuget.org/packages/motownict%2Fux-datepicker) | v0.1.0 | Motown ICT | A themeable date picker that enhances a native date input: Stimulus controller,… |
+| 2026-12-14 15:20:48 | [motownict/ux-dropdown](https://www.nuget.org/packages/motownict%2Fux-dropdown) | v0.1.0 | Motown ICT | A themeable dropdown that enhances a native select: Stimulus controller, styles… |
+| 2026-12-14 15:37:09 | [mizbanha/filament-media-library](https://www.nuget.org/packages/mizbanha%2Ffilament-media-library) | v2.0.0 | Mizbanha | A complete media library for Filament with folders, tags, uploads, image editin… |
+| 2026-12-14 15:40:34 | [ostrel-php/eyrie](https://www.nuget.org/packages/ostrel-php%2Feyrie) | v0.1.0 | XuruDragon | LINQ-style ORM for PHP: typed queries written as closures, translated to SQL |
 
 ## Data source
 
