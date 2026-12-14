@@ -15,24 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 06:20 UTC
+## Latest list — 2026-12-14 07:21 UTC
 
-New packages created between 2026-12-14 05:21 UTC and 2026-12-14 06:20 UTC.
+New packages created between 2026-12-14 06:20 UTC and 2026-12-14 07:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T06-20-47-551856Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T07-21-44-628488Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 05:25:47 | [se7enxweb/exp_typography](https://www.nuget.org/packages/se7enxweb%2Fexp_typography) | 1.0.0 | 7x | Exponential Typography: language-aware curly quotes, apostrophes, primes, en/em… |
-| 2026-12-14 05:33:06 | [schachbulle/contao-schachligen-bundle](https://www.nuget.org/packages/schachbulle%2Fcontao-schachligen-bundle) | 0.1.0 | Frank Hoppe | Verwaltet Schach-Mannschaftsmeisterschaften: Wettbewerbe mit beliebig verschach… |
-| 2026-12-14 05:36:46 | [se7enxweb/exp_richtext_inject](https://www.nuget.org/packages/se7enxweb%2Fexp_richtext_inject) | 1.0.0 | 7x | Exponential Rich Text Inject: place blocks (newsletter sign-up, related article… |
-| 2026-12-14 05:41:13 | [logtakes/logtakes-php](https://www.nuget.org/packages/logtakes%2Flogtakes-php) | v0.1.0 |  | Report standalone PHP exceptions to Logtakes. |
-| 2026-12-14 05:45:12 | [diarsa/laravel-go-pdf](https://www.nuget.org/packages/diarsa%2Flaravel-go-pdf) | v0.1.0 |  | Native Go PDF engine and Laravel integration with incremental table rendering |
-| 2026-12-14 05:49:53 | [alnaggar/laravel-translatable-model-data-bridge](https://www.nuget.org/packages/alnaggar%2Flaravel-translatable-model-data-bridge) | v1.0.0 | Ahmad Muhammad Rashad | Discover translatable fields in Eloquent data object casts for Laravel Translat… |
-| 2026-12-14 05:58:43 | [se7enxweb/exp_announcement_banner](https://www.nuget.org/packages/se7enxweb%2Fexp_announcement_banner) | 1.0.0 | 7x | Exponential Announcement Banner: site-wide notices published as content, schedu… |
-| 2026-12-14 06:08:38 | [logtakes/logtakes-laravel](https://www.nuget.org/packages/logtakes%2Flogtakes-laravel) | v0.1.0 |  | Report Laravel exceptions to Logtakes with source locations and privacy-aware c… |
-| 2026-12-14 06:09:14 | [se7enxweb/exp_video_facade](https://www.nuget.org/packages/se7enxweb%2Fexp_video_facade) | 1.0.0 | 7x | Exponential Video Facade: click-to-load YouTube and Vimeo videos. A local poste… |
-| 2026-12-14 06:11:46 | [adachsoft/model-pricing-tool](https://www.nuget.org/packages/adachsoft%2Fmodel-pricing-tool) | v0.1.0 | Arkadiusz Adach | AI tools for listing model prices and estimating usage costs. |
+| 2026-12-14 06:24:14 | [diarsa/laravel-native-pdf](https://www.nuget.org/packages/diarsa%2Flaravel-native-pdf) | v0.1.0 | Bayu Diarsa | Fast, memory-efficient PDF generation for Laravel with a native Rust renderer (… |
+| 2026-12-14 06:58:16 | [se7enxweb/exp_attribute_validation](https://www.nuget.org/packages/se7enxweb%2Fexp_attribute_validation) | 1.0.0 | 7x | Exponential Attribute Validation: extra validation rules for the fields of exis… |
+| 2026-12-14 07:00:58 | [se7enxweb/exp_attribute_tools](https://www.nuget.org/packages/se7enxweb%2Fexp_attribute_tools) | 1.0.0 | 7x | Exponential Attribute Tools: console commands to change content classes on a li… |
+| 2026-12-14 07:04:15 | [se7enxweb/exp_content_archive](https://www.nuget.org/packages/se7enxweb%2Fexp_content_archive) | 1.0.0 | 7x | Exponential Content Archive: rule sets that move old content out of live sectio… |
 
 ## Data source
 
