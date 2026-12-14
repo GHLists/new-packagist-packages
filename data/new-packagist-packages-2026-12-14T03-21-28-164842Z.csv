@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-14T02:43:56Z,ang3/php-normalizer,v0.1.0,Joanis ROUANET,"Normalizers of dirty values: contracts, declarative options, text cleaning and generic normalizers (text, numbers, dates, booleans, emails, IBAN, BIC, URL, UUID, JSON...)."
+2026-12-14T02:49:29Z,ang3/php-intl-normalizer,v0.1.0,Joanis ROUANET,"Normalizers of countries, currencies and languages to their ISO codes, from codes, symbols, aliases and names in any locale (symfony/intl)."
+2026-12-14T02:49:34Z,ang3/php-phone-normalizer,v0.1.0,Joanis ROUANET,"Normalizer of phone numbers with libphonenumber: candidate regions, several numbers per value, types and formats."
+2026-12-14T02:49:38Z,ang3/php-money-normalizer,v0.1.0,Joanis ROUANET,"Normalizer of amounts with their currency into exact money values (moneyphp/money), fiat or crypto."
+2026-12-14T02:49:43Z,ang3/php-person-name-normalizer,v0.1.0,Joanis ROUANET,"Normalizer of person names: title, first name, last name and suffix, with name dictionaries."

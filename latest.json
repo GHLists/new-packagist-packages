@@ -1,10 +1,10 @@
 {
   "list": {
-    "count": 3,
-    "from": "2026-12-14T01:20:48.886529Z",
-    "path": "data/new-packagist-packages-2026-12-14T02-18-40-126978Z.csv",
-    "to": "2026-12-14T02:18:40.126978Z"
+    "count": 5,
+    "from": "2026-12-14T02:18:40.126978Z",
+    "path": "data/new-packagist-packages-2026-12-14T03-21-28-164842Z.csv",
+    "to": "2026-12-14T03:21:28.164842Z"
   },
   "source_truncated": false,
-  "window": "2026-12-14T02:18:40.126978Z"
+  "window": "2026-12-14T03:21:28.164842Z"
 }

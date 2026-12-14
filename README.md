@@ -15,17 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 02:18 UTC
+## Latest list — 2026-12-14 03:21 UTC
 
-New packages created between 2026-12-14 01:20 UTC and 2026-12-14 02:18 UTC.
+New packages created between 2026-12-14 02:18 UTC and 2026-12-14 03:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T02-18-40-126978Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T03-21-28-164842Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 01:42:03 | [iboxs/iboxs-bus](https://www.nuget.org/packages/iboxs%2Fiboxs-bus) | 1.0.0 | itlattice |  |
-| 2026-12-14 01:44:17 | [copytop/laravel-copytop](https://www.nuget.org/packages/copytop%2Flaravel-copytop) | v0.1.0 | copy.top | Live crypto data for Laravel from copy.top: what top traders buy and sell on fo… |
-| 2026-12-14 01:46:49 | [ventipay/ventipay-php](https://www.nuget.org/packages/ventipay%2Fventipay-php) | v0.1.0 | Venti | Librería oficial de Venti para PHP |
+| 2026-12-14 02:43:56 | [ang3/php-normalizer](https://www.nuget.org/packages/ang3%2Fphp-normalizer) | v0.1.0 | Joanis ROUANET | Normalizers of dirty values: contracts, declarative options, text cleaning and… |
+| 2026-12-14 02:49:29 | [ang3/php-intl-normalizer](https://www.nuget.org/packages/ang3%2Fphp-intl-normalizer) | v0.1.0 | Joanis ROUANET | Normalizers of countries, currencies and languages to their ISO codes, from cod… |
+| 2026-12-14 02:49:34 | [ang3/php-phone-normalizer](https://www.nuget.org/packages/ang3%2Fphp-phone-normalizer) | v0.1.0 | Joanis ROUANET | Normalizer of phone numbers with libphonenumber: candidate regions, several num… |
+| 2026-12-14 02:49:38 | [ang3/php-money-normalizer](https://www.nuget.org/packages/ang3%2Fphp-money-normalizer) | v0.1.0 | Joanis ROUANET | Normalizer of amounts with their currency into exact money values (moneyphp/mon… |
+| 2026-12-14 02:49:43 | [ang3/php-person-name-normalizer](https://www.nuget.org/packages/ang3%2Fphp-person-name-normalizer) | v0.1.0 | Joanis ROUANET | Normalizer of person names: title, first name, last name and suffix, with name… |
 
 ## Data source
 
