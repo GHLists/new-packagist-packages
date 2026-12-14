@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-14T14:37:07Z,copytop/typo3-crypto-widgets,v0.1.0,copy.top,"Live crypto widgets from copy.top for TYPO3: the coins top traders are buying, a trader leaderboard, Hyperliquid markets or one trader's latest trades. One content element, no account or key needed."
+2026-12-14T14:42:27Z,alexandrebulete/ddd-site-bundle,1.1.0,Alexandre Bulete,"What a site says about itself (name, tagline, logo, declared fields, texts around the content, per language) as a reusable DDD Bounded Context: edited in a Sylius back office, printed from Twig, handed to Claude through MCP tools."
+2026-12-14T14:56:13Z,sergeyapavlov/php-fork-join,v0.1.0,SergeyAPavlov,Synchronous fork-join for PHP: every task is a separate fork with its own result in a pluggable repository.
+2026-12-14T15:01:48Z,ekumanov/flarum-ext-menu-dot,v1.0.0,ekumanov,"Makes the dot on the mobile menu button trustworthy: unread notifications, open flags for moderators, and (opt-in per member) new posts in hidden tags."
+2026-12-14T15:05:50Z,rasuvaeff/hongbao,v1.0.0,Victor Razuvaev,"WeChat-style red envelope (hongbao, lucky money) splitter with an exact-sum guarantee"
+2026-12-14T15:08:23Z,ekumanov/flarum-ext-grouped-notifications,v1.0.0,ekumanov,"Shows everyone behind a grouped notification (""Anna, Bob and 3 others liked your post"") and counts unread notifications the way the list shows them."
+2026-12-14T15:12:59Z,klsoft/yii3-swoole,1.0.0,,The package provides the Swoole HTTP server for the Yii3 application

@@ -15,21 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 14:21 UTC
+## Latest list — 2026-12-14 15:20 UTC
 
-New packages created between 2026-12-14 13:18 UTC and 2026-12-14 14:21 UTC.
+New packages created between 2026-12-14 14:21 UTC and 2026-12-14 15:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T14-21-52-597185Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T15-20-40-621453Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 13:19:30 | [xqkeji/xq-res-rows](https://www.nuget.org/packages/xqkeji%2Fxq-res-rows) | v1.0.1 | xqkeji.cn | 多行选择控件xq-rows的前端js、css资源包：一条隐藏域装下整张表，页面上是只读小表格加弹窗编辑，UI基于Bootstrap5，不依赖Jquery库文件… |
-| 2026-12-14 13:22:29 | [moveissimonetti/sped-da](https://www.nuget.org/packages/moveissimonetti%2Fsped-da) | v1.2.0 | Roberto L. Machado; Comunidad… | sped-da contêm as classes para criação dos documentos auxiliares referidos no p… |
-| 2026-12-14 13:46:09 | [sendmq/laravel](https://www.nuget.org/packages/sendmq%2Flaravel) | v0.1.0 |  | SendMQ HTTP jobs, webhooks and schedules for Laravel |
-| 2026-12-14 13:47:20 | [dream1/efaktura-connector](https://www.nuget.org/packages/dream1%2Fefaktura-connector) | v0.2.2 | DreaM1 | Framework-independent Peppol and SAPI e-invoice connector with an optional Lara… |
-| 2026-12-14 13:58:26 | [dmk/mklowlevel](https://www.nuget.org/packages/dmk%2Fmklowlevel) | v14.0.1 | Michael Wagner \| DMK E-BUSINE… | MK Lowlevel - Database maintenance commands for TYPO3 CMS |
-| 2026-12-14 14:07:45 | [deviantlab/telegram-error-alert-bundle](https://www.nuget.org/packages/deviantlab%2Ftelegram-error-alert-bundle) | v0.1.1 |  | Symfony bundle that sends critical Monolog errors to Telegram with optional asy… |
-| 2026-12-14 14:14:08 | [kernaris/netopia](https://www.nuget.org/packages/kernaris%2Fnetopia) | v0.0.1 | Kernaris | Hosted NETOPIA Payments API v2 integration for PHP. |
+| 2026-12-14 14:37:07 | [copytop/typo3-crypto-widgets](https://www.nuget.org/packages/copytop%2Ftypo3-crypto-widgets) | v0.1.0 | copy.top | Live crypto widgets from copy.top for TYPO3: the coins top traders are buying,… |
+| 2026-12-14 14:42:27 | [alexandrebulete/ddd-site-bundle](https://www.nuget.org/packages/alexandrebulete%2Fddd-site-bundle) | 1.1.0 | Alexandre Bulete | What a site says about itself (name, tagline, logo, declared fields, texts arou… |
+| 2026-12-14 14:56:13 | [sergeyapavlov/php-fork-join](https://www.nuget.org/packages/sergeyapavlov%2Fphp-fork-join) | v0.1.0 | SergeyAPavlov | Synchronous fork-join for PHP: every task is a separate fork with its own resul… |
+| 2026-12-14 15:01:48 | [ekumanov/flarum-ext-menu-dot](https://www.nuget.org/packages/ekumanov%2Fflarum-ext-menu-dot) | v1.0.0 | ekumanov | Makes the dot on the mobile menu button trustworthy: unread notifications, open… |
+| 2026-12-14 15:05:50 | [rasuvaeff/hongbao](https://www.nuget.org/packages/rasuvaeff%2Fhongbao) | v1.0.0 | Victor Razuvaev | WeChat-style red envelope (hongbao, lucky money) splitter with an exact-sum gua… |
+| 2026-12-14 15:08:23 | [ekumanov/flarum-ext-grouped-notifications](https://www.nuget.org/packages/ekumanov%2Fflarum-ext-grouped-notifications) | v1.0.0 | ekumanov | Shows everyone behind a grouped notification ("Anna, Bob and 3 others liked you… |
+| 2026-12-14 15:12:59 | [klsoft/yii3-swoole](https://www.nuget.org/packages/klsoft%2Fyii3-swoole) | 1.0.0 |  | The package provides the Swoole HTTP server for the Yii3 application |
 
 ## Data source
 
