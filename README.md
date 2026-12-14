@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 01:20 UTC
+## Latest list — 2026-12-14 02:18 UTC
 
-New packages created between 2026-12-14 00:20 UTC and 2026-12-14 01:20 UTC.
+New packages created between 2026-12-14 01:20 UTC and 2026-12-14 02:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T01-20-48-886529Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T02-18-40-126978Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 00:30:49 | [skyraptor/laravel-sitemap-filament-media-library](https://www.nuget.org/packages/skyraptor%2Flaravel-sitemap-filament-media-library) | v0.1.0-beta.3 | Patrick Henninger | Filament Media Library Pro integration for skyraptor/laravel-sitemap. |
-| 2026-12-14 00:44:45 | [gemvc/mesh-aggregator](https://www.nuget.org/packages/gemvc%2Fmesh-aggregator) | 0.1.0 | Ali Khorsandfard | Optional Mesh Aggregator: explicit external ingress onto existing Mesh HTTP and… |
-| 2026-12-14 01:10:05 | [se7enxweb/exp_sso](https://www.nuget.org/packages/se7enxweb%2Fexp_sso) | v1.0.0 | 7x | Exponential Single Sign-On: sign in once on a login site and be signed in on ev… |
-| 2026-12-14 01:16:59 | [justiceroyale1/laravel-webhook-shield](https://www.nuget.org/packages/justiceroyale1%2Flaravel-webhook-shield) | v0.1.0 |  | Self-hosted webhook ingestion, buffering, retries and delivery monitoring for L… |
+| 2026-12-14 01:42:03 | [iboxs/iboxs-bus](https://www.nuget.org/packages/iboxs%2Fiboxs-bus) | 1.0.0 | itlattice |  |
+| 2026-12-14 01:44:17 | [copytop/laravel-copytop](https://www.nuget.org/packages/copytop%2Flaravel-copytop) | v0.1.0 | copy.top | Live crypto data for Laravel from copy.top: what top traders buy and sell on fo… |
+| 2026-12-14 01:46:49 | [ventipay/ventipay-php](https://www.nuget.org/packages/ventipay%2Fventipay-php) | v0.1.0 | Venti | Librería oficial de Venti para PHP |
 
 ## Data source
 
