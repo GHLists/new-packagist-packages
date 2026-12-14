@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-14T03:24:19Z,se7enxweb/exp_share,1.0.0,7x,"Exponential Share: one quiet Share button that opens a grid of sharing actions (copy link, citation, Markdown, native share, email, X, Mastodon, Bluesky, LinkedIn, Facebook, Reddit, Hacker News, Telegram, WhatsApp, QR code, print, GitHub Gist, anonymous pastebins), loaded on demand so page speed is…"
+2026-12-14T03:28:27Z,defectivecode/qrcode,5.0.0,Corey McCormick,A Laravel-first QR code package for PHP.
+2026-12-14T03:38:21Z,ang3/php-etl-engine,v0.1.1,Joanis ROUANET,"Declarative ETL engine normalizing data row by row, with a constant memory footprint"
+2026-12-14T03:39:04Z,ang3/php-etl-normalizer-transformer,v0.1.0,Joanis ROUANET,"The normalizers of ang3/php-normalizer as transformers: options described from their constructors, errors translated into the errors of the engine."
+2026-12-14T03:39:09Z,ang3/php-etl-validator-transformer,v0.1.0,Joanis ROUANET,Validation of the values and rows with any Symfony constraint (symfony/validator).
+2026-12-14T03:57:22Z,pressloom/free-tools,v1.0.0,,"Open-source press release, AP-style, newsroom SEO, and journalist outreach browser utilities from PressLoom."
+2026-12-14T04:09:10Z,daepa/encdec-base32,1.0.0,Mustafa Talaeezadeh Khouzani,Base-32 encoding and decoding
