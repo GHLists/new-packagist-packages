@@ -15,19 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 05:21 UTC
+## Latest list — 2026-12-14 06:20 UTC
 
-New packages created between 2026-12-14 04:21 UTC and 2026-12-14 05:21 UTC.
+New packages created between 2026-12-14 05:21 UTC and 2026-12-14 06:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T05-21-35-202355Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T06-20-47-551856Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 04:43:59 | [nowo-tech/join-link-kit-bundle](https://www.nuget.org/packages/nowo-tech%2Fjoin-link-kit-bundle) | v0.1.0 | Héctor Franco Aceituno; Nowo.… | Join links for Symfony: share a link, people join a host resource (a plan, a gr… |
-| 2026-12-14 04:47:41 | [beebmx/kirby-storage](https://www.nuget.org/packages/beebmx%2Fkirby-storage) | 1.0.2 | Fernando Gutierrez | Store the content and files of your Kirby site in any filesystem: local, Amazon… |
-| 2026-12-14 04:48:32 | [tojike/workerman-kcp-gateway](https://www.nuget.org/packages/tojike%2Fworkerman-kcp-gateway) | v1.0.0 | tojike | Distributed Register + KcpGateway + BusinessWorker framework built on tojike/wo… |
-| 2026-12-14 05:15:11 | [cambrixapi/podcast-data](https://www.nuget.org/packages/cambrixapi%2Fpodcast-data) | v1.0.0 | CambrixAPI | Official PodcastDataAPI client for PHP: podcast and episode metadata, transcrip… |
-| 2026-12-14 05:19:40 | [wordpress.premium/searchwp](https://www.nuget.org/packages/wordpress.premium%2Fsearchwp) | 9.9.9 |  | SearchWP |
+| 2026-12-14 05:25:47 | [se7enxweb/exp_typography](https://www.nuget.org/packages/se7enxweb%2Fexp_typography) | 1.0.0 | 7x | Exponential Typography: language-aware curly quotes, apostrophes, primes, en/em… |
+| 2026-12-14 05:33:06 | [schachbulle/contao-schachligen-bundle](https://www.nuget.org/packages/schachbulle%2Fcontao-schachligen-bundle) | 0.1.0 | Frank Hoppe | Verwaltet Schach-Mannschaftsmeisterschaften: Wettbewerbe mit beliebig verschach… |
+| 2026-12-14 05:36:46 | [se7enxweb/exp_richtext_inject](https://www.nuget.org/packages/se7enxweb%2Fexp_richtext_inject) | 1.0.0 | 7x | Exponential Rich Text Inject: place blocks (newsletter sign-up, related article… |
+| 2026-12-14 05:41:13 | [logtakes/logtakes-php](https://www.nuget.org/packages/logtakes%2Flogtakes-php) | v0.1.0 |  | Report standalone PHP exceptions to Logtakes. |
+| 2026-12-14 05:45:12 | [diarsa/laravel-go-pdf](https://www.nuget.org/packages/diarsa%2Flaravel-go-pdf) | v0.1.0 |  | Native Go PDF engine and Laravel integration with incremental table rendering |
+| 2026-12-14 05:49:53 | [alnaggar/laravel-translatable-model-data-bridge](https://www.nuget.org/packages/alnaggar%2Flaravel-translatable-model-data-bridge) | v1.0.0 | Ahmad Muhammad Rashad | Discover translatable fields in Eloquent data object casts for Laravel Translat… |
+| 2026-12-14 05:58:43 | [se7enxweb/exp_announcement_banner](https://www.nuget.org/packages/se7enxweb%2Fexp_announcement_banner) | 1.0.0 | 7x | Exponential Announcement Banner: site-wide notices published as content, schedu… |
+| 2026-12-14 06:08:38 | [logtakes/logtakes-laravel](https://www.nuget.org/packages/logtakes%2Flogtakes-laravel) | v0.1.0 |  | Report Laravel exceptions to Logtakes with source locations and privacy-aware c… |
+| 2026-12-14 06:09:14 | [se7enxweb/exp_video_facade](https://www.nuget.org/packages/se7enxweb%2Fexp_video_facade) | 1.0.0 | 7x | Exponential Video Facade: click-to-load YouTube and Vimeo videos. A local poste… |
+| 2026-12-14 06:11:46 | [adachsoft/model-pricing-tool](https://www.nuget.org/packages/adachsoft%2Fmodel-pricing-tool) | v0.1.0 | Arkadiusz Adach | AI tools for listing model prices and estimating usage costs. |
 
 ## Data source
 

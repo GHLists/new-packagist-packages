@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-14T05:25:47Z,se7enxweb/exp_typography,1.0.0,7x,"Exponential Typography: language-aware curly quotes, apostrophes, primes, en/em dashes and ellipses for Exponential content, as a publish workflow event, a template operator and a command line converter with dry run and diff report."
+2026-12-14T05:33:06Z,schachbulle/contao-schachligen-bundle,0.1.0,Frank Hoppe,"Verwaltet Schach-Mannschaftsmeisterschaften: Wettbewerbe mit beliebig verschachtelten Ligen und Staffeln, Mannschaften, Meldelisten und Ergebnissen. Ein Frontend-Modul gibt Tabellen, Kreuztabellen, Spielpläne, Einzelergebnisse und Spielerstatistiken aller Staffeln aus."
+2026-12-14T05:36:46Z,se7enxweb/exp_richtext_inject,1.0.0,7x,"Exponential Rich Text Inject: place blocks (newsletter sign-up, related articles, ad slots, any rendered template) between the paragraphs of rich text at the template level, safely with DOM, without editors touching the body."
+2026-12-14T05:41:13Z,logtakes/logtakes-php,v0.1.0,,Report standalone PHP exceptions to Logtakes.
+2026-12-14T05:45:12Z,diarsa/laravel-go-pdf,v0.1.0,,Native Go PDF engine and Laravel integration with incremental table rendering
+2026-12-14T05:49:53Z,alnaggar/laravel-translatable-model-data-bridge,v1.0.0,Ahmad Muhammad Rashad,Discover translatable fields in Eloquent data object casts for Laravel Translatable Model.
+2026-12-14T05:58:43Z,se7enxweb/exp_announcement_banner,1.0.0,7x,"Exponential Announcement Banner: site-wide notices published as content, scheduled, by severity (information, warning, critical), per siteaccess or subtree, with an optional link and visitor dismissal that comes back when the banner is edited. Cache-friendly (a small cached JSON list), accessible,…"
+2026-12-14T06:08:38Z,logtakes/logtakes-laravel,v0.1.0,,Report Laravel exceptions to Logtakes with source locations and privacy-aware context.
+2026-12-14T06:09:14Z,se7enxweb/exp_video_facade,1.0.0,7x,"Exponential Video Facade: click-to-load YouTube and Vimeo videos. A local poster and a play button instead of the player, which loads only when the visitor presses play. Rich text custom tag, template operators, URL parser."
+2026-12-14T06:11:46Z,adachsoft/model-pricing-tool,v0.1.0,Arkadiusz Adach,AI tools for listing model prices and estimating usage costs.
