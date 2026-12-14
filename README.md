@@ -15,21 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 04:21 UTC
+## Latest list — 2026-12-14 05:21 UTC
 
-New packages created between 2026-12-14 03:21 UTC and 2026-12-14 04:21 UTC.
+New packages created between 2026-12-14 04:21 UTC and 2026-12-14 05:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T04-21-46-702893Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T05-21-35-202355Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 03:24:19 | [se7enxweb/exp_share](https://www.nuget.org/packages/se7enxweb%2Fexp_share) | 1.0.0 | 7x | Exponential Share: one quiet Share button that opens a grid of sharing actions… |
-| 2026-12-14 03:28:27 | [defectivecode/qrcode](https://www.nuget.org/packages/defectivecode%2Fqrcode) | 5.0.0 | Corey McCormick | A Laravel-first QR code package for PHP. |
-| 2026-12-14 03:38:21 | [ang3/php-etl-engine](https://www.nuget.org/packages/ang3%2Fphp-etl-engine) | v0.1.1 | Joanis ROUANET | Declarative ETL engine normalizing data row by row, with a constant memory foot… |
-| 2026-12-14 03:39:04 | [ang3/php-etl-normalizer-transformer](https://www.nuget.org/packages/ang3%2Fphp-etl-normalizer-transformer) | v0.1.0 | Joanis ROUANET | The normalizers of ang3/php-normalizer as transformers: options described from… |
-| 2026-12-14 03:39:09 | [ang3/php-etl-validator-transformer](https://www.nuget.org/packages/ang3%2Fphp-etl-validator-transformer) | v0.1.0 | Joanis ROUANET | Validation of the values and rows with any Symfony constraint (symfony/validato… |
-| 2026-12-14 03:57:22 | [pressloom/free-tools](https://www.nuget.org/packages/pressloom%2Ffree-tools) | v1.0.0 |  | Open-source press release, AP-style, newsroom SEO, and journalist outreach brow… |
-| 2026-12-14 04:09:10 | [daepa/encdec-base32](https://www.nuget.org/packages/daepa%2Fencdec-base32) | 1.0.0 | Mustafa Talaeezadeh Khouzani | Base-32 encoding and decoding |
+| 2026-12-14 04:43:59 | [nowo-tech/join-link-kit-bundle](https://www.nuget.org/packages/nowo-tech%2Fjoin-link-kit-bundle) | v0.1.0 | Héctor Franco Aceituno; Nowo.… | Join links for Symfony: share a link, people join a host resource (a plan, a gr… |
+| 2026-12-14 04:47:41 | [beebmx/kirby-storage](https://www.nuget.org/packages/beebmx%2Fkirby-storage) | 1.0.2 | Fernando Gutierrez | Store the content and files of your Kirby site in any filesystem: local, Amazon… |
+| 2026-12-14 04:48:32 | [tojike/workerman-kcp-gateway](https://www.nuget.org/packages/tojike%2Fworkerman-kcp-gateway) | v1.0.0 | tojike | Distributed Register + KcpGateway + BusinessWorker framework built on tojike/wo… |
+| 2026-12-14 05:15:11 | [cambrixapi/podcast-data](https://www.nuget.org/packages/cambrixapi%2Fpodcast-data) | v1.0.0 | CambrixAPI | Official PodcastDataAPI client for PHP: podcast and episode metadata, transcrip… |
+| 2026-12-14 05:19:40 | [wordpress.premium/searchwp](https://www.nuget.org/packages/wordpress.premium%2Fsearchwp) | 9.9.9 |  | SearchWP |
 
 ## Data source
 
