@@ -15,23 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 11:23 UTC
+## Latest list — 2026-12-14 12:20 UTC
 
-New packages created between 2026-12-14 10:21 UTC and 2026-12-14 11:23 UTC.
+New packages created between 2026-12-14 11:23 UTC and 2026-12-14 12:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T11-23-26-563411Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T12-20-57-661404Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 10:22:47 | [se7enxweb/exp-file-mailer-bundle](https://www.nuget.org/packages/se7enxweb%2Fexp-file-mailer-bundle) | 1.0.0 | 7x | A file:// Symfony Mailer transport for Exponential Platform dev and staging sit… |
-| 2026-12-14 10:24:41 | [violet88/silverstripe-cookiepolicy](https://www.nuget.org/packages/violet88%2Fsilverstripe-cookiepolicy) | v5.0.0 |  | A module to add a cookie policy to your SilverStripe website |
-| 2026-12-14 10:30:41 | [se7enxweb/exp-image-variations-bundle](https://www.nuget.org/packages/se7enxweb%2Fexp-image-variations-bundle) | 1.0.0 | 7x | Responsive images for Exponential Platform: exact-size image variations (scale_… |
-| 2026-12-14 10:34:45 | [se7enxweb/exp-solr-index-extras-bundle](https://www.nuget.org/packages/se7enxweb%2Fexp-solr-index-extras-bundle) | 1.0.0 | 7x | Extra Solr index fields for Exponential Platform (ancestor names, related and r… |
-| 2026-12-14 10:40:34 | [vagabit/subset-bundle](https://www.nuget.org/packages/vagabit%2Fsubset-bundle) | 1.0.0 |  | Export a dependency-complete SQL fixture dump from selected Doctrine entities. |
-| 2026-12-14 10:42:36 | [lapis/marketing](https://www.nuget.org/packages/lapis%2Fmarketing) | v1.0.0 |  | GA4, GTM, Google Ads, Meta/TikTok/LinkedIn/X/Pinterest pixels, Clarity, Hotjar,… |
-| 2026-12-14 10:48:11 | [se7enxweb/exp-richtext-field-toolbar-bundle](https://www.nuget.org/packages/se7enxweb%2Fexp-richtext-field-toolbar-bundle) | 1.0.0 | 7x | Per-field RichText limits for Exponential Platform: give each RichText field de… |
-| 2026-12-14 11:05:47 | [polymorfa/sdk](https://www.nuget.org/packages/polymorfa%2Fsdk) | v0.1.0 |  | Polymorfa server SDK for PHP |
-| 2026-12-14 11:22:38 | [adachsoft/mailbox-internal](https://www.nuget.org/packages/adachsoft%2Fmailbox-internal) | v0.1.0 | Arkadiusz Adach | Local-only internal mail delivery for AdachSoft mailboxes. |
+| 2026-12-14 11:24:23 | [adachsoft/mailbox-tool](https://www.nuget.org/packages/adachsoft%2Fmailbox-tool) | v0.1.0 | Arkadiusz Adach | A PHP library for exposing mailbox operations through AI tool calls. |
+| 2026-12-14 11:35:04 | [silarhi/time-bundle](https://www.nuget.org/packages/silarhi%2Ftime-bundle) | v0.1.0 | Guillaume Sainthillier | Time zones for Symfony apps: UTC for storage and machines, one app zone for the… |
+| 2026-12-14 11:59:45 | [violet88/silverstripe-elastica](https://www.nuget.org/packages/violet88%2Fsilverstripe-elastica) | v6.0.0 |  | Module for Silverstripe to use Elastic Search |
 
 ## Data source
 
