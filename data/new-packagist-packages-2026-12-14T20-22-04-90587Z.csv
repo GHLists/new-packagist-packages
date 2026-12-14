@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-14T19:22:31Z,usenadia/usenadia-php,v0.1.0,UseNadia,"PHP SDK for the UseNadia public API: schedule posts, manage channels and workspaces, connect channels without a UI, verify webhooks. No dependency."
+2026-12-14T19:22:55Z,nubos/starterkit,v1.93.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-14T19:27:56Z,se7enxweb/exp_proxy_purge,1.0.0,7x,"Exponential Proxy Purge: when content changes, purge the pages that show it from Varnish, nginx, any HTTP purge API and Cloudflare, with the kernel's own purge tags, batched per request, queued to a cron part when large, with retries, a log, console commands and an admin status page."
+2026-12-14T19:28:37Z,actuallytracking/laravel,v1.0.0,Actually Tracking,"Send events, profiles, revenue and groups from your Laravel app to Actually Tracking."
+2026-12-14T19:35:43Z,cpt-treeds/seat-indy,0.0.1,,Industry planning and material calculator for EVE Online SEAT
+2026-12-14T20:03:03Z,metsoft/magento2-bot-challenge,v0.1.1,Joe Metcalfe,N/A
+2026-12-14T20:08:39Z,n1ce2k/nexor-account,v0.1.0,n1ce,"Модуль «Личный кабинет» для NEXOR CMS: регистрация и вход на сайте, профиль, заказы покупателя."
