@@ -15,19 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 09:21 UTC
+## Latest list — 2026-12-14 10:21 UTC
 
-New packages created between 2026-12-14 08:20 UTC and 2026-12-14 09:21 UTC.
+New packages created between 2026-12-14 09:21 UTC and 2026-12-14 10:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T09-21-07-90106Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T10-21-28-916891Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 08:34:09 | [smartteachcn/flarum-style-manager](https://www.nuget.org/packages/smartteachcn%2Fflarum-style-manager) | v0.1.0 | SmartTeachCN; unDefFtr | Edit, reorder and share CSS and Less styles for the forum and admin panel. |
-| 2026-12-14 08:36:58 | [adachsoft/secrets-keeper-sink-site-settings](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-sink-site-settings) | v0.1.1 | Arkadiusz Adach | A Secrets Keeper sink for writing and removing secrets through a remote Site Se… |
-| 2026-12-14 08:57:47 | [magento/magento-zf-filter](https://www.nuget.org/packages/magento%2Fmagento-zf-filter) | 1.0.0 |  | Programmatically filter and normalize data and files |
-| 2026-12-14 09:00:23 | [quochao5622/laravel-validation-vn](https://www.nuget.org/packages/quochao5622%2Flaravel-validation-vn) | v2.0.0 | quochao5622; Vuong Xuong Minh | Laravel validation rules for Vietnam-specific data: mobile, land line, ID numbe… |
-| 2026-12-14 09:10:09 | [taketool/siteforms](https://www.nuget.org/packages/taketool%2Fsiteforms) | 1.0.0 | Martin Keller | Stores EXT:form database forms on the root page of their site, prefixes form id… |
+| 2026-12-14 09:36:18 | [m02xime/laravel-mcp-list-changed](https://www.nuget.org/packages/m02xime%2Flaravel-mcp-list-changed) | v1.0.0 | Maxime | Stream MCP list changed notifications (tools, prompts, resources) from Laravel… |
+| 2026-12-14 09:41:04 | [se7enxweb/exp_find_relevance](https://www.nuget.org/packages/se7enxweb%2Fexp_find_relevance) | 1.0.0 | 7x | Exponential Find Relevance: named relevance profiles for ezfind (Solr) searches… |
+| 2026-12-14 09:45:47 | [se7enxweb/exp_find_index_extras](https://www.nuget.org/packages/se7enxweb%2Fexp_find_index_extras) | 1.0.0 | 7x | Exponential Find Index Extras: ready index-time plugins for ezfind (ancestor na… |
+| 2026-12-14 09:48:26 | [se7enxweb/exp_image_filters](https://www.nuget.org/packages/se7enxweb%2Fexp_image_filters) | 1.0.0 | 7x | Exponential image alias filters for exact sizes: fill to an exact size around t… |
+| 2026-12-14 09:55:54 | [smsbayim/smsbayim-php](https://www.nuget.org/packages/smsbayim%2Fsmsbayim-php) | v0.1.0 | SMSBayim | SMSBayim REST API v1 için resmi PHP istemcisi: SMS gönderimi, gönderim durumu,… |
+| 2026-12-14 09:57:34 | [reflys/api-php](https://www.nuget.org/packages/reflys%2Fapi-php) | v0.4.0 | Reflys | Official PHP client for the Reflys API v1 (contacts, conversations, WhatsApp me… |
+| 2026-12-14 10:03:43 | [enabel/feedback-bundle](https://www.nuget.org/packages/enabel%2Ffeedback-bundle) | v0.1.0 | Damien LAGAE | Feedback widget for Enabel Symfony applications: a same-origin controller relay… |
+| 2026-12-14 10:09:39 | [se7enxweb/exp-response-headers-bundle](https://www.nuget.org/packages/se7enxweb%2Fexp-response-headers-bundle) | 1.0.0 | 7x | One place for the HTTP response headers of an Exponential Platform site: YAML h… |
 
 ## Data source
 
