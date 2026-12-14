@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-14T00:30:49Z,skyraptor/laravel-sitemap-filament-media-library,v0.1.0-beta.3,Patrick Henninger,Filament Media Library Pro integration for skyraptor/laravel-sitemap.
+2026-12-14T00:44:45Z,gemvc/mesh-aggregator,0.1.0,Ali Khorsandfard,Optional Mesh Aggregator: explicit external ingress onto existing Mesh HTTP and user delegation. Not a second identity system or registry.
+2026-12-14T01:10:05Z,se7enxweb/exp_sso,v1.0.0,7x,"Exponential Single Sign-On: sign in once on a login site and be signed in on every site of the group. Shared sessions on one parent domain, signed single-use token handoff across domains, silent sign-in, sign-out everywhere, and user accounts kept in step (shared tables, syndication or signed hive…"
+2026-12-14T01:16:59Z,justiceroyale1/laravel-webhook-shield,v0.1.0,,"Self-hosted webhook ingestion, buffering, retries and delivery monitoring for Laravel."

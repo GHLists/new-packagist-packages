@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 00:20 UTC
+## Latest list — 2026-12-14 01:20 UTC
 
-New packages created between 2026-12-13 23:20 UTC and 2026-12-14 00:20 UTC.
+New packages created between 2026-12-14 00:20 UTC and 2026-12-14 01:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T00-20-54-669532Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T01-20-48-886529Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-13 23:22:51 | [tradinglookup/tradinglookup-php](https://www.nuget.org/packages/tradinglookup%2Ftradinglookup-php) | v0.1.0 | TradingLookup | Zero-dependency read-only PHP client for TradingLookup CC BY 4.0 open financial… |
-| 2026-12-13 23:29:07 | [gemvc/mesh-auth-gemvc](https://www.nuget.org/packages/gemvc%2Fmesh-auth-gemvc) | 0.1.0 | Ali Khorsandfard | Optional adapter from GEMVC JWT authentication to Mesh VerifiedUserContext. Not… |
-| 2026-12-14 00:07:17 | [se7enxweb/expformmail](https://www.nuget.org/packages/se7enxweb%2Fexpformmail) | v1.0.0 | 7x | Information collection mail routing for Exponential: send each form submission… |
-| 2026-12-14 00:10:25 | [plumberphp/rabbitmq](https://www.nuget.org/packages/plumberphp%2Frabbitmq) | v0.8.1 | Nandor Dudas | RabbitMQ for Plumber PHP: background jobs with retries and a failed queue, and… |
-| 2026-12-14 00:10:25 | [plumberphp/redis](https://www.nuget.org/packages/plumberphp%2Fredis) | v0.8.1 | Nandor Dudas | Redis for Plumber PHP: a PSR-16 cache, a reliable job queue and a key-value sto… |
+| 2026-12-14 00:30:49 | [skyraptor/laravel-sitemap-filament-media-library](https://www.nuget.org/packages/skyraptor%2Flaravel-sitemap-filament-media-library) | v0.1.0-beta.3 | Patrick Henninger | Filament Media Library Pro integration for skyraptor/laravel-sitemap. |
+| 2026-12-14 00:44:45 | [gemvc/mesh-aggregator](https://www.nuget.org/packages/gemvc%2Fmesh-aggregator) | 0.1.0 | Ali Khorsandfard | Optional Mesh Aggregator: explicit external ingress onto existing Mesh HTTP and… |
+| 2026-12-14 01:10:05 | [se7enxweb/exp_sso](https://www.nuget.org/packages/se7enxweb%2Fexp_sso) | v1.0.0 | 7x | Exponential Single Sign-On: sign in once on a login site and be signed in on ev… |
+| 2026-12-14 01:16:59 | [justiceroyale1/laravel-webhook-shield](https://www.nuget.org/packages/justiceroyale1%2Flaravel-webhook-shield) | v0.1.0 |  | Self-hosted webhook ingestion, buffering, retries and delivery monitoring for L… |
 
 ## Data source
 
