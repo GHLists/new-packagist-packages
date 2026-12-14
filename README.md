@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 22:22 UTC
+## Latest list — 2026-12-14 23:20 UTC
 
-New packages created between 2026-12-14 21:23 UTC and 2026-12-14 22:22 UTC.
+New packages created between 2026-12-14 22:22 UTC and 2026-12-14 23:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T22-22-43-940567Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T23-20-58-183633Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 21:30:14 | [wyrihaximus/react-pace](https://www.nuget.org/packages/wyrihaximus%2Freact-pace) | 1.0.0 |  | ⏳ Pace long loops so they don't block the ReactPHP event loop |
-| 2026-12-14 22:02:02 | [asciito/wordpress-vite](https://www.nuget.org/packages/asciito%2Fwordpress-vite) | v0.1.0 | Ayax Córdova | Vite for WordPress themes and plugins: HMR through a hot file in development, a… |
-| 2026-12-14 22:10:37 | [skyraptor/laravel-sitemap-spatie-settings](https://www.nuget.org/packages/skyraptor%2Flaravel-sitemap-spatie-settings) | v0.1.0 | Patrick Henninger | Spatie Laravel Settings integration for Laravel Sitemap |
+| 2026-12-14 22:23:46 | [vinojcardoza/minilm-php](https://www.nuget.org/packages/vinojcardoza%2Fminilm-php) | v0.1.0 | Vinoj Cardoza | Pure-PHP implementation of the all-MiniLM-L6-v2 sentence embedding model |
+| 2026-12-14 22:41:35 | [duonet-work/duodb](https://www.nuget.org/packages/duonet-work%2Fduodb) | v1.1.0 |  | A single-call PHP 8.0+ MySQLi database controller. |
 
 ## Data source
 
