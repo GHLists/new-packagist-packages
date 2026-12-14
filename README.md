@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 17:20 UTC
+## Latest list — 2026-12-14 18:19 UTC
 
-New packages created between 2026-12-14 16:19 UTC and 2026-12-14 17:20 UTC.
+New packages created between 2026-12-14 17:20 UTC and 2026-12-14 18:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T17-20-35-361796Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T18-19-34-831315Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 16:47:57 | [joelbutcher/billing](https://www.nuget.org/packages/joelbutcher%2Fbilling) | v0.1.0 |  | Framework-agnostic, event-sourced billing and payment orchestration core (a Lar… |
-| 2026-12-14 16:48:07 | [tarostarot/craft-taros-tarot](https://www.nuget.org/packages/tarostarot%2Fcraft-taros-tarot) | 1.0.0 | Taro Schenker | Offline 78-card Rider-Waite-Smith daily tarot card & three-card spread Twig wid… |
-| 2026-12-14 17:08:01 | [alibabacloud/workorder-20210510](https://www.nuget.org/packages/alibabacloud%2Fworkorder-20210510) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud Workorder (20210510) SDK Library for PHP |
+| 2026-12-14 17:32:00 | [klsoft/yii3-doctrine-app](https://www.nuget.org/packages/klsoft%2Fyii3-doctrine-app) | 1.0.0 |  | A Yii3 web application template that uses the Doctrine ORM |
+| 2026-12-14 18:08:47 | [ceresaconsultoria/sdk-php-melhorenvio](https://www.nuget.org/packages/ceresaconsultoria%2Fsdk-php-melhorenvio) | v1.0.0 | Vinícius Tessmann; Weslley | SDK PHP das Apis da Melhor Envio |
+| 2026-12-14 18:09:14 | [yagnang-vyas/laravel-query-budget](https://www.nuget.org/packages/yagnang-vyas%2Flaravel-query-budget) | v0.1.0 | Yagnang Vyas | Query budgets for Laravel: assert query counts, duplicates and N+1 patterns in… |
+| 2026-12-14 18:15:12 | [shish/phpstan-psr16-cache-key](https://www.nuget.org/packages/shish%2Fphpstan-psr16-cache-key) | v0.0.0 | Shish | PHPStan rules which check that PSR-16 cache keys are valid |
 
 ## Data source
 

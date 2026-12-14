@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-14T17:32:00Z,klsoft/yii3-doctrine-app,1.0.0,,A Yii3 web application template that uses the Doctrine ORM
+2026-12-14T18:08:47Z,ceresaconsultoria/sdk-php-melhorenvio,v1.0.0,Vinícius Tessmann; Weslley,SDK PHP das Apis da Melhor Envio
+2026-12-14T18:09:14Z,yagnang-vyas/laravel-query-budget,v0.1.0,Yagnang Vyas,"Query budgets for Laravel: assert query counts, duplicates and N+1 patterns in tests and enforce per-route budgets in local and CI environments."
+2026-12-14T18:15:12Z,shish/phpstan-psr16-cache-key,v0.0.0,Shish,PHPStan rules which check that PSR-16 cache keys are valid
