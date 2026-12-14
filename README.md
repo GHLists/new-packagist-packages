@@ -15,22 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 10:21 UTC
+## Latest list — 2026-12-14 11:23 UTC
 
-New packages created between 2026-12-14 09:21 UTC and 2026-12-14 10:21 UTC.
+New packages created between 2026-12-14 10:21 UTC and 2026-12-14 11:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T10-21-28-916891Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T11-23-26-563411Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 09:36:18 | [m02xime/laravel-mcp-list-changed](https://www.nuget.org/packages/m02xime%2Flaravel-mcp-list-changed) | v1.0.0 | Maxime | Stream MCP list changed notifications (tools, prompts, resources) from Laravel… |
-| 2026-12-14 09:41:04 | [se7enxweb/exp_find_relevance](https://www.nuget.org/packages/se7enxweb%2Fexp_find_relevance) | 1.0.0 | 7x | Exponential Find Relevance: named relevance profiles for ezfind (Solr) searches… |
-| 2026-12-14 09:45:47 | [se7enxweb/exp_find_index_extras](https://www.nuget.org/packages/se7enxweb%2Fexp_find_index_extras) | 1.0.0 | 7x | Exponential Find Index Extras: ready index-time plugins for ezfind (ancestor na… |
-| 2026-12-14 09:48:26 | [se7enxweb/exp_image_filters](https://www.nuget.org/packages/se7enxweb%2Fexp_image_filters) | 1.0.0 | 7x | Exponential image alias filters for exact sizes: fill to an exact size around t… |
-| 2026-12-14 09:55:54 | [smsbayim/smsbayim-php](https://www.nuget.org/packages/smsbayim%2Fsmsbayim-php) | v0.1.0 | SMSBayim | SMSBayim REST API v1 için resmi PHP istemcisi: SMS gönderimi, gönderim durumu,… |
-| 2026-12-14 09:57:34 | [reflys/api-php](https://www.nuget.org/packages/reflys%2Fapi-php) | v0.4.0 | Reflys | Official PHP client for the Reflys API v1 (contacts, conversations, WhatsApp me… |
-| 2026-12-14 10:03:43 | [enabel/feedback-bundle](https://www.nuget.org/packages/enabel%2Ffeedback-bundle) | v0.1.0 | Damien LAGAE | Feedback widget for Enabel Symfony applications: a same-origin controller relay… |
-| 2026-12-14 10:09:39 | [se7enxweb/exp-response-headers-bundle](https://www.nuget.org/packages/se7enxweb%2Fexp-response-headers-bundle) | 1.0.0 | 7x | One place for the HTTP response headers of an Exponential Platform site: YAML h… |
+| 2026-12-14 10:22:47 | [se7enxweb/exp-file-mailer-bundle](https://www.nuget.org/packages/se7enxweb%2Fexp-file-mailer-bundle) | 1.0.0 | 7x | A file:// Symfony Mailer transport for Exponential Platform dev and staging sit… |
+| 2026-12-14 10:24:41 | [violet88/silverstripe-cookiepolicy](https://www.nuget.org/packages/violet88%2Fsilverstripe-cookiepolicy) | v5.0.0 |  | A module to add a cookie policy to your SilverStripe website |
+| 2026-12-14 10:30:41 | [se7enxweb/exp-image-variations-bundle](https://www.nuget.org/packages/se7enxweb%2Fexp-image-variations-bundle) | 1.0.0 | 7x | Responsive images for Exponential Platform: exact-size image variations (scale_… |
+| 2026-12-14 10:34:45 | [se7enxweb/exp-solr-index-extras-bundle](https://www.nuget.org/packages/se7enxweb%2Fexp-solr-index-extras-bundle) | 1.0.0 | 7x | Extra Solr index fields for Exponential Platform (ancestor names, related and r… |
+| 2026-12-14 10:40:34 | [vagabit/subset-bundle](https://www.nuget.org/packages/vagabit%2Fsubset-bundle) | 1.0.0 |  | Export a dependency-complete SQL fixture dump from selected Doctrine entities. |
+| 2026-12-14 10:42:36 | [lapis/marketing](https://www.nuget.org/packages/lapis%2Fmarketing) | v1.0.0 |  | GA4, GTM, Google Ads, Meta/TikTok/LinkedIn/X/Pinterest pixels, Clarity, Hotjar,… |
+| 2026-12-14 10:48:11 | [se7enxweb/exp-richtext-field-toolbar-bundle](https://www.nuget.org/packages/se7enxweb%2Fexp-richtext-field-toolbar-bundle) | 1.0.0 | 7x | Per-field RichText limits for Exponential Platform: give each RichText field de… |
+| 2026-12-14 11:05:47 | [polymorfa/sdk](https://www.nuget.org/packages/polymorfa%2Fsdk) | v0.1.0 |  | Polymorfa server SDK for PHP |
+| 2026-12-14 11:22:38 | [adachsoft/mailbox-internal](https://www.nuget.org/packages/adachsoft%2Fmailbox-internal) | v0.1.0 | Arkadiusz Adach | Local-only internal mail delivery for AdachSoft mailboxes. |
 
 ## Data source
 
