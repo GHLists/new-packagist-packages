@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-14T13:19:30Z,xqkeji/xq-res-rows,v1.0.1,xqkeji.cn,多行选择控件xq-rows的前端js、css资源包：一条隐藏域装下整张表，页面上是只读小表格加弹窗编辑，UI基于Bootstrap5，不依赖Jquery库文件和Vue、React等框架技术的PHP的Composer包。
+2026-12-14T13:22:29Z,moveissimonetti/sped-da,v1.2.0,Roberto L. Machado; Comunidade NFePHP,sped-da contêm as classes para criação dos documentos auxiliares referidos no projeto Sped.
+2026-12-14T13:46:09Z,sendmq/laravel,v0.1.0,,"SendMQ HTTP jobs, webhooks and schedules for Laravel"
+2026-12-14T13:47:20Z,dream1/efaktura-connector,v0.2.2,DreaM1,Framework-independent Peppol and SAPI e-invoice connector with an optional Laravel bridge.
+2026-12-14T13:58:26Z,dmk/mklowlevel,v14.0.1,Michael Wagner | DMK E-BUSINESS GmbH,MK Lowlevel - Database maintenance commands for TYPO3 CMS
+2026-12-14T14:07:45Z,deviantlab/telegram-error-alert-bundle,v0.1.1,,Symfony bundle that sends critical Monolog errors to Telegram with optional asynchronous delivery through Symfony Messenger.
+2026-12-14T14:14:08Z,kernaris/netopia,v0.0.1,Kernaris,Hosted NETOPIA Payments API v2 integration for PHP.
