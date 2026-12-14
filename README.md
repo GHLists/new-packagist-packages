@@ -15,18 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 07:21 UTC
+## Latest list — 2026-12-14 08:20 UTC
 
-New packages created between 2026-12-14 06:20 UTC and 2026-12-14 07:21 UTC.
+New packages created between 2026-12-14 07:21 UTC and 2026-12-14 08:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T07-21-44-628488Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T08-20-22-908452Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 06:24:14 | [diarsa/laravel-native-pdf](https://www.nuget.org/packages/diarsa%2Flaravel-native-pdf) | v0.1.0 | Bayu Diarsa | Fast, memory-efficient PDF generation for Laravel with a native Rust renderer (… |
-| 2026-12-14 06:58:16 | [se7enxweb/exp_attribute_validation](https://www.nuget.org/packages/se7enxweb%2Fexp_attribute_validation) | 1.0.0 | 7x | Exponential Attribute Validation: extra validation rules for the fields of exis… |
-| 2026-12-14 07:00:58 | [se7enxweb/exp_attribute_tools](https://www.nuget.org/packages/se7enxweb%2Fexp_attribute_tools) | 1.0.0 | 7x | Exponential Attribute Tools: console commands to change content classes on a li… |
-| 2026-12-14 07:04:15 | [se7enxweb/exp_content_archive](https://www.nuget.org/packages/se7enxweb%2Fexp_content_archive) | 1.0.0 | 7x | Exponential Content Archive: rule sets that move old content out of live sectio… |
+| 2026-12-14 07:30:40 | [tcgunel/yengec](https://www.nuget.org/packages/tcgunel%2Fyengec) | v0.1.0 | Tolga Can Günel | PHP client for the Yengeç Developer API (yengec.co): products, stock, orders, c… |
+| 2026-12-14 07:32:34 | [beeralex/beeralex.apiship](https://www.nuget.org/packages/beeralex%2Fbeeralex.apiship) | v1.0.0 | Alexandr Belotsitsko | My apiship integration Bitrix module |
+| 2026-12-14 07:34:12 | [rupirate/embassy](https://www.nuget.org/packages/rupirate%2Fembassy) | v0.5.0 |  | Serve Laravel pages to humans and AI agents from one source: Inertia/Blade/Live… |
+| 2026-12-14 07:39:24 | [klsoft/yii3-swoole](https://www.nuget.org/packages/klsoft%2Fyii3-swoole) | 1.0.0 |  | The package provides the Swoole HTTP server for the Yii3 application |
+| 2026-12-14 07:56:22 | [digiemp/laravel-boost-command-code](https://www.nuget.org/packages/digiemp%2Flaravel-boost-command-code) | v1.0.0 |  | Command Code agent for Laravel Boost. |
+| 2026-12-14 08:05:18 | [coolsam/filament-chatter](https://www.nuget.org/packages/coolsam%2Ffilament-chatter) | v1.0.0 | Sam Maosa | Odoo-style chatter for Filament: messages, notes, followers, field tracking, ac… |
 
 ## Data source
 

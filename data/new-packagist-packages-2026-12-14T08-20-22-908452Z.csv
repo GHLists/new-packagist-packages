@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-14T07:30:40Z,tcgunel/yengec,v0.1.0,Tolga Can Günel,"PHP client for the Yengeç Developer API (yengec.co): products, stock, orders, customers, e-invoices, cargo, reports, tags, warehouses and categories."
+2026-12-14T07:32:34Z,beeralex/beeralex.apiship,v1.0.0,Alexandr Belotsitsko,My apiship integration Bitrix module
+2026-12-14T07:34:12Z,rupirate/embassy,v0.5.0,,"Serve Laravel pages to humans and AI agents from one source: Inertia/Blade/Livewire/JSON for humans, semantic HTML/markdown with signed one-time form actions so agents can interact, not just read."
+2026-12-14T07:39:24Z,klsoft/yii3-swoole,1.0.0,,The package provides the Swoole HTTP server for the Yii3 application
+2026-12-14T07:56:22Z,digiemp/laravel-boost-command-code,v1.0.0,,Command Code agent for Laravel Boost.
+2026-12-14T08:05:18Z,coolsam/filament-chatter,v1.0.0,Sam Maosa,"Odoo-style chatter for Filament: messages, notes, followers, field tracking, activities, and files on a record."
