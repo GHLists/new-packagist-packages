@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-13T23:22:51Z,tradinglookup/tradinglookup-php,v0.1.0,TradingLookup,"Zero-dependency read-only PHP client for TradingLookup CC BY 4.0 open financial datasets (prop firms, retail CFD loss rates, economic calendar, global market hours, and UK crypto register)."
+2026-12-13T23:29:07Z,gemvc/mesh-auth-gemvc,0.1.0,Ali Khorsandfard,Optional adapter from GEMVC JWT authentication to Mesh VerifiedUserContext. Not a new identity system.
+2026-12-14T00:07:17Z,se7enxweb/expformmail,v1.0.0,7x,"Information collection mail routing for Exponential: send each form submission to the department the visitor chose, looked up on the server (relation list or settings, limited to your own domains), a confirmation with a signed withdraw link to the submitter's own address only (never an open relay),…"
+2026-12-14T00:10:25Z,plumberphp/rabbitmq,v0.8.1,Nandor Dudas,"RabbitMQ for Plumber PHP: background jobs with retries and a failed queue, and events over a topic exchange"
+2026-12-14T00:10:25Z,plumberphp/redis,v0.8.1,Nandor Dudas,"Redis for Plumber PHP: a PSR-16 cache, a reliable job queue and a key-value store over one lazy connection"
