@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-14T20:40:43Z,milpa/filtered-queries,v0.1.0,Rodrigo Vicente - TeamX Agency,"Zero-ORM filtered queries, sorting, pagination, reusable QuerySpec composition, and natural-key uniqueness for Milpa entities over milpa/data RepositoryInterface."
+2026-12-14T20:42:28Z,atk14/iso-date-time-with-seconds-field,v1.1,ATK14 Development Team,Form field validating and normalizing date and time values in ISO format (YYYY-mm-dd HH:ii:ss). It is intended to be used in ATK14 Forms.
+2026-12-14T21:04:41Z,afiqiqmal/name-based-username-generator,v1.0.0,Hafiq,"Generate usernames from real names in any culture and script: Latin, Cyrillic, Greek, Chinese, Korean, Japanese kana, Arabic, Hebrew, Thai, Devanagari and more."
