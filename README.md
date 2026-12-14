@@ -15,20 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 08:20 UTC
+## Latest list — 2026-12-14 09:21 UTC
 
-New packages created between 2026-12-14 07:21 UTC and 2026-12-14 08:20 UTC.
+New packages created between 2026-12-14 08:20 UTC and 2026-12-14 09:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T08-20-22-908452Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T09-21-07-90106Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 07:30:40 | [tcgunel/yengec](https://www.nuget.org/packages/tcgunel%2Fyengec) | v0.1.0 | Tolga Can Günel | PHP client for the Yengeç Developer API (yengec.co): products, stock, orders, c… |
-| 2026-12-14 07:32:34 | [beeralex/beeralex.apiship](https://www.nuget.org/packages/beeralex%2Fbeeralex.apiship) | v1.0.0 | Alexandr Belotsitsko | My apiship integration Bitrix module |
-| 2026-12-14 07:34:12 | [rupirate/embassy](https://www.nuget.org/packages/rupirate%2Fembassy) | v0.5.0 |  | Serve Laravel pages to humans and AI agents from one source: Inertia/Blade/Live… |
-| 2026-12-14 07:39:24 | [klsoft/yii3-swoole](https://www.nuget.org/packages/klsoft%2Fyii3-swoole) | 1.0.0 |  | The package provides the Swoole HTTP server for the Yii3 application |
-| 2026-12-14 07:56:22 | [digiemp/laravel-boost-command-code](https://www.nuget.org/packages/digiemp%2Flaravel-boost-command-code) | v1.0.0 |  | Command Code agent for Laravel Boost. |
-| 2026-12-14 08:05:18 | [coolsam/filament-chatter](https://www.nuget.org/packages/coolsam%2Ffilament-chatter) | v1.0.0 | Sam Maosa | Odoo-style chatter for Filament: messages, notes, followers, field tracking, ac… |
+| 2026-12-14 08:34:09 | [smartteachcn/flarum-style-manager](https://www.nuget.org/packages/smartteachcn%2Fflarum-style-manager) | v0.1.0 | SmartTeachCN; unDefFtr | Edit, reorder and share CSS and Less styles for the forum and admin panel. |
+| 2026-12-14 08:36:58 | [adachsoft/secrets-keeper-sink-site-settings](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-sink-site-settings) | v0.1.1 | Arkadiusz Adach | A Secrets Keeper sink for writing and removing secrets through a remote Site Se… |
+| 2026-12-14 08:57:47 | [magento/magento-zf-filter](https://www.nuget.org/packages/magento%2Fmagento-zf-filter) | 1.0.0 |  | Programmatically filter and normalize data and files |
+| 2026-12-14 09:00:23 | [quochao5622/laravel-validation-vn](https://www.nuget.org/packages/quochao5622%2Flaravel-validation-vn) | v2.0.0 | quochao5622; Vuong Xuong Minh | Laravel validation rules for Vietnam-specific data: mobile, land line, ID numbe… |
+| 2026-12-14 09:10:09 | [taketool/siteforms](https://www.nuget.org/packages/taketool%2Fsiteforms) | 1.0.0 | Martin Keller | Stores EXT:form database forms on the root page of their site, prefixes form id… |
 
 ## Data source
 

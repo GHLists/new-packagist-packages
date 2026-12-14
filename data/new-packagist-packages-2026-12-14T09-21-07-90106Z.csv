@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-14T08:34:09Z,smartteachcn/flarum-style-manager,v0.1.0,SmartTeachCN; unDefFtr,"Edit, reorder and share CSS and Less styles for the forum and admin panel."
+2026-12-14T08:36:58Z,adachsoft/secrets-keeper-sink-site-settings,v0.1.1,Arkadiusz Adach,A Secrets Keeper sink for writing and removing secrets through a remote Site Settings API.
+2026-12-14T08:57:47Z,magento/magento-zf-filter,1.0.0,,Programmatically filter and normalize data and files
+2026-12-14T09:00:23Z,quochao5622/laravel-validation-vn,v2.0.0,quochao5622; Vuong Xuong Minh,"Laravel validation rules for Vietnam-specific data: mobile, land line, ID number and IP address"
+2026-12-14T09:10:09Z,taketool/siteforms,1.0.0,Martin Keller,"Stores EXT:form database forms on the root page of their site, prefixes form identifiers with the site identifier and shows only the current site's forms in the form plugin"
