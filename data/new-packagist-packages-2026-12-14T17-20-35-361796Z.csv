@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-14T16:47:57Z,joelbutcher/billing,v0.1.0,,"Framework-agnostic, event-sourced billing and payment orchestration core (a Laravel adapter is planned as a separate package, joelbutcher/billing-laravel)."
+2026-12-14T16:48:07Z,tarostarot/craft-taros-tarot,1.0.0,Taro Schenker,Offline 78-card Rider-Waite-Smith daily tarot card & three-card spread Twig widget and lookup functions for Craft CMS.
+2026-12-14T17:08:01Z,alibabacloud/workorder-20210510,1.0.0,Alibaba Cloud SDK,Alibaba Cloud Workorder (20210510) SDK Library for PHP
