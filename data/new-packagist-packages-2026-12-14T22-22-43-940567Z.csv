@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-14T21:30:14Z,wyrihaximus/react-pace,1.0.0,,⏳ Pace long loops so they don't block the ReactPHP event loop
+2026-12-14T22:02:02Z,asciito/wordpress-vite,v0.1.0,Ayax Córdova,"Vite for WordPress themes and plugins: HMR through a hot file in development, a manifest in production."
+2026-12-14T22:10:37Z,skyraptor/laravel-sitemap-spatie-settings,v0.1.0,Patrick Henninger,Spatie Laravel Settings integration for Laravel Sitemap

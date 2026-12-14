@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 21:23 UTC
+## Latest list — 2026-12-14 22:22 UTC
 
-New packages created between 2026-12-14 20:22 UTC and 2026-12-14 21:23 UTC.
+New packages created between 2026-12-14 21:23 UTC and 2026-12-14 22:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T21-23-14-602106Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-14T22-22-43-940567Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 20:40:43 | [milpa/filtered-queries](https://www.nuget.org/packages/milpa%2Ffiltered-queries) | v0.1.0 | Rodrigo Vicente - TeamX Agency | Zero-ORM filtered queries, sorting, pagination, reusable QuerySpec composition,… |
-| 2026-12-14 20:42:28 | [atk14/iso-date-time-with-seconds-field](https://www.nuget.org/packages/atk14%2Fiso-date-time-with-seconds-field) | v1.1 | ATK14 Development Team | Form field validating and normalizing date and time values in ISO format (YYYY-… |
-| 2026-12-14 21:04:41 | [afiqiqmal/name-based-username-generator](https://www.nuget.org/packages/afiqiqmal%2Fname-based-username-generator) | v1.0.0 | Hafiq | Generate usernames from real names in any culture and script: Latin, Cyrillic,… |
+| 2026-12-14 21:30:14 | [wyrihaximus/react-pace](https://www.nuget.org/packages/wyrihaximus%2Freact-pace) | 1.0.0 |  | ⏳ Pace long loops so they don't block the ReactPHP event loop |
+| 2026-12-14 22:02:02 | [asciito/wordpress-vite](https://www.nuget.org/packages/asciito%2Fwordpress-vite) | v0.1.0 | Ayax Córdova | Vite for WordPress themes and plugins: HMR through a hot file in development, a… |
+| 2026-12-14 22:10:37 | [skyraptor/laravel-sitemap-spatie-settings](https://www.nuget.org/packages/skyraptor%2Flaravel-sitemap-spatie-settings) | v0.1.0 | Patrick Henninger | Spatie Laravel Settings integration for Laravel Sitemap |
 
 ## Data source
 
