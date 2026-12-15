@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-15T11:20:32Z,ophelix/ophelix-php,v0.2.0,Ophelix,Bibliothèque PHP officielle de l'API Ophelix : facturation de l'Assurance Maladie.
+2026-12-15T11:24:23Z,regnatech/primiero-gateway,v1.0.0,Regna Tech,"Client PHP per Primiero Payments: pagamenti online, terminali in negozio (Cloud API), rimborsi e webhook. Con integrazione Laravel."
+2026-12-15T11:31:01Z,ephort/resilient-storage,1.0.0,Rene Petersen,"Durable storage failover, replication, and verified recovery for Laravel filesystem disks."
+2026-12-15T11:42:23Z,studio-variable/kirby-backup,v1.0.1,Studio Variable,"A Backup area for the Kirby Panel: download the content as a zip archive, restore it from one, and tell your client how the site is backed up"
+2026-12-15T11:43:10Z,kalle/pdf,0.1.0-alpha1,kalle/pdf contributors,"Alpha PDF generation library for PHP with deterministic output, text, vector drawing, and basic image support."
+2026-12-15T11:49:05Z,adachsoft/secrets-keeper-pull,v0.1.0,Arkadiusz Adach,CLI client that retrieves secrets delivered by Secrets Keeper and stores them in private files
+2026-12-15T11:58:41Z,johnhenry/craft-hiccup,1.0.0-beta.1,John Henry,"Self-hosted error monitoring for Craft CMS. Know what broke, who it affected and where to fix it."
+2026-12-15T12:02:19Z,cc2562/flarum-ext-cap,v1.0.0,cc2562,"Open-source, privacy-friendly Cap (trycap.dev) CAPTCHA and capd Account Protection extension for Flarum 2.0."
+2026-12-15T12:08:44Z,ismailnakkar/laravel-flash-outcome,v1.0.0,Ismail Nakkar,"A typed flash outcome for Laravel: a string-backed enum case flashed under its own key beside its line under status or error, read with flashed() and taken off the flash partial with claim()."

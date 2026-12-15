@@ -15,43 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 11:19 UTC
+## Latest list — 2026-12-15 12:21 UTC
 
-New packages created between 2026-12-15 10:22 UTC and 2026-12-15 11:19 UTC.
+New packages created between 2026-12-15 11:19 UTC and 2026-12-15 12:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-15T11-19-30-862652Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-15T12-21-52-23245Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-15 10:26:34 | [coolsam/filament-panel-launcher](https://www.nuget.org/packages/coolsam%2Ffilament-panel-launcher) | v1.0.0 | Sam Maosa | Odoo-style full-screen panel launcher for multi-panel Filament apps. |
-| 2026-12-15 10:27:13 | [mintalicious/laravel-oci8](https://www.nuget.org/packages/mintalicious%2Flaravel-oci8) | v13.16.1 | Arjay Angeles | Oracle DB driver for Laravel via OCI8 |
-| 2026-12-15 10:27:20 | [crawlora/etsy](https://www.nuget.org/packages/crawlora%2Fetsy) | v0.1.0 |  | PHP client for Crawlora's hosted Etsy API. Access marketplace listings, shops,… |
-| 2026-12-15 10:27:22 | [crawlora/shopee](https://www.nuget.org/packages/crawlora%2Fshopee) | v0.1.0 |  | PHP client for Crawlora's hosted Shopee API. Access regional storefronts, categ… |
-| 2026-12-15 10:27:28 | [crawlora/shein](https://www.nuget.org/packages/crawlora%2Fshein) | v0.1.0 |  | PHP client for Crawlora's hosted SHEIN API. Access country catalogs, brands, pr… |
-| 2026-12-15 10:27:54 | [crawlora/craigslist](https://www.nuget.org/packages/crawlora%2Fcraigslist) | v0.1.0 |  | PHP client for Crawlora's hosted Craigslist API. Access classified listings, ge… |
-| 2026-12-15 10:28:08 | [crawlora/trustpilot](https://www.nuget.org/packages/crawlora%2Ftrustpilot) | v0.1.0 |  | PHP client for Crawlora's hosted Trustpilot API. Access business discovery, rev… |
-| 2026-12-15 10:28:27 | [crawlora/pokedata](https://www.nuget.org/packages/crawlora%2Fpokedata) | v0.1.0 |  | PHP client for Crawlora's hosted PokeData API. Access trading card and sealed p… |
-| 2026-12-15 10:29:13 | [crawlora/sec](https://www.nuget.org/packages/crawlora%2Fsec) | v0.1.0 |  | PHP client for Crawlora's hosted SEC EDGAR API. Access public filings, company… |
-| 2026-12-15 10:29:13 | [crawlora/serebii](https://www.nuget.org/packages/crawlora%2Fserebii) | v0.1.0 |  | PHP client for Crawlora's hosted Serebii API. Access Pokédex entries, moves, ab… |
-| 2026-12-15 10:29:48 | [crawlora/psa](https://www.nuget.org/packages/crawlora%2Fpsa) | v0.1.0 |  | PHP client for Crawlora's hosted PSA API. Access certification, population repo… |
-| 2026-12-15 10:30:25 | [crawlora/bluesky](https://www.nuget.org/packages/crawlora%2Fbluesky) | v0.1.0 |  | PHP client for Crawlora's hosted Bluesky API. Access public profiles, feeds, so… |
-| 2026-12-15 10:30:26 | [crawlora/shopify](https://www.nuget.org/packages/crawlora%2Fshopify) | v0.1.0 |  | PHP client for Crawlora's hosted Shopify API. Access store metadata, products,… |
-| 2026-12-15 10:31:02 | [crawlora/nascar](https://www.nuget.org/packages/crawlora%2Fnascar) | v0.1.0 |  | PHP client for Crawlora's hosted NASCAR API. Access race schedules, tracks, wee… |
-| 2026-12-15 10:31:34 | [crawlora/hemmings](https://www.nuget.org/packages/crawlora%2Fhemmings) | v0.1.0 |  | PHP client for Crawlora's hosted Hemmings API. Access collector vehicle classif… |
-| 2026-12-15 10:31:34 | [crawlora/levelsfyi](https://www.nuget.org/packages/crawlora%2Flevelsfyi) | v0.1.0 |  | PHP client for Crawlora's hosted Levels.fyi API. Access salary benchmarks, comp… |
-| 2026-12-15 10:31:34 | [crawlora/spothero](https://www.nuget.org/packages/crawlora%2Fspothero) | v0.1.0 |  | PHP client for Crawlora's hosted SpotHero API. Access parking facilities, airpo… |
-| 2026-12-15 10:32:07 | [crawlora/openf1](https://www.nuget.org/packages/crawlora%2Fopenf1) | v0.1.0 |  | PHP client for Crawlora's hosted OpenF1 API. Access Formula 1 meetings, session… |
-| 2026-12-15 10:32:08 | [crawlora/producthunt](https://www.nuget.org/packages/crawlora%2Fproducthunt) | v0.1.0 |  | PHP client for Crawlora's hosted Product Hunt API. Access product discovery, la… |
-| 2026-12-15 10:32:09 | [crawlora/seatgeek](https://www.nuget.org/packages/crawlora%2Fseatgeek) | v0.1.0 |  | PHP client for Crawlora's hosted SeatGeek API. Access event search, performers,… |
-| 2026-12-15 10:32:40 | [crawlora/stubhub](https://www.nuget.org/packages/crawlora%2Fstubhub) | v0.1.0 |  | PHP client for Crawlora's hosted StubHub API. Access ticketed event search, cat… |
-| 2026-12-15 10:34:42 | [phossil/phossil](https://www.nuget.org/packages/phossil%2Fphossil) | 0.13.0 | sji | A sampling profiler or a memory profiler for PHP written in PHP, which reads in… |
-| 2026-12-15 10:36:33 | [crawlora/mtggoldfish](https://www.nuget.org/packages/crawlora%2Fmtggoldfish) | v0.1.0 |  | PHP client for Crawlora's hosted MTGGoldfish API. Access Magic card prices, dec… |
-| 2026-12-15 10:46:42 | [humanmade/phpstan-rules](https://www.nuget.org/packages/humanmade%2Fphpstan-rules) | 0.1.0 |  | PHPStan rules for WordPress projects, from Human Made. |
-| 2026-12-15 10:50:18 | [pboot/pboot](https://www.nuget.org/packages/pboot%2Fpboot) | v1.0.1 | Dayu | pboot —— 仿 FastAPI 的 PHP 框架：属性式路由、依赖注入、模型校验、自动生成 OpenAPI 文档 |
-| 2026-12-15 10:50:39 | [pbatis/pbatis](https://www.nuget.org/packages/pbatis%2Fpbatis) | v1.0.0 | Dayu | pbatis —— PHP 通用 ORM：Schema 元数据、SQL 表达式语言、方言编译、声明式 ORM，支持 SQLite / MySQL / Post… |
-| 2026-12-15 10:55:25 | [totocsa01/laravel-gallery-01](https://www.nuget.org/packages/totocsa01%2Flaravel-gallery-01) | 1.0.0 | Csaba Tóth |  |
-| 2026-12-15 11:08:15 | [johnhenry/hiccup-core](https://www.nuget.org/packages/johnhenry%2Fhiccup-core) | 1.0.0 | John Henry | Framework-free core of Hiccup: value objects, fingerprinting and scrubbing. |
-| 2026-12-15 11:09:02 | [shopwhizzy/magento2-health-check](https://www.nuget.org/packages/shopwhizzy%2Fmagento2-health-check) | 1.0.0 | ShopWhizzy | Free health check for Magento 2: missing security patches, end of support, inse… |
+| 2026-12-15 11:20:32 | [ophelix/ophelix-php](https://www.nuget.org/packages/ophelix%2Fophelix-php) | v0.2.0 | Ophelix | Bibliothèque PHP officielle de l'API Ophelix : facturation de l'Assurance Malad… |
+| 2026-12-15 11:24:23 | [regnatech/primiero-gateway](https://www.nuget.org/packages/regnatech%2Fprimiero-gateway) | v1.0.0 | Regna Tech | Client PHP per Primiero Payments: pagamenti online, terminali in negozio (Cloud… |
+| 2026-12-15 11:31:01 | [ephort/resilient-storage](https://www.nuget.org/packages/ephort%2Fresilient-storage) | 1.0.0 | Rene Petersen | Durable storage failover, replication, and verified recovery for Laravel filesy… |
+| 2026-12-15 11:42:23 | [studio-variable/kirby-backup](https://www.nuget.org/packages/studio-variable%2Fkirby-backup) | v1.0.1 | Studio Variable | A Backup area for the Kirby Panel: download the content as a zip archive, resto… |
+| 2026-12-15 11:43:10 | [kalle/pdf](https://www.nuget.org/packages/kalle%2Fpdf) | 0.1.0-alpha1 | kalle/pdf contributors | Alpha PDF generation library for PHP with deterministic output, text, vector dr… |
+| 2026-12-15 11:49:05 | [adachsoft/secrets-keeper-pull](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-pull) | v0.1.0 | Arkadiusz Adach | CLI client that retrieves secrets delivered by Secrets Keeper and stores them i… |
+| 2026-12-15 11:58:41 | [johnhenry/craft-hiccup](https://www.nuget.org/packages/johnhenry%2Fcraft-hiccup) | 1.0.0-beta.1 | John Henry | Self-hosted error monitoring for Craft CMS. Know what broke, who it affected an… |
+| 2026-12-15 12:02:19 | [cc2562/flarum-ext-cap](https://www.nuget.org/packages/cc2562%2Fflarum-ext-cap) | v1.0.0 | cc2562 | Open-source, privacy-friendly Cap (trycap.dev) CAPTCHA and capd Account Protect… |
+| 2026-12-15 12:08:44 | [ismailnakkar/laravel-flash-outcome](https://www.nuget.org/packages/ismailnakkar%2Flaravel-flash-outcome) | v1.0.0 | Ismail Nakkar | A typed flash outcome for Laravel: a string-backed enum case flashed under its… |
 
 ## Data source
 
