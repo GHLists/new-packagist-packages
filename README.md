@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 20:19 UTC
+## Latest list — 2026-12-15 21:22 UTC
 
-New packages created between 2026-12-15 19:21 UTC and 2026-12-15 20:19 UTC.
+New packages created between 2026-12-15 20:19 UTC and 2026-12-15 21:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-15T20-19-13-468646Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-15T21-22-59-958808Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-15 19:30:36 | [ucf/ucf-content-blocks-plugin](https://www.nuget.org/packages/ucf%2Fucf-content-blocks-plugin) | 1.0.0-alpha.1 | UCF Web Communications | General content blocks for UCF sites, built from the UCF React component librar… |
-| 2026-12-15 19:32:44 | [ucf/ucf-degree-blocks-plugin](https://www.nuget.org/packages/ucf%2Fucf-degree-blocks-plugin) | 1.0.0-alpha.1 | UCF Web Communications | Degree journey blocks for UCF sites, built from the UCF React component library… |
-| 2026-12-15 19:33:23 | [rovexo/cbx-lib](https://www.nuget.org/packages/rovexo%2Fcbx-lib) | 4.0.1 | Rovexo SIA | CBX — web-based product configurator and ecommerce application. |
-| 2026-12-15 19:37:53 | [druidvav/essentials-bundle](https://www.nuget.org/packages/druidvav%2Fessentials-bundle) | v3.5.1 |  |  |
+| 2026-12-15 20:24:57 | [foamycastle/uuid](https://www.nuget.org/packages/foamycastle%2Fuuid) | 0.1.1 |  | A UUID generator |
+| 2026-12-15 20:43:00 | [l2ernestoo/nitgt-client](https://www.nuget.org/packages/l2ernestoo%2Fnitgt-client) | v1.0.0 |  | Cliente Laravel de LC-NitGT para validar NIT de Guatemala y consultar el nombre… |
+| 2026-12-15 20:43:24 | [toweringmedia/module-order-grid-multi-id-search](https://www.nuget.org/packages/toweringmedia%2Fmodule-order-grid-multi-id-search) | 1.0.0 | Towering Media | Restore comma- and space-separated multi-order ID search in the Mage-OS and Mag… |
+| 2026-12-15 21:02:16 | [kinetis/eventloop-revolt-bridge](https://www.nuget.org/packages/kinetis%2Feventloop-revolt-bridge) | v1.0.0 | Alon Noy | Runs Revolt on the Kinetis event loop extension as a drop-in replacement, so ex… |
+| 2026-12-15 21:08:11 | [keruyphp/keruy-ui](https://www.nuget.org/packages/keruyphp%2Fkeruy-ui) | v1.0.0 |  | A fluent PHP wrapper for Caelrik UI. |
 
 ## Data source
 

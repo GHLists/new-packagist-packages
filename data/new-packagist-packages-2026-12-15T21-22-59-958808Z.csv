@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-15T20:24:57Z,foamycastle/uuid,0.1.1,,A UUID generator
+2026-12-15T20:43:00Z,l2ernestoo/nitgt-client,v1.0.0,,Cliente Laravel de LC-NitGT para validar NIT de Guatemala y consultar el nombre fiscal de un receptor autorizado.
+2026-12-15T20:43:24Z,toweringmedia/module-order-grid-multi-id-search,1.0.0,Towering Media,Restore comma- and space-separated multi-order ID search in the Mage-OS and Magento 2 Admin Sales Orders grid.
+2026-12-15T21:02:16Z,kinetis/eventloop-revolt-bridge,v1.0.0,Alon Noy,"Runs Revolt on the Kinetis event loop extension as a drop-in replacement, so existing Revolt and amphp code works unchanged."
+2026-12-15T21:08:11Z,keruyphp/keruy-ui,v1.0.0,,A fluent PHP wrapper for Caelrik UI.
