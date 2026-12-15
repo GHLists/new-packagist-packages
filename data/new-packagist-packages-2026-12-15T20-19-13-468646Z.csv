@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-15T19:30:36Z,ucf/ucf-content-blocks-plugin,1.0.0-alpha.1,UCF Web Communications,"General content blocks for UCF sites, built from the UCF React component library (UCF/ucf-react-component-library)."
+2026-12-15T19:32:44Z,ucf/ucf-degree-blocks-plugin,1.0.0-alpha.1,UCF Web Communications,"Degree journey blocks for UCF sites, built from the UCF React component library (UCF/ucf-react-component-library)."
+2026-12-15T19:33:23Z,rovexo/cbx-lib,4.0.1,Rovexo SIA,CBX — web-based product configurator and ecommerce application.
+2026-12-15T19:37:53Z,druidvav/essentials-bundle,v3.5.1,,
