@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-15T01:06:47Z,splitstack/bithug,v0.1.0,Emilien Kopp,"Painless GitHub App integration for PHP: installation-token auth as a clean handle, plus the manifest-flow setup GitHub makes you click through by hand."
