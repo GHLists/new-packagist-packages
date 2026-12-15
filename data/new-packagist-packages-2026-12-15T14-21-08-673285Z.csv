@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-15T13:27:09Z,umanit/tiptap-bundle,1.0.0,Vivien De Bona,"Standalone TipTap rich text editor for Symfony (Twig components, Stimulus controllers, form type)."
+2026-12-15T13:38:42Z,ds-magento/module-cron-manager,1.0.1,,"Admin UI to manage, schedule, run and monitor Magento 2 cron jobs."
+2026-12-15T13:41:12Z,usepurple/wordpress,1.1.0,Fuse Labs,"License keys and automatic updates for premium WordPress plugins and themes, with purple."
+2026-12-15T13:47:02Z,m3/abi,v0.1.0,,Assemble. Bundle. Integrate. Static builds and live reload with Volt and Blade support.
+2026-12-15T13:52:24Z,adachsoft/ai-agent-run-contract-tests,v0.1.0,AdachSoft,Reusable PHPUnit contract test cases and support utilities for adachsoft/ai-agent-run-contracts implementations.
+2026-12-15T13:59:40Z,lukasss93/merman-php,0.1.1,Luca Patera,"Render Mermaid diagrams to SVG, PNG, JPEG, PDF and ASCII from PHP, natively, through FFI bindings to the Merman Rust renderer."
+2026-12-15T14:02:24Z,almt-labs/pulsar-messenger-bundle,v1.0.0,Daniel Backes,Symfony Messenger transport for Apache Pulsar
+2026-12-15T14:11:37Z,leeovery/enums,v1.0.0,Lee Overy,"Comparison, labels, dropdowns, attributes and subsets for PHP enums."
+2026-12-15T14:12:21Z,eznix86/pestphp-snapshot-plugin,v0.1.0,,"Readable snapshot review for Pest: new snapshots fail until accepted, changed text snapshots show a line diff."
