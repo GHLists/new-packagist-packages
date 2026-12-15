@@ -1,0 +1,26 @@
+created_at,package,version,author,description
+2026-12-15T08:30:43Z,ismailnakkar/laravel-notify-once,v0.1.0,Ismail Nakkar,"A Laravel notification sent once per key and window: an atomic cache mark taken in shouldSend(), which a queued retry of the same notification still passes."
+2026-12-15T08:31:13Z,ismailnakkar/laravel-navigation,v1.0.0,Ismail Nakkar,"A Laravel side rail's rows as value objects: links, menus and their children, each marked current against the request by its route, parameters and section."
+2026-12-15T08:44:01Z,crawlora/yelp,v0.1.0,,"PHP client for Crawlora's hosted Yelp API. Access local business search, business details, reviews, menus, photos, and geocoding."
+2026-12-15T08:45:21Z,crawlora/googlepatents,v0.1.0,,"PHP client for Crawlora's hosted Google Patents API. Access patent search, detail records, classification, citations, and similar patents."
+2026-12-15T08:45:23Z,crawlora/stockx,v0.1.0,,"PHP client for Crawlora's hosted StockX API. Access product search, details, brands, categories, and releases."
+2026-12-15T08:47:43Z,crawlora/apple-maps,v0.1.0,,"PHP client for Crawlora's hosted Apple Maps API. Access place search and lookup, geocoding, directions, transit, and curated guides."
+2026-12-15T08:47:43Z,crawlora/courtyard,v0.1.0,,"PHP client for Crawlora's hosted Courtyard API. Access collectible marketplace listings, offers, recent sales, vault activity, and price guides."
+2026-12-15T08:47:49Z,crawlora/reverb,v0.1.0,,"PHP client for Crawlora's hosted Reverb API. Access musical instrument listings, categories, shops, and price guides."
+2026-12-15T08:48:13Z,crawlora/twitch,v0.1.0,,"PHP client for Crawlora's hosted Twitch API. Access channel profiles, categories, live streams, clips, videos, and schedules."
+2026-12-15T08:48:24Z,crawlora/espn,v0.1.0,,"PHP client for Crawlora's hosted ESPN API. Access scores, standings, schedules, rosters, player statistics, and sports news."
+2026-12-15T08:48:30Z,crawlora/letterboxd,v0.1.0,,"PHP client for Crawlora's hosted Letterboxd API. Access film discovery, ratings and reviews, public member activity, lists, and people."
+2026-12-15T08:48:54Z,crawlora/skyscanner,v0.1.0,,"PHP client for Crawlora's hosted Skyscanner API. Access flight and hotel search, flight status, price calendars, car hire, and market settings."
+2026-12-15T08:49:04Z,crawlora/depop,v0.1.0,,"PHP client for Crawlora's hosted Depop API. Access fashion listing and seller search, product and seller details, categories, and facets."
+2026-12-15T08:49:16Z,crawlora/poshmark,v0.1.0,,"PHP client for Crawlora's hosted Poshmark API. Access fashion listing search, listing details, categories, and public closets."
+2026-12-15T08:49:36Z,crawlora/walmart,v0.1.0,,"PHP client for Crawlora's hosted Walmart API. Access product search, product details, and customer reviews."
+2026-12-15T08:49:47Z,crawlora/fiverr,v0.1.0,,"PHP client for Crawlora's hosted Fiverr API. Access freelance gig search, gig details, and public seller profiles."
+2026-12-15T08:50:59Z,crawlora/cbssports,v0.1.0,,"PHP client for Crawlora's hosted CBS Sports API. Access sports news, headlines, sections, articles, and authors."
+2026-12-15T08:50:59Z,crawlora/grailed,v0.1.0,,"PHP client for Crawlora's hosted Grailed API. Access active and sold fashion listings, designers, seller details, and categories."
+2026-12-15T08:53:21Z,crawlora/web,v0.1.0,,"PHP client for Crawlora's hosted Web Retrieval API. Access web search, page scraping, URL discovery, crawl jobs and results, and technology detection."
+2026-12-15T08:54:58Z,crawlora/datasets,v0.1.0,,"PHP client for Crawlora's hosted Datasets API. Access dataset catalogues, record search and lookup, facets, and dataset-specific summaries."
+2026-12-15T08:58:23Z,moox/mail-template,5.3.2-beta,Moox Developer,"Outbound mail templates: MJML composer, logo, footer, and Filament editor."
+2026-12-15T08:58:24Z,moox/click-dummy,5.3.2-beta,Moox Developer,Serve auth-protected HTML clickdummies and sibling assets from a configurable storage root.
+2026-12-15T08:58:24Z,moox/mjml,5.3.2-beta,Moox Developer,Moox MJML: convert MJML to HTML via shyim (default) or Spatie/npm.
+2026-12-15T08:59:01Z,nubos/starterkit,v1.94.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-15T09:20:33Z,adachsoft/claude-knowledge-hooks,v0.1.1,Arkadiusz Adach,Claude knowledge hooks for integrating agent knowledge services.
