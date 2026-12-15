@@ -1,0 +1,17 @@
+created_at,package,version,author,description
+2026-12-15T18:28:28Z,kinetis/ext-eventloop,v1.0.0-rc1,Alon Noy,Kinetis event loop: a native PHP event loop (Kinetis\EventLoop) implemented in C with epoll/kqueue/poll/select I/O.
+2026-12-15T18:34:39Z,adachsoft/event-trigger-symfony-bundle,v0.1.0,Arkadiusz Adach,Symfony bundle for integrating the durable event and trigger engine.
+2026-12-15T18:51:29Z,datalogix/laravel-guardian,v0.1.0,Ricardo Gobbo de Souza,"Authentication for Laravel: login, registration, password reset, and e-mail verification, with a Livewire or an Inertia front-end."
+2026-12-15T18:51:32Z,datalogix/laravel-guardian-devices,v0.1.0,Ricardo Gobbo de Souza,"Known devices for Laravel Guardian: the browsers each user logged in from, and the logins from a new one."
+2026-12-15T18:51:57Z,datalogix/laravel-guardian-account,v0.1.0,Ricardo Gobbo de Souza,"Account pages for Laravel Guardian: the account page, profile, password update and e-mail change."
+2026-12-15T18:51:59Z,datalogix/laravel-guardian-activity,v0.1.0,Ricardo Gobbo de Souza,"Account activity for Laravel Guardian: what happens to each account, kept and listed to its user."
+2026-12-15T18:52:02Z,datalogix/laravel-guardian-br,v0.1.0,Ricardo Gobbo de Souza,"Brazilian identifiers for Laravel Guardian: log in with a CPF or a CNPJ, and their validation rules."
+2026-12-15T18:52:07Z,datalogix/laravel-guardian-invitations,v0.1.0,Ricardo Gobbo de Souza,"Invitations for Laravel Guardian: accounts made by the application, whose users choose the password from a link sent by e-mail."
+2026-12-15T18:52:10Z,datalogix/laravel-guardian-notifications,v0.1.0,Ricardo Gobbo de Souza,"Notifications for Laravel Guardian: the security events, sent by e-mail or another way."
+2026-12-15T18:52:12Z,datalogix/laravel-guardian-oauth,v0.1.0,Ricardo Gobbo de Souza,"Social login for Laravel Guardian: log in and register with any Laravel Socialite provider, and a page to link or unlink them."
+2026-12-15T18:52:15Z,datalogix/laravel-guardian-passkeys,v0.1.0,Ricardo Gobbo de Souza,"Passkeys for Laravel Guardian: users log in with the fingerprint, the face or the PIN of their device, or with a security key, instead of the password."
+2026-12-15T18:52:18Z,datalogix/laravel-guardian-password-policy,v0.1.0,Ricardo Gobbo de Souza,"Password policy for Laravel Guardian: forced password changes, password history and breached password checks."
+2026-12-15T18:52:21Z,datalogix/laravel-guardian-privacy,v0.1.0,Ricardo Gobbo de Souza,"Privacy pages for Laravel Guardian: data export, account deletion, inactive accounts and terms acceptance, for the LGPD and the GDPR."
+2026-12-15T18:52:23Z,datalogix/laravel-guardian-sessions,v0.1.0,Ricardo Gobbo de Souza,"Active sessions for Laravel Guardian: where users are logged in, and logging the other sessions out."
+2026-12-15T18:52:26Z,datalogix/laravel-guardian-two-factor,v0.1.0,Ricardo Gobbo de Souza,"Two-factor authentication for Laravel Guardian: authenticator apps, e-mail and SMS codes, recovery codes and trusted devices."
+2026-12-15T19:04:07Z,datalogix/laravel-guardian-email-login,v0.1.0,Ricardo Gobbo de Souza,"Logging in by e-mail for Laravel Guardian: users log in with a link or a code sent by e-mail, instead of the password."

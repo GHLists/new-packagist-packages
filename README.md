@@ -15,26 +15,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 18:22 UTC
+## Latest list — 2026-12-15 19:21 UTC
 
-New packages created between 2026-12-15 17:19 UTC and 2026-12-15 18:22 UTC.
+New packages created between 2026-12-15 18:22 UTC and 2026-12-15 19:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-15T18-22-25-758009Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-15T19-21-21-896642Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-15 17:20:46 | [koolreport/phpstan](https://www.nuget.org/packages/koolreport%2Fphpstan) | v0.1.0 | KoolPHP Inc | PHPStan rules for KoolReport: widget and process options that do not exist |
-| 2026-12-15 17:21:05 | [lavrinchukandrii/novaposhta-sdk](https://www.nuget.org/packages/lavrinchukandrii%2Fnovaposhta-sdk) | v1.0.0 | Andrii Lavrinchuk | Small, typed PHP client for the Nova Poshta API: cities, warehouses, waybills a… |
-| 2026-12-15 17:21:06 | [lavrinchukandrii/php-mcp-lite](https://www.nuget.org/packages/lavrinchukandrii%2Fphp-mcp-lite) | v1.0.0 | Andrii Lavrinchuk | A tiny Model Context Protocol (MCP) server in plain PHP. No framework, no depen… |
-| 2026-12-15 17:22:33 | [jschaedl/bank-account-validation](https://www.nuget.org/packages/jschaedl%2Fbank-account-validation) | v1.0.0 | Jan Schaedlich | Validate German bank account numbers with the Deutsche Bundesbank check-digit m… |
-| 2026-12-15 17:24:52 | [adachsoft/automation-event-publish-action](https://www.nuget.org/packages/adachsoft%2Fautomation-event-publish-action) | v0.1.0 | Arkadiusz Adach | Publishes automation events through the AdachSoft event trigger contracts. |
-| 2026-12-15 17:30:25 | [ahinest/laravel-spanish](https://www.nuget.org/packages/ahinest%2Flaravel-spanish) | v1.0.0 |  | Traducciones reutilizables en español para Laravel. |
-| 2026-12-15 17:34:54 | [milpa/roadrunner](https://www.nuget.org/packages/milpa%2Froadrunner) | v0.1.0 | Rodrigo Vicente - TeamX Agency | Opt-in RoadRunner PSR-7 and PSR-15 persistent worker loop over milpa/request-sc… |
-| 2026-12-15 17:35:02 | [milpa/forms](https://www.nuget.org/packages/milpa%2Fforms) | v0.1.0 | Rodrigo Vicente - TeamX Agency | Opt-in web form binding, XSS-escaped HTML rendering, CSRF protection, and local… |
-| 2026-12-15 17:38:52 | [lavrinchukandrii/php-tg-starter](https://www.nuget.org/packages/lavrinchukandrii%2Fphp-tg-starter) | v1.0.0 | Andrii Lavrinchuk | Starter template for a Telegram bot in plain PHP: webhook, command router, long… |
-| 2026-12-15 17:41:51 | [majid-shafik/filament-password-policy](https://www.nuget.org/packages/majid-shafik%2Ffilament-password-policy) | v1.0.1 | Majid Shafik | A unified, lightweight, and extensible Password Policy management plugin for Fi… |
-| 2026-12-15 17:58:25 | [ziplogger/ziplogger](https://www.nuget.org/packages/ziplogger%2Fziplogger) | v0.5.0 | ZipLogger | ZipLogger PHP SDK: core client, Monolog handler and PSR-3 logger. Batching, ret… |
-| 2026-12-15 18:19:11 | [kanopi/composer-extract](https://www.nuget.org/packages/kanopi%2Fcomposer-extract) | 1.0.0 | Kanopi Studios | Composer plugin that copies selected files or folders out of installed packages… |
+| 2026-12-15 18:28:28 | [kinetis/ext-eventloop](https://www.nuget.org/packages/kinetis%2Fext-eventloop) | v1.0.0-rc1 | Alon Noy | Kinetis event loop: a native PHP event loop (Kinetis\EventLoop) implemented in… |
+| 2026-12-15 18:34:39 | [adachsoft/event-trigger-symfony-bundle](https://www.nuget.org/packages/adachsoft%2Fevent-trigger-symfony-bundle) | v0.1.0 | Arkadiusz Adach | Symfony bundle for integrating the durable event and trigger engine. |
+| 2026-12-15 18:51:29 | [datalogix/laravel-guardian](https://www.nuget.org/packages/datalogix%2Flaravel-guardian) | v0.1.0 | Ricardo Gobbo de Souza | Authentication for Laravel: login, registration, password reset, and e-mail ver… |
+| 2026-12-15 18:51:32 | [datalogix/laravel-guardian-devices](https://www.nuget.org/packages/datalogix%2Flaravel-guardian-devices) | v0.1.0 | Ricardo Gobbo de Souza | Known devices for Laravel Guardian: the browsers each user logged in from, and… |
+| 2026-12-15 18:51:57 | [datalogix/laravel-guardian-account](https://www.nuget.org/packages/datalogix%2Flaravel-guardian-account) | v0.1.0 | Ricardo Gobbo de Souza | Account pages for Laravel Guardian: the account page, profile, password update… |
+| 2026-12-15 18:51:59 | [datalogix/laravel-guardian-activity](https://www.nuget.org/packages/datalogix%2Flaravel-guardian-activity) | v0.1.0 | Ricardo Gobbo de Souza | Account activity for Laravel Guardian: what happens to each account, kept and l… |
+| 2026-12-15 18:52:02 | [datalogix/laravel-guardian-br](https://www.nuget.org/packages/datalogix%2Flaravel-guardian-br) | v0.1.0 | Ricardo Gobbo de Souza | Brazilian identifiers for Laravel Guardian: log in with a CPF or a CNPJ, and th… |
+| 2026-12-15 18:52:07 | [datalogix/laravel-guardian-invitations](https://www.nuget.org/packages/datalogix%2Flaravel-guardian-invitations) | v0.1.0 | Ricardo Gobbo de Souza | Invitations for Laravel Guardian: accounts made by the application, whose users… |
+| 2026-12-15 18:52:10 | [datalogix/laravel-guardian-notifications](https://www.nuget.org/packages/datalogix%2Flaravel-guardian-notifications) | v0.1.0 | Ricardo Gobbo de Souza | Notifications for Laravel Guardian: the security events, sent by e-mail or anot… |
+| 2026-12-15 18:52:12 | [datalogix/laravel-guardian-oauth](https://www.nuget.org/packages/datalogix%2Flaravel-guardian-oauth) | v0.1.0 | Ricardo Gobbo de Souza | Social login for Laravel Guardian: log in and register with any Laravel Sociali… |
+| 2026-12-15 18:52:15 | [datalogix/laravel-guardian-passkeys](https://www.nuget.org/packages/datalogix%2Flaravel-guardian-passkeys) | v0.1.0 | Ricardo Gobbo de Souza | Passkeys for Laravel Guardian: users log in with the fingerprint, the face or t… |
+| 2026-12-15 18:52:18 | [datalogix/laravel-guardian-password-policy](https://www.nuget.org/packages/datalogix%2Flaravel-guardian-password-policy) | v0.1.0 | Ricardo Gobbo de Souza | Password policy for Laravel Guardian: forced password changes, password history… |
+| 2026-12-15 18:52:21 | [datalogix/laravel-guardian-privacy](https://www.nuget.org/packages/datalogix%2Flaravel-guardian-privacy) | v0.1.0 | Ricardo Gobbo de Souza | Privacy pages for Laravel Guardian: data export, account deletion, inactive acc… |
+| 2026-12-15 18:52:23 | [datalogix/laravel-guardian-sessions](https://www.nuget.org/packages/datalogix%2Flaravel-guardian-sessions) | v0.1.0 | Ricardo Gobbo de Souza | Active sessions for Laravel Guardian: where users are logged in, and logging th… |
+| 2026-12-15 18:52:26 | [datalogix/laravel-guardian-two-factor](https://www.nuget.org/packages/datalogix%2Flaravel-guardian-two-factor) | v0.1.0 | Ricardo Gobbo de Souza | Two-factor authentication for Laravel Guardian: authenticator apps, e-mail and… |
+| 2026-12-15 19:04:07 | [datalogix/laravel-guardian-email-login](https://www.nuget.org/packages/datalogix%2Flaravel-guardian-email-login) | v0.1.0 | Ricardo Gobbo de Souza | Logging in by e-mail for Laravel Guardian: users log in with a link or a code s… |
 
 ## Data source
 
