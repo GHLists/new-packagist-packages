@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-15T06:22:32Z,cybersealin/zia-list-lint,v0.1.0,CyberSeal Infosec Solutions,"Small PHP library to validate, normalize and de-duplicate URL/domain lists before importing them into Zscaler Internet Access (ZIA) custom URL categories or allow/deny lists."
+2026-12-15T06:26:27Z,crawlora/hltv,v0.1.0,,"PHP client for Crawlora's hosted HLTV API. Access Counter-Strike fixtures, results, events, rankings, teams, players, coaches, transfers, and news."
+2026-12-15T06:26:39Z,crawlora/livescore,v0.1.0,,"PHP client for Crawlora's hosted LiveScore API. Access live and dated scores, match statistics, competitions, teams, players, search, and news."
+2026-12-15T06:27:07Z,crawlora/netshort,v0.1.0,,"PHP client for Crawlora's hosted NetShort API. Access short-drama discovery, search, genres, labels, rankings, and public title details."
+2026-12-15T06:38:45Z,ww-site/zaslon,v0.01,Goncharov Stepan,"Zaslon — Laravel 12 клиент для API «Заслон» (defender.wwsite.ru): проверка заявок, вердикты allow/review/block, команда zaslon:test."
+2026-12-15T06:48:40Z,tranvantri/laravel-modules-language,v1.1.1,Lam Tran Bao; Tran Van Tri,Laravel Module Language
+2026-12-15T07:01:58Z,kevinkaske/pooch_passwordless,v0.1.0,Kevin Kaske,"Passwordless sign-in for Pooch apps: one-time email links, stored hashed, with expiry and request limits."

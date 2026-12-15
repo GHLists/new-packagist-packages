@@ -15,17 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 06:19 UTC
+## Latest list — 2026-12-15 07:19 UTC
 
-New packages created between 2026-12-15 05:20 UTC and 2026-12-15 06:19 UTC.
+New packages created between 2026-12-15 06:19 UTC and 2026-12-15 07:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-15T06-19-28-895133Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-15T07-19-51-003117Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-15 05:27:12 | [adachsoft/job-offer-scraper-upwork](https://www.nuget.org/packages/adachsoft%2Fjob-offer-scraper-upwork) | v0.1.0 | Arkadiusz Adach | Upwork job-offer source for adachsoft/job-offer-contracts, using the official U… |
-| 2026-12-15 05:39:42 | [antevemus/aspecification-redis-streams](https://www.nuget.org/packages/antevemus%2Faspecification-redis-streams) | v1.0.2 | Heliton Junior - CTO @ Anteve… | Redis Streams satellite of antevemus/aspecification: the transport and the sour… |
-| 2026-12-15 06:06:55 | [hardiksolanki/laravel-component-builder](https://www.nuget.org/packages/hardiksolanki%2Flaravel-component-builder) | v1.0.0 |  | An admin panel for Laravel: Users, a Resource builder that writes models, migra… |
+| 2026-12-15 06:22:32 | [cybersealin/zia-list-lint](https://www.nuget.org/packages/cybersealin%2Fzia-list-lint) | v0.1.0 | CyberSeal Infosec Solutions | Small PHP library to validate, normalize and de-duplicate URL/domain lists befo… |
+| 2026-12-15 06:26:27 | [crawlora/hltv](https://www.nuget.org/packages/crawlora%2Fhltv) | v0.1.0 |  | PHP client for Crawlora's hosted HLTV API. Access Counter-Strike fixtures, resu… |
+| 2026-12-15 06:26:39 | [crawlora/livescore](https://www.nuget.org/packages/crawlora%2Flivescore) | v0.1.0 |  | PHP client for Crawlora's hosted LiveScore API. Access live and dated scores, m… |
+| 2026-12-15 06:27:07 | [crawlora/netshort](https://www.nuget.org/packages/crawlora%2Fnetshort) | v0.1.0 |  | PHP client for Crawlora's hosted NetShort API. Access short-drama discovery, se… |
+| 2026-12-15 06:38:45 | [ww-site/zaslon](https://www.nuget.org/packages/ww-site%2Fzaslon) | v0.01 | Goncharov Stepan | Zaslon — Laravel 12 клиент для API «Заслон» (defender.wwsite.ru): проверка заяв… |
+| 2026-12-15 06:48:40 | [tranvantri/laravel-modules-language](https://www.nuget.org/packages/tranvantri%2Flaravel-modules-language) | v1.1.1 | Lam Tran Bao; Tran Van Tri | Laravel Module Language |
+| 2026-12-15 07:01:58 | [kevinkaske/pooch_passwordless](https://www.nuget.org/packages/kevinkaske%2Fpooch_passwordless) | v0.1.0 | Kevin Kaske | Passwordless sign-in for Pooch apps: one-time email links, stored hashed, with… |
 
 ## Data source
 
