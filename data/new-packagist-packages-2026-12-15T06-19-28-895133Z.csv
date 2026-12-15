@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-15T05:27:12Z,adachsoft/job-offer-scraper-upwork,v0.1.0,Arkadiusz Adach,"Upwork job-offer source for adachsoft/job-offer-contracts, using the official Upwork GraphQL API."
+2026-12-15T05:39:42Z,antevemus/aspecification-redis-streams,v1.0.2,Heliton Junior - CTO @ Antevemus Soluções Inovadoras em TI Ltda.,"Redis Streams satellite of antevemus/aspecification: the transport and the source of its messaging hook over Redis Streams (XADD, consumer groups, XAUTOCLAIM recovery, dead letter stream), at-least-once with per-key order, over predis"
+2026-12-15T06:06:55Z,hardiksolanki/laravel-component-builder,v1.0.0,,"An admin panel for Laravel: Users, a Resource builder that writes models, migrations and admin pages, and Blade, Livewire, Vue or React screens."
