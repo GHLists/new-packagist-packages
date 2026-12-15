@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-15T15:24:10Z,prateekbhujel/zendtop,v0.1.0,Pratik Bhujel,"Zero-config, low-overhead PHP profiler and live terminal flamegraph powered by Zend Observer."
+2026-12-15T15:27:32Z,atk14/iso-date-time-field,v1.0,ATK14 Development Team,Form field validating and normalizing date and time values in ISO format (YYYY-mm-dd HH:ii). It is intended to be used in ATK14 Forms.
+2026-12-15T15:31:24Z,adachsoft/ai-agent-run-lib,v0.1.0,AdachSoft,"Record and manage AI agent runs, events, background dispatch, reconciliation, and conversation statistics."
+2026-12-15T15:39:52Z,blocksign/esign-core,v2026.12.15.1,,Shop-independent BlockSign rules and API client
+2026-12-15T15:49:24Z,alexandrebulete/ddd-testimonial-bundle,1.0.0,Alexandre Bulete,"Testimonials as a reusable DDD Bounded Context: what pupils and clients said, written down, ordered and published from a Sylius back office, read on the site through a public query, handed to Claude through MCP tools."
+2026-12-15T15:51:18Z,alirezamiri1385/laravel-notificator-ir,v1.0.0,Alireza Miri,"Multi-channel, multi-token Telegram/Bale notifications for Laravel via notificator.ir, with automatic error reporting and a Filament log resource."
+2026-12-15T15:53:18Z,adachsoft/ai-agent-api-lib,v0.1.0,AdachSoft,"Framework-independent HTTP API layer for AI agents: use cases, response DTOs, exception to API error mapping and SSE formatting."
+2026-12-15T16:09:25Z,adachsoft/ai-agent-api-bundle,v0.1.0,AdachSoft,"Symfony bundle exposing the AI agent HTTP API (routing, controllers, JSON error handling, worker command)."

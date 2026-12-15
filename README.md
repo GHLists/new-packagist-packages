@@ -15,22 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 15:20 UTC
+## Latest list — 2026-12-15 16:20 UTC
 
-New packages created between 2026-12-15 14:21 UTC and 2026-12-15 15:20 UTC.
+New packages created between 2026-12-15 15:20 UTC and 2026-12-15 16:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-15T15-20-05-011815Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-15T16-20-09-951497Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-15 14:34:53 | [hksagentur/kirby-cleverreach](https://www.nuget.org/packages/hksagentur%2Fkirby-cleverreach) | 0.1.0 | Daniel Weidner | Subscribe visitors of a Kirby website to CleverReach newsletters |
-| 2026-12-15 14:55:39 | [camidev/ephemeride](https://www.nuget.org/packages/camidev%2Fephemeride) | v0.5.0 | Camille F. (CamiDev) | Plugin PHP autonome d'éphéméride : saints du jour, comput pascal et couleurs li… |
-| 2026-12-15 15:00:38 | [imba28/opendxp-oauth2-admin-bundle](https://www.nuget.org/packages/imba28%2Fopendxp-oauth2-admin-bundle) | 1.0.0 |  | Log in to the OpenDXP admin with any OAuth2/OpenID Connect provider of knpunive… |
-| 2026-12-15 15:07:16 | [neuron-core/neuron-a2a-bridge](https://www.nuget.org/packages/neuron-core%2Fneuron-a2a-bridge) | 1.0.0 | Valerio Barbera | A2A bridge to let Neuron AI agents speak the A2A protocol. |
-| 2026-12-15 15:07:40 | [imbo/releaser](https://www.nuget.org/packages/imbo%2Freleaser) | v1.0.0 | Christer Edvartsen; Contribut… | CLI release helper for GitHub, generating releases, tags and release notes from… |
-| 2026-12-15 15:09:10 | [faka888/payment-sdk](https://www.nuget.org/packages/faka888%2Fpayment-sdk) | 0.1 | faka888 | 商家侧支付平台 RESTful API 的 PHP SDK（AccessToken、扫码支付、订单查询）。 |
-| 2026-12-15 15:16:41 | [adachsoft/ai-agent-run-repository-json](https://www.nuget.org/packages/adachsoft%2Fai-agent-run-repository-json) | v0.1.0 | AdachSoft | JSON file implementations of AI agent run, run event and usage statistics repos… |
-| 2026-12-15 15:17:46 | [nadimattari/mips](https://www.nuget.org/packages/nadimattari%2Fmips) | v1.0.0 | Nadim Attari | MIPS e-commerce integration |
+| 2026-12-15 15:24:10 | [prateekbhujel/zendtop](https://www.nuget.org/packages/prateekbhujel%2Fzendtop) | v0.1.0 | Pratik Bhujel | Zero-config, low-overhead PHP profiler and live terminal flamegraph powered by… |
+| 2026-12-15 15:27:32 | [atk14/iso-date-time-field](https://www.nuget.org/packages/atk14%2Fiso-date-time-field) | v1.0 | ATK14 Development Team | Form field validating and normalizing date and time values in ISO format (YYYY-… |
+| 2026-12-15 15:31:24 | [adachsoft/ai-agent-run-lib](https://www.nuget.org/packages/adachsoft%2Fai-agent-run-lib) | v0.1.0 | AdachSoft | Record and manage AI agent runs, events, background dispatch, reconciliation, a… |
+| 2026-12-15 15:39:52 | [blocksign/esign-core](https://www.nuget.org/packages/blocksign%2Fesign-core) | v2026.12.15.1 |  | Shop-independent BlockSign rules and API client |
+| 2026-12-15 15:49:24 | [alexandrebulete/ddd-testimonial-bundle](https://www.nuget.org/packages/alexandrebulete%2Fddd-testimonial-bundle) | 1.0.0 | Alexandre Bulete | Testimonials as a reusable DDD Bounded Context: what pupils and clients said, w… |
+| 2026-12-15 15:51:18 | [alirezamiri1385/laravel-notificator-ir](https://www.nuget.org/packages/alirezamiri1385%2Flaravel-notificator-ir) | v1.0.0 | Alireza Miri | Multi-channel, multi-token Telegram/Bale notifications for Laravel via notifica… |
+| 2026-12-15 15:53:18 | [adachsoft/ai-agent-api-lib](https://www.nuget.org/packages/adachsoft%2Fai-agent-api-lib) | v0.1.0 | AdachSoft | Framework-independent HTTP API layer for AI agents: use cases, response DTOs, e… |
+| 2026-12-15 16:09:25 | [adachsoft/ai-agent-api-bundle](https://www.nuget.org/packages/adachsoft%2Fai-agent-api-bundle) | v0.1.0 | AdachSoft | Symfony bundle exposing the AI agent HTTP API (routing, controllers, JSON error… |
 
 ## Data source
 
