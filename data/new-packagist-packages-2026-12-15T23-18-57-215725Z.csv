@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-15T22:26:25Z,nubos/starterkit,v1.95.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-15T23:08:53Z,paymos/flarum-paymos,v1.0.0,Paymos Labs,"Official Flarum 1.8 extension for Paymos crypto payments — Merchant API v1 HMAC-SHA256 client, hosted checkout invoice creation, and fail-closed zero-oracle webhook handler (USDT, USDC, USD1, DAI, and gold-backed XAUT)."

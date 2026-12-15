@@ -15,21 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 22:21 UTC
+## Latest list — 2026-12-15 23:18 UTC
 
-New packages created between 2026-12-15 21:22 UTC and 2026-12-15 22:21 UTC.
+New packages created between 2026-12-15 22:21 UTC and 2026-12-15 23:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-15T22-21-51-557506Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-15T23-18-57-215725Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-15 21:28:27 | [zeusi/bulkhead](https://www.nuget.org/packages/zeusi%2Fbulkhead) | 0.1.0 | Antonio Turdo | A bulkhead for PHP with support for multiple strategies: slots per resource, a… |
-| 2026-12-15 21:52:18 | [kenarsuleyman/cashier-core](https://www.nuget.org/packages/kenarsuleyman%2Fcashier-core) | v0.1.1 | Suleyman Kenar | Gateway-agnostic payment and subscription billing engine for Laravel, with a La… |
-| 2026-12-15 21:52:25 | [kenarsuleyman/cashier-iyzico](https://www.nuget.org/packages/kenarsuleyman%2Fcashier-iyzico) | v0.1.0 | Suleyman Kenar | iyzico payment gateway driver for cashier-core (Laravel Cashier-style subscript… |
-| 2026-12-15 21:52:33 | [kenarsuleyman/cashier-sipay](https://www.nuget.org/packages/kenarsuleyman%2Fcashier-sipay) | v0.1.0 | Suleyman Kenar | Sipay payment gateway driver for cashier-core (Laravel Cashier-style subscripti… |
-| 2026-12-15 21:52:41 | [kenarsuleyman/cashier-garanti](https://www.nuget.org/packages/kenarsuleyman%2Fcashier-garanti) | v0.1.0 | Suleyman Kenar | Garanti BBVA (Kart Saklama + Switch) payment gateway driver for cashier-core (L… |
-| 2026-12-15 21:52:58 | [kenarsuleyman/cashier-qnbpay](https://www.nuget.org/packages/kenarsuleyman%2Fcashier-qnbpay) | v0.1.0 | Suleyman Kenar | QNBpay payment gateway driver for cashier-core (Laravel Cashier-style subscript… |
-| 2026-12-15 22:02:29 | [tsilvas1712/larabug-lens](https://www.nuget.org/packages/tsilvas1712%2Flarabug-lens) | v0.1.3 |  | Envia dumps do Laravel para a extensão Larabug Lens no VS Code. |
+| 2026-12-15 22:26:25 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.95.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-15 23:08:53 | [paymos/flarum-paymos](https://www.nuget.org/packages/paymos%2Fflarum-paymos) | v1.0.0 | Paymos Labs | Official Flarum 1.8 extension for Paymos crypto payments — Merchant API v1 HMAC… |
 
 ## Data source
 
