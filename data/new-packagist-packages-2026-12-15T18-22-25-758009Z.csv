@@ -1,0 +1,13 @@
+created_at,package,version,author,description
+2026-12-15T17:20:46Z,koolreport/phpstan,v0.1.0,KoolPHP Inc,PHPStan rules for KoolReport: widget and process options that do not exist
+2026-12-15T17:21:05Z,lavrinchukandrii/novaposhta-sdk,v1.0.0,Andrii Lavrinchuk,"Small, typed PHP client for the Nova Poshta API: cities, warehouses, waybills and tracking."
+2026-12-15T17:21:06Z,lavrinchukandrii/php-mcp-lite,v1.0.0,Andrii Lavrinchuk,"A tiny Model Context Protocol (MCP) server in plain PHP. No framework, no dependencies."
+2026-12-15T17:22:33Z,jschaedl/bank-account-validation,v1.0.0,Jan Schaedlich,Validate German bank account numbers with the Deutsche Bundesbank check-digit methods and look up bank data by bank code.
+2026-12-15T17:24:52Z,adachsoft/automation-event-publish-action,v0.1.0,Arkadiusz Adach,Publishes automation events through the AdachSoft event trigger contracts.
+2026-12-15T17:30:25Z,ahinest/laravel-spanish,v1.0.0,,Traducciones reutilizables en español para Laravel.
+2026-12-15T17:34:54Z,milpa/roadrunner,v0.1.0,Rodrigo Vicente - TeamX Agency,Opt-in RoadRunner PSR-7 and PSR-15 persistent worker loop over milpa/request-scope with zero cross-tenant leaks and fail-closed staleness recycling.
+2026-12-15T17:35:02Z,milpa/forms,v0.1.0,Rodrigo Vicente - TeamX Agency,"Opt-in web form binding, XSS-escaped HTML rendering, CSRF protection, and localized validation over milpa/live schemas and milpa/command Operation contracts."
+2026-12-15T17:38:52Z,lavrinchukandrii/php-tg-starter,v1.0.0,Andrii Lavrinchuk,"Starter template for a Telegram bot in plain PHP: webhook, command router, long polling for local dev, logging and Docker."
+2026-12-15T17:41:51Z,majid-shafik/filament-password-policy,v1.0.1,Majid Shafik,"A unified, lightweight, and extensible Password Policy management plugin for Filament 4 & 5 and Laravel 12 & 13 with configurable complexity rules, CSPRNG password generation, password history, forced password change enforcement, 90-day password expiration, session termination, and full RTL/LTR Ara…"
+2026-12-15T17:58:25Z,ziplogger/ziplogger,v0.5.0,ZipLogger,"ZipLogger PHP SDK: core client, Monolog handler and PSR-3 logger. Batching, retries, backpressure, automatic enrichment. Plus Bot Protection middleware (plain PHP, PSR-15, Laravel)."
+2026-12-15T18:19:11Z,kanopi/composer-extract,1.0.0,Kanopi Studios,Composer plugin that copies selected files or folders out of installed packages into your project.
