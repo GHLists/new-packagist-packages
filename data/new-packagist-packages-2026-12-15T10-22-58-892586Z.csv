@@ -1,0 +1,31 @@
+created_at,package,version,author,description
+2026-12-15T09:31:31Z,augusl/laravel-tidb,v2.0.0,Takayasu Oyama,Laravel database driver for PingCAP TiDB
+2026-12-15T09:36:15Z,ismailnakkar/laravel-security-headers,v1.0.0,Ismail Nakkar,"Baseline security headers on every Laravel response: nosniff, X-Frame-Options, Referrer-Policy, HSTS over HTTPS and a third-party-free Content-Security-Policy on HTML, never over a header the response already set."
+2026-12-15T09:36:47Z,ismailnakkar/laravel-enum-options,v1.0.0,Ismail Nakkar,"A backed enum's cases as value => label() for a <select>, with label() required when the enum loads."
+2026-12-15T09:39:04Z,utkiek/utkiek,1.0.0,Utkiek,"Utkiek - Website check for cookies, trackers and external fonts. Connects a TYPO3 website to the Utkiek service and shows the result of the scans in the backend."
+2026-12-15T09:40:25Z,dotclone/sdk,v0.1.0,,"Official PHP library for the Dotclone API: AI voice and chat agents, phone calls, campaigns, text to speech and voice cloning."
+2026-12-15T09:42:31Z,essen-bestellen/contao-speisekarte,1.0.0,VersaMedia UG (haftungsbeschränkt),"Speisekarte, Öffnungszeiten und Bestellknopf für Restaurants – eigenständig oder verbunden mit essen-bestellen.com."
+2026-12-15T09:43:30Z,crawlora/opensea,v0.1.0,,"PHP client for Crawlora's hosted OpenSea API. Access NFT collections, items, rankings, listings, offers, and marketplace activity."
+2026-12-15T09:44:18Z,crawlora/coingecko,v0.1.0,,"PHP client for Crawlora's hosted CoinGecko API. Access cryptocurrency markets, exchange details, categories, charts, and trending coins."
+2026-12-15T09:44:18Z,crawlora/kalshi,v0.1.0,,"PHP client for Crawlora's hosted Kalshi API. Access public prediction markets, events, order books, and historical trades."
+2026-12-15T09:44:52Z,crawlora/goodreads,v0.1.0,,"PHP client for Crawlora's hosted Goodreads API. Access book search, editions, reviews, authors, genres, and curated lists."
+2026-12-15T09:45:14Z,crawlora/nhl,v0.1.0,,"PHP client for Crawlora's hosted NHL API. Access team schedules, rosters, scores, standings, game summaries, and player statistics."
+2026-12-15T09:45:30Z,crawlora/motogp,v0.1.0,,"PHP client for Crawlora's hosted MotoGP API. Access seasons, riders, race events, session classifications, and championship standings."
+2026-12-15T09:45:57Z,crawlora/ticketmaster,v0.1.0,,"PHP client for Crawlora's hosted Ticketmaster API. Access event discovery, attractions, venues, and city and category event listings."
+2026-12-15T09:46:00Z,crawlora/cricinfo,v0.1.0,,"PHP client for Crawlora's hosted ESPNcricinfo API. Access cricket scores, match commentary, calendars, teams, and records."
+2026-12-15T09:46:00Z,crawlora/formula1,v0.1.0,,"PHP client for Crawlora's hosted Formula 1 API. Access race calendars, session results, driver and team standings, and fantasy data."
+2026-12-15T09:46:33Z,crawlora/pgatour,v0.1.0,,"PHP client for Crawlora's hosted PGA TOUR API. Access tournament schedules, leaderboards, player statistics, records, and scorecards."
+2026-12-15T09:46:40Z,crawlora/wta,v0.1.0,,"PHP client for Crawlora's hosted WTA API. Access tennis rankings, tournament schedules and draws, match statistics, and player records."
+2026-12-15T09:46:47Z,crawlora/itchio,v0.1.0,,"PHP client for Crawlora's hosted itch.io API. Access indie games, creators, game jam entries and results, devlogs, and sales."
+2026-12-15T09:47:07Z,crawlora/substack,v0.1.0,,"PHP client for Crawlora's hosted Substack API. Access public publications, posts, author profiles, notes, and category leaderboards."
+2026-12-15T09:47:13Z,crawlora/scryfall,v0.1.0,,"PHP client for Crawlora's hosted Scryfall API. Access Magic: The Gathering cards, sets, rulings, bulk data, and batch card lookup."
+2026-12-15T09:47:23Z,crawlora/justwatch,v0.1.0,,"PHP client for Crawlora's hosted JustWatch API. Access streaming availability, title discovery, episodes, country-specific offers, and providers."
+2026-12-15T09:47:42Z,crawlora/sportskeeda,v0.1.0,,"PHP client for Crawlora's hosted Sportskeeda API. Access sports news, league schedules and standings, player profiles, and game wikis."
+2026-12-15T09:47:55Z,crawlora/songkick,v0.1.0,,"PHP client for Crawlora's hosted Songkick API. Access concert discovery, artist tour dates and gigographies, venues, and festivals."
+2026-12-15T09:54:00Z,almaviacx/ibexasitefactoryextrabundle,v1.0.0,AlmaviaCX,Bundle that add a way to connect to Ibexa using the OIDC protocol
+2026-12-15T09:54:32Z,almaviacx/ibexaoidcbundle,v1.0.0,AlmaviaCX,Bundle that add a way to connect to Ibexa using the OIDC protocol
+2026-12-15T09:57:39Z,almaviacx/ibexamigrationextrabundle,v1.0.0,AlmaviaCX,Bundle that add extra steps and actions to the migration process of Ibexa DXP
+2026-12-15T09:59:41Z,newsman/cscart-newsman,2.0.13,Newsman,Newsman addon for CS-Cart.
+2026-12-15T10:05:16Z,utkiek/contao-bundle,1.0.0,Utkiek,"Shows which cookies, trackers and external fonts your website loads and tells you when that changes. Connects to the Utkiek service."
+2026-12-15T10:07:24Z,relay-php/relay,v2.5.0,,"Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Claude with presets, retries, fallback and RAG built in."
+2026-12-15T10:14:59Z,usezend/zend-php,v0.1.0,,"PHP client for the Zend messaging platform: SMS, WhatsApp, email and voice."
