@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-15T04:40:05Z,galvao/laminas-db-companion,1.0.0-alpha,Er Galvão Abbott,"An utilitarian component that reduces code repetition, increases reusability and provides a simplistic out-of-the-box CRUD-use of laminas-db, while implementing - whenever possible without enforcing - some sensible standards."
+2026-12-15T04:49:36Z,galvao/libzupt-php,1.0.0,Er Galvão Abbott,Usage of libzupt to be able to implement post-quantum resistant cryptography
+2026-12-15T04:54:04Z,a-yasui/tus-php,v2.5.0,Ankit Pokhrel; a.yasui,"A pure PHP server and client for the tus resumable upload protocol v1.0.0, via ankitpokhrel/tus-php"
+2026-12-15T05:10:53Z,hboot/hboot,v0.1.0,Dayu,hboot —— 仿 FastAPI 的 PHP 框架：属性式路由、依赖注入、模型校验、自动生成 OpenAPI 文档
