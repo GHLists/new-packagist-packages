@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-15T21:28:27Z,zeusi/bulkhead,0.1.0,Antonio Turdo,"A bulkhead for PHP with support for multiple strategies: slots per resource, a reserve of workers kept free in the pool, or any combination of them"
+2026-12-15T21:52:18Z,kenarsuleyman/cashier-core,v0.1.1,Suleyman Kenar,"Gateway-agnostic payment and subscription billing engine for Laravel, with a Laravel Cashier-style API."
+2026-12-15T21:52:25Z,kenarsuleyman/cashier-iyzico,v0.1.0,Suleyman Kenar,iyzico payment gateway driver for cashier-core (Laravel Cashier-style subscription billing).
+2026-12-15T21:52:33Z,kenarsuleyman/cashier-sipay,v0.1.0,Suleyman Kenar,Sipay payment gateway driver for cashier-core (Laravel Cashier-style subscription billing).
+2026-12-15T21:52:41Z,kenarsuleyman/cashier-garanti,v0.1.0,Suleyman Kenar,Garanti BBVA (Kart Saklama + Switch) payment gateway driver for cashier-core (Laravel Cashier-style subscription billing).
+2026-12-15T21:52:58Z,kenarsuleyman/cashier-qnbpay,v0.1.0,Suleyman Kenar,QNBpay payment gateway driver for cashier-core (Laravel Cashier-style subscription billing).
+2026-12-15T22:02:29Z,tsilvas1712/larabug-lens,v0.1.3,,Envia dumps do Laravel para a extensão Larabug Lens no VS Code.

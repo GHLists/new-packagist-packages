@@ -15,19 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 21:22 UTC
+## Latest list — 2026-12-15 22:21 UTC
 
-New packages created between 2026-12-15 20:19 UTC and 2026-12-15 21:22 UTC.
+New packages created between 2026-12-15 21:22 UTC and 2026-12-15 22:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-15T21-22-59-958808Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-15T22-21-51-557506Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-15 20:24:57 | [foamycastle/uuid](https://www.nuget.org/packages/foamycastle%2Fuuid) | 0.1.1 |  | A UUID generator |
-| 2026-12-15 20:43:00 | [l2ernestoo/nitgt-client](https://www.nuget.org/packages/l2ernestoo%2Fnitgt-client) | v1.0.0 |  | Cliente Laravel de LC-NitGT para validar NIT de Guatemala y consultar el nombre… |
-| 2026-12-15 20:43:24 | [toweringmedia/module-order-grid-multi-id-search](https://www.nuget.org/packages/toweringmedia%2Fmodule-order-grid-multi-id-search) | 1.0.0 | Towering Media | Restore comma- and space-separated multi-order ID search in the Mage-OS and Mag… |
-| 2026-12-15 21:02:16 | [kinetis/eventloop-revolt-bridge](https://www.nuget.org/packages/kinetis%2Feventloop-revolt-bridge) | v1.0.0 | Alon Noy | Runs Revolt on the Kinetis event loop extension as a drop-in replacement, so ex… |
-| 2026-12-15 21:08:11 | [keruyphp/keruy-ui](https://www.nuget.org/packages/keruyphp%2Fkeruy-ui) | v1.0.0 |  | A fluent PHP wrapper for Caelrik UI. |
+| 2026-12-15 21:28:27 | [zeusi/bulkhead](https://www.nuget.org/packages/zeusi%2Fbulkhead) | 0.1.0 | Antonio Turdo | A bulkhead for PHP with support for multiple strategies: slots per resource, a… |
+| 2026-12-15 21:52:18 | [kenarsuleyman/cashier-core](https://www.nuget.org/packages/kenarsuleyman%2Fcashier-core) | v0.1.1 | Suleyman Kenar | Gateway-agnostic payment and subscription billing engine for Laravel, with a La… |
+| 2026-12-15 21:52:25 | [kenarsuleyman/cashier-iyzico](https://www.nuget.org/packages/kenarsuleyman%2Fcashier-iyzico) | v0.1.0 | Suleyman Kenar | iyzico payment gateway driver for cashier-core (Laravel Cashier-style subscript… |
+| 2026-12-15 21:52:33 | [kenarsuleyman/cashier-sipay](https://www.nuget.org/packages/kenarsuleyman%2Fcashier-sipay) | v0.1.0 | Suleyman Kenar | Sipay payment gateway driver for cashier-core (Laravel Cashier-style subscripti… |
+| 2026-12-15 21:52:41 | [kenarsuleyman/cashier-garanti](https://www.nuget.org/packages/kenarsuleyman%2Fcashier-garanti) | v0.1.0 | Suleyman Kenar | Garanti BBVA (Kart Saklama + Switch) payment gateway driver for cashier-core (L… |
+| 2026-12-15 21:52:58 | [kenarsuleyman/cashier-qnbpay](https://www.nuget.org/packages/kenarsuleyman%2Fcashier-qnbpay) | v0.1.0 | Suleyman Kenar | QNBpay payment gateway driver for cashier-core (Laravel Cashier-style subscript… |
+| 2026-12-15 22:02:29 | [tsilvas1712/larabug-lens](https://www.nuget.org/packages/tsilvas1712%2Flarabug-lens) | v0.1.3 |  | Envia dumps do Laravel para a extensão Larabug Lens no VS Code. |
 
 ## Data source
 
