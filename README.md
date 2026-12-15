@@ -15,15 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 01:22 UTC
+## Latest list — 2026-12-15 02:19 UTC
 
-New packages created between 2026-12-15 00:21 UTC and 2026-12-15 01:22 UTC.
+New packages created between 2026-12-15 01:22 UTC and 2026-12-15 02:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-15T01-22-11-975054Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-15T02-19-14-210784Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-15 01:06:47 | [splitstack/bithug](https://www.nuget.org/packages/splitstack%2Fbithug) | v0.1.0 | Emilien Kopp | Painless GitHub App integration for PHP: installation-token auth as a clean han… |
+| 2026-12-15 02:00:03 | [diarsa/laravel-native-pdf-php](https://www.nuget.org/packages/diarsa%2Flaravel-native-pdf-php) | v0.1.0 | Bayu Diarsa | Fast, memory-efficient PDF generation for Laravel with a native Rust renderer (… |
 
 ## Data source
 

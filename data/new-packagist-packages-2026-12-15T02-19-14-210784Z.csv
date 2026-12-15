@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-15T02:00:03Z,diarsa/laravel-native-pdf-php,v0.1.0,Bayu Diarsa,"Fast, memory-efficient PDF generation for Laravel with a native Rust renderer (HTML/Blade and large streamed tables). No Chromium, Node.js or wkhtmltopdf."
