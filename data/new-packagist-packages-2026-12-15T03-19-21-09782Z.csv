@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-15T02:30:08Z,mbdmt/filament-tinymce,v0.1.0,mbdmt,"TinyMCE 8 rich text editor field and infolist entry for Filament, with Filament-native image uploads and optional Sanchaya media library integration."
+2026-12-15T03:03:22Z,julio101290/boilerplatepurchases,v1.0.0,julio101920,"CodeIgniter 4 Boilerplate Purchases CRUD MVC module for managing purchase requisitions, purchase orders, goods receipts, and supplier invoices."

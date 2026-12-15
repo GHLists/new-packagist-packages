@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 02:19 UTC
+## Latest list — 2026-12-15 03:19 UTC
 
-New packages created between 2026-12-15 01:22 UTC and 2026-12-15 02:19 UTC.
+New packages created between 2026-12-15 02:19 UTC and 2026-12-15 03:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-15T02-19-14-210784Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-15T03-19-21-09782Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-15 02:00:03 | [diarsa/laravel-native-pdf-php](https://www.nuget.org/packages/diarsa%2Flaravel-native-pdf-php) | v0.1.0 | Bayu Diarsa | Fast, memory-efficient PDF generation for Laravel with a native Rust renderer (… |
+| 2026-12-15 02:30:08 | [mbdmt/filament-tinymce](https://www.nuget.org/packages/mbdmt%2Ffilament-tinymce) | v0.1.0 | mbdmt | TinyMCE 8 rich text editor field and infolist entry for Filament, with Filament… |
+| 2026-12-15 03:03:22 | [julio101290/boilerplatepurchases](https://www.nuget.org/packages/julio101290%2Fboilerplatepurchases) | v1.0.0 | julio101920 | CodeIgniter 4 Boilerplate Purchases CRUD MVC module for managing purchase requi… |
 
 ## Data source
 
