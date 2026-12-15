@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-15T12:23:27Z,paymos/contao-paymos-bundle,v1.0.0,Paymos Labs,"Official Contao 5 bundle for Paymos crypto payments — Merchant API v1 HMAC-SHA256 client, hosted checkout integration, and verified webhook controller (USDT, USDC, USD1, DAI, and gold-backed XAUT)"
+2026-12-15T12:28:47Z,studio-variable/kirby-media-library,v1.4.1,Studio Variable,"A Media area for the Kirby Panel: every file of the site in one table, with its page, type, size and the fields that use it"
+2026-12-15T12:45:56Z,krestonbulmar/fakturirane-bg,v0.1.0,Kreston Bulmar,PHP SDK for the fakturirane.bg API v2 (personal tokens).
+2026-12-15T13:12:30Z,shishov-vitaly/requisites-validator,1.0.0,Vitaly Shishov,Валидация реквизитов организаций РФ
