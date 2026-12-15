@@ -1,0 +1,30 @@
+created_at,package,version,author,description
+2026-12-15T10:26:34Z,coolsam/filament-panel-launcher,v1.0.0,Sam Maosa,Odoo-style full-screen panel launcher for multi-panel Filament apps.
+2026-12-15T10:27:13Z,mintalicious/laravel-oci8,v13.16.1,Arjay Angeles,Oracle DB driver for Laravel via OCI8
+2026-12-15T10:27:20Z,crawlora/etsy,v0.1.0,,"PHP client for Crawlora's hosted Etsy API. Access marketplace listings, shops, product discovery, and reviews."
+2026-12-15T10:27:22Z,crawlora/shopee,v0.1.0,,"PHP client for Crawlora's hosted Shopee API. Access regional storefronts, categories, flash sales, shop discovery, and search hints."
+2026-12-15T10:27:28Z,crawlora/shein,v0.1.0,,"PHP client for Crawlora's hosted SHEIN API. Access country catalogs, brands, product categories, search, deals, and storefronts."
+2026-12-15T10:27:54Z,crawlora/craigslist,v0.1.0,,"PHP client for Crawlora's hosted Craigslist API. Access classified listings, geographic discovery, category filters, and recent postings."
+2026-12-15T10:28:08Z,crawlora/trustpilot,v0.1.0,,"PHP client for Crawlora's hosted Trustpilot API. Access business discovery, review summaries, reviews, and category rankings."
+2026-12-15T10:28:27Z,crawlora/pokedata,v0.1.0,,"PHP client for Crawlora's hosted PokeData API. Access trading card and sealed product catalogs, sales history, statistics, and public portfolios."
+2026-12-15T10:29:13Z,crawlora/sec,v0.1.0,,"PHP client for Crawlora's hosted SEC EDGAR API. Access public filings, company submissions, financial statements, insider transactions, and institutional holdings."
+2026-12-15T10:29:13Z,crawlora/serebii,v0.1.0,,"PHP client for Crawlora's hosted Serebii API. Access Pokédex entries, moves, abilities, items, and Pokémon GO events and guides."
+2026-12-15T10:29:48Z,crawlora/psa,v0.1.0,,"PHP client for Crawlora's hosted PSA API. Access certification, population reports, card prices, checklists, autographs, bats, and tickets."
+2026-12-15T10:30:25Z,crawlora/bluesky,v0.1.0,,"PHP client for Crawlora's hosted Bluesky API. Access public profiles, feeds, social graphs, post threads, and trending topics."
+2026-12-15T10:30:26Z,crawlora/shopify,v0.1.0,,"PHP client for Crawlora's hosted Shopify API. Access store metadata, products, collections, pages, and sitemaps."
+2026-12-15T10:31:02Z,crawlora/nascar,v0.1.0,,"PHP client for Crawlora's hosted NASCAR API. Access race schedules, tracks, weekend results, driver standings, and lap data."
+2026-12-15T10:31:34Z,crawlora/hemmings,v0.1.0,,"PHP client for Crawlora's hosted Hemmings API. Access collector vehicle classifieds, auctions, parts, price guides, dealers, and events."
+2026-12-15T10:31:34Z,crawlora/levelsfyi,v0.1.0,,"PHP client for Crawlora's hosted Levels.fyi API. Access salary benchmarks, company levels, job families, and public community threads."
+2026-12-15T10:31:34Z,crawlora/spothero,v0.1.0,,"PHP client for Crawlora's hosted SpotHero API. Access parking facilities, airport listings, event parking, and hourly and monthly searches."
+2026-12-15T10:32:07Z,crawlora/openf1,v0.1.0,,"PHP client for Crawlora's hosted OpenF1 API. Access Formula 1 meetings, session results, lap data, telemetry, positions, and team radio."
+2026-12-15T10:32:08Z,crawlora/producthunt,v0.1.0,,"PHP client for Crawlora's hosted Product Hunt API. Access product discovery, launches, alternatives, makers, reviews, and category listings."
+2026-12-15T10:32:09Z,crawlora/seatgeek,v0.1.0,,"PHP client for Crawlora's hosted SeatGeek API. Access event search, performers, venues, taxonomies, and nearby event listings."
+2026-12-15T10:32:40Z,crawlora/stubhub,v0.1.0,,"PHP client for Crawlora's hosted StubHub API. Access ticketed event search, category browse, trending events, and venue and performer schedules."
+2026-12-15T10:34:42Z,phossil/phossil,0.13.0,sji,"A sampling profiler or a memory profiler for PHP written in PHP, which reads information about running PHP VM from outside of the process."
+2026-12-15T10:36:33Z,crawlora/mtggoldfish,v0.1.0,,"PHP client for Crawlora's hosted MTGGoldfish API. Access Magic card prices, deck search, tournament results, and format metagames."
+2026-12-15T10:46:42Z,humanmade/phpstan-rules,0.1.0,,"PHPStan rules for WordPress projects, from Human Made."
+2026-12-15T10:50:18Z,pboot/pboot,v1.0.1,Dayu,pboot —— 仿 FastAPI 的 PHP 框架：属性式路由、依赖注入、模型校验、自动生成 OpenAPI 文档
+2026-12-15T10:50:39Z,pbatis/pbatis,v1.0.0,Dayu,pbatis —— PHP 通用 ORM：Schema 元数据、SQL 表达式语言、方言编译、声明式 ORM，支持 SQLite / MySQL / PostgreSQL / Oracle / SQL Server
+2026-12-15T10:55:25Z,totocsa01/laravel-gallery-01,1.0.0,Csaba Tóth,
+2026-12-15T11:08:15Z,johnhenry/hiccup-core,1.0.0,John Henry,"Framework-free core of Hiccup: value objects, fingerprinting and scrubbing."
+2026-12-15T11:09:02Z,shopwhizzy/magento2-health-check,1.0.0,ShopWhizzy,"Free health check for Magento 2: missing security patches, end of support, insecure admin settings, cron, cache, indexers and exposed files, in one admin page and one CLI command."
