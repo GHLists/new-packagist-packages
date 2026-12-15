@@ -15,16 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 23:20 UTC
+## Latest list — 2026-12-15 00:21 UTC
 
-New packages created between 2026-12-14 22:22 UTC and 2026-12-14 23:20 UTC.
+New packages created between 2026-12-14 23:20 UTC and 2026-12-15 00:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-14T23-20-58-183633Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-15T00-21-11-157366Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-14 22:23:46 | [vinojcardoza/minilm-php](https://www.nuget.org/packages/vinojcardoza%2Fminilm-php) | v0.1.0 | Vinoj Cardoza | Pure-PHP implementation of the all-MiniLM-L6-v2 sentence embedding model |
-| 2026-12-14 22:41:35 | [duonet-work/duodb](https://www.nuget.org/packages/duonet-work%2Fduodb) | v1.1.0 |  | A single-call PHP 8.0+ MySQLi database controller. |
+| 2026-12-14 23:32:38 | [hotwyl/lazy_easy_toolkit](https://www.nuget.org/packages/hotwyl%2Flazy_easy_toolkit) | v1.0.0 | hotwyl - willfrombrasil | Toolkit PHP em pt-BR para validar, sanitizar, formatar e ofuscar e-mail, CPF e… |
+| 2026-12-14 23:33:33 | [gemvc/mesh-docs](https://www.nuget.org/packages/gemvc%2Fmesh-docs) | 0.2.0 |  | Direct retrieval of a service-owned OpenAPI document. Not a documentation gener… |
+| 2026-12-14 23:37:46 | [ipfly/ipfly](https://www.nuget.org/packages/ipfly%2Fipfly) | v1.0.0 |  | Official IPFly PHP SDK for IPv4 and IPv6 geolocation, caching and parallel batc… |
+| 2026-12-14 23:42:52 | [ccalcagno/session](https://www.nuget.org/packages/ccalcagno%2Fsession) | v1.0.0 | Cleber Calcagno | Sessão PHP segura e orientada a objetos: login, atributos, mensagens flash, CSR… |
+| 2026-12-14 23:43:50 | [edulazaro/laratebas](https://www.nuget.org/packages/edulazaro%2Flaratebas) | 0.1.1 | Edu Lazaro | Keep a Laravel site reachable from Spain during football matches: turns the Clo… |
+| 2026-12-14 23:54:09 | [php-io-extensions/evdev](https://www.nuget.org/packages/php-io-extensions%2Fevdev) | 0.11.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of libevdev: Linux evdev devices and uinput |
 
 ## Data source
 

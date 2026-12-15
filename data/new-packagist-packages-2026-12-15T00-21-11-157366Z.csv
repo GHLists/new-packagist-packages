@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-14T23:32:38Z,hotwyl/lazy_easy_toolkit,v1.0.0,hotwyl - willfrombrasil,"Toolkit PHP em pt-BR para validar, sanitizar, formatar e ofuscar e-mail, CPF e CNPJ (inclusive alfanumérico) e para manipular datas, sem dependências externas."
+2026-12-14T23:33:33Z,gemvc/mesh-docs,0.2.0,,Direct retrieval of a service-owned OpenAPI document. Not a documentation generator and not a second HTTP client.
+2026-12-14T23:37:46Z,ipfly/ipfly,v1.0.0,,"Official IPFly PHP SDK for IPv4 and IPv6 geolocation, caching and parallel batch lookups."
+2026-12-14T23:42:52Z,ccalcagno/session,v1.0.0,Cleber Calcagno,"Sessão PHP segura e orientada a objetos: login, atributos, mensagens flash, CSRF e validação de expiração."
+2026-12-14T23:43:50Z,edulazaro/laratebas,0.1.1,Edu Lazaro,"Keep a Laravel site reachable from Spain during football matches: turns the Cloudflare proxy off before each match, while Spanish providers block its IPs, and back on when the block ends."
+2026-12-14T23:54:09Z,php-io-extensions/evdev,0.11.0,"Project Saturn Studios, LLC",1:1 PHP bindings of libevdev: Linux evdev devices and uinput
