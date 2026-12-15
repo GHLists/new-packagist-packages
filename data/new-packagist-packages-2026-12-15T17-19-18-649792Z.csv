@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-15T16:27:32Z,jul6art/crud-bundle,v1.0.1,Jul6Art,"Generates the CRUD of a Doctrine entity for each mode of the in-house Symfony skeleton, from presets and templates a project can extend"
+2026-12-15T16:37:38Z,koolreport/mcp,v0.1.0,KoolPHP Inc,MCP server and code checker that help AI coding assistants write correct KoolReport reports
+2026-12-15T16:37:38Z,koolreport/spec,v0.1.0,KoolPHP Inc,"Declarative KoolReport reports: describe data, pipeline and widgets in JSON; validated before running, no PHP code in the report"
+2026-12-15T17:09:36Z,fringebyte/laravel-bangla,v1.0.2,Md. Azizul Haque Sohel,"Bangla for PHP & Laravel: Taka in lakh/crore (৳ ১৯,৬৪,০০০), amount in words (আট লক্ষ … টাকা মাত্র), Bangla digits and dates, Bangladeshi mobile numbers."
+2026-12-15T17:11:38Z,alibabacloud/accessanalyzer-20240201,1.0.0,Alibaba Cloud SDK,Alibaba Cloud AccessAnalyzer (20240201) SDK Library for PHP
+2026-12-15T17:13:47Z,alibabacloud/workorder-20181012,1.0.0,Alibaba Cloud SDK,Alibaba Cloud Workorder (20181012) SDK Library for PHP

@@ -15,22 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 16:20 UTC
+## Latest list — 2026-12-15 17:19 UTC
 
-New packages created between 2026-12-15 15:20 UTC and 2026-12-15 16:20 UTC.
+New packages created between 2026-12-15 16:20 UTC and 2026-12-15 17:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-15T16-20-09-951497Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-15T17-19-18-649792Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-15 15:24:10 | [prateekbhujel/zendtop](https://www.nuget.org/packages/prateekbhujel%2Fzendtop) | v0.1.0 | Pratik Bhujel | Zero-config, low-overhead PHP profiler and live terminal flamegraph powered by… |
-| 2026-12-15 15:27:32 | [atk14/iso-date-time-field](https://www.nuget.org/packages/atk14%2Fiso-date-time-field) | v1.0 | ATK14 Development Team | Form field validating and normalizing date and time values in ISO format (YYYY-… |
-| 2026-12-15 15:31:24 | [adachsoft/ai-agent-run-lib](https://www.nuget.org/packages/adachsoft%2Fai-agent-run-lib) | v0.1.0 | AdachSoft | Record and manage AI agent runs, events, background dispatch, reconciliation, a… |
-| 2026-12-15 15:39:52 | [blocksign/esign-core](https://www.nuget.org/packages/blocksign%2Fesign-core) | v2026.12.15.1 |  | Shop-independent BlockSign rules and API client |
-| 2026-12-15 15:49:24 | [alexandrebulete/ddd-testimonial-bundle](https://www.nuget.org/packages/alexandrebulete%2Fddd-testimonial-bundle) | 1.0.0 | Alexandre Bulete | Testimonials as a reusable DDD Bounded Context: what pupils and clients said, w… |
-| 2026-12-15 15:51:18 | [alirezamiri1385/laravel-notificator-ir](https://www.nuget.org/packages/alirezamiri1385%2Flaravel-notificator-ir) | v1.0.0 | Alireza Miri | Multi-channel, multi-token Telegram/Bale notifications for Laravel via notifica… |
-| 2026-12-15 15:53:18 | [adachsoft/ai-agent-api-lib](https://www.nuget.org/packages/adachsoft%2Fai-agent-api-lib) | v0.1.0 | AdachSoft | Framework-independent HTTP API layer for AI agents: use cases, response DTOs, e… |
-| 2026-12-15 16:09:25 | [adachsoft/ai-agent-api-bundle](https://www.nuget.org/packages/adachsoft%2Fai-agent-api-bundle) | v0.1.0 | AdachSoft | Symfony bundle exposing the AI agent HTTP API (routing, controllers, JSON error… |
+| 2026-12-15 16:27:32 | [jul6art/crud-bundle](https://www.nuget.org/packages/jul6art%2Fcrud-bundle) | v1.0.1 | Jul6Art | Generates the CRUD of a Doctrine entity for each mode of the in-house Symfony s… |
+| 2026-12-15 16:37:38 | [koolreport/mcp](https://www.nuget.org/packages/koolreport%2Fmcp) | v0.1.0 | KoolPHP Inc | MCP server and code checker that help AI coding assistants write correct KoolRe… |
+| 2026-12-15 16:37:38 | [koolreport/spec](https://www.nuget.org/packages/koolreport%2Fspec) | v0.1.0 | KoolPHP Inc | Declarative KoolReport reports: describe data, pipeline and widgets in JSON; va… |
+| 2026-12-15 17:09:36 | [fringebyte/laravel-bangla](https://www.nuget.org/packages/fringebyte%2Flaravel-bangla) | v1.0.2 | Md. Azizul Haque Sohel | Bangla for PHP & Laravel: Taka in lakh/crore (৳ ১৯,৬৪,০০০), amount in words (আট… |
+| 2026-12-15 17:11:38 | [alibabacloud/accessanalyzer-20240201](https://www.nuget.org/packages/alibabacloud%2Faccessanalyzer-20240201) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud AccessAnalyzer (20240201) SDK Library for PHP |
+| 2026-12-15 17:13:47 | [alibabacloud/workorder-20181012](https://www.nuget.org/packages/alibabacloud%2Fworkorder-20181012) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud Workorder (20181012) SDK Library for PHP |
 
 ## Data source
 
