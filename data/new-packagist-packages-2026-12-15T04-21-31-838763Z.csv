@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-15T03:23:44Z,argws/banking,v0.5.0,Wallace Kleiton,SDK multibanco para ARGWS Banking
+2026-12-15T03:39:53Z,supay/supay,0.1.0,,Supay PHP Library
+2026-12-15T03:42:02Z,o0h/php-cs-fixer-enum-key-case,1.0.0,o0h,"A custom fixer for PHP CS Fixer that converts enum case names to PascalCase, as required by PER Coding Style"
+2026-12-15T03:59:33Z,pc-dissanayake/seasonal-spirit,v0.2.0,,Laravel integration for Seasonal Spirit's non-intrusive festive UI effects
+2026-12-15T04:14:23Z,siberfx/laravel-ai-search,1.0.0,Selim Gormus,"Laravel package for AI search readiness: generates robots.txt, XML sitemaps, llms.txt, llms-full.txt, Schema.org JSON-LD and metadata, publishing only public, indexable content."
