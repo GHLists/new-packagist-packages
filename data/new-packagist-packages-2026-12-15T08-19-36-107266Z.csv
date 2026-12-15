@@ -1,0 +1,36 @@
+created_at,package,version,author,description
+2026-12-15T07:24:34Z,crawlora/alt,v0.1.0,,"PHP client for Crawlora's hosted Alt API. Access trading card and auction search, listings, sales history, market trends, and top movers."
+2026-12-15T07:24:36Z,crawlora/tcgplayer,v0.1.0,,"PHP client for Crawlora's hosted TCGplayer API. Access trading-card search, sets, listings, price guides, price history, and sales."
+2026-12-15T07:27:38Z,anil/datatable,v1.0.0,Er. Anil Kumar Thakur,"Advanced Livewire DataTable package for Laravel — server-side pagination, sorting, filtering, per-column search, authorized row/bulk actions, inline editing, expandable rows, aggregates, CSV export and import."
+2026-12-15T07:30:04Z,jamexuu/faker-medicine,v0.1.0,Jamexuu,"A framework-agnostic FakerPHP provider and Laravel package for generating realistic, legally safe medicine and pharmacy inventory test data."
+2026-12-15T07:32:10Z,adachsoft/session-actor-contracts,v0.1.0,Arkadiusz Adach,Contracts for resolving session actors and managing session leases.
+2026-12-15T07:36:33Z,adachsoft/session-actor-json-file,v0.1.0,Arkadiusz Adach,File-backed session actor registry and resolver using a versioned JSON document.
+2026-12-15T07:38:07Z,sanvalabs/eloquent-image,v1.0.0,Sanvalabs,"One-line image uploads for Eloquent models: resize, WebP, old files cleaned up automatically."
+2026-12-15T07:39:58Z,crawlora/futgg,v0.1.0,,"PHP client for Crawlora's hosted FUT.GG API. Access FC 27 players, managers, prices, evolutions, objectives, and squad-building challenges."
+2026-12-15T07:40:03Z,crawlora/fanaticscollect,v0.1.0,,"PHP client for Crawlora's hosted Fanatics Collect API. Access collectible auctions and listings, sold items, and Instant Rips packs and releases."
+2026-12-15T07:40:06Z,crawlora/snkrdunk,v0.1.0,,"PHP client for Crawlora's hosted SNKRDUNK API. Access sneakers and trading cards, active and used listings, pricing charts, and sales history."
+2026-12-15T07:40:12Z,crawlora/pinedrama,v0.1.0,,"PHP client for Crawlora's hosted PineDrama API. Access short-drama browsing, filters, recent releases, title details, and scenes."
+2026-12-15T07:40:46Z,crawlora/playstation,v0.1.0,,"PHP client for Crawlora's hosted PlayStation API. Access PlayStation Store search, categories, latest releases, deals, products, and concept reviews."
+2026-12-15T07:40:57Z,crawlora/tradingview,v0.1.0,,"PHP client for Crawlora's hosted TradingView API. Access market screeners, symbols and price history, economic calendars, options, and news."
+2026-12-15T07:41:17Z,crawlora/mastodon,v0.1.0,,"PHP client for Crawlora's hosted Mastodon API. Access public profiles and posts, timelines, trends, search, and server directories."
+2026-12-15T07:42:01Z,crawlora/limitless,v0.1.0,,"PHP client for Crawlora's hosted Limitless TCG API. Access trading-card catalogues, decklists, metagame data, tournament schedules, standings, and statistics."
+2026-12-15T07:42:02Z,crawlora/vk,v0.1.0,,"PHP client for Crawlora's hosted VK API. Access public groups, profiles, clips, photos, music, podcasts, and marketplace data."
+2026-12-15T07:42:29Z,crawlora/gab,v0.1.0,,"PHP client for Crawlora's hosted Gab API. Access public profiles, posts, groups, timelines, business listings, and marketplace listings."
+2026-12-15T07:43:46Z,crawlora/steam,v0.1.0,,"PHP client for Crawlora's hosted Steam API. Access store catalogue, app details, reviews, charts, community guides, and achievements."
+2026-12-15T07:44:01Z,crawlora/coinmarketcap,v0.1.0,,"PHP client for Crawlora's hosted CoinMarketCap API. Access cryptocurrency listings and quotes, asset categories, global metrics, and market indices."
+2026-12-15T07:44:09Z,crawlora/truthsocial,v0.1.0,,"PHP client for Crawlora's hosted Truth Social API. Access public accounts, posts, group timelines, video, and live-show discovery."
+2026-12-15T07:44:51Z,kevinkaske/pooch_signin,v0.1.0,Kevin Kaske,"Sign-in for Pooch apps: accounts that any number of sign-in methods (Google, passwords, email links...) can share"
+2026-12-15T07:45:13Z,crawlora/christies,v0.1.0,,"PHP client for Crawlora's hosted Christie’s API. Access auction calendars, lots, results, artists, departments, and private-sale listings."
+2026-12-15T07:45:16Z,crawlora/crunchyroll,v0.1.0,,"PHP client for Crawlora's hosted Crunchyroll API. Access anime discovery, series, seasons and episodes, release schedules, and music videos."
+2026-12-15T07:45:17Z,crawlora/dexscreener,v0.1.0,,"PHP client for Crawlora's hosted DEX Screener API. Access decentralized exchange pairs, multi-chain tokens, profiles, boosts, and orders."
+2026-12-15T07:45:39Z,crawlora/defillama,v0.1.0,,"PHP client for Crawlora's hosted DefiLlama API. Access chain and protocol TVL, fees, decentralized exchanges, stablecoins, token prices, and yield pools."
+2026-12-15T07:46:03Z,crawlora/flightaware,v0.1.0,,"PHP client for Crawlora's hosted FlightAware API. Access flight tracking, aircraft and fleet data, airports, delays, cancellations, and aviation advisories."
+2026-12-15T07:46:06Z,crawlora/eventbrite,v0.1.0,,"PHP client for Crawlora's hosted Eventbrite API. Access event search, collections, organizers, locations, and local things to do."
+2026-12-15T07:46:08Z,datamoll/provider-sdk,v0.4.2,Datamoll,Official Datamoll Provider API SDK for PHP backends.
+2026-12-15T07:46:09Z,crawlora/flightradar24,v0.1.0,,"PHP client for Crawlora's hosted Flightradar24 API. Access flight search and history, airline and aircraft details, airport disruptions, and traffic statistics."
+2026-12-15T07:46:36Z,crawlora/jobs,v0.1.0,,"PHP client for Crawlora's hosted Jobs API. Access job search, posting details and apply links across employer sites, public employment services, and job boards."
+2026-12-15T07:47:42Z,5ime/qqbot-sdk-php,v1.0.0,iami233,QQ 机器人开放平台 API v2 的 PHP SDK（HTTP OpenAPI + Webhook + WebSocket），零第三方依赖
+2026-12-15T08:00:13Z,adachsoft/session-actor-controller,v0.1.0,Arkadiusz Adach,Linux session actor controller with a Unix socket JSON-RPC server and scoped credential issuance.
+2026-12-15T08:11:40Z,crawlora/chromewebstore,v0.1.0,,"PHP client for Crawlora's hosted Chrome Web Store API. Access extension and theme search, charts, categories and collections, item details, developers, reviews, permissions, and privacy disclosures."
+2026-12-15T08:13:21Z,nuovacaptur/flarum-themoneytizer,v1.0.0,,The Moneytizer ad formats and consent-aware delivery for Flarum 2
+2026-12-15T08:14:00Z,mertaydin/laravel-two-factor-auth,v0.1.0,,"Lightweight Laravel two-factor authentication with TOTP, authenticator app QR codes, encrypted secrets, and one-time recovery codes."
