@@ -15,20 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 20:22 UTC
+## Latest list — 2026-12-16 21:20 UTC
 
-New packages created between 2026-12-16 19:19 UTC and 2026-12-16 20:22 UTC.
+New packages created between 2026-12-16 20:22 UTC and 2026-12-16 21:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T20-22-05-002548Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T21-20-25-417549Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 19:33:40 | [trademinator/profit](https://www.nuget.org/packages/trademinator%2Fprofit) | v0.1.0-alpha1 |  | Strict LIFO accounting contract for Trademinator profit calculations. |
-| 2026-12-16 19:37:33 | [aetherframe/php](https://www.nuget.org/packages/aetherframe%2Fphp) | 1.0.0 |  | create aetherframe embeds from php through a PSR-18 http client. |
-| 2026-12-16 19:54:38 | [adachsoft/codegen-api-model](https://www.nuget.org/packages/adachsoft%2Fcodegen-api-model) | v0.1.0 | Arkadiusz Adach | Reads and validates API model definitions for code generation. |
-| 2026-12-16 20:03:04 | [octoleo/joomchecker](https://www.nuget.org/packages/octoleo%2Fjoomchecker) | v1.0.0 |  | Check Joomla extensions and installation packages with JED and JCB rules in PHP… |
-| 2026-12-16 20:07:21 | [fabricemud/laravel-starter-kit](https://www.nuget.org/packages/fabricemud%2Flaravel-starter-kit) | 1.0.0 |  | The skeleton application for the Laravel framework. |
-| 2026-12-16 20:11:12 | [orchid/orchid](https://www.nuget.org/packages/orchid%2Forchid) | v1 | tabuna |  |
+| 2026-12-16 20:34:45 | [lineofflight/bookland](https://www.nuget.org/packages/lineofflight%2Fbookland) | v1.1.0 | Hakan Ensari | Immutable, offline ISBN-10 and ISBN-13 library |
+| 2026-12-16 20:46:56 | [gouveatech/multitenant](https://www.nuget.org/packages/gouveatech%2Fmultitenant) | v0.1.0 | Angelo Gouvêa | A framework-agnostic PHP library for tenant resolution, context management and… |
+| 2026-12-16 20:47:51 | [iperamuna/filament-auto-timezone](https://www.nuget.org/packages/iperamuna%2Ffilament-auto-timezone) | v1.0.0 | Indunil Peramuna | Automatically capture each visitor's browser timezone on page load and login, a… |
+| 2026-12-16 20:57:10 | [svenjuergens/minifill](https://www.nuget.org/packages/svenjuergens%2Fminifill) | 1.0.0 | Sven Juergens | Fetches missing files of local storages from one remote domain, configured in t… |
+| 2026-12-16 21:06:57 | [luilliarcec/laravel-username-generator](https://www.nuget.org/packages/luilliarcec%2Flaravel-username-generator) | 6.0.2 | Luis Andrés Arce C. | Laravel Username Generator is a package that allows the versatile generation of… |
+| 2026-12-16 21:08:45 | [hakuryo/apogee-ws-client](https://www.nuget.org/packages/hakuryo%2Fapogee-ws-client) | v1.0.0 | KEVIN DERE | PHP client for Apogee SOAP web services |
 
 ## Data source
 

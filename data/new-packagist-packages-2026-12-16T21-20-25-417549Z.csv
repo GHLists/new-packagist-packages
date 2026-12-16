@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-16T20:34:45Z,lineofflight/bookland,v1.1.0,Hakan Ensari,"Immutable, offline ISBN-10 and ISBN-13 library"
+2026-12-16T20:46:56Z,gouveatech/multitenant,v0.1.0,Angelo Gouvêa,"A framework-agnostic PHP library for tenant resolution, context management and isolation in multi-tenant SaaS applications, with explicit tenant boundaries and zero runtime package dependencies."
+2026-12-16T20:47:51Z,iperamuna/filament-auto-timezone,v1.0.0,Indunil Peramuna,"Automatically capture each visitor's browser timezone on page load and login, and display dates in local time across Filament v4/v5 and Laravel while keeping database storage in UTC."
+2026-12-16T20:57:10Z,svenjuergens/minifill,1.0.0,Sven Juergens,"Fetches missing files of local storages from one remote domain, configured in the extension configuration"
+2026-12-16T21:06:57Z,luilliarcec/laravel-username-generator,6.0.2,Luis Andrés Arce C.,"Laravel Username Generator is a package that allows the versatile generation of user names, has a simple integration with Laravel."
+2026-12-16T21:08:45Z,hakuryo/apogee-ws-client,v1.0.0,KEVIN DERE,PHP client for Apogee SOAP web services
