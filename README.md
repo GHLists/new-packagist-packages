@@ -15,15 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 00:20 UTC
+## Latest list — 2026-12-16 01:19 UTC
 
-New packages created between 2026-12-15 23:18 UTC and 2026-12-16 00:20 UTC.
+New packages created between 2026-12-16 00:20 UTC and 2026-12-16 01:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T00-20-51-040329Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T01-19-12-776931Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-15 23:38:48 | [fostercommerce/mailchimp-connect](https://www.nuget.org/packages/fostercommerce%2Fmailchimp-connect) | 1.0.0 | Foster Commerce | Mailchimp Connect syncs Craft Commerce products, customers, orders, and carts t… |
+| 2026-12-16 00:58:56 | [vaersaagod/gatemate](https://www.nuget.org/packages/vaersaagod%2Fgatemate) | 1.0.0 |  | You shall not pass, mate! |
 
 ## Data source
 
