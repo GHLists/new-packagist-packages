@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-16T11:29:36Z,informaticauco/simplesamlphp-module-ucostats,v0.1.0,Sergio Gómez,"SimpleSAMLphp 2.x module for unified SAML2, OIDC, and multi-source usage statistics with SQL aggregation and Admin viewer"
+2026-12-16T11:45:09Z,concept-image/wp-form-shield,0.1.1,Aurélien,"WP Form Shield: anti-spam pipeline for Gravity Forms on Bedrock + Acorn. Bans, throttling, user agent, email, charset, gibberish, blockword and link checks scored per submission, a log and rules table (Acorn migrations), spam lists refreshed by wp-cron into the database, and an invisible self-hoste…"
+2026-12-16T11:52:44Z,sirius/cruddy,v0.1.0,Sirius: Code; Fathul Husnan,Sirius Cruddy generates action-based Livewire CRUD resources for Laravel using Sirius UI.
+2026-12-16T11:54:23Z,move-elevator/typo3-translation-validator,0.1.0,Konrad Michalik,Translation Validator - Validates translation files and detects orphan translation keys in TYPO3 extensions.
+2026-12-16T11:55:40Z,dottwatson/cli-render-md,v1.0.0,Mirko Temperini,Render Markdown in the terminal
+2026-12-16T12:02:22Z,kyzegs/laravel-index-now,v1.0.0,Sebastiaan; Bas,Tell search engines about changed pages through the IndexNow protocol.
+2026-12-16T12:04:47Z,ibexa/cohesivo-skeleton,v6.0.0,,A project package for installing Cohesivo
+2026-12-16T12:05:32Z,keruyphp/keruy-ui,v1.0.0.1,,A fluent PHP wrapper for Caelrik UI.

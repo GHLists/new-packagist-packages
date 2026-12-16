@@ -15,27 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 11:22 UTC
+## Latest list — 2026-12-16 12:21 UTC
 
-New packages created between 2026-12-16 10:19 UTC and 2026-12-16 11:22 UTC.
+New packages created between 2026-12-16 11:22 UTC and 2026-12-16 12:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T11-22-43-44282Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T12-21-34-726017Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 10:20:03 | [butu/clean-backend](https://www.nuget.org/packages/butu%2Fclean-backend) | 0.1.0 |  | Calm, modern TYPO3 backend theme with an editor preset and login branding |
-| 2026-12-16 10:20:05 | [butu/record-widgets](https://www.nuget.org/packages/butu%2Frecord-widgets) | 0.1.0 |  | Configurable TYPO3 dashboard widgets that list, open and create records of any… |
-| 2026-12-16 10:20:08 | [butu/orbit-dev](https://www.nuget.org/packages/butu%2Forbit-dev) | 0.1.0 |  | Orbit: development tools for TYPO3 14 projects |
-| 2026-12-16 10:20:08 | [butu/orbit-live](https://www.nuget.org/packages/butu%2Forbit-live) | 0.1.0 |  | Orbit: production base for TYPO3 14 projects |
-| 2026-12-16 10:20:08 | [butu/orbit-multilingual](https://www.nuget.org/packages/butu%2Forbit-multilingual) | 0.1.0 |  | Multilingual: language switch component, remembered language choice and switcha… |
-| 2026-12-16 10:20:08 | [butu/orbit-seo](https://www.nuget.org/packages/butu%2Forbit-seo) | 0.1.0 |  | SEO: robots.txt, 404 page, Open Graph and JSON-LD defaults, page title and anch… |
-| 2026-12-16 10:33:42 | [martive/einvoice](https://www.nuget.org/packages/martive%2Feinvoice) | v0.1.0 | Martive s.r.o. | Read, validate and build EN 16931 / Peppol e-invoices in PHP, with country prof… |
-| 2026-12-16 10:48:34 | [kirschbaum-development/laravel-rosetta](https://www.nuget.org/packages/kirschbaum-development%2Flaravel-rosetta) | v0.1.0 |  | Portable, typed queue jobs shared between Laravel PHP, Laravel Go, and Laravel… |
-| 2026-12-16 11:00:47 | [martive/einvoice-symfony](https://www.nuget.org/packages/martive%2Feinvoice-symfony) | v0.1.0 | Martive s.r.o. | Symfony bundle for martive/einvoice: read, validate and write EN 16931 / Peppol… |
-| 2026-12-16 11:00:55 | [martive/einvoice-laravel](https://www.nuget.org/packages/martive%2Feinvoice-laravel) | v0.1.0 | Martive s.r.o. | Laravel bridge for martive/einvoice: read, validate and write EN 16931 / Peppol… |
-| 2026-12-16 11:07:05 | [activelayer/laravel](https://www.nuget.org/packages/activelayer%2Flaravel) | v0.1.0 | ActiveLayer | Invisible spam protection for Laravel forms, powered by the ActiveLayer API. No… |
-| 2026-12-16 11:16:33 | [ibexa/design-system-twig](https://www.nuget.org/packages/ibexa%2Fdesign-system-twig) | v6.0.0 |  |  |
-| 2026-12-16 11:18:54 | [ibexa/translations](https://www.nuget.org/packages/ibexa%2Ftranslations) | v6.0.0 |  | UI Translations tools for Ibexa DXP |
+| 2026-12-16 11:29:36 | [informaticauco/simplesamlphp-module-ucostats](https://www.nuget.org/packages/informaticauco%2Fsimplesamlphp-module-ucostats) | v0.1.0 | Sergio Gómez | SimpleSAMLphp 2.x module for unified SAML2, OIDC, and multi-source usage statis… |
+| 2026-12-16 11:45:09 | [concept-image/wp-form-shield](https://www.nuget.org/packages/concept-image%2Fwp-form-shield) | 0.1.1 | Aurélien | WP Form Shield: anti-spam pipeline for Gravity Forms on Bedrock + Acorn. Bans,… |
+| 2026-12-16 11:52:44 | [sirius/cruddy](https://www.nuget.org/packages/sirius%2Fcruddy) | v0.1.0 | Sirius: Code; Fathul Husnan | Sirius Cruddy generates action-based Livewire CRUD resources for Laravel using… |
+| 2026-12-16 11:54:23 | [move-elevator/typo3-translation-validator](https://www.nuget.org/packages/move-elevator%2Ftypo3-translation-validator) | 0.1.0 | Konrad Michalik | Translation Validator - Validates translation files and detects orphan translat… |
+| 2026-12-16 11:55:40 | [dottwatson/cli-render-md](https://www.nuget.org/packages/dottwatson%2Fcli-render-md) | v1.0.0 | Mirko Temperini | Render Markdown in the terminal |
+| 2026-12-16 12:02:22 | [kyzegs/laravel-index-now](https://www.nuget.org/packages/kyzegs%2Flaravel-index-now) | v1.0.0 | Sebastiaan; Bas | Tell search engines about changed pages through the IndexNow protocol. |
+| 2026-12-16 12:04:47 | [ibexa/cohesivo-skeleton](https://www.nuget.org/packages/ibexa%2Fcohesivo-skeleton) | v6.0.0 |  | A project package for installing Cohesivo |
+| 2026-12-16 12:05:32 | [keruyphp/keruy-ui](https://www.nuget.org/packages/keruyphp%2Fkeruy-ui) | v1.0.0.1 |  | A fluent PHP wrapper for Caelrik UI. |
 
 ## Data source
 
