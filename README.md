@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 04:21 UTC
+## Latest list — 2026-12-16 05:21 UTC
 
-New packages created between 2026-12-16 03:21 UTC and 2026-12-16 04:21 UTC.
+New packages created between 2026-12-16 04:21 UTC and 2026-12-16 05:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T04-21-46-540296Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T05-21-21-570755Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 03:50:44 | [se7enxweb/exponential-graphql](https://www.nuget.org/packages/se7enxweb%2Fexponential-graphql) | 1.0.0 | Exponential Foundation and 7x | Brings the GraphQL library of Exponential's headless API (webonyx/graphql-php 1… |
+| 2026-12-16 04:22:35 | [noxem/noxem](https://www.nuget.org/packages/noxem%2Fnoxem) | v0.1.0 |  | Rastreamento de erros da Noxem para PHP e Laravel |
+| 2026-12-16 05:16:57 | [freeframework/core-service-kernel](https://www.nuget.org/packages/freeframework%2Fcore-service-kernel) | v1.0.01 | Aleksey Anikeev | The main framework configuration and time data management service with support… |
 
 ## Data source
 
