@@ -15,22 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 12:21 UTC
+## Latest list — 2026-12-16 13:22 UTC
 
-New packages created between 2026-12-16 11:22 UTC and 2026-12-16 12:21 UTC.
+New packages created between 2026-12-16 12:21 UTC and 2026-12-16 13:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T12-21-34-726017Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T13-22-56-435652Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 11:29:36 | [informaticauco/simplesamlphp-module-ucostats](https://www.nuget.org/packages/informaticauco%2Fsimplesamlphp-module-ucostats) | v0.1.0 | Sergio Gómez | SimpleSAMLphp 2.x module for unified SAML2, OIDC, and multi-source usage statis… |
-| 2026-12-16 11:45:09 | [concept-image/wp-form-shield](https://www.nuget.org/packages/concept-image%2Fwp-form-shield) | 0.1.1 | Aurélien | WP Form Shield: anti-spam pipeline for Gravity Forms on Bedrock + Acorn. Bans,… |
-| 2026-12-16 11:52:44 | [sirius/cruddy](https://www.nuget.org/packages/sirius%2Fcruddy) | v0.1.0 | Sirius: Code; Fathul Husnan | Sirius Cruddy generates action-based Livewire CRUD resources for Laravel using… |
-| 2026-12-16 11:54:23 | [move-elevator/typo3-translation-validator](https://www.nuget.org/packages/move-elevator%2Ftypo3-translation-validator) | 0.1.0 | Konrad Michalik | Translation Validator - Validates translation files and detects orphan translat… |
-| 2026-12-16 11:55:40 | [dottwatson/cli-render-md](https://www.nuget.org/packages/dottwatson%2Fcli-render-md) | v1.0.0 | Mirko Temperini | Render Markdown in the terminal |
-| 2026-12-16 12:02:22 | [kyzegs/laravel-index-now](https://www.nuget.org/packages/kyzegs%2Flaravel-index-now) | v1.0.0 | Sebastiaan; Bas | Tell search engines about changed pages through the IndexNow protocol. |
-| 2026-12-16 12:04:47 | [ibexa/cohesivo-skeleton](https://www.nuget.org/packages/ibexa%2Fcohesivo-skeleton) | v6.0.0 |  | A project package for installing Cohesivo |
-| 2026-12-16 12:05:32 | [keruyphp/keruy-ui](https://www.nuget.org/packages/keruyphp%2Fkeruy-ui) | v1.0.0.1 |  | A fluent PHP wrapper for Caelrik UI. |
+| 2026-12-16 12:34:14 | [mhinspeya/module-plugin-monitor](https://www.nuget.org/packages/mhinspeya%2Fmodule-plugin-monitor) | 1.0.0 | MHinspeya | Central Magento 2 Admin monitoring solution for tracking MHinspeya plugin insta… |
+| 2026-12-16 12:36:27 | [mhinspeya/module-monitor-client](https://www.nuget.org/packages/mhinspeya%2Fmodule-monitor-client) | 1.0.0 | MHinspeya | Lightweight read-only Magento 2 agent exposing authenticated MHinspeya module v… |
+| 2026-12-16 12:43:18 | [maatify/php-language-core](https://www.nuget.org/packages/maatify%2Fphp-language-core) | v1.0.0-rc.1 | Maatify | PHP library for the language registry: language identity, presentation settings… |
+| 2026-12-16 12:44:04 | [jawitold/better-api-doc-bundle](https://www.nuget.org/packages/jawitold%2Fbetter-api-doc-bundle) | v1.0.0 | JaWitold | Keep NelmioApiDocBundle, get a better docs page: dark mode, Ctrl+K search, sign… |
+| 2026-12-16 12:48:20 | [wasm-php/wasm-php](https://www.nuget.org/packages/wasm-php%2Fwasm-php) | v0.2.1 |  | WebAssembly interpreter and standalone PHP AOT compiler |
+| 2026-12-16 12:52:29 | [gouveatech/minify](https://www.nuget.org/packages/gouveatech%2Fminify) | v0.1.1 | Angelo Gouvêa | Dependency-free CSS and JavaScript minifier for PHP, built on real tokenizers a… |
+| 2026-12-16 12:58:47 | [wasm-php/quickjs](https://www.nuget.org/packages/wasm-php%2Fquickjs) | v0.1.1 |  | QuickJS JavaScript runtime powered by Wasm PHP |
+| 2026-12-16 13:21:57 | [organiseyou/llm-gateway](https://www.nuget.org/packages/organiseyou%2Fllm-gateway) | v0.1.0 |  | One PHP interface to many LLM providers: neutral requests in, neutral answers o… |
 
 ## Data source
 
