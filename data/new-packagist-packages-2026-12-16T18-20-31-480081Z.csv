@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-16T17:32:35Z,gordeevpro/filament-icon-picker,v1.0.0,Gordeev.Pro,Searchable icon picker for Filament.
+2026-12-16T17:34:56Z,profmugomes/mgformvalidation,1.0.2,Murilo Gomes,
+2026-12-16T17:46:27Z,ruvelo/laravel-qrcode,v1.0.0,François Bultez,"QR codes for Laravel: a drop-in successor to simplesoftwareio/simple-qrcode on bacon-qr-code 3. Same methods, PNG without Imagick, logos that still scan, more data types, responses, storage and a Blade component."
+2026-12-16T17:55:00Z,mobilestores/sdk-php-mercadopago,v1.0.0,Weslley Ceresa,SDK das APIs Mercado Pago (OAuth 2.0 e contas vinculadas)
+2026-12-16T17:55:06Z,lotvane/vehicle-dealer-marketplace-hyva,1.0.0,Lotvane,"Hyvä storefront compatibility for Vehicle Dealer Marketplace (Lotvane): dealer account, listings, documents, watchlist, offers, Buy Now, sales, bank transfer and notifications templates."
+2026-12-16T18:16:07Z,kariricode/webhook,v1.0.0,Walmir Silva,"Webhooks for KaririCode on the Standard Webhooks contract: v1 HMAC-SHA256 signing and verification with whsec_ secrets and rotation, and an HTTPS sender that refuses internal addresses, never follows redirects, and retries on the standard schedule."
