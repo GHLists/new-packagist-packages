@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-16T15:21:43Z,brainappeal/brain-form-plus,v1.0.0,Brain Appeal GmbH,"Form Plus - Editorial translations and powermail-like element settings (mandatory, CSS classes, autocomplete) for TYPO3 EXT:form"
+2026-12-16T15:21:43Z,brainappeal/brain-powermail2form,v1.0.0,Brain Appeal GmbH,powermail to EXT:form migration - Migrates powermail forms and powermail plugins to TYPO3 EXT:form definitions and form plugins
+2026-12-16T15:28:51Z,e5k1m0/voxsoft-api,v1.1.0,VoxGaming,"Client PHP officiel de l'API VoxSoft : cote et fiche produit des jeux vidéo (EAN), des BD, mangas et comics (ISBN) et des cartes à collectionner Pokémon, Magic, One Piece (API TCG), en euros."
+2026-12-16T15:42:56Z,gouveatech/security,v0.1.0,,"A lightweight, framework-agnostic PHP security toolkit with CSRF protection, secure tokens, password hashing, cryptographic helpers and HTTP security headers. Built on native PHP security primitives with zero runtime dependencies."
+2026-12-16T15:53:03Z,brainappeal/brain-import,v0.1.0,Brain Appeal GmbH,TCA-driven batch imports for TYPO3
+2026-12-16T16:00:17Z,opencolibri/sylius-free-gift-plugin,0.1.0,,"Free gift promotions for Sylius 2: put a free product in the cart when the promotion applies, and take it out when it no longer does"
