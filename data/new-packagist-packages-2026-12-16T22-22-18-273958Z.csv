@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-16T21:20:40Z,se7enxweb/fork-exponential,v0.1.0,7x,"Fork the official Exponential repositories into a GitHub organization or user account, keep the forks in sync and report how far they are from upstream."
+2026-12-16T21:33:45Z,artisanpack-ui/social-media,v1.0.0,Jacob Martella,"Social media publishing engine for Laravel: network clients, scheduled and threaded posts, and account and post metrics for Mastodon, Bluesky and Tumblr."
+2026-12-16T21:35:37Z,lionsmantle/verifalia,v0.1.1,,Saloon-based client for the Verifalia email verification API
+2026-12-16T21:48:40Z,maksimovic/ruckusing-migrations,1.2.1,Cody Caughlan,Framework for generating and managing database migrations

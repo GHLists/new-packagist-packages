@@ -15,20 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 21:20 UTC
+## Latest list — 2026-12-16 22:22 UTC
 
-New packages created between 2026-12-16 20:22 UTC and 2026-12-16 21:20 UTC.
+New packages created between 2026-12-16 21:20 UTC and 2026-12-16 22:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T21-20-25-417549Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T22-22-18-273958Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 20:34:45 | [lineofflight/bookland](https://www.nuget.org/packages/lineofflight%2Fbookland) | v1.1.0 | Hakan Ensari | Immutable, offline ISBN-10 and ISBN-13 library |
-| 2026-12-16 20:46:56 | [gouveatech/multitenant](https://www.nuget.org/packages/gouveatech%2Fmultitenant) | v0.1.0 | Angelo Gouvêa | A framework-agnostic PHP library for tenant resolution, context management and… |
-| 2026-12-16 20:47:51 | [iperamuna/filament-auto-timezone](https://www.nuget.org/packages/iperamuna%2Ffilament-auto-timezone) | v1.0.0 | Indunil Peramuna | Automatically capture each visitor's browser timezone on page load and login, a… |
-| 2026-12-16 20:57:10 | [svenjuergens/minifill](https://www.nuget.org/packages/svenjuergens%2Fminifill) | 1.0.0 | Sven Juergens | Fetches missing files of local storages from one remote domain, configured in t… |
-| 2026-12-16 21:06:57 | [luilliarcec/laravel-username-generator](https://www.nuget.org/packages/luilliarcec%2Flaravel-username-generator) | 6.0.2 | Luis Andrés Arce C. | Laravel Username Generator is a package that allows the versatile generation of… |
-| 2026-12-16 21:08:45 | [hakuryo/apogee-ws-client](https://www.nuget.org/packages/hakuryo%2Fapogee-ws-client) | v1.0.0 | KEVIN DERE | PHP client for Apogee SOAP web services |
+| 2026-12-16 21:20:40 | [se7enxweb/fork-exponential](https://www.nuget.org/packages/se7enxweb%2Ffork-exponential) | v0.1.0 | 7x | Fork the official Exponential repositories into a GitHub organization or user a… |
+| 2026-12-16 21:33:45 | [artisanpack-ui/social-media](https://www.nuget.org/packages/artisanpack-ui%2Fsocial-media) | v1.0.0 | Jacob Martella | Social media publishing engine for Laravel: network clients, scheduled and thre… |
+| 2026-12-16 21:35:37 | [lionsmantle/verifalia](https://www.nuget.org/packages/lionsmantle%2Fverifalia) | v0.1.1 |  | Saloon-based client for the Verifalia email verification API |
+| 2026-12-16 21:48:40 | [maksimovic/ruckusing-migrations](https://www.nuget.org/packages/maksimovic%2Fruckusing-migrations) | 1.2.1 | Cody Caughlan | Framework for generating and managing database migrations |
 
 ## Data source
 
