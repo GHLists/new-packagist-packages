@@ -15,18 +15,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 10:19 UTC
+## Latest list — 2026-12-16 11:22 UTC
 
-New packages created between 2026-12-16 09:19 UTC and 2026-12-16 10:19 UTC.
+New packages created between 2026-12-16 10:19 UTC and 2026-12-16 11:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T10-19-11-830888Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T11-22-43-44282Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 09:49:18 | [skeylup/owlogs-agent-php](https://www.nuget.org/packages/skeylup%2Fowlogs-agent-php) | v1.1.0 | Skeylup | Owlogs agent — ship Laravel logs to an Owlogs server for aggregation and viewin… |
-| 2026-12-16 09:49:57 | [serkansyalcin/laravel-cascade-preview](https://www.nuget.org/packages/serkansyalcin%2Flaravel-cascade-preview) | v0.1.0 | Serkan Yalçın | Preview the database rows affected by MySQL ON DELETE CASCADE constraints befor… |
-| 2026-12-16 09:53:42 | [biigle/hifis-kpis](https://www.nuget.org/packages/biigle%2Fhifis-kpis) | v1.0 | Martin Zurowietz | BIIGLE module for KPI tracking as a HIFIS service. |
-| 2026-12-16 10:10:36 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.96.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-16 10:20:03 | [butu/clean-backend](https://www.nuget.org/packages/butu%2Fclean-backend) | 0.1.0 |  | Calm, modern TYPO3 backend theme with an editor preset and login branding |
+| 2026-12-16 10:20:05 | [butu/record-widgets](https://www.nuget.org/packages/butu%2Frecord-widgets) | 0.1.0 |  | Configurable TYPO3 dashboard widgets that list, open and create records of any… |
+| 2026-12-16 10:20:08 | [butu/orbit-dev](https://www.nuget.org/packages/butu%2Forbit-dev) | 0.1.0 |  | Orbit: development tools for TYPO3 14 projects |
+| 2026-12-16 10:20:08 | [butu/orbit-live](https://www.nuget.org/packages/butu%2Forbit-live) | 0.1.0 |  | Orbit: production base for TYPO3 14 projects |
+| 2026-12-16 10:20:08 | [butu/orbit-multilingual](https://www.nuget.org/packages/butu%2Forbit-multilingual) | 0.1.0 |  | Multilingual: language switch component, remembered language choice and switcha… |
+| 2026-12-16 10:20:08 | [butu/orbit-seo](https://www.nuget.org/packages/butu%2Forbit-seo) | 0.1.0 |  | SEO: robots.txt, 404 page, Open Graph and JSON-LD defaults, page title and anch… |
+| 2026-12-16 10:33:42 | [martive/einvoice](https://www.nuget.org/packages/martive%2Feinvoice) | v0.1.0 | Martive s.r.o. | Read, validate and build EN 16931 / Peppol e-invoices in PHP, with country prof… |
+| 2026-12-16 10:48:34 | [kirschbaum-development/laravel-rosetta](https://www.nuget.org/packages/kirschbaum-development%2Flaravel-rosetta) | v0.1.0 |  | Portable, typed queue jobs shared between Laravel PHP, Laravel Go, and Laravel… |
+| 2026-12-16 11:00:47 | [martive/einvoice-symfony](https://www.nuget.org/packages/martive%2Feinvoice-symfony) | v0.1.0 | Martive s.r.o. | Symfony bundle for martive/einvoice: read, validate and write EN 16931 / Peppol… |
+| 2026-12-16 11:00:55 | [martive/einvoice-laravel](https://www.nuget.org/packages/martive%2Feinvoice-laravel) | v0.1.0 | Martive s.r.o. | Laravel bridge for martive/einvoice: read, validate and write EN 16931 / Peppol… |
+| 2026-12-16 11:07:05 | [activelayer/laravel](https://www.nuget.org/packages/activelayer%2Flaravel) | v0.1.0 | ActiveLayer | Invisible spam protection for Laravel forms, powered by the ActiveLayer API. No… |
+| 2026-12-16 11:16:33 | [ibexa/design-system-twig](https://www.nuget.org/packages/ibexa%2Fdesign-system-twig) | v6.0.0 |  |  |
+| 2026-12-16 11:18:54 | [ibexa/translations](https://www.nuget.org/packages/ibexa%2Ftranslations) | v6.0.0 |  | UI Translations tools for Ibexa DXP |
 
 ## Data source
 

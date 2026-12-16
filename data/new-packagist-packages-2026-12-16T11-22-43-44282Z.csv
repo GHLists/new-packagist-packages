@@ -1,0 +1,14 @@
+created_at,package,version,author,description
+2026-12-16T10:20:03Z,butu/clean-backend,0.1.0,,"Calm, modern TYPO3 backend theme with an editor preset and login branding"
+2026-12-16T10:20:05Z,butu/record-widgets,0.1.0,,"Configurable TYPO3 dashboard widgets that list, open and create records of any table"
+2026-12-16T10:20:08Z,butu/orbit-dev,0.1.0,,Orbit: development tools for TYPO3 14 projects
+2026-12-16T10:20:08Z,butu/orbit-live,0.1.0,,Orbit: production base for TYPO3 14 projects
+2026-12-16T10:20:08Z,butu/orbit-multilingual,0.1.0,,"Multilingual: language switch component, remembered language choice and switchable browser language detection"
+2026-12-16T10:20:08Z,butu/orbit-seo,0.1.0,,"SEO: robots.txt, 404 page, Open Graph and JSON-LD defaults, page title and anchor slugs"
+2026-12-16T10:33:42Z,martive/einvoice,v0.1.0,Martive s.r.o.,"Read, validate and build EN 16931 / Peppol e-invoices in PHP, with country profiles. Slovakia first."
+2026-12-16T10:48:34Z,kirschbaum-development/laravel-rosetta,v0.1.0,,"Portable, typed queue jobs shared between Laravel PHP, Laravel Go, and Laravel Rust."
+2026-12-16T11:00:47Z,martive/einvoice-symfony,v0.1.0,Martive s.r.o.,"Symfony bundle for martive/einvoice: read, validate and write EN 16931 / Peppol e-invoices, and connect to Slovak SAPI-SK providers."
+2026-12-16T11:00:55Z,martive/einvoice-laravel,v0.1.0,Martive s.r.o.,"Laravel bridge for martive/einvoice: read, validate and write EN 16931 / Peppol e-invoices, and connect to Slovak SAPI-SK providers."
+2026-12-16T11:07:05Z,activelayer/laravel,v0.1.0,ActiveLayer,"Invisible spam protection for Laravel forms, powered by the ActiveLayer API. No CAPTCHAs."
+2026-12-16T11:16:33Z,ibexa/design-system-twig,v6.0.0,,
+2026-12-16T11:18:54Z,ibexa/translations,v6.0.0,,UI Translations tools for Ibexa DXP
