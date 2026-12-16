@@ -15,15 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 07:22 UTC
+## Latest list — 2026-12-16 08:20 UTC
 
-New packages created between 2026-12-16 06:21 UTC and 2026-12-16 07:22 UTC.
+New packages created between 2026-12-16 07:22 UTC and 2026-12-16 08:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T07-22-34-591068Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T08-20-57-320235Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 06:32:21 | [studio-variable/kirby-layout-limits](https://www.nuget.org/packages/studio-variable%2Fkirby-layout-limits) | v1.0.1 | Studio Variable | Limit the number of blocks per column in Kirby's layout field |
+| 2026-12-16 07:27:41 | [vergil-lai/lexsift](https://www.nuget.org/packages/vergil-lai%2Flexsift) | v0.3.0 | Vergil | PHP extension for fast keyword and phrase matching using Aho–Corasick. |
+| 2026-12-16 07:30:12 | [mercator/wn-securityheaders-plugin](https://www.nuget.org/packages/mercator%2Fwn-securityheaders-plugin) | v1.5.1 | Helmut Kaufmann | HTTP security headers and Content Security Policy for Winter CMS |
+| 2026-12-16 07:34:12 | [vandalorumrex/yii2-grid](https://www.nuget.org/packages/vandalorumrex%2Fyii2-grid) | v3.5.4 | Kartik Visweswaran | Yii 2 GridView on steroids. Various enhancements and utilities for the Yii 2.0… |
+| 2026-12-16 07:52:22 | [spacecatninja/bling](https://www.nuget.org/packages/spacecatninja%2Fbling) | 1.0.1 | SPACECATNINJA | Because grey is for other people. |
+| 2026-12-16 07:53:58 | [surfacephp/admob](https://www.nuget.org/packages/surfacephp%2Fadmob) | v0.1.0 |  | Google Mobile Ads for SurfacePHP on Android and iOS |
+| 2026-12-16 07:54:25 | [mibtech/aggregate-bundle](https://www.nuget.org/packages/mibtech%2Faggregate-bundle) | v0.1.0 |  | Aggregate endpoints (group by, sums, intervals, totals) for API Platform resour… |
+| 2026-12-16 08:02:08 | [super-kernel/mysql](https://www.nuget.org/packages/super-kernel%2Fmysql) | 1.0.0-rc.11 |  | MySQL integration for SuperKernel. |
+| 2026-12-16 08:09:35 | [n445/symfony-cve-profiler](https://www.nuget.org/packages/n445%2Fsymfony-cve-profiler) | v1.0.0 |  | CVE audit of Composer, Yarn and npm dependencies, shown in the Symfony profiler |
 
 ## Data source
 

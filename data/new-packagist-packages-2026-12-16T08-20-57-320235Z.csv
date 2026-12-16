@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-16T07:27:41Z,vergil-lai/lexsift,v0.3.0,Vergil,PHP extension for fast keyword and phrase matching using Aho–Corasick.
+2026-12-16T07:30:12Z,mercator/wn-securityheaders-plugin,v1.5.1,Helmut Kaufmann,HTTP security headers and Content Security Policy for Winter CMS
+2026-12-16T07:34:12Z,vandalorumrex/yii2-grid,v3.5.4,Kartik Visweswaran,Yii 2 GridView on steroids. Various enhancements and utilities for the Yii 2.0 GridView widget.
+2026-12-16T07:52:22Z,spacecatninja/bling,1.0.1,SPACECATNINJA,Because grey is for other people.
+2026-12-16T07:53:58Z,surfacephp/admob,v0.1.0,,Google Mobile Ads for SurfacePHP on Android and iOS
+2026-12-16T07:54:25Z,mibtech/aggregate-bundle,v0.1.0,,"Aggregate endpoints (group by, sums, intervals, totals) for API Platform resources"
+2026-12-16T08:02:08Z,super-kernel/mysql,1.0.0-rc.11,,MySQL integration for SuperKernel.
+2026-12-16T08:09:35Z,n445/symfony-cve-profiler,v1.0.0,,"CVE audit of Composer, Yarn and npm dependencies, shown in the Symfony profiler"
