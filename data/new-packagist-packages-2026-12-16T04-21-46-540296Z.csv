@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-16T03:50:44Z,se7enxweb/exponential-graphql,1.0.0,Exponential Foundation and 7x,"Brings the GraphQL library of Exponential's headless API (webonyx/graphql-php 15) into every Exponential 6.0.15 installation by default, through se7enxweb/exponential-php-floor. Platforms that ship their own GraphQL library replace this package."
