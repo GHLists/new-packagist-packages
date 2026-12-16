@@ -1,0 +1,13 @@
+created_at,package,version,author,description
+2026-12-16T13:25:37Z,fsklabs/fsk-id-laravel,v0.1.0,FSK Labs,"Laravel integration kit for FSK.ID: OpenID Connect sign-in (Socialite driver), JIT user provisioning, silent SSO, RP-initiated logout and RFC 9068 JWT access token protection for APIs."
+2026-12-16T13:37:12Z,kariricode/rate-limiter,v4.0.0,Walmir Silva,"Atomic, distributed rate limiting for PHP 8.4: token bucket, GCRA, fixed window, sliding window and sliding log, executed in Redis with a PHP reference executor."
+2026-12-16T13:42:45Z,wasm-php/quickjs,v0.1.4,,QuickJS JavaScript runtime powered by Wasm PHP
+2026-12-16T13:43:42Z,wasm-php/wasm-php,v0.2.5,,WebAssembly interpreter and standalone PHP AOT compiler
+2026-12-16T13:46:04Z,outafrica/laravel-harmony-modules,v0.1.0,Nicolas Widart,"Modules for Laravel apps, written in PHP, Rust or Go"
+2026-12-16T13:59:28Z,studiodevs/laravel-seo,v0.1.0,StudioDEVS,"SEO for Laravel and Filament: meta tags, Open Graph, JSON-LD, sitemap and robots.txt, with settings editable in the panel."
+2026-12-16T14:01:54Z,wasm-php/sqlite,v0.1.0,,In-memory SQLite adapter powered by Wasm PHP
+2026-12-16T14:07:34Z,nowo-tech/document-extract-kit-bundle,v0.1.0,Héctor Franco Aceituno; Nowo.tech,"Extracts structured data from receipts, invoices and bank statements (PDF, images, Norma 43, CAMT.053, OFX, CSV) with deterministic parsers, local OCR or an opt-in AI provider, validates it (sums, tax, tax ids, IBAN, balances), queues it for human review and exports approved data as versioned JSON…"
+2026-12-16T14:11:31Z,newgeode/webguard,1.0.0,New Geode,"A configurable Laravel security middleware package providing IP filtering, rate limiting, bot protection, honeypot detection, JavaScript challenges, Cloudflare integration, and automated threat mitigation."
+2026-12-16T14:13:38Z,archette/form-utils,v1.0.5,,Form utils for nette framework
+2026-12-16T14:17:12Z,rixafy/doctrine-traits,v2.0.5,,Useful traits for Doctrine ORM
+2026-12-16T14:20:43Z,rixafy/monolog-discord-tracy-handler,v2.0.1,,Monolog discord handler for Nette Framework with log file attachments
