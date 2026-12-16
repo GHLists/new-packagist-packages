@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 06:21 UTC
+## Latest list — 2026-12-16 07:22 UTC
 
-New packages created between 2026-12-16 05:21 UTC and 2026-12-16 06:21 UTC.
+New packages created between 2026-12-16 06:21 UTC and 2026-12-16 07:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T06-21-56-64344Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T07-22-34-591068Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 05:37:37 | [kaayezi/phone](https://www.nuget.org/packages/kaayezi%2Fphone) | v0.1.0 |  | Validate, normalize and classify phone numbers offline (operator, Mobile Money… |
-| 2026-12-16 05:53:03 | [alihaksarajawa/aksara-jawa-nama](https://www.nuget.org/packages/alihaksarajawa%2Faksara-jawa-nama) | v1.0.0 | Alih Aksara Jawa | Ubah nama Latin menjadi Aksara Jawa menurut bunyinya, dengan opsi murda dan swa… |
+| 2026-12-16 06:32:21 | [studio-variable/kirby-layout-limits](https://www.nuget.org/packages/studio-variable%2Fkirby-layout-limits) | v1.0.1 | Studio Variable | Limit the number of blocks per column in Kirby's layout field |
 
 ## Data source
 
