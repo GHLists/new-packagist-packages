@@ -15,26 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 14:22 UTC
+## Latest list — 2026-12-16 15:20 UTC
 
-New packages created between 2026-12-16 13:22 UTC and 2026-12-16 14:22 UTC.
+New packages created between 2026-12-16 14:22 UTC and 2026-12-16 15:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T14-22-00-723185Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T15-20-16-723566Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 13:25:37 | [fsklabs/fsk-id-laravel](https://www.nuget.org/packages/fsklabs%2Ffsk-id-laravel) | v0.1.0 | FSK Labs | Laravel integration kit for FSK.ID: OpenID Connect sign-in (Socialite driver),… |
-| 2026-12-16 13:37:12 | [kariricode/rate-limiter](https://www.nuget.org/packages/kariricode%2Frate-limiter) | v4.0.0 | Walmir Silva | Atomic, distributed rate limiting for PHP 8.4: token bucket, GCRA, fixed window… |
-| 2026-12-16 13:42:45 | [wasm-php/quickjs](https://www.nuget.org/packages/wasm-php%2Fquickjs) | v0.1.4 |  | QuickJS JavaScript runtime powered by Wasm PHP |
-| 2026-12-16 13:43:42 | [wasm-php/wasm-php](https://www.nuget.org/packages/wasm-php%2Fwasm-php) | v0.2.5 |  | WebAssembly interpreter and standalone PHP AOT compiler |
-| 2026-12-16 13:46:04 | [outafrica/laravel-harmony-modules](https://www.nuget.org/packages/outafrica%2Flaravel-harmony-modules) | v0.1.0 | Nicolas Widart | Modules for Laravel apps, written in PHP, Rust or Go |
-| 2026-12-16 13:59:28 | [studiodevs/laravel-seo](https://www.nuget.org/packages/studiodevs%2Flaravel-seo) | v0.1.0 | StudioDEVS | SEO for Laravel and Filament: meta tags, Open Graph, JSON-LD, sitemap and robot… |
-| 2026-12-16 14:01:54 | [wasm-php/sqlite](https://www.nuget.org/packages/wasm-php%2Fsqlite) | v0.1.0 |  | In-memory SQLite adapter powered by Wasm PHP |
-| 2026-12-16 14:07:34 | [nowo-tech/document-extract-kit-bundle](https://www.nuget.org/packages/nowo-tech%2Fdocument-extract-kit-bundle) | v0.1.0 | Héctor Franco Aceituno; Nowo.… | Extracts structured data from receipts, invoices and bank statements (PDF, imag… |
-| 2026-12-16 14:11:31 | [newgeode/webguard](https://www.nuget.org/packages/newgeode%2Fwebguard) | 1.0.0 | New Geode | A configurable Laravel security middleware package providing IP filtering, rate… |
-| 2026-12-16 14:13:38 | [archette/form-utils](https://www.nuget.org/packages/archette%2Fform-utils) | v1.0.5 |  | Form utils for nette framework |
-| 2026-12-16 14:17:12 | [rixafy/doctrine-traits](https://www.nuget.org/packages/rixafy%2Fdoctrine-traits) | v2.0.5 |  | Useful traits for Doctrine ORM |
-| 2026-12-16 14:20:43 | [rixafy/monolog-discord-tracy-handler](https://www.nuget.org/packages/rixafy%2Fmonolog-discord-tracy-handler) | v2.0.1 |  | Monolog discord handler for Nette Framework with log file attachments |
+| 2026-12-16 14:23:25 | [xqkeji/xq-res-image-captcha](https://www.nuget.org/packages/xqkeji%2Fxq-res-image-captcha) | v1.0.2 | xqkeji.cn | 图像字符验证码的PHP的Composer包。 |
+| 2026-12-16 14:38:21 | [zandy/zpte-cli](https://www.nuget.org/packages/zandy%2Fzpte-cli) | v0.1.0 |  | ZPTE 一体化 CLI：validate / precompile / audit / 穷举门禁 / lint——用户项目 CI 一条命令接入 |
+| 2026-12-16 14:43:44 | [uniquexor/project-reporter](https://www.nuget.org/packages/uniquexor%2Fproject-reporter) | v0.1.0 |  | Collect Composer and npm dependency inventories from lock files |
+| 2026-12-16 15:00:05 | [jtargosz/laravel-scorecard](https://www.nuget.org/packages/jtargosz%2Flaravel-scorecard) | v0.1.0 | Jarosław Targosz | Security, performance and reliability scores for your Laravel app, with a READM… |
+| 2026-12-16 15:00:18 | [valmiki/messages_replies](https://www.nuget.org/packages/valmiki%2Fmessages_replies) | v1.0.0 |  | Elgg plugin: shows the replies to a message underneath incoming messages in the… |
+| 2026-12-16 15:02:29 | [adachsoft/codegen-domain-model](https://www.nuget.org/packages/adachsoft%2Fcodegen-domain-model) | v0.1.0 | Arkadiusz Adach | Read, validate, and derive typed domain model definitions from JSON. |
+| 2026-12-16 15:11:49 | [kariricode/openapi](https://www.nuget.org/packages/kariricode%2Fopenapi) | v1.0.0 | Walmir Silva | OpenAPI 3.1 documents for KaririCode: an immutable model, JSON Schema 2020-12 f… |
+| 2026-12-16 15:16:36 | [itypo/index-pulse](https://www.nuget.org/packages/itypo%2Findex-pulse) | v0.1.0-beta.1 | Roland Spiersch | IndexNow integration for TYPO3 with automatic URL submission, persistent queue,… |
 
 ## Data source
 

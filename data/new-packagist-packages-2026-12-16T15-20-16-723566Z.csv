@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-16T14:23:25Z,xqkeji/xq-res-image-captcha,v1.0.2,xqkeji.cn,图像字符验证码的PHP的Composer包。
+2026-12-16T14:38:21Z,zandy/zpte-cli,v0.1.0,,ZPTE 一体化 CLI：validate / precompile / audit / 穷举门禁 / lint——用户项目 CI 一条命令接入
+2026-12-16T14:43:44Z,uniquexor/project-reporter,v0.1.0,,Collect Composer and npm dependency inventories from lock files
+2026-12-16T15:00:05Z,jtargosz/laravel-scorecard,v0.1.0,Jarosław Targosz,"Security, performance and reliability scores for your Laravel app, with a README badge and a fix plan your AI agent can act on."
+2026-12-16T15:00:18Z,valmiki/messages_replies,v1.0.0,,Elgg plugin: shows the replies to a message underneath incoming messages in the Messages plugin
+2026-12-16T15:02:29Z,adachsoft/codegen-domain-model,v0.1.0,Arkadiusz Adach,"Read, validate, and derive typed domain model definitions from JSON."
+2026-12-16T15:11:49Z,kariricode/openapi,v1.0.0,Walmir Silva,"OpenAPI 3.1 documents for KaririCode: an immutable model, JSON Schema 2020-12 from PHP types, paths read from the router, deterministic JSON."
+2026-12-16T15:16:36Z,itypo/index-pulse,v0.1.0-beta.1,Roland Spiersch,"IndexNow integration for TYPO3 with automatic URL submission, persistent queue, backend dashboard and optional EXT:news support."
