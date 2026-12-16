@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-15T23:38:48Z,fostercommerce/mailchimp-connect,1.0.0,Foster Commerce,"Mailchimp Connect syncs Craft Commerce products, customers, orders, and carts to a Mailchimp store, so Mailchimp can send abandoned cart and order emails and credit revenue to campaigns."

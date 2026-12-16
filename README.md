@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 23:18 UTC
+## Latest list — 2026-12-16 00:20 UTC
 
-New packages created between 2026-12-15 22:21 UTC and 2026-12-15 23:18 UTC.
+New packages created between 2026-12-15 23:18 UTC and 2026-12-16 00:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-15T23-18-57-215725Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T00-20-51-040329Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-15 22:26:25 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.95.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-15 23:08:53 | [paymos/flarum-paymos](https://www.nuget.org/packages/paymos%2Fflarum-paymos) | v1.0.0 | Paymos Labs | Official Flarum 1.8 extension for Paymos crypto payments — Merchant API v1 HMAC… |
+| 2026-12-15 23:38:48 | [fostercommerce/mailchimp-connect](https://www.nuget.org/packages/fostercommerce%2Fmailchimp-connect) | 1.0.0 | Foster Commerce | Mailchimp Connect syncs Craft Commerce products, customers, orders, and carts t… |
 
 ## Data source
 
