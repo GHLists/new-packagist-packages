@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-16T19:33:40Z,trademinator/profit,v0.1.0-alpha1,,Strict LIFO accounting contract for Trademinator profit calculations.
+2026-12-16T19:37:33Z,aetherframe/php,1.0.0,,create aetherframe embeds from php through a PSR-18 http client.
+2026-12-16T19:54:38Z,adachsoft/codegen-api-model,v0.1.0,Arkadiusz Adach,Reads and validates API model definitions for code generation.
+2026-12-16T20:03:04Z,octoleo/joomchecker,v1.0.0,,"Check Joomla extensions and installation packages with JED and JCB rules in PHP, on the command line and in GitHub Actions."
+2026-12-16T20:07:21Z,fabricemud/laravel-starter-kit,1.0.0,,The skeleton application for the Laravel framework.
+2026-12-16T20:11:12Z,orchid/orchid,v1,tabuna,
