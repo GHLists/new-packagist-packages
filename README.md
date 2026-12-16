@@ -15,20 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 18:20 UTC
+## Latest list — 2026-12-16 19:19 UTC
 
-New packages created between 2026-12-16 17:19 UTC and 2026-12-16 18:20 UTC.
+New packages created between 2026-12-16 18:20 UTC and 2026-12-16 19:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T18-20-31-480081Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T19-19-17-543542Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 17:32:35 | [gordeevpro/filament-icon-picker](https://www.nuget.org/packages/gordeevpro%2Ffilament-icon-picker) | v1.0.0 | Gordeev.Pro | Searchable icon picker for Filament. |
-| 2026-12-16 17:34:56 | [profmugomes/mgformvalidation](https://www.nuget.org/packages/profmugomes%2Fmgformvalidation) | 1.0.2 | Murilo Gomes |  |
-| 2026-12-16 17:46:27 | [ruvelo/laravel-qrcode](https://www.nuget.org/packages/ruvelo%2Flaravel-qrcode) | v1.0.0 | François Bultez | QR codes for Laravel: a drop-in successor to simplesoftwareio/simple-qrcode on… |
-| 2026-12-16 17:55:00 | [mobilestores/sdk-php-mercadopago](https://www.nuget.org/packages/mobilestores%2Fsdk-php-mercadopago) | v1.0.0 | Weslley Ceresa | SDK das APIs Mercado Pago (OAuth 2.0 e contas vinculadas) |
-| 2026-12-16 17:55:06 | [lotvane/vehicle-dealer-marketplace-hyva](https://www.nuget.org/packages/lotvane%2Fvehicle-dealer-marketplace-hyva) | 1.0.0 | Lotvane | Hyvä storefront compatibility for Vehicle Dealer Marketplace (Lotvane): dealer… |
-| 2026-12-16 18:16:07 | [kariricode/webhook](https://www.nuget.org/packages/kariricode%2Fwebhook) | v1.0.0 | Walmir Silva | Webhooks for KaririCode on the Standard Webhooks contract: v1 HMAC-SHA256 signi… |
+| 2026-12-16 18:23:03 | [gouveatech/money](https://www.nuget.org/packages/gouveatech%2Fmoney) | v0.1.0 | Angelo Gouvêa | A lightweight, precise and framework-agnostic PHP money library for immutable m… |
+| 2026-12-16 18:31:20 | [gouveatech/brazil](https://www.nuget.org/packages/gouveatech%2Fbrazil) | v0.2.0 | Angelo Gouvêa | PHP library for validating, normalizing and formatting Brazilian data: CPF, num… |
+| 2026-12-16 18:40:02 | [granam/mautic-polish-vocative-bundle](https://www.nuget.org/packages/granam%2Fmautic-polish-vocative-bundle) | 5.0.0 |  | Mautic 5, 6 and 7 plugin converting a first name to its Polish vocative, e.g. i… |
+| 2026-12-16 18:40:18 | [kariricode/notification](https://www.nuget.org/packages/kariricode%2Fnotification) | v1.0.0 | Walmir Silva | Notifications for KaririCode: one notification to a recipient over the channels… |
+| 2026-12-16 18:49:52 | [hachther/mesomb-codeigniter](https://www.nuget.org/packages/hachther%2Fmesomb-codeigniter) | 1.0.0 |  | Plugin pour intégrer la gateway de paiement Mesomb dans CodeIgniter |
+| 2026-12-16 18:51:45 | [adiljant/fastphp](https://www.nuget.org/packages/adiljant%2Ffastphp) | 2.6.0 | adiljan | FastPHP 2.x - 轻量、零依赖、多入口的 PHP 框架（数据库分层 / 关联查询 / 模型特性 / Request-Response-Validat… |
+| 2026-12-16 18:52:58 | [irvandindaprakoso/chuck-norris-jokes](https://www.nuget.org/packages/irvandindaprakoso%2Fchuck-norris-jokes) | 1.0.2 | Irvan Dinda Prakoso | Create random Chuck Norris Jokes |
+| 2026-12-16 19:17:38 | [blitz-php/vollmacht](https://www.nuget.org/packages/blitz-php%2Fvollmacht) | 1.0.0 | Dimitri Sitchet Tomkeu | Serveur OAuth2 officiel de BlitzPHP |
 
 ## Data source
 

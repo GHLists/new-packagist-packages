@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-16T18:23:03Z,gouveatech/money,v0.1.0,Angelo Gouvêa,"A lightweight, precise and framework-agnostic PHP money library for immutable monetary values, currency-aware arithmetic, exact decimal calculations, configurable rounding, percentage operations and fair allocation. Designed to avoid floating-point errors with zero runtime package dependencies."
+2026-12-16T18:31:20Z,gouveatech/brazil,v0.2.0,Angelo Gouvêa,"PHP library for validating, normalizing and formatting Brazilian data: CPF, numeric and alphanumeric CNPJ, postal codes (CEP), phone numbers and Pix keys. Zero runtime dependencies."
+2026-12-16T18:40:02Z,granam/mautic-polish-vocative-bundle,5.0.0,,"Mautic 5, 6 and 7 plugin converting a first name to its Polish vocative, e.g. in an email salutation"
+2026-12-16T18:40:18Z,kariricode/notification,v1.0.0,Walmir Silva,"Notifications for KaririCode: one notification to a recipient over the channels it can be reached on, email through kariricode/email and webhooks through kariricode/webhook, with preferences, fallback and a result per channel."
+2026-12-16T18:49:52Z,hachther/mesomb-codeigniter,1.0.0,,Plugin pour intégrer la gateway de paiement Mesomb dans CodeIgniter
+2026-12-16T18:51:45Z,adiljant/fastphp,2.6.0,adiljan,FastPHP 2.x - 轻量、零依赖、多入口的 PHP 框架（数据库分层 / 关联查询 / 模型特性 / Request-Response-Validate）
+2026-12-16T18:52:58Z,irvandindaprakoso/chuck-norris-jokes,1.0.2,Irvan Dinda Prakoso,Create random Chuck Norris Jokes
+2026-12-16T19:17:38Z,blitz-php/vollmacht,1.0.0,Dimitri Sitchet Tomkeu,Serveur OAuth2 officiel de BlitzPHP
