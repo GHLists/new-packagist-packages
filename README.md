@@ -15,22 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 08:20 UTC
+## Latest list — 2026-12-16 09:19 UTC
 
-New packages created between 2026-12-16 07:22 UTC and 2026-12-16 08:20 UTC.
+New packages created between 2026-12-16 08:20 UTC and 2026-12-16 09:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T08-20-57-320235Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T09-19-37-760258Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 07:27:41 | [vergil-lai/lexsift](https://www.nuget.org/packages/vergil-lai%2Flexsift) | v0.3.0 | Vergil | PHP extension for fast keyword and phrase matching using Aho–Corasick. |
-| 2026-12-16 07:30:12 | [mercator/wn-securityheaders-plugin](https://www.nuget.org/packages/mercator%2Fwn-securityheaders-plugin) | v1.5.1 | Helmut Kaufmann | HTTP security headers and Content Security Policy for Winter CMS |
-| 2026-12-16 07:34:12 | [vandalorumrex/yii2-grid](https://www.nuget.org/packages/vandalorumrex%2Fyii2-grid) | v3.5.4 | Kartik Visweswaran | Yii 2 GridView on steroids. Various enhancements and utilities for the Yii 2.0… |
-| 2026-12-16 07:52:22 | [spacecatninja/bling](https://www.nuget.org/packages/spacecatninja%2Fbling) | 1.0.1 | SPACECATNINJA | Because grey is for other people. |
-| 2026-12-16 07:53:58 | [surfacephp/admob](https://www.nuget.org/packages/surfacephp%2Fadmob) | v0.1.0 |  | Google Mobile Ads for SurfacePHP on Android and iOS |
-| 2026-12-16 07:54:25 | [mibtech/aggregate-bundle](https://www.nuget.org/packages/mibtech%2Faggregate-bundle) | v0.1.0 |  | Aggregate endpoints (group by, sums, intervals, totals) for API Platform resour… |
-| 2026-12-16 08:02:08 | [super-kernel/mysql](https://www.nuget.org/packages/super-kernel%2Fmysql) | 1.0.0-rc.11 |  | MySQL integration for SuperKernel. |
-| 2026-12-16 08:09:35 | [n445/symfony-cve-profiler](https://www.nuget.org/packages/n445%2Fsymfony-cve-profiler) | v1.0.0 |  | CVE audit of Composer, Yarn and npm dependencies, shown in the Symfony profiler |
+| 2026-12-16 08:41:19 | [mercator/wn-securityheaders-plugin](https://www.nuget.org/packages/mercator%2Fwn-securityheaders-plugin) | v00.10.00 | Helmut Kaufmann | HTTP security headers and Content Security Policy for Winter CMS |
+| 2026-12-16 08:49:40 | [studiometa/foehn-bergamot](https://www.nuget.org/packages/studiometa%2Ffoehn-bergamot) | 0.15.2 | Studio Meta | Composer plugin and PHP runner for Bergamot, the local translation engine of Fi… |
+| 2026-12-16 08:49:41 | [studiometa/foehn-translate](https://www.nuget.org/packages/studiometa%2Ffoehn-translate) | 0.15.2 | Studio Meta | Machine translation for Foehn: the strings of a theme, translated on the server… |
+| 2026-12-16 08:54:09 | [salymdev/tanzania-utils](https://www.nuget.org/packages/salymdev%2Ftanzania-utils) | v0.1.0 | Salimu Mbise | Tanzanian helpers for PHP: phone number validation, normalization and network d… |
+| 2026-12-16 09:00:26 | [jd1378/laravel-accounting](https://www.nuget.org/packages/jd1378%2Flaravel-accounting) | v1.0.0 |  | Double-entry accounting core for Laravel: append-only journal, idempotent posti… |
+| 2026-12-16 09:06:39 | [ekumanov/flarum-ext-header-title](https://www.nuget.org/packages/ekumanov%2Fflarum-ext-header-title) | v1.0.0 | ekumanov | Keeps the discussion title visible in the desktop header as you read. |
 
 ## Data source
 

@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-16T08:41:19Z,mercator/wn-securityheaders-plugin,v00.10.00,Helmut Kaufmann,HTTP security headers and Content Security Policy for Winter CMS
+2026-12-16T08:49:40Z,studiometa/foehn-bergamot,0.15.2,Studio Meta,"Composer plugin and PHP runner for Bergamot, the local translation engine of Firefox. It downloads a static binary and the models into vendor/."
+2026-12-16T08:49:41Z,studiometa/foehn-translate,0.15.2,Studio Meta,"Machine translation for Foehn: the strings of a theme, translated on the server with a local engine and kept in a translation memory."
+2026-12-16T08:54:09Z,salymdev/tanzania-utils,v0.1.0,Salimu Mbise,"Tanzanian helpers for PHP: phone number validation, normalization and network detection, TZS money formatting, regions and districts."
+2026-12-16T09:00:26Z,jd1378/laravel-accounting,v1.0.0,,"Double-entry accounting core for Laravel: append-only journal, idempotent posting, period close, derived balances and invariant checks."
+2026-12-16T09:06:39Z,ekumanov/flarum-ext-header-title,v1.0.0,ekumanov,Keeps the discussion title visible in the desktop header as you read.
