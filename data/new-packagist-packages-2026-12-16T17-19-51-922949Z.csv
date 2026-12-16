@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-16T16:31:55Z,sponsorhub/laravel-sdk,v1.0.0,,"Official SponsorHub PHP / Laravel SDK for serving ads, tracking impressions/clicks, and verifying S2S reward receipts."
+2026-12-16T16:45:40Z,gouveatech/webhook,v0.1.1,,"A lightweight, secure and framework-agnostic PHP webhook toolkit for signing, verifying, receiving and delivering HTTP events. Includes HMAC signatures, replay protection, timestamp validation, idempotency contracts and structured delivery results with zero runtime package dependencies."
+2026-12-16T16:49:03Z,kariricode/email,v1.0.0,Walmir Silva,"Email for KaririCode: an immutable, checked message model, a MIME writer that emits 7-bit RFC 5322 messages, and an SMTP transport with mandatory certificate checks, STARTTLS, AUTH and failover."
+2026-12-16T16:52:21Z,wegmeister/altcha,0.0.1,,"ALTCHA captcha for Neos.Form, Neos.Form.Builder and Neos.Fusion.Form"
+2026-12-16T16:58:20Z,gouveatech/mailer,v0.1.0,Angelo Gouvêa,"A secure, lightweight and framework-agnostic PHP mailer with SMTP transport, TLS, HTML and plain-text messages, attachments, MIME encoding and structured delivery errors. Built for reliable transactional email without runtime package dependencies."
+2026-12-16T17:06:28Z,cloudcatch/statamic-translator,v1.0.0,David Jensen,"Automatic multilingual translation for Statamic. Translates final rendered HTML once, stores translations in your own database, serves them locally."
