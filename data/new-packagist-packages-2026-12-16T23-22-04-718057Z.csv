@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-16T22:22:53Z,kadvora/module-locksonar,v1.0.1,Kadvora,"Passive read-only security vulnerability, isolated patch, third-party advisory, and PCI-DSS 4.0 defensive posture monitor for Magento 2 / Mage-OS / Adobe Commerce."
+2026-12-16T22:23:34Z,pierreminiggio/http-transport,1.0.0,,"A tiny HTTPS transport (interface, curl implementation, test double) shared by the Google API clients"
+2026-12-16T22:28:27Z,pierreminiggio/youtube-client,1.0.0,,"A small YouTube Data API v3 client: resumable uploads, thumbnails, playlists, snippets, with an OAuth refresh token"
+2026-12-16T22:33:32Z,pierreminiggio/text-translator,1.0.0,,"Google Cloud Translation (Basic) with a remembered cache and a monthly character limit, on a storage you choose (SQL, memory, your own)"
+2026-12-16T22:36:44Z,mglaman/garmin-connect-personal-api,0.1.0,Matt Glaman,"A PHP client for the Garmin Connect Personal API, with typed models from Garmin's OpenAPI document and a FIT file decoder."
+2026-12-16T23:00:12Z,rollgate/rollgate,v0.1.1,Farid HaghGooyan,"Self-hosted feature flags for PHP, stored in the Redis you already run. Sticky percentage rollouts, instant kill switches and an audit log, built on OpenFeature with Symfony support."
+2026-12-16T23:01:16Z,nuklon/payment-gateway,v1.0.0,Nuklon,"Unified php payment gateway for fiat, crypto and telegram stars"
+2026-12-16T23:10:43Z,lionsmantle/postmark,v0.1.0,,Saloon-based PHP client for the Postmark email API
