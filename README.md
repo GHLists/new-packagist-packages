@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 02:22 UTC
+## Latest list — 2026-12-16 03:21 UTC
 
-New packages created between 2026-12-16 01:19 UTC and 2026-12-16 02:22 UTC.
+New packages created between 2026-12-16 02:22 UTC and 2026-12-16 03:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T02-22-28-068755Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T03-21-02-992304Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 01:34:04 | [kalle/pdf](https://www.nuget.org/packages/kalle%2Fpdf) | 0.1.0-alpha2 | kalle/pdf contributors | Alpha PDF generation library for PHP with deterministic output, text, vector dr… |
-| 2026-12-16 02:14:22 | [dayemsiddiqui/spinto-php](https://www.nuget.org/packages/dayemsiddiqui%2Fspinto-php) | v0.3.0 |  | A read-only Laravel dashboard for Durable Workflow runs, retries, waits and que… |
+| 2026-12-16 02:58:10 | [denniskrol/php-irc-client](https://www.nuget.org/packages/denniskrol%2Fphp-irc-client) | v1.0.0 | Dag; DennisKrol | IRC library and client (bot) |
 
 ## Data source
 
