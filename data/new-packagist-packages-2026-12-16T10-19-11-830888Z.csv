@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-16T09:49:18Z,skeylup/owlogs-agent-php,v1.1.0,Skeylup,Owlogs agent — ship Laravel logs to an Owlogs server for aggregation and viewing.
+2026-12-16T09:49:57Z,serkansyalcin/laravel-cascade-preview,v0.1.0,Serkan Yalçın,Preview the database rows affected by MySQL ON DELETE CASCADE constraints before deleting a Laravel model.
+2026-12-16T09:53:42Z,biigle/hifis-kpis,v1.0,Martin Zurowietz,BIIGLE module for KPI tracking as a HIFIS service.
+2026-12-16T10:10:36Z,nubos/starterkit,v1.96.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
