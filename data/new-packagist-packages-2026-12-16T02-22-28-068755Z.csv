@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-16T01:34:04Z,kalle/pdf,0.1.0-alpha2,kalle/pdf contributors,"Alpha PDF generation library for PHP with deterministic output, text, vector drawing, and basic image support."
+2026-12-16T02:14:22Z,dayemsiddiqui/spinto-php,v0.3.0,,"A read-only Laravel dashboard for Durable Workflow runs, retries, waits and queues."

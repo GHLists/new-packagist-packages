@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 01:19 UTC
+## Latest list — 2026-12-16 02:22 UTC
 
-New packages created between 2026-12-16 00:20 UTC and 2026-12-16 01:19 UTC.
+New packages created between 2026-12-16 01:19 UTC and 2026-12-16 02:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T01-19-12-776931Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-16T02-22-28-068755Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 00:58:56 | [vaersaagod/gatemate](https://www.nuget.org/packages/vaersaagod%2Fgatemate) | 1.0.0 |  | You shall not pass, mate! |
+| 2026-12-16 01:34:04 | [kalle/pdf](https://www.nuget.org/packages/kalle%2Fpdf) | 0.1.0-alpha2 | kalle/pdf contributors | Alpha PDF generation library for PHP with deterministic output, text, vector dr… |
+| 2026-12-16 02:14:22 | [dayemsiddiqui/spinto-php](https://www.nuget.org/packages/dayemsiddiqui%2Fspinto-php) | v0.3.0 |  | A read-only Laravel dashboard for Durable Workflow runs, retries, waits and que… |
 
 ## Data source
 
