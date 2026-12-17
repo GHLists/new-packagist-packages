@@ -15,18 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 05:20 UTC
+## Latest list — 2026-12-17 06:21 UTC
 
-New packages created between 2026-12-17 04:20 UTC and 2026-12-17 05:20 UTC.
+New packages created between 2026-12-17 05:20 UTC and 2026-12-17 06:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T05-20-18-232616Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T06-21-07-900855Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 04:44:51 | [adachsoft/codegen-openapi-from-model](https://www.nuget.org/packages/adachsoft%2Fcodegen-openapi-from-model) | v0.1.0 | Arkadiusz Adach | Generate an OpenAPI document from domain and API model definitions. |
-| 2026-12-17 04:50:37 | [adachsoft/codegen-symfony-http](https://www.nuget.org/packages/adachsoft%2Fcodegen-symfony-http) | v0.1.0 | Arkadiusz Adach | A codegen-core source that generates Symfony HTTP application files from API an… |
-| 2026-12-17 05:06:16 | [adachsoft/codegen-php-crud](https://www.nuget.org/packages/adachsoft%2Fcodegen-php-crud) | v0.1.0 | Arkadiusz Adach | A code generation source that plans manifest-tracked PHP CRUD packages from val… |
-| 2026-12-17 05:10:03 | [hightman/xunsearch2](https://www.nuget.org/packages/hightman%2Fxunsearch2) | v0.1.0 |  | PHP HTTP SDK and CLI tools for xunsearch2 |
+| 2026-12-17 05:23:14 | [adachsoft/codegen-php-contracts](https://www.nuget.org/packages/adachsoft%2Fcodegen-php-contracts) | v0.1.0 | Arkadiusz Adach | Generate PHP contract packages from domain model JSON for codegen-core. |
 
 ## Data source
 

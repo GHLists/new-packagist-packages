@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-17T05:23:14Z,adachsoft/codegen-php-contracts,v0.1.0,Arkadiusz Adach,Generate PHP contract packages from domain model JSON for codegen-core.
