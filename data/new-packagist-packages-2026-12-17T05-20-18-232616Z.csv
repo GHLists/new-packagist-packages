@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-17T04:44:51Z,adachsoft/codegen-openapi-from-model,v0.1.0,Arkadiusz Adach,Generate an OpenAPI document from domain and API model definitions.
+2026-12-17T04:50:37Z,adachsoft/codegen-symfony-http,v0.1.0,Arkadiusz Adach,A codegen-core source that generates Symfony HTTP application files from API and domain models.
+2026-12-17T05:06:16Z,adachsoft/codegen-php-crud,v0.1.0,Arkadiusz Adach,A code generation source that plans manifest-tracked PHP CRUD packages from validated domain and API models.
+2026-12-17T05:10:03Z,hightman/xunsearch2,v0.1.0,,PHP HTTP SDK and CLI tools for xunsearch2
