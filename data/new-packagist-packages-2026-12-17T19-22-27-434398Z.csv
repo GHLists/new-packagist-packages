@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-17T18:24:29Z,small/swoole-workflow-manager,0.1.0-RC1,Sébastien Kus,"Persistent, versioned and multi-format BPMN document management for Small Swoole Workflow"
+2026-12-17T18:25:23Z,mage2expert/hyva-compat-cancel-order,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Cancel Order (mage2expert/module-cancel-order).
+2026-12-17T18:25:33Z,small/swoole-workflow-bundle,0.1.0-RC1,Sébastien Kus,Symfony integration for Small Swoole Workflow and its database-backed BPMN manager
+2026-12-17T18:55:05Z,gouveatech/http,v0.1.0,Angelo Gouvea,"A PSR-based HTTP layer for the GouveaTech PHP Framework, including SAPI integration, routing, middleware, and response emission."
+2026-12-17T19:02:21Z,mage2expert/hyva-compat-shopby-brand,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Shop By Brand (mage2expert/module-shopby-brand).
+2026-12-17T19:07:43Z,se7enxweb/exp_app_connect,0.1.0,7x,"Exponential App Connect: connects a site to the Exponential App. Registers the app's public OAuth sign-in clients, allows its browser origins (CORS) and serves the app-link files /.well-known/apple-app-site-association and /.well-known/assetlinks.json, from a Setup page or the console."
+2026-12-17T19:08:55Z,nubos/starterkit,v1.98.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-17T19:19:40Z,mage2expert/hyva-compat-limit-cart,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Limit Cart Quantity (mage2expert/module-limit-cart).
