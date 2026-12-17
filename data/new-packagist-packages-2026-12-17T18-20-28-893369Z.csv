@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-17T17:40:07Z,thinkawitch/fdt-bin-reader,v0.0.1,Andrew Sinkevitch,PHP lib to read .fdt/.bin files
+2026-12-17T17:41:27Z,graupl/icons,v1.0.0-beta.61,Nick Milton,A plugin for Graupl that provides bare-minimum icon components.
+2026-12-17T17:50:52Z,empiricompany/maho-theme-kit,1.0.0,,"Developer module for Maho storefront themes: the /theme-kit-dev UI preview and the dev:frontend:theme:build --pack extension, installed in require-dev only."
+2026-12-17T17:53:41Z,graupl/navigation-shelf,v1.0.0-beta.61,Nick Milton,A plugin for Graupl that provides a navigation shelf component.
+2026-12-17T18:07:29Z,graupl/graupl,v1.0.0-beta.63,Nick Milton,A modular and modern CSS framework.
+2026-12-17T18:10:11Z,podvoyskiy/notifier,v0.1.0,podvoyskiy,simple library for sending alerts via telegram / bark

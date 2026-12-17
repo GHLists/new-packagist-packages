@@ -15,19 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 17:22 UTC
+## Latest list — 2026-12-17 18:20 UTC
 
-New packages created between 2026-12-17 16:19 UTC and 2026-12-17 17:22 UTC.
+New packages created between 2026-12-17 17:22 UTC and 2026-12-17 18:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T17-22-04-277524Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T18-20-28-893369Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 16:32:17 | [ovvio/http-client](https://www.nuget.org/packages/ovvio%2Fhttp-client) | v1.0.0 | Nazir Khusnutdinov | Provides powerful methods to fetch HTTP resources synchronously or asynchronous… |
-| 2026-12-17 16:43:43 | [easybdit/easybkash](https://www.nuget.org/packages/easybdit%2Feasybkash) | v1.0.1 |  | bKash payment gateway for Laravel: PGW tokenized checkout (Regular Checkout URL… |
-| 2026-12-17 17:04:43 | [skeeks/cms-ceramic3d](https://www.nuget.org/packages/skeeks%2Fcms-ceramic3d) | 1.0.0 | Semenov Alexander | Готовые проекты из галереи Ceramic3D на сайте магазина SkeekS CMS: синхронизаци… |
-| 2026-12-17 17:07:26 | [helloswish/craft-template-selector](https://www.nuget.org/packages/helloswish%2Fcraft-template-selector) | 6.0.0 | Swish Digital | A fieldtype that allows you to select a template from a dropdown. Compatible wi… |
-| 2026-12-17 17:17:25 | [graupl/core](https://www.nuget.org/packages/graupl%2Fcore) | v1.0.0-beta.63 | Nick Milton | The core module of Graupl, providing essential styles and utilities. |
+| 2026-12-17 17:40:07 | [thinkawitch/fdt-bin-reader](https://www.nuget.org/packages/thinkawitch%2Ffdt-bin-reader) | v0.0.1 | Andrew Sinkevitch | PHP lib to read .fdt/.bin files |
+| 2026-12-17 17:41:27 | [graupl/icons](https://www.nuget.org/packages/graupl%2Ficons) | v1.0.0-beta.61 | Nick Milton | A plugin for Graupl that provides bare-minimum icon components. |
+| 2026-12-17 17:50:52 | [empiricompany/maho-theme-kit](https://www.nuget.org/packages/empiricompany%2Fmaho-theme-kit) | 1.0.0 |  | Developer module for Maho storefront themes: the /theme-kit-dev UI preview and… |
+| 2026-12-17 17:53:41 | [graupl/navigation-shelf](https://www.nuget.org/packages/graupl%2Fnavigation-shelf) | v1.0.0-beta.61 | Nick Milton | A plugin for Graupl that provides a navigation shelf component. |
+| 2026-12-17 18:07:29 | [graupl/graupl](https://www.nuget.org/packages/graupl%2Fgraupl) | v1.0.0-beta.63 | Nick Milton | A modular and modern CSS framework. |
+| 2026-12-17 18:10:11 | [podvoyskiy/notifier](https://www.nuget.org/packages/podvoyskiy%2Fnotifier) | v0.1.0 | podvoyskiy | simple library for sending alerts via telegram / bark |
 
 ## Data source
 
