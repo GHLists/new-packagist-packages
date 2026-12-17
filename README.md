@@ -15,20 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 12:21 UTC
+## Latest list — 2026-12-17 13:21 UTC
 
-New packages created between 2026-12-17 11:20 UTC and 2026-12-17 12:21 UTC.
+New packages created between 2026-12-17 12:21 UTC and 2026-12-17 13:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T12-21-08-913757Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T13-21-11-887565Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 11:21:50 | [aisenseapi/aamio-files](https://www.nuget.org/packages/aisenseapi%2Faamio-files) | v0.4.5 | AI SENSE AS | Files for aamio: offer a file of up to 16 KiB to a confirmed partner, and take… |
-| 2026-12-17 11:37:19 | [astronode/api-client](https://www.nuget.org/packages/astronode%2Fapi-client) | v1.4.0 | AstroNode | Official PHP client for the AstroNode astrology API - Vedic, KP, Western, numer… |
-| 2026-12-17 11:44:55 | [blitz-php/spec](https://www.nuget.org/packages/blitz-php%2Fspec) | 1.0.0 | Dimitri Sitchet Tomkeu | Package officiel de tests unitaires et fonctionnels (BDD, HTTP, Base de données… |
-| 2026-12-17 11:48:41 | [organiseyou/llm-gateway-laravel](https://www.nuget.org/packages/organiseyou%2Fllm-gateway-laravel) | v0.1.0 |  | The Laravel bridge to organiseyou/llm-gateway: the provider catalogue, a gatewa… |
-| 2026-12-17 12:00:31 | [survos/tei](https://www.nuget.org/packages/survos%2Ftei) | 2.47.29 |  | Read Text Encoding Initiative (TEI) XML into typed PHP objects with ordered mix… |
-| 2026-12-17 12:00:43 | [survos/xml-mapper](https://www.nuget.org/packages/survos%2Fxml-mapper) | 2.47.29 |  | Map XML to typed PHP objects with attributes, ordered mixed content and generat… |
+| 2026-12-17 12:21:19 | [adachsoft/codegen-symfony-auth](https://www.nuget.org/packages/adachsoft%2Fcodegen-symfony-auth) | v0.1.0 | Arkadiusz Adach | A codegen-core source that generates the access-control configuration of a Symf… |
+| 2026-12-17 12:22:37 | [petlium/sdk](https://www.nuget.org/packages/petlium%2Fsdk) | v0.1.0 |  | PHP client for the Petlium reference API |
+| 2026-12-17 12:22:52 | [webpatser/fledge-elasticsearch](https://www.nuget.org/packages/webpatser%2Ffledge-elasticsearch) | v0.1.1 | Christoph Kempen | Fiber-async Elasticsearch client, Laravel database driver and Eloquent integrat… |
+| 2026-12-17 12:23:21 | [blitz-php/lotse](https://www.nuget.org/packages/blitz-php%2Flotse) | 0.1.0 | Dimitri Sitchet Tomkeu | Boîte à outils de développement agentique (serveur MCP, guidelines & skills IA)… |
+| 2026-12-17 12:27:51 | [embergsoft/redaktionshelfer](https://www.nuget.org/packages/embergsoft%2Fredaktionshelfer) | 0.1.1 | EMBERGSOFT | Redaktionshelfer - writes texts and pictures from a prompt or an e-mail. The AI… |
+| 2026-12-17 12:42:37 | [itinerisltd/acf-navigation-menu-field](https://www.nuget.org/packages/itinerisltd%2Facf-navigation-menu-field) | 0.1.0 | Itineris Limited; Lee Hanbury… | Advanced Custom Fields field type for selecting a navigation menu. |
+| 2026-12-17 13:13:40 | [mhinspeya/module-plugin-monitor](https://www.nuget.org/packages/mhinspeya%2Fmodule-plugin-monitor) | 1.0.0 | MHinspeya | Central Magento 2 Admin monitoring solution for tracking MHinspeya plugin insta… |
 
 ## Data source
 

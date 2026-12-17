@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-17T12:21:19Z,adachsoft/codegen-symfony-auth,v0.1.0,Arkadiusz Adach,A codegen-core source that generates the access-control configuration of a Symfony application (adachsoft/auth-symfony-bundle) from the API model and role definitions.
+2026-12-17T12:22:37Z,petlium/sdk,v0.1.0,,PHP client for the Petlium reference API
+2026-12-17T12:22:52Z,webpatser/fledge-elasticsearch,v0.1.1,Christoph Kempen,"Fiber-async Elasticsearch client, Laravel database driver and Eloquent integration for Fledge."
+2026-12-17T12:23:21Z,blitz-php/lotse,0.1.0,Dimitri Sitchet Tomkeu,"Boîte à outils de développement agentique (serveur MCP, guidelines & skills IA) pour BlitzPHP"
+2026-12-17T12:27:51Z,embergsoft/redaktionshelfer,0.1.1,EMBERGSOFT,"Redaktionshelfer - writes texts and pictures from a prompt or an e-mail. The AI model runs in the browser of the editor, no cloud service, no API costs. Hergestellt im Sauerland - EMBERGSOFT."
+2026-12-17T12:42:37Z,itinerisltd/acf-navigation-menu-field,0.1.0,Itineris Limited; Lee Hanbury-Pickett,Advanced Custom Fields field type for selecting a navigation menu.
+2026-12-17T13:13:40Z,mhinspeya/module-plugin-monitor,1.0.0,MHinspeya,"Central Magento 2 Admin monitoring solution for tracking MHinspeya plugin installations, live version compliance across shops, GitLab release targets, cron sync health, and update history."
