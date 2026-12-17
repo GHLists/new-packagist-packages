@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-17T21:22:20Z,wappalyzer/sdk,v1.0.0,,Official Wappalyzer API v3 client for PHP
+2026-12-17T21:45:46Z,udibo/oauth2,v0.1.0,,OAuth 2.0 and OpenID Connect for PHP
+2026-12-17T21:48:13Z,wispr/scheduler,v0.2.0-alpha,,"Cron expressions, a schedule you can read, and one entry in the system crontab."
+2026-12-17T21:48:17Z,wispr/affiliate,v0.2.0-alpha,,"Rewrite outbound shop links with your affiliate identifiers, at render time, from one config file."
+2026-12-17T21:48:37Z,guillaumetissier/reed-solomon,v1.0.0,Guillaume Tissier,A PHP library for Reed-Solomon error correction codes over binary Galois fields GF(2^n)
+2026-12-17T21:51:35Z,stacklab/payloadfox,v0.1.1,Stacklab,PayloadFox PHP SDK - publish events and read them back with bounded retries.
+2026-12-17T21:59:38Z,adachsoft/job-offer-radar-sdk,v0.1.0,Arkadiusz Adach,"Typed PHP SDK (PSR-18) for the Job Offer Radar API, generated from its OpenAPI specification"
+2026-12-17T22:16:59Z,rat.md/laravel-easybill-sdk,0.1.0,Sam,"An EasyBill SDK for integrating with EasyBills services, using a Laravel-alike handling."
+2026-12-17T22:18:12Z,harakasend/harakasend-php,v0.1.0,,PHP client for the Haraka Send email API
+2026-12-17T22:21:06Z,nubos/starterkit,v1.99.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."

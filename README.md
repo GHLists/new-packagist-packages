@@ -15,23 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 21:20 UTC
+## Latest list — 2026-12-17 22:22 UTC
 
-New packages created between 2026-12-17 20:21 UTC and 2026-12-17 21:20 UTC.
+New packages created between 2026-12-17 21:20 UTC and 2026-12-17 22:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T21-20-20-676527Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T22-22-33-726694Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 20:24:58 | [purmali/extension-inspector](https://www.nuget.org/packages/purmali%2Fextension-inspector) | v0.0.1 |  | Reads a Purmali extension package statically and reports what it adds, without… |
-| 2026-12-17 20:25:12 | [grigorevroman/test](https://www.nuget.org/packages/grigorevroman%2Ftest) | v1.0.0 |  | Тест |
-| 2026-12-17 20:27:53 | [fof/pinned-posts](https://www.nuget.org/packages/fof%2Fpinned-posts) | 1.0.1 | IanM | Pin posts to the top of a discussion, right below the first post |
-| 2026-12-17 20:27:57 | [adachsoft/plugin-installer-symfony-bundle](https://www.nuget.org/packages/adachsoft%2Fplugin-installer-symfony-bundle) | v0.1.0 | Arkadiusz Adach | Symfony bundle integrating adachsoft/plugin-installer: HTTP API for plugin pack… |
-| 2026-12-17 20:33:51 | [clancats/sediment-monolog](https://www.nuget.org/packages/clancats%2Fsediment-monolog) | v0.1.0 |  | Monolog 2 and 3 for the sediment log server: a batched, gzipped, retried and de… |
-| 2026-12-17 20:35:41 | [alnaggar/laravel-scoped-translations](https://www.nuget.org/packages/alnaggar%2Flaravel-scoped-translations) | v1.0.0 | Ahmad Muhammad Rashad | Organize Laravel translations by class and generate language files for individu… |
-| 2026-12-17 20:47:44 | [mage2expert/hyva-compat-ajax-search](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-ajax-search) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Ajax Search Autocomplete (mage2… |
-| 2026-12-17 20:58:58 | [vimatech/laravel-comments](https://www.nuget.org/packages/vimatech%2Flaravel-comments) | v1.0.0 | Adel Zemzemi | Comments and internal notes on any Eloquent model. Internal by default, optiona… |
-| 2026-12-17 21:02:27 | [jurisens/sdk-php](https://www.nuget.org/packages/jurisens%2Fsdk-php) | v0.2.35 |  | Typed REST client for French law |
+| 2026-12-17 21:22:20 | [wappalyzer/sdk](https://www.nuget.org/packages/wappalyzer%2Fsdk) | v1.0.0 |  | Official Wappalyzer API v3 client for PHP |
+| 2026-12-17 21:45:46 | [udibo/oauth2](https://www.nuget.org/packages/udibo%2Foauth2) | v0.1.0 |  | OAuth 2.0 and OpenID Connect for PHP |
+| 2026-12-17 21:48:13 | [wispr/scheduler](https://www.nuget.org/packages/wispr%2Fscheduler) | v0.2.0-alpha |  | Cron expressions, a schedule you can read, and one entry in the system crontab. |
+| 2026-12-17 21:48:17 | [wispr/affiliate](https://www.nuget.org/packages/wispr%2Faffiliate) | v0.2.0-alpha |  | Rewrite outbound shop links with your affiliate identifiers, at render time, fr… |
+| 2026-12-17 21:48:37 | [guillaumetissier/reed-solomon](https://www.nuget.org/packages/guillaumetissier%2Freed-solomon) | v1.0.0 | Guillaume Tissier | A PHP library for Reed-Solomon error correction codes over binary Galois fields… |
+| 2026-12-17 21:51:35 | [stacklab/payloadfox](https://www.nuget.org/packages/stacklab%2Fpayloadfox) | v0.1.1 | Stacklab | PayloadFox PHP SDK - publish events and read them back with bounded retries. |
+| 2026-12-17 21:59:38 | [adachsoft/job-offer-radar-sdk](https://www.nuget.org/packages/adachsoft%2Fjob-offer-radar-sdk) | v0.1.0 | Arkadiusz Adach | Typed PHP SDK (PSR-18) for the Job Offer Radar API, generated from its OpenAPI… |
+| 2026-12-17 22:16:59 | [rat.md/laravel-easybill-sdk](https://www.nuget.org/packages/rat.md%2Flaravel-easybill-sdk) | 0.1.0 | Sam | An EasyBill SDK for integrating with EasyBills services, using a Laravel-alike… |
+| 2026-12-17 22:18:12 | [harakasend/harakasend-php](https://www.nuget.org/packages/harakasend%2Fharakasend-php) | v0.1.0 |  | PHP client for the Haraka Send email API |
+| 2026-12-17 22:21:06 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.99.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
 
 ## Data source
 
