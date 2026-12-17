@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-17T11:21:50Z,aisenseapi/aamio-files,v0.4.5,AI SENSE AS,"Files for aamio: offer a file of up to 16 KiB to a confirmed partner, and take one after your own yes or a rule you wrote, checked and saved without replacing another file. Adds aamio addon files, the MCP tool aamio_addon_files_inspect and the program aamio-files."
+2026-12-17T11:37:19Z,astronode/api-client,v1.4.0,AstroNode,"Official PHP client for the AstroNode astrology API - Vedic, KP, Western, numerology and more. Zero dependencies beyond ext-curl and ext-json."
+2026-12-17T11:44:55Z,blitz-php/spec,1.0.0,Dimitri Sitchet Tomkeu,"Package officiel de tests unitaires et fonctionnels (BDD, HTTP, Base de données, Console, Navigateur) pour l'écosystème BlitzPHP"
+2026-12-17T11:48:41Z,organiseyou/llm-gateway-laravel,v0.1.0,,"The Laravel bridge to organiseyou/llm-gateway: the provider catalogue, a gateway built from config over Laravel's HTTP client, and the tools around it."
+2026-12-17T12:00:31Z,survos/tei,2.47.29,,Read Text Encoding Initiative (TEI) XML into typed PHP objects with ordered mixed content.
+2026-12-17T12:00:43Z,survos/xml-mapper,2.47.29,,"Map XML to typed PHP objects with attributes, ordered mixed content and generated Relax NG schemas."

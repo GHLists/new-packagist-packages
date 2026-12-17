@@ -15,23 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 11:20 UTC
+## Latest list — 2026-12-17 12:21 UTC
 
-New packages created between 2026-12-17 10:22 UTC and 2026-12-17 11:20 UTC.
+New packages created between 2026-12-17 11:20 UTC and 2026-12-17 12:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T11-20-22-858423Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T12-21-08-913757Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 10:25:24 | [stratecode/php-profiler](https://www.nuget.org/packages/stratecode%2Fphp-profiler) | v0.1.0 |  | PHP profiling extension written in Rust: call tree, wall time, memory, SQL (PDO… |
-| 2026-12-17 10:28:05 | [notificaciones-fehacientes/sdk](https://www.nuget.org/packages/notificaciones-fehacientes%2Fsdk) | v0.2.0 |  | SDK oficial de la API de Notificaciones Fehacientes: burofax postal, email cert… |
-| 2026-12-17 10:29:36 | [romain-genin/symfony-folio](https://www.nuget.org/packages/romain-genin%2Fsymfony-folio) | v1.1.0 |  | Folio — éditeur WYSIWYG Alpine.js et Tailwind, avec bundle Symfony. |
-| 2026-12-17 10:43:02 | [mentorsync/facturare-firma-cui-anaf](https://www.nuget.org/packages/mentorsync%2Ffacturare-firma-cui-anaf) | v1.2.4 | MentorSync | Facturare pe firmă cu CUI din ANAF pentru WooCommerce: denumirea firmei, Reg. C… |
-| 2026-12-17 10:43:08 | [mentorsync/mentorsync-woocommerce](https://www.nuget.org/packages/mentorsync%2Fmentorsync-woocommerce) | v0.1.1 | MentorSync | Acces anticipat: leagă WooCommerce de MentorSync, care va trimite comenzile în… |
-| 2026-12-17 10:45:58 | [kariricode/saml](https://www.nuget.org/packages/kariricode%2Fsaml) | v1.0.0 | Walmir Silva | SAML 2.0 for KaririCode service providers: AuthnRequest over HTTP-Redirect and… |
-| 2026-12-17 10:50:25 | [itmosoft/laravel-access-control](https://www.nuget.org/packages/itmosoft%2Flaravel-access-control) | v0.5.0 |  | Role-based and permission-based authorization for Laravel applications. |
-| 2026-12-17 11:01:18 | [webficial/mageos-launcher](https://www.nuget.org/packages/webficial%2Fmageos-launcher) | 1.0.0 | Webficial Technologies | Mage-OS Admin Launcher: hybrid navigation, native database and OpenSearch catal… |
-| 2026-12-17 11:15:55 | [adachsoft/codegen-mcp-tools](https://www.nuget.org/packages/adachsoft%2Fcodegen-mcp-tools) | v0.1.0 | Arkadiusz Adach | A codegen-core source that generates MCP tools for a Symfony application from A… |
+| 2026-12-17 11:21:50 | [aisenseapi/aamio-files](https://www.nuget.org/packages/aisenseapi%2Faamio-files) | v0.4.5 | AI SENSE AS | Files for aamio: offer a file of up to 16 KiB to a confirmed partner, and take… |
+| 2026-12-17 11:37:19 | [astronode/api-client](https://www.nuget.org/packages/astronode%2Fapi-client) | v1.4.0 | AstroNode | Official PHP client for the AstroNode astrology API - Vedic, KP, Western, numer… |
+| 2026-12-17 11:44:55 | [blitz-php/spec](https://www.nuget.org/packages/blitz-php%2Fspec) | 1.0.0 | Dimitri Sitchet Tomkeu | Package officiel de tests unitaires et fonctionnels (BDD, HTTP, Base de données… |
+| 2026-12-17 11:48:41 | [organiseyou/llm-gateway-laravel](https://www.nuget.org/packages/organiseyou%2Fllm-gateway-laravel) | v0.1.0 |  | The Laravel bridge to organiseyou/llm-gateway: the provider catalogue, a gatewa… |
+| 2026-12-17 12:00:31 | [survos/tei](https://www.nuget.org/packages/survos%2Ftei) | 2.47.29 |  | Read Text Encoding Initiative (TEI) XML into typed PHP objects with ordered mix… |
+| 2026-12-17 12:00:43 | [survos/xml-mapper](https://www.nuget.org/packages/survos%2Fxml-mapper) | 2.47.29 |  | Map XML to typed PHP objects with attributes, ordered mixed content and generat… |
 
 ## Data source
 
