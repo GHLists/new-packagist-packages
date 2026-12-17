@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-17T06:25:48Z,psr-components/http-message,0.3.0,,"A fast, strictly validated PSR-7 implementation for PHP 8.5, with immutable messages and a native URI parser."
+2026-12-17T07:11:14Z,psr-components/http-factory,0.3.0,,"PSR-17 HTTP factories for PHP 8.5, building psr-components/http-message objects."

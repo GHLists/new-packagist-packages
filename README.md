@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 06:21 UTC
+## Latest list — 2026-12-17 07:22 UTC
 
-New packages created between 2026-12-17 05:20 UTC and 2026-12-17 06:21 UTC.
+New packages created between 2026-12-17 06:21 UTC and 2026-12-17 07:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T06-21-07-900855Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T07-22-34-075607Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 05:23:14 | [adachsoft/codegen-php-contracts](https://www.nuget.org/packages/adachsoft%2Fcodegen-php-contracts) | v0.1.0 | Arkadiusz Adach | Generate PHP contract packages from domain model JSON for codegen-core. |
+| 2026-12-17 06:25:48 | [psr-components/http-message](https://www.nuget.org/packages/psr-components%2Fhttp-message) | 0.3.0 |  | A fast, strictly validated PSR-7 implementation for PHP 8.5, with immutable mes… |
+| 2026-12-17 07:11:14 | [psr-components/http-factory](https://www.nuget.org/packages/psr-components%2Fhttp-factory) | 0.3.0 |  | PSR-17 HTTP factories for PHP 8.5, building psr-components/http-message objects. |
 
 ## Data source
 
