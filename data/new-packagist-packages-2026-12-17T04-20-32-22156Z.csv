@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-17T03:23:07Z,crawlora/aliexpress,v0.1.0,,"PHP client for Crawlora's hosted AliExpress API. Access product search, search filters and suggestions, category navigation and listings, and product reviews."
+2026-12-17T03:23:07Z,crawlora/costco,v0.1.0,,"PHP client for Crawlora's hosted Costco API. Access product search, category discovery, product details, delivery estimates, reviews, and warehouse locations."
+2026-12-17T03:32:18Z,adachsoft/pay-per-call-event-ledger,v0.1.0,Arkadiusz Adach,Append-only event ledger integration for settled pay-per-call receipts and exact-decimal revenue reporting.
+2026-12-17T03:38:29Z,adachsoft/codegen-php-repository-json,v0.1.0,Arkadiusz Adach,Generates JSON-file repository packages from validated domain models.
+2026-12-17T03:50:18Z,lenorix/laravel-data-erasure,v0.1.0,Jesus Hernandez,"Data erasure for Laravel PHP. Support for data deletion, custom anonymization and persistent JSONL journals. Automatic erasure replay after backup restoration. Designed to help comply with GDPR, LGPD, CCPA/CPRA, PIPL, APPI and PDPA."
+2026-12-17T03:52:43Z,cnhuzige/php-emqx-client,v1.0.1,cnhuzige,"EMQX 5.x REST API client for PHP: clients, subscriptions, publish, nodes, stats, alarms, bans, cluster with multi-entry failover"
+2026-12-17T04:07:20Z,sliqr/sdk,v0.1.0,SLIMAT SARL,"SDK PHP de l'API SliQR CODE : QR codes, liens courts, analyse de liens (Bouclier), statistiques et webhooks."
