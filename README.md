@@ -15,19 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 01:23 UTC
+## Latest list — 2026-12-17 02:22 UTC
 
-New packages created between 2026-12-17 00:19 UTC and 2026-12-17 01:23 UTC.
+New packages created between 2026-12-17 01:23 UTC and 2026-12-17 02:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T01-23-17-481806Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T02-22-10-081457Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 00:30:03 | [a7framework/a7](https://www.nuget.org/packages/a7framework%2Fa7) | v0.1.0 | Agência A7 Sites | Estrutura inicial para uma aplicação A7 |
-| 2026-12-17 00:35:02 | [a7framework/installer](https://www.nuget.org/packages/a7framework%2Finstaller) | v0.1.0 | Agência A7 Sites | Instalador de aplicações A7 com acesso autorizado a dependências privadas |
-| 2026-12-17 00:40:49 | [liddie/liddie-php](https://www.nuget.org/packages/liddie%2Fliddie-php) | v0.1.0 | Liddie | Official PHP library for the Liddie crypto payment API. Accept Bitcoin, Ethereu… |
-| 2026-12-17 00:50:13 | [kariricode/hateoas](https://www.nuget.org/packages/kariricode%2Fhateoas) | v1.0.0 | Walmir Silva | Hypermedia for REST APIs on KaririCode: links with RFC 6570 URI templates, reso… |
-| 2026-12-17 01:06:02 | [fkrs/multiplus-pix](https://www.nuget.org/packages/fkrs%2Fmultiplus-pix) | v0.1.2 | FKRS | Integração PIX com as soluções QRMultiplus e Multiplus Pay da Multiplus Card pa… |
+| 2026-12-17 01:52:02 | [biomixa/nutrition-panel](https://www.nuget.org/packages/biomixa%2Fnutrition-panel) | v1.0.0 | BIOMIXA | Nutrition facts for recipe entries in Statamic: a fieldset, a table with percen… |
+| 2026-12-17 02:07:00 | [michaelbmuller/unit-values](https://www.nuget.org/packages/michaelbmuller%2Funit-values) | v0.1.0 | Michael B Muller | Values with measurement units, converted to and from the standard metric units… |
 
 ## Data source
 

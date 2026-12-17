@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-17T01:52:02Z,biomixa/nutrition-panel,v1.0.0,BIOMIXA,"Nutrition facts for recipe entries in Statamic: a fieldset, a table with percent Daily Values and schema.org data."
+2026-12-17T02:07:00Z,michaelbmuller/unit-values,v0.1.0,Michael B Muller,"Values with measurement units, converted to and from the standard metric units of IAPWS-IF97"
