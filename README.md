@@ -15,16 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 07:22 UTC
+## Latest list — 2026-12-17 08:19 UTC
 
-New packages created between 2026-12-17 06:21 UTC and 2026-12-17 07:22 UTC.
+New packages created between 2026-12-17 07:22 UTC and 2026-12-17 08:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T07-22-34-075607Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T08-19-42-805005Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 06:25:48 | [psr-components/http-message](https://www.nuget.org/packages/psr-components%2Fhttp-message) | 0.3.0 |  | A fast, strictly validated PSR-7 implementation for PHP 8.5, with immutable mes… |
-| 2026-12-17 07:11:14 | [psr-components/http-factory](https://www.nuget.org/packages/psr-components%2Fhttp-factory) | 0.3.0 |  | PSR-17 HTTP factories for PHP 8.5, building psr-components/http-message objects. |
+| 2026-12-17 07:56:09 | [mhinspeya/module-plugin-monitor](https://www.nuget.org/packages/mhinspeya%2Fmodule-plugin-monitor) | 1.0.0 | MHinspeya | Central Magento 2 Admin monitoring solution for tracking MHinspeya plugin insta… |
+| 2026-12-17 07:58:30 | [mhinspeya/module-monitor-client](https://www.nuget.org/packages/mhinspeya%2Fmodule-monitor-client) | 1.0.0 | MHinspeya | Lightweight read-only Magento 2 agent exposing authenticated MHinspeya module v… |
+| 2026-12-17 08:04:21 | [psr-components/log](https://www.nuget.org/packages/psr-components%2Flog) | 0.4.0 |  | A small, strict PSR-3 logger for PHP 8.5, with line and JSON output and a fake… |
+| 2026-12-17 08:13:45 | [in-square/opendxp-comments-bundle](https://www.nuget.org/packages/in-square%2Fopendxp-comments-bundle) | v1.0.0 | InSquare | Comments bundle for OpenDXP with moderation, admin replies and notifications. |
 
 ## Data source
 

@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-17T07:56:09Z,mhinspeya/module-plugin-monitor,1.0.0,MHinspeya,"Central Magento 2 Admin monitoring solution for tracking MHinspeya plugin installations, live version compliance across shops, GitLab release targets, cron sync health, and update history."
+2026-12-17T07:58:30Z,mhinspeya/module-monitor-client,1.0.0,MHinspeya,Lightweight read-only Magento 2 agent exposing authenticated MHinspeya module version status via HMAC-SHA256 / Bearer REST API with optional outbound auto-push to MHinspeya_PluginMonitor.
+2026-12-17T08:04:21Z,psr-components/log,0.4.0,,"A small, strict PSR-3 logger for PHP 8.5, with line and JSON output and a fake that asserts on message templates."
+2026-12-17T08:13:45Z,in-square/opendxp-comments-bundle,v1.0.0,InSquare,"Comments bundle for OpenDXP with moderation, admin replies and notifications."
