@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-17T13:47:09Z,legaci/framework,v0.1.0,,The Legaci framework: an API-first PHP framework built on Symfony components.
+2026-12-17T13:47:26Z,legaci/legaci,v0.1.0,,The starter application for the Legaci framework.
+2026-12-17T13:47:34Z,art4/phpstan-json-schema-validator,v0.1.0,Artur Weigandt,Validate json_decode() results against a JSON Schema and let PHPStan know the resulting type
+2026-12-17T14:00:42Z,icemanfx/be_tools,2.0.0-beta.2,,"Backend-Tools für REDAXO 6: Strukturbaum mit Suche, Zeitsteuerung für Blöcke, Anpassungen der Navigation"
+2026-12-17T14:07:48Z,aodihis/craft-ai-observability,v1.0.0-beta.1,,AI observability for Craft CMS.
+2026-12-17T14:08:03Z,kariricode/calendar,v1.0.0,Walmir Silva,"iCalendar (RFC 5545) for KaririCode: events, recurrence rules expanded across time zones, .ics reading and writing, free/busy and scheduling conflicts."
+2026-12-17T14:12:33Z,renekreupl/phoenix-openinghours,v1.0.0,Rene Kreupl,"Opening hours for TYPO3: weekly hours, exceptions, public holidays, live status and a graphical backend module"

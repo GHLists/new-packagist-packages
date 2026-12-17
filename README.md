@@ -15,21 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 13:21 UTC
+## Latest list — 2026-12-17 14:19 UTC
 
-New packages created between 2026-12-17 12:21 UTC and 2026-12-17 13:21 UTC.
+New packages created between 2026-12-17 13:21 UTC and 2026-12-17 14:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T13-21-11-887565Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T14-19-05-714731Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 12:21:19 | [adachsoft/codegen-symfony-auth](https://www.nuget.org/packages/adachsoft%2Fcodegen-symfony-auth) | v0.1.0 | Arkadiusz Adach | A codegen-core source that generates the access-control configuration of a Symf… |
-| 2026-12-17 12:22:37 | [petlium/sdk](https://www.nuget.org/packages/petlium%2Fsdk) | v0.1.0 |  | PHP client for the Petlium reference API |
-| 2026-12-17 12:22:52 | [webpatser/fledge-elasticsearch](https://www.nuget.org/packages/webpatser%2Ffledge-elasticsearch) | v0.1.1 | Christoph Kempen | Fiber-async Elasticsearch client, Laravel database driver and Eloquent integrat… |
-| 2026-12-17 12:23:21 | [blitz-php/lotse](https://www.nuget.org/packages/blitz-php%2Flotse) | 0.1.0 | Dimitri Sitchet Tomkeu | Boîte à outils de développement agentique (serveur MCP, guidelines & skills IA)… |
-| 2026-12-17 12:27:51 | [embergsoft/redaktionshelfer](https://www.nuget.org/packages/embergsoft%2Fredaktionshelfer) | 0.1.1 | EMBERGSOFT | Redaktionshelfer - writes texts and pictures from a prompt or an e-mail. The AI… |
-| 2026-12-17 12:42:37 | [itinerisltd/acf-navigation-menu-field](https://www.nuget.org/packages/itinerisltd%2Facf-navigation-menu-field) | 0.1.0 | Itineris Limited; Lee Hanbury… | Advanced Custom Fields field type for selecting a navigation menu. |
-| 2026-12-17 13:13:40 | [mhinspeya/module-plugin-monitor](https://www.nuget.org/packages/mhinspeya%2Fmodule-plugin-monitor) | 1.0.0 | MHinspeya | Central Magento 2 Admin monitoring solution for tracking MHinspeya plugin insta… |
+| 2026-12-17 13:47:09 | [legaci/framework](https://www.nuget.org/packages/legaci%2Fframework) | v0.1.0 |  | The Legaci framework: an API-first PHP framework built on Symfony components. |
+| 2026-12-17 13:47:26 | [legaci/legaci](https://www.nuget.org/packages/legaci%2Flegaci) | v0.1.0 |  | The starter application for the Legaci framework. |
+| 2026-12-17 13:47:34 | [art4/phpstan-json-schema-validator](https://www.nuget.org/packages/art4%2Fphpstan-json-schema-validator) | v0.1.0 | Artur Weigandt | Validate json_decode() results against a JSON Schema and let PHPStan know the r… |
+| 2026-12-17 14:00:42 | [icemanfx/be_tools](https://www.nuget.org/packages/icemanfx%2Fbe_tools) | 2.0.0-beta.2 |  | Backend-Tools für REDAXO 6: Strukturbaum mit Suche, Zeitsteuerung für Blöcke, A… |
+| 2026-12-17 14:07:48 | [aodihis/craft-ai-observability](https://www.nuget.org/packages/aodihis%2Fcraft-ai-observability) | v1.0.0-beta.1 |  | AI observability for Craft CMS. |
+| 2026-12-17 14:08:03 | [kariricode/calendar](https://www.nuget.org/packages/kariricode%2Fcalendar) | v1.0.0 | Walmir Silva | iCalendar (RFC 5545) for KaririCode: events, recurrence rules expanded across t… |
+| 2026-12-17 14:12:33 | [renekreupl/phoenix-openinghours](https://www.nuget.org/packages/renekreupl%2Fphoenix-openinghours) | v1.0.0 | Rene Kreupl | Opening hours for TYPO3: weekly hours, exceptions, public holidays, live status… |
 
 ## Data source
 
