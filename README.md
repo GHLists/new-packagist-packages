@@ -15,20 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 09:22 UTC
+## Latest list — 2026-12-17 10:22 UTC
 
-New packages created between 2026-12-17 08:19 UTC and 2026-12-17 09:22 UTC.
+New packages created between 2026-12-17 09:22 UTC and 2026-12-17 10:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T09-22-17-027275Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T10-22-05-747502Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 08:36:58 | [itinerisltd/acf-gravityforms-field](https://www.nuget.org/packages/itinerisltd%2Facf-gravityforms-field) | 0.1.0 | Itineris Limited; Lee Hanbury… | Advanced Custom Fields field type for selecting a Gravity Form. |
-| 2026-12-17 08:38:59 | [hogansdesign/switchcraft](https://www.nuget.org/packages/hogansdesign%2Fswitchcraft) | v0.1.0-beta.2 |  | Tap any execution path once; then change its rules without a release: what they… |
-| 2026-12-17 08:41:21 | [psr-components/event-dispatcher](https://www.nuget.org/packages/psr-components%2Fevent-dispatcher) | 0.5.0 |  | A strict PSR-14 event dispatcher for PHP 8.5, with typed and attribute listener… |
-| 2026-12-17 08:42:07 | [kariricode/rest-api](https://www.nuget.org/packages/kariricode%2Frest-api) | v1.0.0 | Walmir Silva | The HTTP conventions of a REST API for KaririCode: content negotiation, HAL and… |
-| 2026-12-17 08:54:13 | [cornford/base93](https://www.nuget.org/packages/cornford%2Fbase93) | 1.0.0 | Bradley Cornford | An easy way to encode and decode binary data with Base93. |
-| 2026-12-17 09:16:21 | [poliklot/onetapinbox](https://www.nuget.org/packages/poliklot%2Fonetapinbox) | v0.6.0 |  | Pre-rendered inbox buttons for PHP and Laravel, with locally hosted icons |
+| 2026-12-17 09:31:42 | [ahmedgoba/filament-bunny-stream](https://www.nuget.org/packages/ahmedgoba%2Ffilament-bunny-stream) | v1.0.2 |  | Bunny Stream videos for Laravel and Filament: upload straight from a Filament f… |
+| 2026-12-17 09:32:12 | [alashqar/laravel-idempotency](https://www.nuget.org/packages/alashqar%2Flaravel-idempotency) | v1.0.0 | Mohammed Alashqar | Idempotent request handling for Laravel APIs — safe retries for payments and an… |
+| 2026-12-17 09:37:54 | [occ-therapist/rich-editor-link-rel-for-filament](https://www.nuget.org/packages/occ-therapist%2Frich-editor-link-rel-for-filament) | v1.0.0 | Igor Clauss | Edit HTML rel attributes (sponsored, nofollow, external, …) on links in Filamen… |
+| 2026-12-17 09:46:11 | [zhangzhangzui/yii2-storage](https://www.nuget.org/packages/zhangzhangzui%2Fyii2-storage) | v1.0.0 | zhangzhangzui | Yii2 unified file storage component - supports Local, Aliyun OSS, Tencent COS,… |
+| 2026-12-17 09:52:23 | [simps/sms-sdk](https://www.nuget.org/packages/simps%2Fsms-sdk) | v0.1.0 |  | PHP client for the Simps SMS gateway |
+| 2026-12-17 10:08:44 | [lyricvideomaker/lrc](https://www.nuget.org/packages/lyricvideomaker%2Flrc) | v1.0.0 |  | Read line-synced LRC files and generate SRT or WebVTT captions with millisecond… |
 
 ## Data source
 

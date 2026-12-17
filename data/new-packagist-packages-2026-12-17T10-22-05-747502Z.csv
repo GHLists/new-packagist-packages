@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-17T09:31:42Z,ahmedgoba/filament-bunny-stream,v1.0.2,,"Bunny Stream videos for Laravel and Filament: upload straight from a Filament form to Bunny, and fill each video's length once Bunny has encoded it."
+2026-12-17T09:32:12Z,alashqar/laravel-idempotency,v1.0.0,Mohammed Alashqar,"Idempotent request handling for Laravel APIs — safe retries for payments and any unsafe HTTP method, backed by a database unique constraint."
+2026-12-17T09:37:54Z,occ-therapist/rich-editor-link-rel-for-filament,v1.0.0,Igor Clauss,"Edit HTML rel attributes (sponsored, nofollow, external, …) on links in Filament RichEditor."
+2026-12-17T09:46:11Z,zhangzhangzui/yii2-storage,v1.0.0,zhangzhangzui,"Yii2 unified file storage component - supports Local, Aliyun OSS, Tencent COS, Huawei OBS, Volcano TOS, Qiniu, FTP drivers"
+2026-12-17T09:52:23Z,simps/sms-sdk,v0.1.0,,PHP client for the Simps SMS gateway
+2026-12-17T10:08:44Z,lyricvideomaker/lrc,v1.0.0,,Read line-synced LRC files and generate SRT or WebVTT captions with millisecond offsets.
