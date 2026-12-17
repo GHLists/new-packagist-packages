@@ -15,24 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 22:22 UTC
+## Latest list — 2026-12-17 23:21 UTC
 
-New packages created between 2026-12-17 21:20 UTC and 2026-12-17 22:22 UTC.
+New packages created between 2026-12-17 22:22 UTC and 2026-12-17 23:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T22-22-33-726694Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T23-21-25-644236Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 21:22:20 | [wappalyzer/sdk](https://www.nuget.org/packages/wappalyzer%2Fsdk) | v1.0.0 |  | Official Wappalyzer API v3 client for PHP |
-| 2026-12-17 21:45:46 | [udibo/oauth2](https://www.nuget.org/packages/udibo%2Foauth2) | v0.1.0 |  | OAuth 2.0 and OpenID Connect for PHP |
-| 2026-12-17 21:48:13 | [wispr/scheduler](https://www.nuget.org/packages/wispr%2Fscheduler) | v0.2.0-alpha |  | Cron expressions, a schedule you can read, and one entry in the system crontab. |
-| 2026-12-17 21:48:17 | [wispr/affiliate](https://www.nuget.org/packages/wispr%2Faffiliate) | v0.2.0-alpha |  | Rewrite outbound shop links with your affiliate identifiers, at render time, fr… |
-| 2026-12-17 21:48:37 | [guillaumetissier/reed-solomon](https://www.nuget.org/packages/guillaumetissier%2Freed-solomon) | v1.0.0 | Guillaume Tissier | A PHP library for Reed-Solomon error correction codes over binary Galois fields… |
-| 2026-12-17 21:51:35 | [stacklab/payloadfox](https://www.nuget.org/packages/stacklab%2Fpayloadfox) | v0.1.1 | Stacklab | PayloadFox PHP SDK - publish events and read them back with bounded retries. |
-| 2026-12-17 21:59:38 | [adachsoft/job-offer-radar-sdk](https://www.nuget.org/packages/adachsoft%2Fjob-offer-radar-sdk) | v0.1.0 | Arkadiusz Adach | Typed PHP SDK (PSR-18) for the Job Offer Radar API, generated from its OpenAPI… |
-| 2026-12-17 22:16:59 | [rat.md/laravel-easybill-sdk](https://www.nuget.org/packages/rat.md%2Flaravel-easybill-sdk) | 0.1.0 | Sam | An EasyBill SDK for integrating with EasyBills services, using a Laravel-alike… |
-| 2026-12-17 22:18:12 | [harakasend/harakasend-php](https://www.nuget.org/packages/harakasend%2Fharakasend-php) | v0.1.0 |  | PHP client for the Haraka Send email API |
-| 2026-12-17 22:21:06 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.99.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-17 22:39:04 | [nerditbetter/craft-nerditbetter](https://www.nuget.org/packages/nerditbetter%2Fcraft-nerditbetter) | v1.0.0 | Markus Antoni | Official nerditbetter® integration for Craft CMS |
+| 2026-12-17 23:02:30 | [approvals/approval-tests](https://www.nuget.org/packages/approvals%2Fapproval-tests) | v0.2.1 | Llewellyn Falco | Approval Testing for your legacy projects. |
 
 ## Data source
 
