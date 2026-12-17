@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-17T10:25:24Z,stratecode/php-profiler,v0.1.0,,"PHP profiling extension written in Rust: call tree, wall time, memory, SQL (PDO) and I/O."
+2026-12-17T10:28:05Z,notificaciones-fehacientes/sdk,v0.2.0,,"SDK oficial de la API de Notificaciones Fehacientes: burofax postal, email certificado y SMS certificado en España, con actas selladas (eIDAS)."
+2026-12-17T10:29:36Z,romain-genin/symfony-folio,v1.1.0,,"Folio — éditeur WYSIWYG Alpine.js et Tailwind, avec bundle Symfony."
+2026-12-17T10:43:02Z,mentorsync/facturare-firma-cui-anaf,v1.2.4,MentorSync,"Facturare pe firmă cu CUI din ANAF pentru WooCommerce: denumirea firmei, Reg. Com. și sediul se completează automat la checkout din serviciul public ANAF."
+2026-12-17T10:43:08Z,mentorsync/mentorsync-woocommerce,v0.1.1,MentorSync,"Acces anticipat: leagă WooCommerce de MentorSync, care va trimite comenzile în WinMENTOR și va aduce înapoi stocul. 0.1.0 verifică doar cheia contului."
+2026-12-17T10:45:58Z,kariricode/saml,v1.0.0,Walmir Silva,"SAML 2.0 for KaririCode service providers: AuthnRequest over HTTP-Redirect and HTTP-POST, Response and assertion validation by the Web Browser SSO profile, a strict XML signature verifier and assertion decryption on ext-dom and ext-openssl, single logout and metadata."
+2026-12-17T10:50:25Z,itmosoft/laravel-access-control,v0.5.0,,Role-based and permission-based authorization for Laravel applications.
+2026-12-17T11:01:18Z,webficial/mageos-launcher,1.0.0,Webficial Technologies,"Mage-OS Admin Launcher: hybrid navigation, native database and OpenSearch catalog search"
+2026-12-17T11:15:55Z,adachsoft/codegen-mcp-tools,v0.1.0,Arkadiusz Adach,A codegen-core source that generates MCP tools for a Symfony application from API and domain models.

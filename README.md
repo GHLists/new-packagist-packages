@@ -15,20 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 10:22 UTC
+## Latest list — 2026-12-17 11:20 UTC
 
-New packages created between 2026-12-17 09:22 UTC and 2026-12-17 10:22 UTC.
+New packages created between 2026-12-17 10:22 UTC and 2026-12-17 11:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T10-22-05-747502Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T11-20-22-858423Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 09:31:42 | [ahmedgoba/filament-bunny-stream](https://www.nuget.org/packages/ahmedgoba%2Ffilament-bunny-stream) | v1.0.2 |  | Bunny Stream videos for Laravel and Filament: upload straight from a Filament f… |
-| 2026-12-17 09:32:12 | [alashqar/laravel-idempotency](https://www.nuget.org/packages/alashqar%2Flaravel-idempotency) | v1.0.0 | Mohammed Alashqar | Idempotent request handling for Laravel APIs — safe retries for payments and an… |
-| 2026-12-17 09:37:54 | [occ-therapist/rich-editor-link-rel-for-filament](https://www.nuget.org/packages/occ-therapist%2Frich-editor-link-rel-for-filament) | v1.0.0 | Igor Clauss | Edit HTML rel attributes (sponsored, nofollow, external, …) on links in Filamen… |
-| 2026-12-17 09:46:11 | [zhangzhangzui/yii2-storage](https://www.nuget.org/packages/zhangzhangzui%2Fyii2-storage) | v1.0.0 | zhangzhangzui | Yii2 unified file storage component - supports Local, Aliyun OSS, Tencent COS,… |
-| 2026-12-17 09:52:23 | [simps/sms-sdk](https://www.nuget.org/packages/simps%2Fsms-sdk) | v0.1.0 |  | PHP client for the Simps SMS gateway |
-| 2026-12-17 10:08:44 | [lyricvideomaker/lrc](https://www.nuget.org/packages/lyricvideomaker%2Flrc) | v1.0.0 |  | Read line-synced LRC files and generate SRT or WebVTT captions with millisecond… |
+| 2026-12-17 10:25:24 | [stratecode/php-profiler](https://www.nuget.org/packages/stratecode%2Fphp-profiler) | v0.1.0 |  | PHP profiling extension written in Rust: call tree, wall time, memory, SQL (PDO… |
+| 2026-12-17 10:28:05 | [notificaciones-fehacientes/sdk](https://www.nuget.org/packages/notificaciones-fehacientes%2Fsdk) | v0.2.0 |  | SDK oficial de la API de Notificaciones Fehacientes: burofax postal, email cert… |
+| 2026-12-17 10:29:36 | [romain-genin/symfony-folio](https://www.nuget.org/packages/romain-genin%2Fsymfony-folio) | v1.1.0 |  | Folio — éditeur WYSIWYG Alpine.js et Tailwind, avec bundle Symfony. |
+| 2026-12-17 10:43:02 | [mentorsync/facturare-firma-cui-anaf](https://www.nuget.org/packages/mentorsync%2Ffacturare-firma-cui-anaf) | v1.2.4 | MentorSync | Facturare pe firmă cu CUI din ANAF pentru WooCommerce: denumirea firmei, Reg. C… |
+| 2026-12-17 10:43:08 | [mentorsync/mentorsync-woocommerce](https://www.nuget.org/packages/mentorsync%2Fmentorsync-woocommerce) | v0.1.1 | MentorSync | Acces anticipat: leagă WooCommerce de MentorSync, care va trimite comenzile în… |
+| 2026-12-17 10:45:58 | [kariricode/saml](https://www.nuget.org/packages/kariricode%2Fsaml) | v1.0.0 | Walmir Silva | SAML 2.0 for KaririCode service providers: AuthnRequest over HTTP-Redirect and… |
+| 2026-12-17 10:50:25 | [itmosoft/laravel-access-control](https://www.nuget.org/packages/itmosoft%2Flaravel-access-control) | v0.5.0 |  | Role-based and permission-based authorization for Laravel applications. |
+| 2026-12-17 11:01:18 | [webficial/mageos-launcher](https://www.nuget.org/packages/webficial%2Fmageos-launcher) | 1.0.0 | Webficial Technologies | Mage-OS Admin Launcher: hybrid navigation, native database and OpenSearch catal… |
+| 2026-12-17 11:15:55 | [adachsoft/codegen-mcp-tools](https://www.nuget.org/packages/adachsoft%2Fcodegen-mcp-tools) | v0.1.0 | Arkadiusz Adach | A codegen-core source that generates MCP tools for a Symfony application from A… |
 
 ## Data source
 
