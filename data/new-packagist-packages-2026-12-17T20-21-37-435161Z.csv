@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-17T19:38:04Z,mage2expert/hyva-compat-gift-card,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Gift Card (mage2expert/module-gift-card).
+2026-12-17T19:54:43Z,mage2expert/hyva-compat-reward-points,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Reward Points (mage2expert/module-reward-points).
+2026-12-17T20:00:17Z,litellm-php/client,v0.1.0,,Typed PHP client for LiteLLM Proxy with streaming support.
+2026-12-17T20:00:18Z,litellm-php/symfony-bundle,v0.1.0,,Symfony integration for the LiteLLM PHP client.
+2026-12-17T20:08:12Z,mage2expert/hyva-compat-googletranslator,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Google Language Translation (mage2expert/module-googletranslator).
+2026-12-17T20:10:01Z,adachsoft/plugin-installer,v0.1.0,Arkadiusz Adach,"Installs Composer plugin packages into a running PHP application: queued requests, isolated vendor generations, add-only rule, smoke test and atomic switch."

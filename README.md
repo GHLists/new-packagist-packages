@@ -15,22 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 19:22 UTC
+## Latest list — 2026-12-17 20:21 UTC
 
-New packages created between 2026-12-17 18:20 UTC and 2026-12-17 19:22 UTC.
+New packages created between 2026-12-17 19:22 UTC and 2026-12-17 20:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T19-22-27-434398Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T20-21-37-435161Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 18:24:29 | [small/swoole-workflow-manager](https://www.nuget.org/packages/small%2Fswoole-workflow-manager) | 0.1.0-RC1 | Sébastien Kus | Persistent, versioned and multi-format BPMN document management for Small Swool… |
-| 2026-12-17 18:25:23 | [mage2expert/hyva-compat-cancel-order](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-cancel-order) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Cancel Order (mage2expert/modul… |
-| 2026-12-17 18:25:33 | [small/swoole-workflow-bundle](https://www.nuget.org/packages/small%2Fswoole-workflow-bundle) | 0.1.0-RC1 | Sébastien Kus | Symfony integration for Small Swoole Workflow and its database-backed BPMN mana… |
-| 2026-12-17 18:55:05 | [gouveatech/http](https://www.nuget.org/packages/gouveatech%2Fhttp) | v0.1.0 | Angelo Gouvea | A PSR-based HTTP layer for the GouveaTech PHP Framework, including SAPI integra… |
-| 2026-12-17 19:02:21 | [mage2expert/hyva-compat-shopby-brand](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-shopby-brand) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Shop By Brand (mage2expert/modu… |
-| 2026-12-17 19:07:43 | [se7enxweb/exp_app_connect](https://www.nuget.org/packages/se7enxweb%2Fexp_app_connect) | 0.1.0 | 7x | Exponential App Connect: connects a site to the Exponential App. Registers the… |
-| 2026-12-17 19:08:55 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.98.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-17 19:19:40 | [mage2expert/hyva-compat-limit-cart](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-limit-cart) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Limit Cart Quantity (mage2exper… |
+| 2026-12-17 19:38:04 | [mage2expert/hyva-compat-gift-card](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-gift-card) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Gift Card (mage2expert/module-g… |
+| 2026-12-17 19:54:43 | [mage2expert/hyva-compat-reward-points](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-reward-points) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Reward Points (mage2expert/modu… |
+| 2026-12-17 20:00:17 | [litellm-php/client](https://www.nuget.org/packages/litellm-php%2Fclient) | v0.1.0 |  | Typed PHP client for LiteLLM Proxy with streaming support. |
+| 2026-12-17 20:00:18 | [litellm-php/symfony-bundle](https://www.nuget.org/packages/litellm-php%2Fsymfony-bundle) | v0.1.0 |  | Symfony integration for the LiteLLM PHP client. |
+| 2026-12-17 20:08:12 | [mage2expert/hyva-compat-googletranslator](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-googletranslator) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Google Language Translation (ma… |
+| 2026-12-17 20:10:01 | [adachsoft/plugin-installer](https://www.nuget.org/packages/adachsoft%2Fplugin-installer) | v0.1.0 | Arkadiusz Adach | Installs Composer plugin packages into a running PHP application: queued reques… |
 
 ## Data source
 
