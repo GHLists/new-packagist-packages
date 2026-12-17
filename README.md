@@ -15,21 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 14:19 UTC
+## Latest list — 2026-12-17 15:19 UTC
 
-New packages created between 2026-12-17 13:21 UTC and 2026-12-17 14:19 UTC.
+New packages created between 2026-12-17 14:19 UTC and 2026-12-17 15:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T14-19-05-714731Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T15-19-25-798876Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 13:47:09 | [legaci/framework](https://www.nuget.org/packages/legaci%2Fframework) | v0.1.0 |  | The Legaci framework: an API-first PHP framework built on Symfony components. |
-| 2026-12-17 13:47:26 | [legaci/legaci](https://www.nuget.org/packages/legaci%2Flegaci) | v0.1.0 |  | The starter application for the Legaci framework. |
-| 2026-12-17 13:47:34 | [art4/phpstan-json-schema-validator](https://www.nuget.org/packages/art4%2Fphpstan-json-schema-validator) | v0.1.0 | Artur Weigandt | Validate json_decode() results against a JSON Schema and let PHPStan know the r… |
-| 2026-12-17 14:00:42 | [icemanfx/be_tools](https://www.nuget.org/packages/icemanfx%2Fbe_tools) | 2.0.0-beta.2 |  | Backend-Tools für REDAXO 6: Strukturbaum mit Suche, Zeitsteuerung für Blöcke, A… |
-| 2026-12-17 14:07:48 | [aodihis/craft-ai-observability](https://www.nuget.org/packages/aodihis%2Fcraft-ai-observability) | v1.0.0-beta.1 |  | AI observability for Craft CMS. |
-| 2026-12-17 14:08:03 | [kariricode/calendar](https://www.nuget.org/packages/kariricode%2Fcalendar) | v1.0.0 | Walmir Silva | iCalendar (RFC 5545) for KaririCode: events, recurrence rules expanded across t… |
-| 2026-12-17 14:12:33 | [renekreupl/phoenix-openinghours](https://www.nuget.org/packages/renekreupl%2Fphoenix-openinghours) | v1.0.0 | Rene Kreupl | Opening hours for TYPO3: weekly hours, exceptions, public holidays, live status… |
+| 2026-12-17 14:26:18 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.97.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-17 14:30:44 | [gouveatech/core](https://www.nuget.org/packages/gouveatech%2Fcore) | v0.1.0 | Angelo Gouvea | The modular application kernel of the GouveaTech PHP Framework, providing depen… |
+| 2026-12-17 14:33:56 | [payc/sdk](https://www.nuget.org/packages/payc%2Fsdk) | v0.1.1 | PayC | Cliente PHP para la API de pagos PayC 3.2 |
+| 2026-12-17 14:36:49 | [codevit/codev_commerce_complaint](https://www.nuget.org/packages/codevit%2Fcodev_commerce_complaint) | 1.0.0 |  | Provides an extension to Drupal Commerce for submitting, managing and notifying… |
+| 2026-12-17 14:39:29 | [bensomething/craft-rocket](https://www.nuget.org/packages/bensomething%2Fcraft-rocket) | 1.0.0-beta.1 |  | Headless Craft for Astro: rebuild your front end when content changes. |
+| 2026-12-17 14:43:13 | [shellrent/eppresso](https://www.nuget.org/packages/shellrent%2Feppresso) | v1.0.0 | Tobia Zanarella | A modern PHP 8.3+ EPP client library for domain registries: RFC EPP over HTTPS… |
+| 2026-12-17 14:54:39 | [rodrigueskaua/laravel-route-sweep](https://www.nuget.org/packages/rodrigueskaua%2Flaravel-route-sweep) | v1.0.0 | Kauã Rodrigues | Visits every GET route of a Laravel app and reports response time, query count,… |
+| 2026-12-17 14:55:15 | [sirix/mezzio-roadrunner](https://www.nuget.org/packages/sirix%2Fmezzio-roadrunner) | 0.1.0 | Sirix | RoadRunner HTTP worker layer for Mezzio: PSR-7 transport, long-running applicat… |
+| 2026-12-17 15:03:56 | [mage2expert/hyva-compat-cms-category](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-cms-category) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert CMS Categories (mage2expert/mod… |
 
 ## Data source
 

@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-17T14:26:18Z,nubos/starterkit,v1.97.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-17T14:30:44Z,gouveatech/core,v0.1.0,Angelo Gouvea,"The modular application kernel of the GouveaTech PHP Framework, providing dependency injection, configuration, service providers, module management and application lifecycle orchestration."
+2026-12-17T14:33:56Z,payc/sdk,v0.1.1,PayC,Cliente PHP para la API de pagos PayC 3.2
+2026-12-17T14:36:49Z,codevit/codev_commerce_complaint,1.0.0,,"Provides an extension to Drupal Commerce for submitting, managing and notifying about customer complaints."
+2026-12-17T14:39:29Z,bensomething/craft-rocket,1.0.0-beta.1,,Headless Craft for Astro: rebuild your front end when content changes.
+2026-12-17T14:43:13Z,shellrent/eppresso,v1.0.0,Tobia Zanarella,"A modern PHP 8.3+ EPP client library for domain registries: RFC EPP over HTTPS and TCP/TLS, Registro.it, EURid, .it.com and ICANN gTLDs"
+2026-12-17T14:54:39Z,rodrigueskaua/laravel-route-sweep,v1.0.0,Kauã Rodrigues,"Visits every GET route of a Laravel app and reports response time, query count, repeated queries (N+1) and response size, as a terminal table, a self-contained HTML report and a CI gate."
+2026-12-17T14:55:15Z,sirix/mezzio-roadrunner,0.1.0,Sirix,"RoadRunner HTTP worker layer for Mezzio: PSR-7 transport, long-running application and runtime resetters"
+2026-12-17T15:03:56Z,mage2expert/hyva-compat-cms-category,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert CMS Categories (mage2expert/module-cms-category).
