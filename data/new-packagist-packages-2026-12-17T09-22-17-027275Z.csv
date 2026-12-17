@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-17T08:36:58Z,itinerisltd/acf-gravityforms-field,0.1.0,Itineris Limited; Lee Hanbury-Pickett,Advanced Custom Fields field type for selecting a Gravity Form.
+2026-12-17T08:38:59Z,hogansdesign/switchcraft,v0.1.0-beta.2,,"Tap any execution path once; then change its rules without a release: what they read, what they decide, what they set in motion. A rules engine for PHP and JavaScript."
+2026-12-17T08:41:21Z,psr-components/event-dispatcher,0.5.0,,"A strict PSR-14 event dispatcher for PHP 8.5, with typed and attribute listener registration, priorities and a fake that asserts on dispatched events."
+2026-12-17T08:42:07Z,kariricode/rest-api,v1.0.0,Walmir Silva,"The HTTP conventions of a REST API for KaririCode: content negotiation, HAL and JSON:API responses, entity tags and conditional requests, JSON request content within limits, and problem details for the statuses they answer, as PSR-15 parts on kariricode/http."
+2026-12-17T08:54:13Z,cornford/base93,1.0.0,Bradley Cornford,An easy way to encode and decode binary data with Base93.
+2026-12-17T09:16:21Z,poliklot/onetapinbox,v0.6.0,,"Pre-rendered inbox buttons for PHP and Laravel, with locally hosted icons"

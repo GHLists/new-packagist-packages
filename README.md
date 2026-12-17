@@ -15,18 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 08:19 UTC
+## Latest list — 2026-12-17 09:22 UTC
 
-New packages created between 2026-12-17 07:22 UTC and 2026-12-17 08:19 UTC.
+New packages created between 2026-12-17 08:19 UTC and 2026-12-17 09:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T08-19-42-805005Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T09-22-17-027275Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 07:56:09 | [mhinspeya/module-plugin-monitor](https://www.nuget.org/packages/mhinspeya%2Fmodule-plugin-monitor) | 1.0.0 | MHinspeya | Central Magento 2 Admin monitoring solution for tracking MHinspeya plugin insta… |
-| 2026-12-17 07:58:30 | [mhinspeya/module-monitor-client](https://www.nuget.org/packages/mhinspeya%2Fmodule-monitor-client) | 1.0.0 | MHinspeya | Lightweight read-only Magento 2 agent exposing authenticated MHinspeya module v… |
-| 2026-12-17 08:04:21 | [psr-components/log](https://www.nuget.org/packages/psr-components%2Flog) | 0.4.0 |  | A small, strict PSR-3 logger for PHP 8.5, with line and JSON output and a fake… |
-| 2026-12-17 08:13:45 | [in-square/opendxp-comments-bundle](https://www.nuget.org/packages/in-square%2Fopendxp-comments-bundle) | v1.0.0 | InSquare | Comments bundle for OpenDXP with moderation, admin replies and notifications. |
+| 2026-12-17 08:36:58 | [itinerisltd/acf-gravityforms-field](https://www.nuget.org/packages/itinerisltd%2Facf-gravityforms-field) | 0.1.0 | Itineris Limited; Lee Hanbury… | Advanced Custom Fields field type for selecting a Gravity Form. |
+| 2026-12-17 08:38:59 | [hogansdesign/switchcraft](https://www.nuget.org/packages/hogansdesign%2Fswitchcraft) | v0.1.0-beta.2 |  | Tap any execution path once; then change its rules without a release: what they… |
+| 2026-12-17 08:41:21 | [psr-components/event-dispatcher](https://www.nuget.org/packages/psr-components%2Fevent-dispatcher) | 0.5.0 |  | A strict PSR-14 event dispatcher for PHP 8.5, with typed and attribute listener… |
+| 2026-12-17 08:42:07 | [kariricode/rest-api](https://www.nuget.org/packages/kariricode%2Frest-api) | v1.0.0 | Walmir Silva | The HTTP conventions of a REST API for KaririCode: content negotiation, HAL and… |
+| 2026-12-17 08:54:13 | [cornford/base93](https://www.nuget.org/packages/cornford%2Fbase93) | 1.0.0 | Bradley Cornford | An easy way to encode and decode binary data with Base93. |
+| 2026-12-17 09:16:21 | [poliklot/onetapinbox](https://www.nuget.org/packages/poliklot%2Fonetapinbox) | v0.6.0 |  | Pre-rendered inbox buttons for PHP and Laravel, with locally hosted icons |
 
 ## Data source
 
