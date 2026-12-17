@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-16T23:47:06Z,kariricode/query-filter,v1.0.0,Walmir Silva,"Filtering, sorting and paging for REST APIs on KaririCode: a policy of allowed fields, operators and limits reads filter, sort and page from a request, and compilers turn the result into parameterised SQL for kariricode/database, a MongoDB filter and an Elasticsearch or OpenSearch body for karirico…"
+2026-12-16T23:55:32Z,opensuitemod/suitemod-filament-guidance,v1.0.0,,"Contextual help, guided tours, checklists and release notes for Filament panels."

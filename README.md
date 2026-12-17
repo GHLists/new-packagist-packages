@@ -15,22 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 23:22 UTC
+## Latest list — 2026-12-17 00:19 UTC
 
-New packages created between 2026-12-16 22:22 UTC and 2026-12-16 23:22 UTC.
+New packages created between 2026-12-16 23:22 UTC and 2026-12-17 00:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-16T23-22-04-718057Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T00-19-16-745382Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 22:22:53 | [kadvora/module-locksonar](https://www.nuget.org/packages/kadvora%2Fmodule-locksonar) | v1.0.1 | Kadvora | Passive read-only security vulnerability, isolated patch, third-party advisory,… |
-| 2026-12-16 22:23:34 | [pierreminiggio/http-transport](https://www.nuget.org/packages/pierreminiggio%2Fhttp-transport) | 1.0.0 |  | A tiny HTTPS transport (interface, curl implementation, test double) shared by… |
-| 2026-12-16 22:28:27 | [pierreminiggio/youtube-client](https://www.nuget.org/packages/pierreminiggio%2Fyoutube-client) | 1.0.0 |  | A small YouTube Data API v3 client: resumable uploads, thumbnails, playlists, s… |
-| 2026-12-16 22:33:32 | [pierreminiggio/text-translator](https://www.nuget.org/packages/pierreminiggio%2Ftext-translator) | 1.0.0 |  | Google Cloud Translation (Basic) with a remembered cache and a monthly characte… |
-| 2026-12-16 22:36:44 | [mglaman/garmin-connect-personal-api](https://www.nuget.org/packages/mglaman%2Fgarmin-connect-personal-api) | 0.1.0 | Matt Glaman | A PHP client for the Garmin Connect Personal API, with typed models from Garmin… |
-| 2026-12-16 23:00:12 | [rollgate/rollgate](https://www.nuget.org/packages/rollgate%2Frollgate) | v0.1.1 | Farid HaghGooyan | Self-hosted feature flags for PHP, stored in the Redis you already run. Sticky… |
-| 2026-12-16 23:01:16 | [nuklon/payment-gateway](https://www.nuget.org/packages/nuklon%2Fpayment-gateway) | v1.0.0 | Nuklon | Unified php payment gateway for fiat, crypto and telegram stars |
-| 2026-12-16 23:10:43 | [lionsmantle/postmark](https://www.nuget.org/packages/lionsmantle%2Fpostmark) | v0.1.0 |  | Saloon-based PHP client for the Postmark email API |
+| 2026-12-16 23:47:06 | [kariricode/query-filter](https://www.nuget.org/packages/kariricode%2Fquery-filter) | v1.0.0 | Walmir Silva | Filtering, sorting and paging for REST APIs on KaririCode: a policy of allowed… |
+| 2026-12-16 23:55:32 | [opensuitemod/suitemod-filament-guidance](https://www.nuget.org/packages/opensuitemod%2Fsuitemod-filament-guidance) | v1.0.0 |  | Contextual help, guided tours, checklists and release notes for Filament panels. |
 
 ## Data source
 
