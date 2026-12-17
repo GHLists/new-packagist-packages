@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-17T16:32:17Z,ovvio/http-client,v1.0.0,Nazir Khusnutdinov,Provides powerful methods to fetch HTTP resources synchronously or asynchronously
+2026-12-17T16:43:43Z,easybdit/easybkash,v1.0.1,,"bKash payment gateway for Laravel: PGW tokenized checkout (Regular Checkout URL), refund, query, auto-pay agreements and multi-merchant support."
+2026-12-17T17:04:43Z,skeeks/cms-ceramic3d,1.0.0,Semenov Alexander,"Готовые проекты из галереи Ceramic3D на сайте магазина SkeekS CMS: синхронизация, панорамы 360°, плитка проекта с ценами"
+2026-12-17T17:07:26Z,helloswish/craft-template-selector,6.0.0,Swish Digital,"A fieldtype that allows you to select a template from a dropdown. Compatible with Craft CMS 4, 5, and 6."
+2026-12-17T17:17:25Z,graupl/core,v1.0.0-beta.63,Nick Milton,"The core module of Graupl, providing essential styles and utilities."

@@ -15,20 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 16:19 UTC
+## Latest list — 2026-12-17 17:22 UTC
 
-New packages created between 2026-12-17 15:19 UTC and 2026-12-17 16:19 UTC.
+New packages created between 2026-12-17 16:19 UTC and 2026-12-17 17:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T16-19-49-919281Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T17-22-04-277524Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 15:23:35 | [mage2expert/hyva-compat-maintenance](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-maintenance) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Maintenance Page (mage2expert/m… |
-| 2026-12-17 15:24:07 | [althaus/php-listmonk](https://www.nuget.org/packages/althaus%2Fphp-listmonk) | v0.1.0 | Matthias Althaus; Juan Nicolás | PHP client for the listmonk API |
-| 2026-12-17 15:31:53 | [anil/inertia-datatable](https://www.nuget.org/packages/anil%2Finertia-datatable) | v0.1.0 |  | Server-side Laravel data tables for Inertia.js with Vue 3 and React adapters. |
-| 2026-12-17 15:41:33 | [mentorsync/date-firme](https://www.nuget.org/packages/mentorsync%2Fdate-firme) | v1.0.0 | MentorSync | Date firmă după CUI din ANAF (denumire, Reg. Com., sediu, TVA, e-Factura, inact… |
-| 2026-12-17 15:42:52 | [michaelbmuller/iapws-if97-units](https://www.nuget.org/packages/michaelbmuller%2Fiapws-if97-units) | v0.1.1 | Michael B Muller | IAPWS-IF97 water and steam properties for PHP with inputs and results in any su… |
-| 2026-12-17 15:53:53 | [ernestdefoe/quote-to-message](https://www.nuget.org/packages/ernestdefoe%2Fquote-to-message) | 1.0.0 | Ernest Defoe | Quote a forum post in a private message to one or more members (flarum/messages… |
+| 2026-12-17 16:32:17 | [ovvio/http-client](https://www.nuget.org/packages/ovvio%2Fhttp-client) | v1.0.0 | Nazir Khusnutdinov | Provides powerful methods to fetch HTTP resources synchronously or asynchronous… |
+| 2026-12-17 16:43:43 | [easybdit/easybkash](https://www.nuget.org/packages/easybdit%2Feasybkash) | v1.0.1 |  | bKash payment gateway for Laravel: PGW tokenized checkout (Regular Checkout URL… |
+| 2026-12-17 17:04:43 | [skeeks/cms-ceramic3d](https://www.nuget.org/packages/skeeks%2Fcms-ceramic3d) | 1.0.0 | Semenov Alexander | Готовые проекты из галереи Ceramic3D на сайте магазина SkeekS CMS: синхронизаци… |
+| 2026-12-17 17:07:26 | [helloswish/craft-template-selector](https://www.nuget.org/packages/helloswish%2Fcraft-template-selector) | 6.0.0 | Swish Digital | A fieldtype that allows you to select a template from a dropdown. Compatible wi… |
+| 2026-12-17 17:17:25 | [graupl/core](https://www.nuget.org/packages/graupl%2Fcore) | v1.0.0-beta.63 | Nick Milton | The core module of Graupl, providing essential styles and utilities. |
 
 ## Data source
 
