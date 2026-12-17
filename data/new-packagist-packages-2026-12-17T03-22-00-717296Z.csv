@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-17T02:27:51Z,ixaya/manager-module-saml,0.1.2,Ixaya,"SAML 2.0 Service Provider for Manager: SP-initiated and IdP-initiated login with XMLDSig validation, published SP metadata, IdP metadata consumption and assertion replay protection."
+2026-12-17T02:52:19Z,psr-components/clock,0.1.0,,A PSR-20 clock with a fake that makes time-dependent code instant and deterministic to test.

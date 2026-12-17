@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 02:22 UTC
+## Latest list — 2026-12-17 03:22 UTC
 
-New packages created between 2026-12-17 01:23 UTC and 2026-12-17 02:22 UTC.
+New packages created between 2026-12-17 02:22 UTC and 2026-12-17 03:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T02-22-10-081457Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T03-22-00-717296Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 01:52:02 | [biomixa/nutrition-panel](https://www.nuget.org/packages/biomixa%2Fnutrition-panel) | v1.0.0 | BIOMIXA | Nutrition facts for recipe entries in Statamic: a fieldset, a table with percen… |
-| 2026-12-17 02:07:00 | [michaelbmuller/unit-values](https://www.nuget.org/packages/michaelbmuller%2Funit-values) | v0.1.0 | Michael B Muller | Values with measurement units, converted to and from the standard metric units… |
+| 2026-12-17 02:27:51 | [ixaya/manager-module-saml](https://www.nuget.org/packages/ixaya%2Fmanager-module-saml) | 0.1.2 | Ixaya | SAML 2.0 Service Provider for Manager: SP-initiated and IdP-initiated login wit… |
+| 2026-12-17 02:52:19 | [psr-components/clock](https://www.nuget.org/packages/psr-components%2Fclock) | 0.1.0 |  | A PSR-20 clock with a fake that makes time-dependent code instant and determini… |
 
 ## Data source
 
