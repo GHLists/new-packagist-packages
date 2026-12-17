@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-17T15:23:35Z,mage2expert/hyva-compat-maintenance,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Maintenance Page (mage2expert/module-maintenance).
+2026-12-17T15:24:07Z,althaus/php-listmonk,v0.1.0,Matthias Althaus; Juan Nicolás,PHP client for the listmonk API
+2026-12-17T15:31:53Z,anil/inertia-datatable,v0.1.0,,Server-side Laravel data tables for Inertia.js with Vue 3 and React adapters.
+2026-12-17T15:41:33Z,mentorsync/date-firme,v1.0.0,MentorSync,"Date firmă după CUI din ANAF (denumire, Reg. Com., sediu, TVA, e-Factura, inactiv/radiat) și verificarea cifrei de control CUI. Client PHP fără dependențe pentru API-ul MentorSync."
+2026-12-17T15:42:52Z,michaelbmuller/iapws-if97-units,v0.1.1,Michael B Muller,"IAPWS-IF97 water and steam properties for PHP with inputs and results in any supported units, such as psia, °F, Btu/lb, bar, and °C. Covers the whole iapws-if97 API with unit values from unit-values."
+2026-12-17T15:53:53Z,ernestdefoe/quote-to-message,1.0.0,Ernest Defoe,Quote a forum post in a private message to one or more members (flarum/messages).

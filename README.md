@@ -15,23 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 15:19 UTC
+## Latest list — 2026-12-17 16:19 UTC
 
-New packages created between 2026-12-17 14:19 UTC and 2026-12-17 15:19 UTC.
+New packages created between 2026-12-17 15:19 UTC and 2026-12-17 16:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T15-19-25-798876Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T16-19-49-919281Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 14:26:18 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.97.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-17 14:30:44 | [gouveatech/core](https://www.nuget.org/packages/gouveatech%2Fcore) | v0.1.0 | Angelo Gouvea | The modular application kernel of the GouveaTech PHP Framework, providing depen… |
-| 2026-12-17 14:33:56 | [payc/sdk](https://www.nuget.org/packages/payc%2Fsdk) | v0.1.1 | PayC | Cliente PHP para la API de pagos PayC 3.2 |
-| 2026-12-17 14:36:49 | [codevit/codev_commerce_complaint](https://www.nuget.org/packages/codevit%2Fcodev_commerce_complaint) | 1.0.0 |  | Provides an extension to Drupal Commerce for submitting, managing and notifying… |
-| 2026-12-17 14:39:29 | [bensomething/craft-rocket](https://www.nuget.org/packages/bensomething%2Fcraft-rocket) | 1.0.0-beta.1 |  | Headless Craft for Astro: rebuild your front end when content changes. |
-| 2026-12-17 14:43:13 | [shellrent/eppresso](https://www.nuget.org/packages/shellrent%2Feppresso) | v1.0.0 | Tobia Zanarella | A modern PHP 8.3+ EPP client library for domain registries: RFC EPP over HTTPS… |
-| 2026-12-17 14:54:39 | [rodrigueskaua/laravel-route-sweep](https://www.nuget.org/packages/rodrigueskaua%2Flaravel-route-sweep) | v1.0.0 | Kauã Rodrigues | Visits every GET route of a Laravel app and reports response time, query count,… |
-| 2026-12-17 14:55:15 | [sirix/mezzio-roadrunner](https://www.nuget.org/packages/sirix%2Fmezzio-roadrunner) | 0.1.0 | Sirix | RoadRunner HTTP worker layer for Mezzio: PSR-7 transport, long-running applicat… |
-| 2026-12-17 15:03:56 | [mage2expert/hyva-compat-cms-category](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-cms-category) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert CMS Categories (mage2expert/mod… |
+| 2026-12-17 15:23:35 | [mage2expert/hyva-compat-maintenance](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-maintenance) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Maintenance Page (mage2expert/m… |
+| 2026-12-17 15:24:07 | [althaus/php-listmonk](https://www.nuget.org/packages/althaus%2Fphp-listmonk) | v0.1.0 | Matthias Althaus; Juan Nicolás | PHP client for the listmonk API |
+| 2026-12-17 15:31:53 | [anil/inertia-datatable](https://www.nuget.org/packages/anil%2Finertia-datatable) | v0.1.0 |  | Server-side Laravel data tables for Inertia.js with Vue 3 and React adapters. |
+| 2026-12-17 15:41:33 | [mentorsync/date-firme](https://www.nuget.org/packages/mentorsync%2Fdate-firme) | v1.0.0 | MentorSync | Date firmă după CUI din ANAF (denumire, Reg. Com., sediu, TVA, e-Factura, inact… |
+| 2026-12-17 15:42:52 | [michaelbmuller/iapws-if97-units](https://www.nuget.org/packages/michaelbmuller%2Fiapws-if97-units) | v0.1.1 | Michael B Muller | IAPWS-IF97 water and steam properties for PHP with inputs and results in any su… |
+| 2026-12-17 15:53:53 | [ernestdefoe/quote-to-message](https://www.nuget.org/packages/ernestdefoe%2Fquote-to-message) | 1.0.0 | Ernest Defoe | Quote a forum post in a private message to one or more members (flarum/messages… |
 
 ## Data source
 
