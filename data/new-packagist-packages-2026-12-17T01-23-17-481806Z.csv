@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-17T00:30:03Z,a7framework/a7,v0.1.0,Agência A7 Sites,Estrutura inicial para uma aplicação A7
+2026-12-17T00:35:02Z,a7framework/installer,v0.1.0,Agência A7 Sites,Instalador de aplicações A7 com acesso autorizado a dependências privadas
+2026-12-17T00:40:49Z,liddie/liddie-php,v0.1.0,Liddie,"Official PHP library for the Liddie crypto payment API. Accept Bitcoin, Ethereum, USDT, USDC and 20+ cryptocurrencies with one API call and a signed webhook."
+2026-12-17T00:50:13Z,kariricode/hateoas,v1.0.0,Walmir Silva,"Hypermedia for REST APIs on KaririCode: links with RFC 6570 URI templates, resources and collections, and page links, rendered as HAL, as JSON:API documents or as an RFC 8288 Link header, from values that cannot be built wrong."
+2026-12-17T01:06:02Z,fkrs/multiplus-pix,v0.1.2,FKRS,"Integração PIX com as soluções QRMultiplus e Multiplus Pay da Multiplus Card para Laravel 11, 12 e 13."

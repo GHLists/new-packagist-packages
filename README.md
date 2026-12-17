@@ -15,16 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 00:19 UTC
+## Latest list — 2026-12-17 01:23 UTC
 
-New packages created between 2026-12-16 23:22 UTC and 2026-12-17 00:19 UTC.
+New packages created between 2026-12-17 00:19 UTC and 2026-12-17 01:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T00-19-16-745382Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T01-23-17-481806Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-16 23:47:06 | [kariricode/query-filter](https://www.nuget.org/packages/kariricode%2Fquery-filter) | v1.0.0 | Walmir Silva | Filtering, sorting and paging for REST APIs on KaririCode: a policy of allowed… |
-| 2026-12-16 23:55:32 | [opensuitemod/suitemod-filament-guidance](https://www.nuget.org/packages/opensuitemod%2Fsuitemod-filament-guidance) | v1.0.0 |  | Contextual help, guided tours, checklists and release notes for Filament panels. |
+| 2026-12-17 00:30:03 | [a7framework/a7](https://www.nuget.org/packages/a7framework%2Fa7) | v0.1.0 | Agência A7 Sites | Estrutura inicial para uma aplicação A7 |
+| 2026-12-17 00:35:02 | [a7framework/installer](https://www.nuget.org/packages/a7framework%2Finstaller) | v0.1.0 | Agência A7 Sites | Instalador de aplicações A7 com acesso autorizado a dependências privadas |
+| 2026-12-17 00:40:49 | [liddie/liddie-php](https://www.nuget.org/packages/liddie%2Fliddie-php) | v0.1.0 | Liddie | Official PHP library for the Liddie crypto payment API. Accept Bitcoin, Ethereu… |
+| 2026-12-17 00:50:13 | [kariricode/hateoas](https://www.nuget.org/packages/kariricode%2Fhateoas) | v1.0.0 | Walmir Silva | Hypermedia for REST APIs on KaririCode: links with RFC 6570 URI templates, reso… |
+| 2026-12-17 01:06:02 | [fkrs/multiplus-pix](https://www.nuget.org/packages/fkrs%2Fmultiplus-pix) | v0.1.2 | FKRS | Integração PIX com as soluções QRMultiplus e Multiplus Pay da Multiplus Card pa… |
 
 ## Data source
 
