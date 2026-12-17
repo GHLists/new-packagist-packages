@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-17T20:24:58Z,purmali/extension-inspector,v0.0.1,,"Reads a Purmali extension package statically and reports what it adds, without running its code."
+2026-12-17T20:25:12Z,grigorevroman/test,v1.0.0,,Тест
+2026-12-17T20:27:53Z,fof/pinned-posts,1.0.1,IanM,"Pin posts to the top of a discussion, right below the first post"
+2026-12-17T20:27:57Z,adachsoft/plugin-installer-symfony-bundle,v0.1.0,Arkadiusz Adach,"Symfony bundle integrating adachsoft/plugin-installer: HTTP API for plugin packages, plugin registry with host context, plugin settings, smoke test, host reload and console commands."
+2026-12-17T20:33:51Z,clancats/sediment-monolog,v0.1.0,,"Monolog 2 and 3 for the sediment log server: a batched, gzipped, retried and deduplicated handler, a formatter for its TCP intake, request id and scope processors."
+2026-12-17T20:35:41Z,alnaggar/laravel-scoped-translations,v1.0.0,Ahmad Muhammad Rashad,Organize Laravel translations by class and generate language files for individual classes or entire namespace scopes.
+2026-12-17T20:47:44Z,mage2expert/hyva-compat-ajax-search,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Ajax Search Autocomplete (mage2expert/module-ajax-search).
+2026-12-17T20:58:58Z,vimatech/laravel-comments,v1.0.0,Adel Zemzemi,"Comments and internal notes on any Eloquent model. Internal by default, optional tenant, one-level threads, events after commit. Data layer only, no UI."
+2026-12-17T21:02:27Z,jurisens/sdk-php,v0.2.35,,Typed REST client for French law

@@ -15,20 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 20:21 UTC
+## Latest list — 2026-12-17 21:20 UTC
 
-New packages created between 2026-12-17 19:22 UTC and 2026-12-17 20:21 UTC.
+New packages created between 2026-12-17 20:21 UTC and 2026-12-17 21:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T20-21-37-435161Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-17T21-20-20-676527Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 19:38:04 | [mage2expert/hyva-compat-gift-card](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-gift-card) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Gift Card (mage2expert/module-g… |
-| 2026-12-17 19:54:43 | [mage2expert/hyva-compat-reward-points](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-reward-points) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Reward Points (mage2expert/modu… |
-| 2026-12-17 20:00:17 | [litellm-php/client](https://www.nuget.org/packages/litellm-php%2Fclient) | v0.1.0 |  | Typed PHP client for LiteLLM Proxy with streaming support. |
-| 2026-12-17 20:00:18 | [litellm-php/symfony-bundle](https://www.nuget.org/packages/litellm-php%2Fsymfony-bundle) | v0.1.0 |  | Symfony integration for the LiteLLM PHP client. |
-| 2026-12-17 20:08:12 | [mage2expert/hyva-compat-googletranslator](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-googletranslator) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Google Language Translation (ma… |
-| 2026-12-17 20:10:01 | [adachsoft/plugin-installer](https://www.nuget.org/packages/adachsoft%2Fplugin-installer) | v0.1.0 | Arkadiusz Adach | Installs Composer plugin packages into a running PHP application: queued reques… |
+| 2026-12-17 20:24:58 | [purmali/extension-inspector](https://www.nuget.org/packages/purmali%2Fextension-inspector) | v0.0.1 |  | Reads a Purmali extension package statically and reports what it adds, without… |
+| 2026-12-17 20:25:12 | [grigorevroman/test](https://www.nuget.org/packages/grigorevroman%2Ftest) | v1.0.0 |  | Тест |
+| 2026-12-17 20:27:53 | [fof/pinned-posts](https://www.nuget.org/packages/fof%2Fpinned-posts) | 1.0.1 | IanM | Pin posts to the top of a discussion, right below the first post |
+| 2026-12-17 20:27:57 | [adachsoft/plugin-installer-symfony-bundle](https://www.nuget.org/packages/adachsoft%2Fplugin-installer-symfony-bundle) | v0.1.0 | Arkadiusz Adach | Symfony bundle integrating adachsoft/plugin-installer: HTTP API for plugin pack… |
+| 2026-12-17 20:33:51 | [clancats/sediment-monolog](https://www.nuget.org/packages/clancats%2Fsediment-monolog) | v0.1.0 |  | Monolog 2 and 3 for the sediment log server: a batched, gzipped, retried and de… |
+| 2026-12-17 20:35:41 | [alnaggar/laravel-scoped-translations](https://www.nuget.org/packages/alnaggar%2Flaravel-scoped-translations) | v1.0.0 | Ahmad Muhammad Rashad | Organize Laravel translations by class and generate language files for individu… |
+| 2026-12-17 20:47:44 | [mage2expert/hyva-compat-ajax-search](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-ajax-search) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Ajax Search Autocomplete (mage2… |
+| 2026-12-17 20:58:58 | [vimatech/laravel-comments](https://www.nuget.org/packages/vimatech%2Flaravel-comments) | v1.0.0 | Adel Zemzemi | Comments and internal notes on any Eloquent model. Internal by default, optiona… |
+| 2026-12-17 21:02:27 | [jurisens/sdk-php](https://www.nuget.org/packages/jurisens%2Fsdk-php) | v0.2.35 |  | Typed REST client for French law |
 
 ## Data source
 
