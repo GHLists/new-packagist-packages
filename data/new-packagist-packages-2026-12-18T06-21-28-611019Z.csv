@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-18T05:25:04Z,mage2expert/hyva-compat-int-telephone,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert International Telephone Input (mage2expert/module-int-telephone).
+2026-12-18T05:37:42Z,mage2expert/hyva-compat-quantity-control,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Quantity Control (mage2expert/module-quantity-control).
+2026-12-18T06:01:16Z,nityanand-dev/php-api-cache,v1.0.0,Nityanand,"Small PHP file cache for slow or rate-limited APIs, with a safe fallback when the API fails."
+2026-12-18T06:01:16Z,nityanand-dev/razorpay-php-mini,v0.1.0,Nityanand,"Accept Razorpay payments in plain PHP: orders, payment verification and webhooks. Unofficial."
+2026-12-18T06:04:45Z,mage2expert/hyva-compat-multi-wishlist,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Multiple Wishlists (mage2expert/module-multi-wishlist).

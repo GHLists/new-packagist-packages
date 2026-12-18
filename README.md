@@ -15,22 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 05:21 UTC
+## Latest list — 2026-12-18 06:21 UTC
 
-New packages created between 2026-12-18 04:19 UTC and 2026-12-18 05:21 UTC.
+New packages created between 2026-12-18 05:21 UTC and 2026-12-18 06:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T05-21-58-841884Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T06-21-28-611019Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-18 04:22:44 | [fitriadin/bankhook](https://www.nuget.org/packages/fitriadin%2Fbankhook) | v0.1.0 | Ade Fitriadin | Normalize Indonesian bank payment callbacks (SNAP BI) into one event shape. Fra… |
-| 2026-12-18 04:23:09 | [mage2expert/hyva-compat-free-gift](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-free-gift) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Free Gift (mage2expert/module-f… |
-| 2026-12-18 04:24:59 | [iamtashanto/bd-geo-info-laravel](https://www.nuget.org/packages/iamtashanto%2Fbd-geo-info-laravel) | v1.0.1 | TA Shanto | Offline Bangladesh geography, addresses, postal codes and bilingual location se… |
-| 2026-12-18 04:33:22 | [mage2expert/hyva-compat-quick-order](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-quick-order) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Quick Order (mage2expert/module… |
-| 2026-12-18 04:43:34 | [mage2expert/hyva-compat-live-chat](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-live-chat) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Live Chat (mage2expert/module-l… |
-| 2026-12-18 04:48:01 | [anhtuank7c/vietqr](https://www.nuget.org/packages/anhtuank7c%2Fvietqr) | v1.0.2 | Tuan Nguyen | Generate VietQR (NAPAS 247) payment QR codes offline in Laravel: EMVCo payload,… |
-| 2026-12-18 05:02:25 | [randikama/laravel-production-audit](https://www.nuget.org/packages/randikama%2Flaravel-production-audit) | v0.1.1 | Randika Wimalawardhana | Audit a Laravel application for production readiness. |
-| 2026-12-18 05:10:06 | [mage2expert/hyva-compat-save-cart](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-save-cart) | 1.0.1 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Save Cart (mage2expert/module-s… |
+| 2026-12-18 05:25:04 | [mage2expert/hyva-compat-int-telephone](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-int-telephone) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert International Telephone Input (… |
+| 2026-12-18 05:37:42 | [mage2expert/hyva-compat-quantity-control](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-quantity-control) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Quantity Control (mage2expert/m… |
+| 2026-12-18 06:01:16 | [nityanand-dev/php-api-cache](https://www.nuget.org/packages/nityanand-dev%2Fphp-api-cache) | v1.0.0 | Nityanand | Small PHP file cache for slow or rate-limited APIs, with a safe fallback when t… |
+| 2026-12-18 06:01:16 | [nityanand-dev/razorpay-php-mini](https://www.nuget.org/packages/nityanand-dev%2Frazorpay-php-mini) | v0.1.0 | Nityanand | Accept Razorpay payments in plain PHP: orders, payment verification and webhook… |
+| 2026-12-18 06:04:45 | [mage2expert/hyva-compat-multi-wishlist](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-multi-wishlist) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Multiple Wishlists (mage2expert… |
 
 ## Data source
 
