@@ -1,0 +1,16 @@
+created_at,package,version,author,description
+2026-12-18T11:24:46Z,mage2expert/hyva-compat-web-push,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Web Push Notifications (mage2expert/module-web-push).
+2026-12-18T11:30:47Z,epahichan/epahichan,v0.1.0,,"Ask a person to sign a PDF with their own certificate, from your server."
+2026-12-18T11:30:55Z,epahichan/laravel,v0.1.0,,"ePahichan signing for Laravel: the client, a verified webhook route and events."
+2026-12-18T11:35:23Z,seha/core,v0.1.0,,SEHA core for PHP
+2026-12-18T11:35:26Z,seha/seha,v0.1.0,,The seha command of the SEHA framework: creates and checks SEHA projects
+2026-12-18T11:37:01Z,mage2expert/hyva-compat-pos,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Point Of Sale (mage2expert/module-pos).
+2026-12-18T11:39:23Z,gordeevpro/filament-redirects,v1.0.0,Gordeev.Pro,"Manage 301, 302, and 410 URL redirects in Filament 5 with loop protection, automatic chain flattening, hit tracking, and Laravel middleware."
+2026-12-18T11:39:26Z,gordeevpro/filament-site-tree,v1.0.0,Gordeev.Pro,"Drag-and-drop nested site structure, header/footer menu toggles, search indexing switches, and cached frontend menus for Filament 5."
+2026-12-18T11:40:18Z,gordeevpro/filament-activity-log,v1.0.0,Gordeev.Pro,"Human-readable audit log for Filament 5 with Old-to-New diff tables, Eloquent model trait, auth event tracking, and scheduled log pruning."
+2026-12-18T11:40:18Z,gordeevpro/filament-inline-editor,v1.0.0,Gordeev.Pro,"Click-to-edit frontend content for Filament 5 with optimistic locking, HTML sanitization, multilingual & JSON block support, and a floating editor bar."
+2026-12-18T11:44:19Z,mage2expert/hyva-compat-news-ticker,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert News Ticker (mage2expert/module-news-ticker).
+2026-12-18T11:55:41Z,smartguycodes/billing,v0.1.0,SmartGuyCodes,"A configurable Laravel billing package for SaaS businesses in Kenya. Handles M-Pesa STK Push, subscriptions, dunning, and renewal reminders."
+2026-12-18T11:57:44Z,mage2expert/hyva-compat-spin-to-wheel,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Spin To Wheel (mage2expert/module-spin-to-wheel).
+2026-12-18T12:11:06Z,cape-ui/laravel-php,v1.0.0,Jonas Gnioui,"The Laravel backend for Cape UI: ready-made endpoints for the datagrid, search and file manager contracts, connected explicitly by the application."
+2026-12-18T12:18:37Z,mage2expert/hyva-compat-one-step-checkout,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert One Step Checkout (mage2expert/module-one-step-checkout).

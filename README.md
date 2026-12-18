@@ -15,24 +15,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 11:23 UTC
+## Latest list — 2026-12-18 12:20 UTC
 
-New packages created between 2026-12-18 10:19 UTC and 2026-12-18 11:23 UTC.
+New packages created between 2026-12-18 11:23 UTC and 2026-12-18 12:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T11-23-27-226895Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T12-20-55-637424Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-18 10:20:49 | [mage2expert/hyva-compat-helpdesk](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-helpdesk) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Helpdesk (mage2expert/module-he… |
-| 2026-12-18 10:22:44 | [magento/magento-zf-session](https://www.nuget.org/packages/magento%2Fmagento-zf-session) | 1.0.1 |  | Object-oriented interface to PHP sessions and storage |
-| 2026-12-18 10:24:30 | [r2soft/inter-banking](https://www.nuget.org/packages/r2soft%2Finter-banking) | v0.1.0 |  | Cliente PHP da API Banking v2 do Banco Inter: extrato enriquecido e saldo, com… |
-| 2026-12-18 10:30:38 | [cnj/statamic-clay](https://www.nuget.org/packages/cnj%2Fstatamic-clay) | v0.1.3 | CNJ Digital | Connect your Statamic 6 site to Clay for instant live previews, live entry insp… |
-| 2026-12-18 10:31:42 | [mage2expert/hyva-compat-success-feedback](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-success-feedback) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Order Success Page Feedback For… |
-| 2026-12-18 10:44:16 | [eugeneerg/preparer](https://www.nuget.org/packages/eugeneerg%2Fpreparer) | 0.1.0 | EugeneErg | Typed SQL query builder: sources and functions as objects, aliases and subquery… |
-| 2026-12-18 10:45:47 | [mage2expert/hyva-compat-social-share](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-social-share) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Social Share (mage2expert/modul… |
-| 2026-12-18 10:48:43 | [granam/greek-vocative](https://www.nuget.org/packages/granam%2Fgreek-vocative) | 1.0.0 | Jaroslav Týc | Vocative of Greek names: Γιώργος → Γιώργο, Αλέξανδρος → Αλέξανδρε, Γιάννης → Γι… |
-| 2026-12-18 11:03:52 | [mage2expert/hyva-compat-payment-surcharge](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-payment-surcharge) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Payment Surcharge (mage2expert/… |
-| 2026-12-18 11:14:31 | [mage2expert/hyva-compat-search-no-results-suggestions](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-search-no-results-suggestions) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert No Results Suggestions (mage2ex… |
+| 2026-12-18 11:24:46 | [mage2expert/hyva-compat-web-push](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-web-push) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Web Push Notifications (mage2ex… |
+| 2026-12-18 11:30:47 | [epahichan/epahichan](https://www.nuget.org/packages/epahichan%2Fepahichan) | v0.1.0 |  | Ask a person to sign a PDF with their own certificate, from your server. |
+| 2026-12-18 11:30:55 | [epahichan/laravel](https://www.nuget.org/packages/epahichan%2Flaravel) | v0.1.0 |  | ePahichan signing for Laravel: the client, a verified webhook route and events. |
+| 2026-12-18 11:35:23 | [seha/core](https://www.nuget.org/packages/seha%2Fcore) | v0.1.0 |  | SEHA core for PHP |
+| 2026-12-18 11:35:26 | [seha/seha](https://www.nuget.org/packages/seha%2Fseha) | v0.1.0 |  | The seha command of the SEHA framework: creates and checks SEHA projects |
+| 2026-12-18 11:37:01 | [mage2expert/hyva-compat-pos](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-pos) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Point Of Sale (mage2expert/modu… |
+| 2026-12-18 11:39:23 | [gordeevpro/filament-redirects](https://www.nuget.org/packages/gordeevpro%2Ffilament-redirects) | v1.0.0 | Gordeev.Pro | Manage 301, 302, and 410 URL redirects in Filament 5 with loop protection, auto… |
+| 2026-12-18 11:39:26 | [gordeevpro/filament-site-tree](https://www.nuget.org/packages/gordeevpro%2Ffilament-site-tree) | v1.0.0 | Gordeev.Pro | Drag-and-drop nested site structure, header/footer menu toggles, search indexin… |
+| 2026-12-18 11:40:18 | [gordeevpro/filament-activity-log](https://www.nuget.org/packages/gordeevpro%2Ffilament-activity-log) | v1.0.0 | Gordeev.Pro | Human-readable audit log for Filament 5 with Old-to-New diff tables, Eloquent m… |
+| 2026-12-18 11:40:18 | [gordeevpro/filament-inline-editor](https://www.nuget.org/packages/gordeevpro%2Ffilament-inline-editor) | v1.0.0 | Gordeev.Pro | Click-to-edit frontend content for Filament 5 with optimistic locking, HTML san… |
+| 2026-12-18 11:44:19 | [mage2expert/hyva-compat-news-ticker](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-news-ticker) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert News Ticker (mage2expert/module… |
+| 2026-12-18 11:55:41 | [smartguycodes/billing](https://www.nuget.org/packages/smartguycodes%2Fbilling) | v0.1.0 | SmartGuyCodes | A configurable Laravel billing package for SaaS businesses in Kenya. Handles M-… |
+| 2026-12-18 11:57:44 | [mage2expert/hyva-compat-spin-to-wheel](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-spin-to-wheel) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Spin To Wheel (mage2expert/modu… |
+| 2026-12-18 12:11:06 | [cape-ui/laravel-php](https://www.nuget.org/packages/cape-ui%2Flaravel-php) | v1.0.0 | Jonas Gnioui | The Laravel backend for Cape UI: ready-made endpoints for the datagrid, search… |
+| 2026-12-18 12:18:37 | [mage2expert/hyva-compat-one-step-checkout](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-one-step-checkout) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert One Step Checkout (mage2expert/… |
 
 ## Data source
 
