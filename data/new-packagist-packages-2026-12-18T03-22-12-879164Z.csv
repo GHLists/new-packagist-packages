@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-18T02:55:42Z,monkeyscloud/monkeyslegion-starter-api,2.2.0,MonKeysCloud Team,MonkeysLegion API application starter
+2026-12-18T02:55:49Z,monkeyscloud/monkeyslegion-starter-inertia,2.2.0,MonKeysCloud Team,MonkeysLegion Inertia application starter
+2026-12-18T02:55:56Z,monkeyscloud/monkeyslegion-starter-live,2.2.0,MonKeysCloud Team,MonkeysLegion Live application starter
+2026-12-18T03:11:37Z,arout/rhapsody-security,v1.0.0,,"Security analyzer for Rhapsody apps: static checks (SQL injection, XSS, CSRF, mass assignment, hardcoded secrets) and an optional Nuclei/ZAP runner locked to localhost or a verified domain."
