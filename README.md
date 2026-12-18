@@ -15,24 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 17:23 UTC
+## Latest list — 2026-12-18 18:20 UTC
 
-New packages created between 2026-12-18 16:22 UTC and 2026-12-18 17:23 UTC.
+New packages created between 2026-12-18 17:23 UTC and 2026-12-18 18:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T17-23-02-494377Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T18-20-27-470754Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-18 16:26:49 | [peter9x/laravel-cve-listner](https://www.nuget.org/packages/peter9x%2Flaravel-cve-listner) | v0.3.1 |  | Watches CVE feeds (NVD and OSV) for new vulnerabilities in languages and packag… |
-| 2026-12-18 16:35:43 | [mage2expert/hyva-compat-payment-shipping-rules](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-payment-shipping-rules) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Payment & Shipping Rules (mage2… |
-| 2026-12-18 16:43:47 | [mage2expert/hyva-compat-rich-snippet](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-rich-snippet) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Rich Snippets (mage2expert/modu… |
-| 2026-12-18 16:58:46 | [fflch/moodle-auth_senhaunica](https://www.nuget.org/packages/fflch%2Fmoodle-auth_senhaunica) | 1.0.0 | FFLCH STI | Autenticação do Moodle pela Senha Única USP (OAuth 1.0a) |
-| 2026-12-18 17:11:46 | [kishor-rajbanshi/laravel](https://www.nuget.org/packages/kishor-rajbanshi%2Flaravel) | v1.0.0 | Kishor Rajbanshi | The skeleton application for the Laravel framework. |
-| 2026-12-18 17:12:16 | [mage2expert/hyva-compat-order-editor](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-order-editor) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Order Editor (mage2expert/modul… |
-| 2026-12-18 17:14:42 | [alibabacloud/qwenb2bmed-20261215](https://www.nuget.org/packages/alibabacloud%2Fqwenb2bmed-20261215) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud QwenB2BMed (20261215) SDK Library for PHP |
-| 2026-12-18 17:16:03 | [cryptonly/sdk](https://www.nuget.org/packages/cryptonly%2Fsdk) | v1.0.0 |  | Official PHP SDK for the Cryptonly merchant API: invoices, deposits, withdrawal… |
-| 2026-12-18 17:17:52 | [alibabacloud/qwenb2bchat-20261215](https://www.nuget.org/packages/alibabacloud%2Fqwenb2bchat-20261215) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud QwenB2BChat (20261215) SDK Library for PHP |
-| 2026-12-18 17:20:20 | [orbel/framework](https://www.nuget.org/packages/orbel%2Fframework) | v0.1.0 |  | Orbel core: a lightweight, AI-friendly, API-first PHP framework. |
+| 2026-12-18 17:23:12 | [orbel/php](https://www.nuget.org/packages/orbel%2Fphp) | v0.1.0 |  | Start an Orbel API project in PHP: versioned, validated and AI-friendly from th… |
+| 2026-12-18 17:32:53 | [mage2expert/hyva-compat-zip-restriction](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-zip-restriction) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Zip Code Restriction (mage2expe… |
+| 2026-12-18 17:33:31 | [themismin/phpanalysis](https://www.nuget.org/packages/themismin%2Fphpanalysis) | 20261219.1 | liumingzhi | The PHP library for phpanalysis |
+| 2026-12-18 17:36:04 | [uspdev/moodle-block_extensao](https://www.nuget.org/packages/uspdev%2Fmoodle-block_extensao) | 1.0.2 | Thiago Gomes Verissimo; Talit… | Bloco Moodle para criação de ambientes dos cursos de Cultura e Extensão da USP |
+| 2026-12-18 17:49:00 | [directorytree/imap](https://www.nuget.org/packages/directorytree%2Fimap) | v1.0.0 | Steve Bauman | A native PHP client for the IMAP protocol |
+| 2026-12-18 17:55:59 | [mage2expert/hyva-compat-pre-order](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-pre-order) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Pre Order (mage2expert/module-p… |
+| 2026-12-18 18:14:58 | [orbel/capsule](https://www.nuget.org/packages/orbel%2Fcapsule) | v0.2.0 |  | Docker environment for Orbel projects: choose the PHP version and add PostgreSQ… |
 
 ## Data source
 

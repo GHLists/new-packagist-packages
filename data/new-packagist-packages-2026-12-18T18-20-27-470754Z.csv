@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-18T17:23:12Z,orbel/php,v0.1.0,,"Start an Orbel API project in PHP: versioned, validated and AI-friendly from the first minute."
+2026-12-18T17:32:53Z,mage2expert/hyva-compat-zip-restriction,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Zip Code Restriction (mage2expert/module-zip-restriction).
+2026-12-18T17:33:31Z,themismin/phpanalysis,20261219.1,liumingzhi,The PHP library for phpanalysis
+2026-12-18T17:36:04Z,uspdev/moodle-block_extensao,1.0.2,Thiago Gomes Verissimo; Talita Ventura; Octavio Augusto Potalej,Bloco Moodle para criação de ambientes dos cursos de Cultura e Extensão da USP
+2026-12-18T17:49:00Z,directorytree/imap,v1.0.0,Steve Bauman,A native PHP client for the IMAP protocol
+2026-12-18T17:55:59Z,mage2expert/hyva-compat-pre-order,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Pre Order (mage2expert/module-pre-order).
+2026-12-18T18:14:58Z,orbel/capsule,v0.2.0,,"Docker environment for Orbel projects: choose the PHP version and add PostgreSQL, MySQL or Redis in one command."
