@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-18T16:26:49Z,peter9x/laravel-cve-listner,v0.3.1,,Watches CVE feeds (NVD and OSV) for new vulnerabilities in languages and packages and dispatches Laravel events.
+2026-12-18T16:35:43Z,mage2expert/hyva-compat-payment-shipping-rules,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Payment & Shipping Rules (mage2expert/module-payment-shipping-rules).
+2026-12-18T16:43:47Z,mage2expert/hyva-compat-rich-snippet,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Rich Snippets (mage2expert/module-rich-snippet).
+2026-12-18T16:58:46Z,fflch/moodle-auth_senhaunica,1.0.0,FFLCH STI,Autenticação do Moodle pela Senha Única USP (OAuth 1.0a)
+2026-12-18T17:11:46Z,kishor-rajbanshi/laravel,v1.0.0,Kishor Rajbanshi,The skeleton application for the Laravel framework.
+2026-12-18T17:12:16Z,mage2expert/hyva-compat-order-editor,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Order Editor (mage2expert/module-order-editor).
+2026-12-18T17:14:42Z,alibabacloud/qwenb2bmed-20261215,1.0.0,Alibaba Cloud SDK,Alibaba Cloud QwenB2BMed (20261215) SDK Library for PHP
+2026-12-18T17:16:03Z,cryptonly/sdk,v1.0.0,,"Official PHP SDK for the Cryptonly merchant API: invoices, deposits, withdrawals, retries, idempotency and webhook verification."
+2026-12-18T17:17:52Z,alibabacloud/qwenb2bchat-20261215,1.0.0,Alibaba Cloud SDK,Alibaba Cloud QwenB2BChat (20261215) SDK Library for PHP
+2026-12-18T17:20:20Z,orbel/framework,v0.1.0,,"Orbel core: a lightweight, AI-friendly, API-first PHP framework."

@@ -15,20 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 16:22 UTC
+## Latest list — 2026-12-18 17:23 UTC
 
-New packages created between 2026-12-18 15:20 UTC and 2026-12-18 16:22 UTC.
+New packages created between 2026-12-18 16:22 UTC and 2026-12-18 17:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T16-22-05-702943Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T17-23-02-494377Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-18 15:35:04 | [fflch/moodle-theme_fflch](https://www.nuget.org/packages/fflch%2Fmoodle-theme_fflch) | 1.0.2 | Thiago Gomes Verissimo; FFLCH… | Tema Moodle com a identidade visual da FFLCH-USP, filho do Boost, no visual do… |
-| 2026-12-18 15:40:41 | [se7enxweb/psr-http-message-bridge](https://www.nuget.org/packages/se7enxweb%2Fpsr-http-message-bridge) | v2.3.2 | Fabien Potencier; Symfony Com… | PSR HTTP message bridge: the 2.3 line of symfony/psr-http-message-bridge with s… |
-| 2026-12-18 15:42:54 | [cmi-solutions/cmi-laravel](https://www.nuget.org/packages/cmi-solutions%2Fcmi-laravel) | v1.0.0 | CMI technical team | Laravel package for the CMI payment gateway (Centre Monétique Interbancaire, Mo… |
-| 2026-12-18 15:47:38 | [dmlab/module-cloudflare-purge](https://www.nuget.org/packages/dmlab%2Fmodule-cloudflare-purge) | 0.0.1 |  | Cloudflare as a Magento cache type: purge the Cloudflare cache from Cache Manag… |
-| 2026-12-18 15:50:32 | [mage2expert/hyva-compat-guest-orders](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-guest-orders) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Guest Orders (mage2expert/modul… |
-| 2026-12-18 16:11:12 | [mage2expert/hyva-compat-group-min-order](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-group-min-order) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Customer Group Minimum Order (m… |
+| 2026-12-18 16:26:49 | [peter9x/laravel-cve-listner](https://www.nuget.org/packages/peter9x%2Flaravel-cve-listner) | v0.3.1 |  | Watches CVE feeds (NVD and OSV) for new vulnerabilities in languages and packag… |
+| 2026-12-18 16:35:43 | [mage2expert/hyva-compat-payment-shipping-rules](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-payment-shipping-rules) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Payment & Shipping Rules (mage2… |
+| 2026-12-18 16:43:47 | [mage2expert/hyva-compat-rich-snippet](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-rich-snippet) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Rich Snippets (mage2expert/modu… |
+| 2026-12-18 16:58:46 | [fflch/moodle-auth_senhaunica](https://www.nuget.org/packages/fflch%2Fmoodle-auth_senhaunica) | 1.0.0 | FFLCH STI | Autenticação do Moodle pela Senha Única USP (OAuth 1.0a) |
+| 2026-12-18 17:11:46 | [kishor-rajbanshi/laravel](https://www.nuget.org/packages/kishor-rajbanshi%2Flaravel) | v1.0.0 | Kishor Rajbanshi | The skeleton application for the Laravel framework. |
+| 2026-12-18 17:12:16 | [mage2expert/hyva-compat-order-editor](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-order-editor) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Order Editor (mage2expert/modul… |
+| 2026-12-18 17:14:42 | [alibabacloud/qwenb2bmed-20261215](https://www.nuget.org/packages/alibabacloud%2Fqwenb2bmed-20261215) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud QwenB2BMed (20261215) SDK Library for PHP |
+| 2026-12-18 17:16:03 | [cryptonly/sdk](https://www.nuget.org/packages/cryptonly%2Fsdk) | v1.0.0 |  | Official PHP SDK for the Cryptonly merchant API: invoices, deposits, withdrawal… |
+| 2026-12-18 17:17:52 | [alibabacloud/qwenb2bchat-20261215](https://www.nuget.org/packages/alibabacloud%2Fqwenb2bchat-20261215) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud QwenB2BChat (20261215) SDK Library for PHP |
+| 2026-12-18 17:20:20 | [orbel/framework](https://www.nuget.org/packages/orbel%2Fframework) | v0.1.0 |  | Orbel core: a lightweight, AI-friendly, API-first PHP framework. |
 
 ## Data source
 
