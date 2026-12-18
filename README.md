@@ -15,15 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 22:20 UTC
+## Latest list — 2026-12-18 23:22 UTC
 
-New packages created between 2026-12-18 21:19 UTC and 2026-12-18 22:20 UTC.
+New packages created between 2026-12-18 22:20 UTC and 2026-12-18 23:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T22-20-47-278324Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T23-22-21-457753Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-18 21:39:51 | [achttienvijftien/erling](https://www.nuget.org/packages/achttienvijftien%2Ferling) | v0.1.0 | 1815 | Build-compiled design-system component parts for WordPress, with interactive is… |
+| 2026-12-18 22:46:58 | [hstywn/php-resi](https://www.nuget.org/packages/hstywn%2Fphp-resi) | v1.0.0 |  | Track Indonesian parcel deliveries through cekresi.com. |
+| 2026-12-18 22:48:41 | [eaafixpack/storefront-accessibility-consent-checker](https://www.nuget.org/packages/eaafixpack%2Fstorefront-accessibility-consent-checker) | v1.0.0 | Alexey Pavlov | WordPress plugin to check public storefront pages for WCAG 2.2 AA accessibility… |
+| 2026-12-18 22:58:54 | [gistplatform/gist-api](https://www.nuget.org/packages/gistplatform%2Fgist-api) | v1.0.0 |  | Official PHP client for the Gist public API |
 
 ## Data source
 

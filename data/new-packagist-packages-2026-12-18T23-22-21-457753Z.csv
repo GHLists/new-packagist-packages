@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-18T22:46:58Z,hstywn/php-resi,v1.0.0,,Track Indonesian parcel deliveries through cekresi.com.
+2026-12-18T22:48:41Z,eaafixpack/storefront-accessibility-consent-checker,v1.0.0,Alexey Pavlov,WordPress plugin to check public storefront pages for WCAG 2.2 AA accessibility issues and Google Consent Mode v2 signals locally in the browser.
+2026-12-18T22:58:54Z,gistplatform/gist-api,v1.0.0,,Official PHP client for the Gist public API
