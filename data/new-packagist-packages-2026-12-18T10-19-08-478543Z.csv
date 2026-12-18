@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-18T09:25:42Z,robin6750/laravel-conductor,v1.1.0,,"Profile-based Laravel Redis queue routing, ordered jobs and a worker dashboard"
+2026-12-18T09:28:39Z,iconify-set/biskit,2.2.571,,"Biskit from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data."
+2026-12-18T09:37:46Z,iconify-set/nodo,2.2.571,,"Nodo Icons from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data."
+2026-12-18T09:39:00Z,iconify-set/pikaicons,2.2.571,,"Pikaicons from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data."
+2026-12-18T09:56:06Z,sooquna/sdk,v0.1.0,,"Build Sooquna apps in PHP: the Admin API (GraphQL and REST), install, webhooks, and rules and screens answered by your server."
+2026-12-18T10:17:59Z,humaninitiative/yii2-graph-mailer,v1.0.0,Muhamad Arifin,A Yii2 component to send emails using Microsoft Graph Mailer.

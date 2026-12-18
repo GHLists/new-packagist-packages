@@ -15,16 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 09:21 UTC
+## Latest list — 2026-12-18 10:19 UTC
 
-New packages created between 2026-12-18 08:22 UTC and 2026-12-18 09:21 UTC.
+New packages created between 2026-12-18 09:21 UTC and 2026-12-18 10:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T09-21-07-379377Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T10-19-08-478543Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-18 08:23:03 | [orchid/filters](https://www.nuget.org/packages/orchid%2Ffilters) | 1.0.0 | Alexandr Chernyaev | Filter and sort Laravel Eloquent models and include related records using URL q… |
-| 2026-12-18 08:49:57 | [granam/lithuanian-vocative](https://www.nuget.org/packages/granam%2Flithuanian-vocative) | 1.0.0 | Jaroslav Týc | Vocative of Lithuanian names: Jonas Petrauskas → Jonai Petrauskai, Eglė → Egle |
+| 2026-12-18 09:25:42 | [robin6750/laravel-conductor](https://www.nuget.org/packages/robin6750%2Flaravel-conductor) | v1.1.0 |  | Profile-based Laravel Redis queue routing, ordered jobs and a worker dashboard |
+| 2026-12-18 09:28:39 | [iconify-set/biskit](https://www.nuget.org/packages/iconify-set%2Fbiskit) | 2.2.571 |  | Biskit from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON… |
+| 2026-12-18 09:37:46 | [iconify-set/nodo](https://www.nuget.org/packages/iconify-set%2Fnodo) | 2.2.571 |  | Nodo Icons from Iconify: a PHP enum of every icon name, plus the set's Iconify… |
+| 2026-12-18 09:39:00 | [iconify-set/pikaicons](https://www.nuget.org/packages/iconify-set%2Fpikaicons) | 2.2.571 |  | Pikaicons from Iconify: a PHP enum of every icon name, plus the set's Iconify J… |
+| 2026-12-18 09:56:06 | [sooquna/sdk](https://www.nuget.org/packages/sooquna%2Fsdk) | v0.1.0 |  | Build Sooquna apps in PHP: the Admin API (GraphQL and REST), install, webhooks,… |
+| 2026-12-18 10:17:59 | [humaninitiative/yii2-graph-mailer](https://www.nuget.org/packages/humaninitiative%2Fyii2-graph-mailer) | v1.0.0 | Muhamad Arifin | A Yii2 component to send emails using Microsoft Graph Mailer. |
 
 ## Data source
 
