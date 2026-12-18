@@ -15,15 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 21:19 UTC
+## Latest list — 2026-12-18 22:20 UTC
 
-New packages created between 2026-12-18 20:19 UTC and 2026-12-18 21:19 UTC.
+New packages created between 2026-12-18 21:19 UTC and 2026-12-18 22:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T21-19-50-561261Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T22-20-47-278324Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-18 20:36:22 | [shoplygg/shoply-php](https://www.nuget.org/packages/shoplygg%2Fshoply-php) | v0.13.12 |  | Shoply's API from your own server: every route as a method, safe retries, pages… |
+| 2026-12-18 21:39:51 | [achttienvijftien/erling](https://www.nuget.org/packages/achttienvijftien%2Ferling) | v0.1.0 | 1815 | Build-compiled design-system component parts for WordPress, with interactive is… |
 
 ## Data source
 
