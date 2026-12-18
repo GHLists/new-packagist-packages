@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-18T04:22:44Z,fitriadin/bankhook,v0.1.0,Ade Fitriadin,"Normalize Indonesian bank payment callbacks (SNAP BI) into one event shape. Framework-agnostic, multi-language."
+2026-12-18T04:23:09Z,mage2expert/hyva-compat-free-gift,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Free Gift (mage2expert/module-free-gift).
+2026-12-18T04:24:59Z,iamtashanto/bd-geo-info-laravel,v1.0.1,TA Shanto,"Offline Bangladesh geography, addresses, postal codes and bilingual location search for PHP and Laravel."
+2026-12-18T04:33:22Z,mage2expert/hyva-compat-quick-order,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Quick Order (mage2expert/module-quick-order).
+2026-12-18T04:43:34Z,mage2expert/hyva-compat-live-chat,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Live Chat (mage2expert/module-livechat).
+2026-12-18T04:48:01Z,anhtuank7c/vietqr,v1.0.2,Tuan Nguyen,"Generate VietQR (NAPAS 247) payment QR codes offline in Laravel: EMVCo payload, SVG/PNG/JPG images, bank lookup and img.vietqr.io Quick Links."
+2026-12-18T05:02:25Z,randikama/laravel-production-audit,v0.1.1,Randika Wimalawardhana,Audit a Laravel application for production readiness.
+2026-12-18T05:10:06Z,mage2expert/hyva-compat-save-cart,1.0.1,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Save Cart (mage2expert/module-savecart).
