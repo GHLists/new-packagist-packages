@@ -15,19 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 06:21 UTC
+## Latest list — 2026-12-18 07:21 UTC
 
-New packages created between 2026-12-18 05:21 UTC and 2026-12-18 06:21 UTC.
+New packages created between 2026-12-18 06:21 UTC and 2026-12-18 07:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T06-21-28-611019Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T07-21-26-646718Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-18 05:25:04 | [mage2expert/hyva-compat-int-telephone](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-int-telephone) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert International Telephone Input (… |
-| 2026-12-18 05:37:42 | [mage2expert/hyva-compat-quantity-control](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-quantity-control) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Quantity Control (mage2expert/m… |
-| 2026-12-18 06:01:16 | [nityanand-dev/php-api-cache](https://www.nuget.org/packages/nityanand-dev%2Fphp-api-cache) | v1.0.0 | Nityanand | Small PHP file cache for slow or rate-limited APIs, with a safe fallback when t… |
-| 2026-12-18 06:01:16 | [nityanand-dev/razorpay-php-mini](https://www.nuget.org/packages/nityanand-dev%2Frazorpay-php-mini) | v0.1.0 | Nityanand | Accept Razorpay payments in plain PHP: orders, payment verification and webhook… |
-| 2026-12-18 06:04:45 | [mage2expert/hyva-compat-multi-wishlist](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-multi-wishlist) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Multiple Wishlists (mage2expert… |
+| 2026-12-18 06:26:01 | [mage2expert/hyva-compat-product-labels](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-product-labels) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Product Labels (mage2expert/mod… |
+| 2026-12-18 06:44:51 | [ideagrovestudio/basecoat-starter](https://www.nuget.org/packages/ideagrovestudio%2Fbasecoat-starter) | v1.0.0 |  | Install a Laravel 13 starter kit built with Basecoat UI. |
+| 2026-12-18 06:53:08 | [gr/db](https://www.nuget.org/packages/gr%2Fdb) | v1.0.0 |  |  |
+| 2026-12-18 06:55:02 | [mage2expert/hyva-compat-blog](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-blog) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Blog (mage2expert/module-blog). |
+| 2026-12-18 06:56:57 | [sejongtf/laravel-converse](https://www.nuget.org/packages/sejongtf%2Flaravel-converse) | 0.1.0 | Minhyung Park | Extensions and drivers for Laravel Converse. |
+| 2026-12-18 07:05:49 | [karelwintersky/arris.toolkit.callbacks](https://www.nuget.org/packages/karelwintersky%2Farris.toolkit.callbacks) | 0.99.0 | Karel Wintersky | Arris µFramework - unified callback compiler |
 
 ## Data source
 
