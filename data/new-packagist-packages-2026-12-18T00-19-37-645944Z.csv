@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-17T23:41:20Z,usage-rules-php/usage-rules,v0.1.2,,Consolidate dependency usage rules for AI coding assistants
+2026-12-17T23:48:41Z,p5ych0/laravel-id-obfuscator,v1.1.0-rc.2,Kostiantyn Karnasevych,Explicit public integer IDs for Laravel models and scoped routes.

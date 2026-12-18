@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 23:21 UTC
+## Latest list — 2026-12-18 00:19 UTC
 
-New packages created between 2026-12-17 22:22 UTC and 2026-12-17 23:21 UTC.
+New packages created between 2026-12-17 23:21 UTC and 2026-12-18 00:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-17T23-21-25-644236Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T00-19-37-645944Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 22:39:04 | [nerditbetter/craft-nerditbetter](https://www.nuget.org/packages/nerditbetter%2Fcraft-nerditbetter) | v1.0.0 | Markus Antoni | Official nerditbetter® integration for Craft CMS |
-| 2026-12-17 23:02:30 | [approvals/approval-tests](https://www.nuget.org/packages/approvals%2Fapproval-tests) | v0.2.1 | Llewellyn Falco | Approval Testing for your legacy projects. |
+| 2026-12-17 23:41:20 | [usage-rules-php/usage-rules](https://www.nuget.org/packages/usage-rules-php%2Fusage-rules) | v0.1.2 |  | Consolidate dependency usage rules for AI coding assistants |
+| 2026-12-17 23:48:41 | [p5ych0/laravel-id-obfuscator](https://www.nuget.org/packages/p5ych0%2Flaravel-id-obfuscator) | v1.1.0-rc.2 | Kostiantyn Karnasevych | Explicit public integer IDs for Laravel models and scoped routes. |
 
 ## Data source
 
