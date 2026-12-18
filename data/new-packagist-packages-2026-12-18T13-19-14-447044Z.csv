@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-18T12:23:19Z,omroepgelderland/database,0.1.1,Remy Glaser,SQL helpers with explicit result mapping for Doctrine DBAL
+2026-12-18T12:26:35Z,eugeneerg/preparer-assert,0.1.0,EugeneErg,"Rows of eugeneerg/preparer as objects, built and checked by eugene-erg/assert"
+2026-12-18T12:28:22Z,tinect/storefront-login-methods,1.1.0,tinect; Kraftware,"Customer login methods for the Shopware 6 storefront: passkeys (WebAuthn), social login (OAuth2/OIDC) and two-factor authentication"
+2026-12-18T12:30:23Z,helgesverre/highlighter,v0.1.0,Helge Sverre,"A clean, extensible, pluggable and fast syntax highlighter for PHP 8.5 with swappable renderers (HTML span, retro font, ANSI, JSON, SVG, PNG) and co-existing language strategies (declarative config grammars and hand-written lexers)."
+2026-12-18T12:42:36Z,mage2expert/hyva-compat-coupon-suggestions,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Coupon Suggestions (mage2expert/module-coupon-suggestions).
+2026-12-18T12:53:36Z,alixcan/laravel-sap-models,v0.1.0,alixcan,"Read-only Eloquent models for SAP Business One tables, published by category"
+2026-12-18T12:54:03Z,mage2expert/hyva-compat-recent-sales,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Recent Sales Notification (mage2expert/module-recent-sales).
+2026-12-18T13:00:40Z,mage2expert/hyva-compat-coupon-generator,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Coupon Code Generator (mage2expert/module-coupon-generator).
+2026-12-18T13:14:51Z,mage2expert/hyva-compat-product-spin,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert 360 Product Viewer (mage2expert/module-product-spin).
