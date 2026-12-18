@@ -15,18 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 20:19 UTC
+## Latest list — 2026-12-18 21:19 UTC
 
-New packages created between 2026-12-18 19:22 UTC and 2026-12-18 20:19 UTC.
+New packages created between 2026-12-18 20:19 UTC and 2026-12-18 21:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T20-19-51-069716Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T21-19-50-561261Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-18 19:28:54 | [nimbly/entitle](https://www.nuget.org/packages/nimbly%2Fentitle) | 1.0 | Brent Scheffler | A simple library and middleware to add role and resource grants to your API or… |
-| 2026-12-18 19:54:32 | [tr33m4n/composer-npm-bridge](https://www.nuget.org/packages/tr33m4n%2Fcomposer-npm-bridge) | 5.1.0 | Erin Millard; Daniel Doyle | NPM integration for Composer packages. |
-| 2026-12-18 20:02:38 | [aayushgauba/aiwaf](https://www.nuget.org/packages/aayushgauba%2Faiwaf) | v1.2.0 | Aayush Gauba | Adaptive Intelligent Web Application Firewall for PHP |
-| 2026-12-18 20:12:26 | [krosskomm/store-kit](https://www.nuget.org/packages/krosskomm%2Fstore-kit) | v1.0.0 |  | Relier un site sur mesure à KrossKomm : vérifier les demandes signées, exécuter… |
+| 2026-12-18 20:36:22 | [shoplygg/shoply-php](https://www.nuget.org/packages/shoplygg%2Fshoply-php) | v0.13.12 |  | Shoply's API from your own server: every route as a method, safe retries, pages… |
 
 ## Data source
 
