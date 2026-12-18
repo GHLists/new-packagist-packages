@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-18T19:28:54Z,nimbly/entitle,1.0,Brent Scheffler,A simple library and middleware to add role and resource grants to your API or web app.
+2026-12-18T19:54:32Z,tr33m4n/composer-npm-bridge,5.1.0,Erin Millard; Daniel Doyle,NPM integration for Composer packages.
+2026-12-18T20:02:38Z,aayushgauba/aiwaf,v1.2.0,Aayush Gauba,Adaptive Intelligent Web Application Firewall for PHP
+2026-12-18T20:12:26Z,krosskomm/store-kit,v1.0.0,,"Relier un site sur mesure à KrossKomm : vérifier les demandes signées, exécuter les codes promo, envoyer les ventes sans donnée de client."
