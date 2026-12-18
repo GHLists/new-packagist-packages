@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-18T07:23:25Z,mage2expert/hyva-compat-hide-price,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Hide Price (mage2expert/module-hide-price).
+2026-12-18T07:31:48Z,mage2expert/hyva-compat-googleonetap,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Google One Tap Sign In (mage2expert/module-googleonetap).
+2026-12-18T07:32:58Z,remi-san/minipavi-service-skeleton,v0.4.0,,Skeleton of a Minitel service built on the MiniPavi service framework
+2026-12-18T07:48:09Z,adachsoft/secret-cipher-contracts,v0.1.0,Arkadiusz Adach,"Contracts for authenticated secret encryption (AEAD): cipher interface, key rotation interface and exceptions. No implementation."
+2026-12-18T07:48:45Z,vezapi/dialogue-planner,v0.1.0,,"Plan multi-speaker ElevenLabs V4 requests offline, keep scenes intact and estimate VezAPI credit holds per job and speaker."
+2026-12-18T07:49:44Z,adachsoft/secret-cipher-sodium,v0.1.0,Arkadiusz Adach,XChaCha20-Poly1305-IETF (libsodium) implementation of adachsoft/secret-cipher-contracts with printable self-describing ciphertexts and a keyring for key rotation.
+2026-12-18T07:52:16Z,adachsoft/credential-proxy,v0.1.0,Arkadiusz Adach,"Framework-agnostic PSR-18/PSR-15 proxy that forwards a request to a registered upstream target, replacing the caller credentials with the credential the current account holds for that target."
+2026-12-18T07:56:05Z,mikejw/elib-mdmodule,v1.0.0,Michael J. Whiting,Allocate a module for markdown file browsing
+2026-12-18T07:59:31Z,adachsoft/codegen-php-repository-encryption,v0.1.0,Arkadiusz Adach,Generates repository decorators that encrypt write-only fields of domain-model aggregates with an AEAD secret cipher.
+2026-12-18T08:16:20Z,ssojet/ssojet-php,v0.1.0,SSOJet,"Official SSOJet SDK for PHP: OIDC login, Management API client, webhook verification and a Laravel integration."
