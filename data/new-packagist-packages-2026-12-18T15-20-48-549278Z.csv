@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-18T14:31:21Z,mage2expert/hyva-compat-countdown-timer,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Countdown Timer (mage2expert/module-countdown-timer).
+2026-12-18T14:44:42Z,adachsoft/secrets-keeper-generator-auth-api-key,v0.1.0,Arkadiusz Adach,A Secrets Keeper generator that creates and revokes API keys through the auth-symfony-bundle API.
+2026-12-18T14:50:19Z,adachsoft/secrets-keeper-generator-git-platform,v0.1.0,Arkadiusz Adach,A secrets-keeper generator for creating and managing Ed25519 SSH keys on GitLab and GitHub.
+2026-12-18T14:55:45Z,adachsoft/secrets-keeper-enroll-bundle,v0.2.0,Arkadiusz Adach,Symfony bundle with the secrets-keeper:enroll command: an application on auth-symfony-bundle hands the API key of its technical account to Secrets Keeper with a one-time enrollment code.
+2026-12-18T14:58:37Z,granam/latvian-vocative,1.0.0,Jaroslav Týc,"Vocative of Latvian names: Jānis Bērziņš → Jāni Bērziņ, Toms → Tom"
+2026-12-18T15:08:01Z,achyutn/laravel-log-parser,v1.0.0,Achyut Neupane,A Laravel package to parse Monolog/Laravel logs into rows.
