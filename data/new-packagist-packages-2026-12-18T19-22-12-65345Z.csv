@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-18T18:27:08Z,mage2expert/hyva-compat-request-quote,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Request A Quote (mage2expert/module-request-quote).
+2026-12-18T18:33:50Z,playwright-php/playwright-symfony-ux,v0.1.0,Simon André; Playwright PHP Contributors,Browser tests for Symfony UX with Playwright PHP
+2026-12-18T18:38:54Z,alianet/well-known-bundle,v0.1.0,Mariusz Kaczanowski,Symfony integration for Alianet Well-Known.
+2026-12-18T18:50:29Z,alianet/well-known-cli,v0.1.0,Mariusz Kaczanowski,Command-line interface for Alianet Well-Known.
+2026-12-18T18:51:08Z,alibabacloud/qwenb2bmed-20261218,1.0.0,Alibaba Cloud SDK,Alibaba Cloud QwenB2BMed (20261218) SDK Library for PHP
+2026-12-18T19:17:01Z,granam/serbian-vocative,1.0.0,Jaroslav Týc,"Vocative of Serbian names: Petar → Petre, Miloš → Miloše, Петар → Петре"

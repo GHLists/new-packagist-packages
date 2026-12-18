@@ -15,21 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 18:20 UTC
+## Latest list — 2026-12-18 19:22 UTC
 
-New packages created between 2026-12-18 17:23 UTC and 2026-12-18 18:20 UTC.
+New packages created between 2026-12-18 18:20 UTC and 2026-12-18 19:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T18-20-27-470754Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T19-22-12-65345Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-18 17:23:12 | [orbel/php](https://www.nuget.org/packages/orbel%2Fphp) | v0.1.0 |  | Start an Orbel API project in PHP: versioned, validated and AI-friendly from th… |
-| 2026-12-18 17:32:53 | [mage2expert/hyva-compat-zip-restriction](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-zip-restriction) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Zip Code Restriction (mage2expe… |
-| 2026-12-18 17:33:31 | [themismin/phpanalysis](https://www.nuget.org/packages/themismin%2Fphpanalysis) | 20261219.1 | liumingzhi | The PHP library for phpanalysis |
-| 2026-12-18 17:36:04 | [uspdev/moodle-block_extensao](https://www.nuget.org/packages/uspdev%2Fmoodle-block_extensao) | 1.0.2 | Thiago Gomes Verissimo; Talit… | Bloco Moodle para criação de ambientes dos cursos de Cultura e Extensão da USP |
-| 2026-12-18 17:49:00 | [directorytree/imap](https://www.nuget.org/packages/directorytree%2Fimap) | v1.0.0 | Steve Bauman | A native PHP client for the IMAP protocol |
-| 2026-12-18 17:55:59 | [mage2expert/hyva-compat-pre-order](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-pre-order) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Pre Order (mage2expert/module-p… |
-| 2026-12-18 18:14:58 | [orbel/capsule](https://www.nuget.org/packages/orbel%2Fcapsule) | v0.2.0 |  | Docker environment for Orbel projects: choose the PHP version and add PostgreSQ… |
+| 2026-12-18 18:27:08 | [mage2expert/hyva-compat-request-quote](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-request-quote) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Request A Quote (mage2expert/mo… |
+| 2026-12-18 18:33:50 | [playwright-php/playwright-symfony-ux](https://www.nuget.org/packages/playwright-php%2Fplaywright-symfony-ux) | v0.1.0 | Simon André; Playwright PHP C… | Browser tests for Symfony UX with Playwright PHP |
+| 2026-12-18 18:38:54 | [alianet/well-known-bundle](https://www.nuget.org/packages/alianet%2Fwell-known-bundle) | v0.1.0 | Mariusz Kaczanowski | Symfony integration for Alianet Well-Known. |
+| 2026-12-18 18:50:29 | [alianet/well-known-cli](https://www.nuget.org/packages/alianet%2Fwell-known-cli) | v0.1.0 | Mariusz Kaczanowski | Command-line interface for Alianet Well-Known. |
+| 2026-12-18 18:51:08 | [alibabacloud/qwenb2bmed-20261218](https://www.nuget.org/packages/alibabacloud%2Fqwenb2bmed-20261218) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud QwenB2BMed (20261218) SDK Library for PHP |
+| 2026-12-18 19:17:01 | [granam/serbian-vocative](https://www.nuget.org/packages/granam%2Fserbian-vocative) | 1.0.0 | Jaroslav Týc | Vocative of Serbian names: Petar → Petre, Miloš → Miloše, Петар → Петре |
 
 ## Data source
 
