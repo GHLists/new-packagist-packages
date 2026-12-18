@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-18T13:35:02Z,gouveatech/persistence,v0.1.0,Angelo Gouvea,"Persistence integration and database migration tools for the GouveaTech PHP Framework, built on the GouveaTech DataLayer."
+2026-12-18T13:38:04Z,enabel/oidc-bundle,v1.0.0-rc.1,Damien LAGAE,"Native OpenID Connect sign-in for Enabel staff on Symfony: client certificate, guards, failure handling, credential check, test doubles"
+2026-12-18T13:41:36Z,mage2expert/hyva-compat-config-simple-details,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Configurable Simple Details (mage2expert/module-config-simple-details).
+2026-12-18T13:41:46Z,hyva-themes/magento2-api-gaps,0.1.0,Hyvä Themes B.V.,"Installs the Hyvä packages that let an order created through Magento's order API hold what a checkout order holds: real bundles, configurables as two rows, custom options and the stock side of a placed order. Installs on any store, with or without Magento Inventory."
+2026-12-18T13:48:39Z,lovra-tech/exchange-rates,v1.0.0,Lovra Tech,Official PHP & Laravel client for the Lovra Tech Exchange Rates API - centralized currency rates with smart caching and ETag support.
+2026-12-18T13:52:43Z,mobilestores/sdk-php-bling,v1.0.0,Weslley Ceresa,"Bling API v3 SDK (OAuth 2.0, products, sales orders, contacts and stock)"
+2026-12-18T13:55:49Z,apicodo/kuma-health,1.0.0,,"Health report for kuma-typo3 monitoring: `typo3 kuma:health --json [--schema]` (install tool, context, debug settings, scheduler, sys_log errors, DB size, DB schema incl. indices, upgrade wizards)"
+2026-12-18T14:03:25Z,mage2expert/hyva-compat-delivery-date,1.0.0,Magento Expert,Hyvä Theme compatibility module for Mage2Expert Delivery Date (mage2expert/module-delivery-date).

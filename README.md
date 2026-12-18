@@ -15,23 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 13:19 UTC
+## Latest list — 2026-12-18 14:23 UTC
 
-New packages created between 2026-12-18 12:20 UTC and 2026-12-18 13:19 UTC.
+New packages created between 2026-12-18 13:19 UTC and 2026-12-18 14:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T13-19-14-447044Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T14-23-09-000731Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-18 12:23:19 | [omroepgelderland/database](https://www.nuget.org/packages/omroepgelderland%2Fdatabase) | 0.1.1 | Remy Glaser | SQL helpers with explicit result mapping for Doctrine DBAL |
-| 2026-12-18 12:26:35 | [eugeneerg/preparer-assert](https://www.nuget.org/packages/eugeneerg%2Fpreparer-assert) | 0.1.0 | EugeneErg | Rows of eugeneerg/preparer as objects, built and checked by eugene-erg/assert |
-| 2026-12-18 12:28:22 | [tinect/storefront-login-methods](https://www.nuget.org/packages/tinect%2Fstorefront-login-methods) | 1.1.0 | tinect; Kraftware | Customer login methods for the Shopware 6 storefront: passkeys (WebAuthn), soci… |
-| 2026-12-18 12:30:23 | [helgesverre/highlighter](https://www.nuget.org/packages/helgesverre%2Fhighlighter) | v0.1.0 | Helge Sverre | A clean, extensible, pluggable and fast syntax highlighter for PHP 8.5 with swa… |
-| 2026-12-18 12:42:36 | [mage2expert/hyva-compat-coupon-suggestions](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-coupon-suggestions) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Coupon Suggestions (mage2expert… |
-| 2026-12-18 12:53:36 | [alixcan/laravel-sap-models](https://www.nuget.org/packages/alixcan%2Flaravel-sap-models) | v0.1.0 | alixcan | Read-only Eloquent models for SAP Business One tables, published by category |
-| 2026-12-18 12:54:03 | [mage2expert/hyva-compat-recent-sales](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-recent-sales) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Recent Sales Notification (mage… |
-| 2026-12-18 13:00:40 | [mage2expert/hyva-compat-coupon-generator](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-coupon-generator) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Coupon Code Generator (mage2exp… |
-| 2026-12-18 13:14:51 | [mage2expert/hyva-compat-product-spin](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-product-spin) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert 360 Product Viewer (mage2expert… |
+| 2026-12-18 13:35:02 | [gouveatech/persistence](https://www.nuget.org/packages/gouveatech%2Fpersistence) | v0.1.0 | Angelo Gouvea | Persistence integration and database migration tools for the GouveaTech PHP Fra… |
+| 2026-12-18 13:38:04 | [enabel/oidc-bundle](https://www.nuget.org/packages/enabel%2Foidc-bundle) | v1.0.0-rc.1 | Damien LAGAE | Native OpenID Connect sign-in for Enabel staff on Symfony: client certificate,… |
+| 2026-12-18 13:41:36 | [mage2expert/hyva-compat-config-simple-details](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-config-simple-details) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Configurable Simple Details (ma… |
+| 2026-12-18 13:41:46 | [hyva-themes/magento2-api-gaps](https://www.nuget.org/packages/hyva-themes%2Fmagento2-api-gaps) | 0.1.0 | Hyvä Themes B.V. | Installs the Hyvä packages that let an order created through Magento's order AP… |
+| 2026-12-18 13:48:39 | [lovra-tech/exchange-rates](https://www.nuget.org/packages/lovra-tech%2Fexchange-rates) | v1.0.0 | Lovra Tech | Official PHP & Laravel client for the Lovra Tech Exchange Rates API - centraliz… |
+| 2026-12-18 13:52:43 | [mobilestores/sdk-php-bling](https://www.nuget.org/packages/mobilestores%2Fsdk-php-bling) | v1.0.0 | Weslley Ceresa | Bling API v3 SDK (OAuth 2.0, products, sales orders, contacts and stock) |
+| 2026-12-18 13:55:49 | [apicodo/kuma-health](https://www.nuget.org/packages/apicodo%2Fkuma-health) | 1.0.0 |  | Health report for kuma-typo3 monitoring: `typo3 kuma:health --json [--schema]`… |
+| 2026-12-18 14:03:25 | [mage2expert/hyva-compat-delivery-date](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-delivery-date) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Delivery Date (mage2expert/modu… |
 
 ## Data source
 
