@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-18T01:31:54Z,adachsoft/codegen-openapi-tool,v0.2.1,Arkadiusz Adach,A codegen-core source that generates AI tools from OpenAPI SDKs.
+2026-12-18T01:35:30Z,yii2-extensions/app-base,0.1.0,Wilmer Arambula,"Shared Yii2 scaffold with standalone actions, authentication, RBAC, mail, views, and CLI tooling."
+2026-12-18T01:35:30Z,yii2-framework/starter,0.1.0,Wilmer Arambula,"Shared Yii2 scaffold with standalone actions, authentication, RBAC, mail, views, and CLI tooling."
+2026-12-18T01:42:52Z,yii2-extensions/template,0.1.0,,"Frontend layers for applications built from yii2-framework/starter: Bootstrap 6 views, or Inertia pages in React or Vue built with Vite."
+2026-12-18T01:42:52Z,yii2-framework/starter-bootstrap,0.1.0,,"Frontend layers for applications built from yii2-framework/starter: Bootstrap 6 views, or Inertia pages in React or Vue built with Vite."
+2026-12-18T01:42:52Z,yii2-framework/starter-frontend,0.1.0,,"Frontend layers for applications built from yii2-framework/starter: Bootstrap 6 views, or Inertia pages in React or Vue built with Vite."
+2026-12-18T01:46:12Z,yii2-framework/starter-runtime,0.1.1,,"Runtime layers for applications built from yii2-framework/starter: Apache, nginx with PHP-FPM, FrankenPHP in classic and worker mode, and RoadRunner, run with Docker Compose."
+2026-12-18T01:52:50Z,full-scale-teams/dingo-api,v4.7.1.1,Jason Lewis; Max Snow; Full Scale,A RESTful API package for the Laravel and Lumen frameworks. Patched fork of api-ecosystem-for-laravel/dingo-api 4.7.1 for PHP 8.5.
+2026-12-18T01:52:53Z,full-scale-teams/phpspreadsheet,1.30.0.1,Maarten Balliauw; Mark Baker; Franck Lefevre; Erik Tilt; Adrien Crivelli; Full Scale,"PHPSpreadsheet - Read, Create and Write Spreadsheet documents in PHP - Spreadsheet engine. Patched fork of phpoffice/phpspreadsheet 1.30.0 for PHP 8.5."
