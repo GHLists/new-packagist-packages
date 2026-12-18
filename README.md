@@ -15,18 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 03:22 UTC
+## Latest list — 2026-12-18 04:19 UTC
 
-New packages created between 2026-12-18 02:20 UTC and 2026-12-18 03:22 UTC.
+New packages created between 2026-12-18 03:22 UTC and 2026-12-18 04:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T03-22-12-879164Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T04-19-56-357243Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-18 02:55:42 | [monkeyscloud/monkeyslegion-starter-api](https://www.nuget.org/packages/monkeyscloud%2Fmonkeyslegion-starter-api) | 2.2.0 | MonKeysCloud Team | MonkeysLegion API application starter |
-| 2026-12-18 02:55:49 | [monkeyscloud/monkeyslegion-starter-inertia](https://www.nuget.org/packages/monkeyscloud%2Fmonkeyslegion-starter-inertia) | 2.2.0 | MonKeysCloud Team | MonkeysLegion Inertia application starter |
-| 2026-12-18 02:55:56 | [monkeyscloud/monkeyslegion-starter-live](https://www.nuget.org/packages/monkeyscloud%2Fmonkeyslegion-starter-live) | 2.2.0 | MonKeysCloud Team | MonkeysLegion Live application starter |
-| 2026-12-18 03:11:37 | [arout/rhapsody-security](https://www.nuget.org/packages/arout%2Frhapsody-security) | v1.0.0 |  | Security analyzer for Rhapsody apps: static checks (SQL injection, XSS, CSRF, m… |
+| 2026-12-18 03:28:02 | [relay-php/relay](https://www.nuget.org/packages/relay-php%2Frelay) | v2.15.0 |  | Framework-agnostic LLM framework for PHP — one AI facade for DeepSeek/Qwen/Clau… |
+| 2026-12-18 04:00:48 | [adachsoft/job-offer-radar-tool](https://www.nuget.org/packages/adachsoft%2Fjob-offer-radar-tool) | v0.1.0 | Arkadiusz Adach | AI tool (ai-tool-call) for the Job Offer Radar API, generated from adachsoft/jo… |
 
 ## Data source
 
