@@ -15,16 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 00:19 UTC
+## Latest list — 2026-12-18 01:21 UTC
 
-New packages created between 2026-12-17 23:21 UTC and 2026-12-18 00:19 UTC.
+New packages created between 2026-12-18 00:19 UTC and 2026-12-18 01:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T00-19-37-645944Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-18T01-21-17-347277Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-17 23:41:20 | [usage-rules-php/usage-rules](https://www.nuget.org/packages/usage-rules-php%2Fusage-rules) | v0.1.2 |  | Consolidate dependency usage rules for AI coding assistants |
-| 2026-12-17 23:48:41 | [p5ych0/laravel-id-obfuscator](https://www.nuget.org/packages/p5ych0%2Flaravel-id-obfuscator) | v1.1.0-rc.2 | Kostiantyn Karnasevych | Explicit public integer IDs for Laravel models and scoped routes. |
+| 2026-12-18 00:30:01 | [gouveatech/mvc](https://www.nuget.org/packages/gouveatech%2Fmvc) | v0.1.0 | Angelo Gouvea | PHP MVC and trusted-template rendering infrastructure for the GouveaTech Framew… |
+| 2026-12-18 01:00:08 | [bangsamu/lan-route](https://www.nuget.org/packages/bangsamu%2Flan-route) | v1.0.0 | infomediaku.com | Request HTTP antar server satu LAN lewat IP lokal (master_apps.app_local_ip), j… |
+| 2026-12-18 01:03:36 | [grupo-biz/bizway-messages-magento](https://www.nuget.org/packages/grupo-biz%2Fbizway-messages-magento) | 1.0.0 |  | WhatsApp order notifications for Magento 2, sent through the Bizway Mensagens A… |
 
 ## Data source
 

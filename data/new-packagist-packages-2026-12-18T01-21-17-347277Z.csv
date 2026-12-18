@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-18T00:30:01Z,gouveatech/mvc,v0.1.0,Angelo Gouvea,PHP MVC and trusted-template rendering infrastructure for the GouveaTech Framework.
+2026-12-18T01:00:08Z,bangsamu/lan-route,v1.0.0,infomediaku.com,"Request HTTP antar server satu LAN lewat IP lokal (master_apps.app_local_ip), jatuh ke URL asli bila gagal"
+2026-12-18T01:03:36Z,grupo-biz/bizway-messages-magento,1.0.0,,"WhatsApp order notifications for Magento 2, sent through the Bizway Mensagens API"
