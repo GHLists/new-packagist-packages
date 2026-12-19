@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-19T03:54:26Z,splitstack/shaper,v0.1.0,EmilienKopp,Declare a field's shape once with Laravel rule syntax; the same declaration both validates and fakes DTOs and value objects.
+2026-12-19T04:01:34Z,a2a-forge/core,1.0.0,A2A Forge contributors,"Framework-independent PHP core for the Agent2Agent (A2A) protocol: native protocol types, task lifecycle, execution contracts, and pluggable task persistence — with zero PSR or framework dependencies."
+2026-12-19T04:01:39Z,a2a-forge/client-http,1.0.0,A2A Forge contributors,"Bounded HTTP transport for A2A Forge: PSR-18 client with enforced per-request timeouts, response-size limits, and explicit redirect policy."
+2026-12-19T04:01:44Z,a2a-forge/client,1.0.0,A2A Forge contributors,"Native A2A protocol client for A2A Forge CORE: JSON-RPC client implementing A2aClientInterface over a bounded PSR-18 transport, Agent Card discovery, and lossless remote-state mapping (F-A9)."
+2026-12-19T04:01:48Z,a2a-forge/storage-sqlite,1.0.0,A2A Forge contributors,"SQLite/PDO implementation of the A2A Forge CORE task-store contract (A2aForge\Core\TaskStoreInterface): durable, multi-process task persistence with atomic claiming, leases, append-only history and idempotent submission."
+2026-12-19T04:01:53Z,a2a-forge/mezzio,1.0.0,A2A Forge contributors,"Mezzio/PSR-15 integration for A2A Forge CORE: protocol handlers (JSON-RPC and HTTP+JSON), Agent Card discovery handler, route registration, typed server configuration, and thin PSR-11 factories. Framework integration only — protocol semantics live in a2a-forge/core."
+2026-12-19T04:09:09Z,ismailelbery/laravel-transaction-guard,v0.1.0,Ismail Elbery,Detect Laravel HTTP client calls made while a database transaction is still open.

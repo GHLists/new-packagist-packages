@@ -15,16 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 03:22 UTC
+## Latest list — 2026-12-19 04:23 UTC
 
-New packages created between 2026-12-19 02:19 UTC and 2026-12-19 03:22 UTC.
+New packages created between 2026-12-19 03:22 UTC and 2026-12-19 04:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-19T03-22-20-079629Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-19T04-23-14-088568Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 02:36:01 | [php-io-extensions/gpiod](https://www.nuget.org/packages/php-io-extensions%2Fgpiod) | 0.12.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and e… |
-| 2026-12-19 03:03:26 | [ahinest/laravel-policies](https://www.nuget.org/packages/ahinest%2Flaravel-policies) | v1.0.0 |  | Manage multilingual legal policies in Laravel, publish versioned PDFs and track… |
+| 2026-12-19 03:54:26 | [splitstack/shaper](https://www.nuget.org/packages/splitstack%2Fshaper) | v0.1.0 | EmilienKopp | Declare a field's shape once with Laravel rule syntax; the same declaration bot… |
+| 2026-12-19 04:01:34 | [a2a-forge/core](https://www.nuget.org/packages/a2a-forge%2Fcore) | 1.0.0 | A2A Forge contributors | Framework-independent PHP core for the Agent2Agent (A2A) protocol: native proto… |
+| 2026-12-19 04:01:39 | [a2a-forge/client-http](https://www.nuget.org/packages/a2a-forge%2Fclient-http) | 1.0.0 | A2A Forge contributors | Bounded HTTP transport for A2A Forge: PSR-18 client with enforced per-request t… |
+| 2026-12-19 04:01:44 | [a2a-forge/client](https://www.nuget.org/packages/a2a-forge%2Fclient) | 1.0.0 | A2A Forge contributors | Native A2A protocol client for A2A Forge CORE: JSON-RPC client implementing A2a… |
+| 2026-12-19 04:01:48 | [a2a-forge/storage-sqlite](https://www.nuget.org/packages/a2a-forge%2Fstorage-sqlite) | 1.0.0 | A2A Forge contributors | SQLite/PDO implementation of the A2A Forge CORE task-store contract (A2aForge\C… |
+| 2026-12-19 04:01:53 | [a2a-forge/mezzio](https://www.nuget.org/packages/a2a-forge%2Fmezzio) | 1.0.0 | A2A Forge contributors | Mezzio/PSR-15 integration for A2A Forge CORE: protocol handlers (JSON-RPC and H… |
+| 2026-12-19 04:09:09 | [ismailelbery/laravel-transaction-guard](https://www.nuget.org/packages/ismailelbery%2Flaravel-transaction-guard) | v0.1.0 | Ismail Elbery | Detect Laravel HTTP client calls made while a database transaction is still ope… |
 
 ## Data source
 
