@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-19T13:28:12Z,nimcoronet/php-sdk,v0.1.0,Coronet contributors,"PHP client SDK for Coronet and PocketBase (records, auth, anonymous auth, realtime, files, batch, admin APIs)"
+2026-12-19T13:45:34Z,survos/agent-console-bundle,2.47.34,,A persistent local review console with A2UI forms and per-session decision history.
+2026-12-19T14:15:19Z,laulamanapps/receipt-printer-cloudprnt,v1.0.0,Laurens Laman,Star CloudPRNT server implementation for the laulamanapps/receipt-printer library
+2026-12-19T14:15:19Z,laulamanapps/receipt-printer-driver-star-micronics,v1.0.0,Laurens Laman,A library containing printer drivers for Star Micronics printers
+2026-12-19T14:15:20Z,laulamanapps/receipt-printer,v1.0.0,Laurens Laman,A library to print receipts
+2026-12-19T14:15:20Z,laulamanapps/receipt-printer-star-document-markup,v1.0.0,Laurens Laman,A library to print receipts using Star Document Markup
