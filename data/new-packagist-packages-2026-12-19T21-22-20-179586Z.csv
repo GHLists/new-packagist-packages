@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-19T20:22:53Z,discord-php/reactsh,v1.0.0,David Cole,"ReactPHP REPL that runs inside a live event loop, such as a DiscordPHP bot"
+2026-12-19T20:23:09Z,karelialabs/statamic-pdf-generator,v1.0.0,Karelia Labs,"PDFs of Statamic entries and form submissions, without code. Download an entry as a PDF in the Control Panel, link to the PDF of a published entry on your site, and attach a PDF of each submission to a form's emails."
+2026-12-19T20:23:46Z,horngun/craft-horn-calc,1.0.0,Horngun,Craft CMS Twig helpers for cordless train horn gun dB attenuation and battery runtime calculations (https://horngun.com/).
+2026-12-19T20:27:44Z,nativia/passerelle,0.5.2,,"PHP client for Passerelle, the open source API for mobile money in Africa: MTN MoMo, Orange Money, Wave, M-Pesa and more."
+2026-12-19T20:27:44Z,nativia/passerelle-laravel,0.5.2,,Passerelle for Laravel: mobile money payments in Africa with a configured client and verified webhooks as Laravel events.
+2026-12-19T20:28:15Z,karelialabs/statamic-sso,v1.0.0,Karelia Labs,"SAML 2.0 single sign-on for the Statamic Control Panel. Sign in with your organisation's identity provider, create users at their first sign-in, keep roles in step with identity provider groups, and turn off password sign-in if you want."
+2026-12-19T20:37:17Z,pricebee/pricebee-laravel-php,v1.0.2,,"Laravel integration for the PriceBee Shop API: site search, market prices and webhooks as Laravel events"
+2026-12-19T20:50:31Z,pricebee/pricebee-symfony,v1.0.3,,"Symfony bundle for the PriceBee Shop API: site search, market prices and webhooks as Symfony events"
