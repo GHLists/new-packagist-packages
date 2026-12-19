@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 23:22 UTC
+## Latest list — 2026-12-19 02:19 UTC
 
-New packages created between 2026-12-18 22:20 UTC and 2026-12-18 23:22 UTC.
+New packages created between 2026-12-19 01:19 UTC and 2026-12-19 02:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-18T23-22-21-457753Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-19T02-19-03-778054Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-18 22:46:58 | [hstywn/php-resi](https://www.nuget.org/packages/hstywn%2Fphp-resi) | v1.0.0 |  | Track Indonesian parcel deliveries through cekresi.com. |
-| 2026-12-18 22:48:41 | [eaafixpack/storefront-accessibility-consent-checker](https://www.nuget.org/packages/eaafixpack%2Fstorefront-accessibility-consent-checker) | v1.0.0 | Alexey Pavlov | WordPress plugin to check public storefront pages for WCAG 2.2 AA accessibility… |
-| 2026-12-18 22:58:54 | [gistplatform/gist-api](https://www.nuget.org/packages/gistplatform%2Fgist-api) | v1.0.0 |  | Official PHP client for the Gist public API |
+| 2026-12-19 01:28:08 | [junandia/jugoblog](https://www.nuget.org/packages/junandia%2Fjugoblog) | v1.0.1 | Junandia | JuGoBlog — CMS bikinan Junandia dari Golang. Launcher Composer yang mengunduh b… |
+| 2026-12-19 02:10:26 | [php-io-extensions/chardev](https://www.nuget.org/packages/php-io-extensions%2Fchardev) | 0.12.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of the Linux character device requests that have no library: s… |
 
 ## Data source
 
