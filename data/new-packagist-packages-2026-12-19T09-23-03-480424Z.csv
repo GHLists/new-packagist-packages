@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-19T08:39:19Z,adachsoft/agent-sessions-sdk,v0.1.0,Arkadiusz Adach,Read-only PHP SDK for Agent Sessions
+2026-12-19T08:39:20Z,adachsoft/agent-sessions-tool,v0.1.0,Arkadiusz Adach,Read-only Agent Sessions tool for adachsoft/ai-tool-call
+2026-12-19T08:54:39Z,noor-infotech/php-upi-payload,v0.1.0,Noor Infotech & Software Solutions,"A small, framework-free PHP library for building and parsing validated UPI payment payloads (upi://pay) — VPA validation, paise-exact amounts, zero dependencies."
+2026-12-19T08:59:48Z,adachsoft/workflow-step-action,v0.1.0,Arkadiusz Adach,Workflow step for executing actions in AdachSoft workflows
+2026-12-19T09:01:42Z,adachsoft/event-trigger-mqtt,v0.1.0,Arkadiusz Adach,Convert incoming MQTT messages into application events.
+2026-12-19T09:04:34Z,adachsoft/workflow-step-mqtt,v0.1.0,Arkadiusz Adach,MQTT publishing and message-reading workflow steps for AdachSoft Workflow.
+2026-12-19T09:11:10Z,xmen/zarinpal,v4.3.0,Farid Aghili; A1gard,Zarinpal library for Laravel.

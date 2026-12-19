@@ -15,19 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 08:20 UTC
+## Latest list — 2026-12-19 09:23 UTC
 
-New packages created between 2026-12-19 07:21 UTC and 2026-12-19 08:20 UTC.
+New packages created between 2026-12-19 08:20 UTC and 2026-12-19 09:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-19T08-20-42-818579Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-19T09-23-03-480424Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 07:38:07 | [lionsmantle/heartbeat](https://www.nuget.org/packages/lionsmantle%2Fheartbeat) | v0.1.0 | LionsMantle | A SaloonPHP SDK for the Heartbeat Chat community API |
-| 2026-12-19 07:54:06 | [pierotto/api-platform-utils](https://www.nuget.org/packages/pierotto%2Fapi-platform-utils) | 1.0.0-beta1 | Petr Gala | Symfony bundle with shared helpers for API Platform: typed URI variable, query… |
-| 2026-12-19 07:56:23 | [depage/publisher](https://www.nuget.org/packages/depage%2Fpublisher) | v1.0.0 | Frank Hellenkamp | depage-publisher tracks the published state of files and urls and copies files… |
-| 2026-12-19 07:57:25 | [danishb01/php-cdac-esign](https://www.nuget.org/packages/danishb01%2Fphp-cdac-esign) | v1.0.0 |  | Framework-agnostic PHP eSign 2.1 (C-DAC e-Hastakshar / NIC eSign Gateway) libra… |
-| 2026-12-19 08:09:59 | [prashantbhandari/laravel-nepali-money](https://www.nuget.org/packages/prashantbhandari%2Flaravel-nepali-money) | v0.1.0 | Prashant Bhandari | Format Nepali Rupee (NPR) amounts in Laravel with lakh/crore grouping and Devan… |
+| 2026-12-19 08:39:19 | [adachsoft/agent-sessions-sdk](https://www.nuget.org/packages/adachsoft%2Fagent-sessions-sdk) | v0.1.0 | Arkadiusz Adach | Read-only PHP SDK for Agent Sessions |
+| 2026-12-19 08:39:20 | [adachsoft/agent-sessions-tool](https://www.nuget.org/packages/adachsoft%2Fagent-sessions-tool) | v0.1.0 | Arkadiusz Adach | Read-only Agent Sessions tool for adachsoft/ai-tool-call |
+| 2026-12-19 08:54:39 | [noor-infotech/php-upi-payload](https://www.nuget.org/packages/noor-infotech%2Fphp-upi-payload) | v0.1.0 | Noor Infotech & Software Solu… | A small, framework-free PHP library for building and parsing validated UPI paym… |
+| 2026-12-19 08:59:48 | [adachsoft/workflow-step-action](https://www.nuget.org/packages/adachsoft%2Fworkflow-step-action) | v0.1.0 | Arkadiusz Adach | Workflow step for executing actions in AdachSoft workflows |
+| 2026-12-19 09:01:42 | [adachsoft/event-trigger-mqtt](https://www.nuget.org/packages/adachsoft%2Fevent-trigger-mqtt) | v0.1.0 | Arkadiusz Adach | Convert incoming MQTT messages into application events. |
+| 2026-12-19 09:04:34 | [adachsoft/workflow-step-mqtt](https://www.nuget.org/packages/adachsoft%2Fworkflow-step-mqtt) | v0.1.0 | Arkadiusz Adach | MQTT publishing and message-reading workflow steps for AdachSoft Workflow. |
+| 2026-12-19 09:11:10 | [xmen/zarinpal](https://www.nuget.org/packages/xmen%2Fzarinpal) | v4.3.0 | Farid Aghili; A1gard | Zarinpal library for Laravel. |
 
 ## Data source
 
