@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-19T09:37:58Z,sitekit/discuss,0.1.4,Sitekit Team,一个轻量讨论扩展，支持频道、主题、回复与无刷新通知。
+2026-12-19T09:59:49Z,noor-infotech/php-whatsapp-order-link,v0.1.0,Noor Infotech & Software Solutions,"A small, framework-free PHP library for building WhatsApp order links (wa.me) — Indian mobile normalisation, cart-to-message formatting, paise-exact totals, zero dependencies."

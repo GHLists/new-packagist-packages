@@ -15,21 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 09:23 UTC
+## Latest list — 2026-12-19 10:19 UTC
 
-New packages created between 2026-12-19 08:20 UTC and 2026-12-19 09:23 UTC.
+New packages created between 2026-12-19 09:23 UTC and 2026-12-19 10:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-19T09-23-03-480424Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-19T10-19-06-457935Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 08:39:19 | [adachsoft/agent-sessions-sdk](https://www.nuget.org/packages/adachsoft%2Fagent-sessions-sdk) | v0.1.0 | Arkadiusz Adach | Read-only PHP SDK for Agent Sessions |
-| 2026-12-19 08:39:20 | [adachsoft/agent-sessions-tool](https://www.nuget.org/packages/adachsoft%2Fagent-sessions-tool) | v0.1.0 | Arkadiusz Adach | Read-only Agent Sessions tool for adachsoft/ai-tool-call |
-| 2026-12-19 08:54:39 | [noor-infotech/php-upi-payload](https://www.nuget.org/packages/noor-infotech%2Fphp-upi-payload) | v0.1.0 | Noor Infotech & Software Solu… | A small, framework-free PHP library for building and parsing validated UPI paym… |
-| 2026-12-19 08:59:48 | [adachsoft/workflow-step-action](https://www.nuget.org/packages/adachsoft%2Fworkflow-step-action) | v0.1.0 | Arkadiusz Adach | Workflow step for executing actions in AdachSoft workflows |
-| 2026-12-19 09:01:42 | [adachsoft/event-trigger-mqtt](https://www.nuget.org/packages/adachsoft%2Fevent-trigger-mqtt) | v0.1.0 | Arkadiusz Adach | Convert incoming MQTT messages into application events. |
-| 2026-12-19 09:04:34 | [adachsoft/workflow-step-mqtt](https://www.nuget.org/packages/adachsoft%2Fworkflow-step-mqtt) | v0.1.0 | Arkadiusz Adach | MQTT publishing and message-reading workflow steps for AdachSoft Workflow. |
-| 2026-12-19 09:11:10 | [xmen/zarinpal](https://www.nuget.org/packages/xmen%2Fzarinpal) | v4.3.0 | Farid Aghili; A1gard | Zarinpal library for Laravel. |
+| 2026-12-19 09:37:58 | [sitekit/discuss](https://www.nuget.org/packages/sitekit%2Fdiscuss) | 0.1.4 | Sitekit Team | 一个轻量讨论扩展，支持频道、主题、回复与无刷新通知。 |
+| 2026-12-19 09:59:49 | [noor-infotech/php-whatsapp-order-link](https://www.nuget.org/packages/noor-infotech%2Fphp-whatsapp-order-link) | v0.1.0 | Noor Infotech & Software Solu… | A small, framework-free PHP library for building WhatsApp order links (wa.me) —… |
 
 ## Data source
 
