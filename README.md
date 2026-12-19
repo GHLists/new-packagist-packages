@@ -15,21 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 19:21 UTC
+## Latest list — 2026-12-19 20:22 UTC
 
-New packages created between 2026-12-19 18:22 UTC and 2026-12-19 19:21 UTC.
+New packages created between 2026-12-19 19:21 UTC and 2026-12-19 20:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-19T19-21-14-391692Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-19T20-22-51-682404Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 18:27:22 | [wotnak/mago-drupal-extras](https://www.nuget.org/packages/wotnak%2Fmago-drupal-extras) | 1.0.0 |  | Opinionated Mago rules for Drupal based projects. |
-| 2026-12-19 18:36:43 | [jurager/bridge](https://www.nuget.org/packages/jurager%2Fbridge) | 1.0 | Yuri Gerassimov | PHP extension for fast binary exchange of data between services |
-| 2026-12-19 18:42:15 | [twig/clock-extra](https://www.nuget.org/packages/twig%2Fclock-extra) | v4.0.0-BETA2 | Fabien Potencier | A Twig extension for PSR-20 clocks |
-| 2026-12-19 18:46:12 | [dilshad4/worx-currency-sdk](https://www.nuget.org/packages/dilshad4%2Fworx-currency-sdk) | v1.0.0 | WORX Team | PHP SDK for the WORX Currency Exchange API: exchange rates, gold and silver pri… |
-| 2026-12-19 18:57:14 | [codeit/payment](https://www.nuget.org/packages/codeit%2Fpayment) | 2.0.0 | Alexander Gerasimov | CodeIT payments and subscriptions for Laminas MVC and Mezzio: PayPal, Authorize… |
-| 2026-12-19 19:06:51 | [andersstaleker/simple-livewire-modals](https://www.nuget.org/packages/andersstaleker%2Fsimple-livewire-modals) | 1.0.0 | Awayn | Simple, accessible Tailwind modals for Livewire, built on the native dialog ele… |
-| 2026-12-19 19:15:50 | [karelialabs/statamic-folder-permissions](https://www.nuget.org/packages/karelialabs%2Fstatamic-folder-permissions) | v1.0.0 | Karelia Labs | Folder permissions for Statamic assets. Give each role or user group its own as… |
+| 2026-12-19 19:36:36 | [dept-of-scrapyard-robotics/gps](https://www.nuget.org/packages/dept-of-scrapyard-robotics%2Fgps) | 0.12.0 | Angel Gonzalez | Read any NMEA 0183 GPS receiver over a serial port with scrapyard-io: checked s… |
+| 2026-12-19 19:54:45 | [z3l/priceapiru-client](https://www.nuget.org/packages/z3l%2Fpriceapiru-client) | v1.0.0 | z3l | Клиент PriceAPI (priceapi.ru): цена, наличие и характеристики товара по ссылке;… |
+| 2026-12-19 19:55:56 | [pricebee/pricebee-php](https://www.nuget.org/packages/pricebee%2Fpricebee-php) | v1.0.0 |  | PHP client for the PriceBee Shop API: site search, market prices and webhooks |
+| 2026-12-19 20:03:28 | [abdulmoueed6alvi/minisearch](https://www.nuget.org/packages/abdulmoueed6alvi%2Fminisearch) | v0.1.0 | Abdul Moueed Alvi | Tiny in-memory full-text search for PHP with prefix search, fuzzy match, boosti… |
+| 2026-12-19 20:04:56 | [abdulmoueed6alvi/jsondiffpatch](https://www.nuget.org/packages/abdulmoueed6alvi%2Fjsondiffpatch) | v0.1.0 | Abdul Moueed Alvi | Diff and patch JSON in PHP with array move detection. Deltas are compatible wit… |
+| 2026-12-19 20:11:27 | [bitpalprogateway-lab/bitpal-php](https://www.nuget.org/packages/bitpalprogateway-lab%2Fbitpal-php) | v1.0.1 |  | Official BitPal PHP SDK for USDT, Toman-to-USDT and card-to-card payments |
+| 2026-12-19 20:17:45 | [karelialabs/statamic-scheduled-changes](https://www.nuget.org/packages/karelialabs%2Fstatamic-scheduled-changes) | v1.0.0 | Karelia Labs | Scheduled changes for Statamic entries. Edit a published entry, choose when the… |
 
 ## Data source
 

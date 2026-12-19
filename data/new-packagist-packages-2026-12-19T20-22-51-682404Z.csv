@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-19T19:36:36Z,dept-of-scrapyard-robotics/gps,0.12.0,Angel Gonzalez,"Read any NMEA 0183 GPS receiver over a serial port with scrapyard-io: checked sentences, typed fields, one fix per epoch, and MediaTek PMTK commands for MT3318, MT3329, MT3339 and MT3333 receivers."
+2026-12-19T19:54:45Z,z3l/priceapiru-client,v1.0.0,z3l,"Клиент PriceAPI (priceapi.ru): цена, наличие и характеристики товара по ссылке; сам дожидается загрузки страницы"
+2026-12-19T19:55:56Z,pricebee/pricebee-php,v1.0.0,,"PHP client for the PriceBee Shop API: site search, market prices and webhooks"
+2026-12-19T20:03:28Z,abdulmoueed6alvi/minisearch,v0.1.0,Abdul Moueed Alvi,"Tiny in-memory full-text search for PHP with prefix search, fuzzy match, boosting and BM25+ ranking. A port of MiniSearch whose JSON indexes load in the browser."
+2026-12-19T20:04:56Z,abdulmoueed6alvi/jsondiffpatch,v0.1.0,Abdul Moueed Alvi,"Diff and patch JSON in PHP with array move detection. Deltas are compatible with jsondiffpatch (JavaScript), so PHP backends and JS frontends can share them."
+2026-12-19T20:11:27Z,bitpalprogateway-lab/bitpal-php,v1.0.1,,"Official BitPal PHP SDK for USDT, Toman-to-USDT and card-to-card payments"
+2026-12-19T20:17:45Z,karelialabs/statamic-scheduled-changes,v1.0.0,Karelia Labs,"Scheduled changes for Statamic entries. Edit a published entry, choose when the change goes live, and visitors see the entry as it is until then."
