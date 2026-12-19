@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 05:19 UTC
+## Latest list — 2026-12-19 06:20 UTC
 
-New packages created between 2026-12-19 04:23 UTC and 2026-12-19 05:19 UTC.
+New packages created between 2026-12-19 05:19 UTC and 2026-12-19 06:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-19T05-19-29-867749Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-19T06-20-40-027371Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 04:32:21 | [psr-components/cache](https://www.nuget.org/packages/psr-components%2Fcache) | 0.10.0 |  | PSR-6 cache pools for PHP 8.5 (memory, filesystem, APCu) with tags, stampede pr… |
-| 2026-12-19 04:32:21 | [psr-components/simple-cache](https://www.nuget.org/packages/psr-components%2Fsimple-cache) | 0.10.0 |  | A PSR-16 simple cache for PHP 8.5 over any PSR-6 pool, with a fake. |
-| 2026-12-19 04:41:43 | [copper/plane](https://www.nuget.org/packages/copper%2Fplane) | v0.0.1 |  | Copper Plane placeholder package to reserve the copper vendor namespace on Pack… |
+| 2026-12-19 05:29:40 | [fraudz/fraudz-php](https://www.nuget.org/packages/fraudz%2Ffraudz-php) | v0.1.0 | Fraudz | Official PHP SDK for Fraudz: detect AI bots, fake leads and click fraud. Score… |
+| 2026-12-19 05:53:20 | [mage2expert/hyva-compat-hot-spot](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-hot-spot) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Image Hotspots & Quickview (mag… |
+| 2026-12-19 06:19:07 | [adachsoft/secrets-keeper-connection-oauth](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-connection-oauth) | v0.1.0 | Arkadiusz Adach | OAuth connection provider integration for Secrets Keeper applications. |
 
 ## Data source
 
