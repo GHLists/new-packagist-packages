@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-19T04:32:21Z,psr-components/cache,0.10.0,,"PSR-6 cache pools for PHP 8.5 (memory, filesystem, APCu) with tags, stampede protection, and a fake."
+2026-12-19T04:32:21Z,psr-components/simple-cache,0.10.0,,"A PSR-16 simple cache for PHP 8.5 over any PSR-6 pool, with a fake."
+2026-12-19T04:41:43Z,copper/plane,v0.0.1,,Copper Plane placeholder package to reserve the copper vendor namespace on Packagist.

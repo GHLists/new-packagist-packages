@@ -15,21 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 04:23 UTC
+## Latest list — 2026-12-19 05:19 UTC
 
-New packages created between 2026-12-19 03:22 UTC and 2026-12-19 04:23 UTC.
+New packages created between 2026-12-19 04:23 UTC and 2026-12-19 05:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-19T04-23-14-088568Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-19T05-19-29-867749Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 03:54:26 | [splitstack/shaper](https://www.nuget.org/packages/splitstack%2Fshaper) | v0.1.0 | EmilienKopp | Declare a field's shape once with Laravel rule syntax; the same declaration bot… |
-| 2026-12-19 04:01:34 | [a2a-forge/core](https://www.nuget.org/packages/a2a-forge%2Fcore) | 1.0.0 | A2A Forge contributors | Framework-independent PHP core for the Agent2Agent (A2A) protocol: native proto… |
-| 2026-12-19 04:01:39 | [a2a-forge/client-http](https://www.nuget.org/packages/a2a-forge%2Fclient-http) | 1.0.0 | A2A Forge contributors | Bounded HTTP transport for A2A Forge: PSR-18 client with enforced per-request t… |
-| 2026-12-19 04:01:44 | [a2a-forge/client](https://www.nuget.org/packages/a2a-forge%2Fclient) | 1.0.0 | A2A Forge contributors | Native A2A protocol client for A2A Forge CORE: JSON-RPC client implementing A2a… |
-| 2026-12-19 04:01:48 | [a2a-forge/storage-sqlite](https://www.nuget.org/packages/a2a-forge%2Fstorage-sqlite) | 1.0.0 | A2A Forge contributors | SQLite/PDO implementation of the A2A Forge CORE task-store contract (A2aForge\C… |
-| 2026-12-19 04:01:53 | [a2a-forge/mezzio](https://www.nuget.org/packages/a2a-forge%2Fmezzio) | 1.0.0 | A2A Forge contributors | Mezzio/PSR-15 integration for A2A Forge CORE: protocol handlers (JSON-RPC and H… |
-| 2026-12-19 04:09:09 | [ismailelbery/laravel-transaction-guard](https://www.nuget.org/packages/ismailelbery%2Flaravel-transaction-guard) | v0.1.0 | Ismail Elbery | Detect Laravel HTTP client calls made while a database transaction is still ope… |
+| 2026-12-19 04:32:21 | [psr-components/cache](https://www.nuget.org/packages/psr-components%2Fcache) | 0.10.0 |  | PSR-6 cache pools for PHP 8.5 (memory, filesystem, APCu) with tags, stampede pr… |
+| 2026-12-19 04:32:21 | [psr-components/simple-cache](https://www.nuget.org/packages/psr-components%2Fsimple-cache) | 0.10.0 |  | A PSR-16 simple cache for PHP 8.5 over any PSR-6 pool, with a fake. |
+| 2026-12-19 04:41:43 | [copper/plane](https://www.nuget.org/packages/copper%2Fplane) | v0.0.1 |  | Copper Plane placeholder package to reserve the copper vendor namespace on Pack… |
 
 ## Data source
 
