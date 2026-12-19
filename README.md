@@ -15,21 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 12:22 UTC
+## Latest list — 2026-12-19 13:22 UTC
 
-New packages created between 2026-12-19 11:22 UTC and 2026-12-19 12:22 UTC.
+New packages created between 2026-12-19 12:22 UTC and 2026-12-19 13:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-19T12-22-17-797468Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-19T13-22-25-003709Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 11:32:29 | [zellwo/sdk](https://www.nuget.org/packages/zellwo%2Fsdk) | v0.1.0 |  | Native PHP client for the Zellwo Basic API |
-| 2026-12-19 11:33:23 | [carissa-io/analytics](https://www.nuget.org/packages/carissa-io%2Fanalytics) | v0.1.0 | Carissa | Cookie-less analytics for Carissa from your PHP server: send events with your a… |
-| 2026-12-19 11:38:25 | [b13/lost-found](https://www.nuget.org/packages/b13%2Flost-found) | 1.0.0 | b13 GmbH | Track and triage 404 errors in TYPO3: capture, filter, and clean up broken URLs… |
-| 2026-12-19 11:41:06 | [madorin/barcode](https://www.nuget.org/packages/madorin%2Fbarcode) | 0.1.0 | Marcodor | Barcode generator in pure PHP: no dependencies, no extensions; QR code, SVG and… |
-| 2026-12-19 11:54:17 | [cycle/skills](https://www.nuget.org/packages/cycle%2Fskills) | 1.0.0 | Aleksei Gagarin | AI agent skills for building PHP applications with Cycle ORM |
-| 2026-12-19 11:54:18 | [worldcash/worldcash-php](https://www.nuget.org/packages/worldcash%2Fworldcash-php) | v1.1.0 | EURO INVESTING PAY LTD | Official PHP library for the World Cash API |
-| 2026-12-19 12:07:10 | [sw6dock/core](https://www.nuget.org/packages/sw6dock%2Fcore) | 1.0.0 | Sw6Dock | Sw6Dock app support for Shopware 6: the extension manifest and push notificatio… |
+| 2026-12-19 12:47:56 | [survos/a2ui](https://www.nuget.org/packages/survos%2Fa2ui) | 2.47.32 |  | Parse a bounded A2UI 1.0 form and resolve its action in PHP. |
+| 2026-12-19 12:50:30 | [arbp/laravel-crud](https://www.nuget.org/packages/arbp%2Flaravel-crud) | v1.0.1 |  | Reusable menu components and feature generator commands for Laravel. |
 
 ## Data source
 
