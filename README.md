@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 02:19 UTC
+## Latest list — 2026-12-19 03:22 UTC
 
-New packages created between 2026-12-19 01:19 UTC and 2026-12-19 02:19 UTC.
+New packages created between 2026-12-19 02:19 UTC and 2026-12-19 03:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-19T02-19-03-778054Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-19T03-22-20-079629Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 01:28:08 | [junandia/jugoblog](https://www.nuget.org/packages/junandia%2Fjugoblog) | v1.0.1 | Junandia | JuGoBlog — CMS bikinan Junandia dari Golang. Launcher Composer yang mengunduh b… |
-| 2026-12-19 02:10:26 | [php-io-extensions/chardev](https://www.nuget.org/packages/php-io-extensions%2Fchardev) | 0.12.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of the Linux character device requests that have no library: s… |
+| 2026-12-19 02:36:01 | [php-io-extensions/gpiod](https://www.nuget.org/packages/php-io-extensions%2Fgpiod) | 0.12.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and e… |
+| 2026-12-19 03:03:26 | [ahinest/laravel-policies](https://www.nuget.org/packages/ahinest%2Flaravel-policies) | v1.0.0 |  | Manage multilingual legal policies in Laravel, publish versioned PDFs and track… |
 
 ## Data source
 
