@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-19T11:32:29Z,zellwo/sdk,v0.1.0,,Native PHP client for the Zellwo Basic API
+2026-12-19T11:33:23Z,carissa-io/analytics,v0.1.0,Carissa,Cookie-less analytics for Carissa from your PHP server: send events with your analytics credentials. No dependencies.
+2026-12-19T11:38:25Z,b13/lost-found,1.0.0,b13 GmbH,"Track and triage 404 errors in TYPO3: capture, filter, and clean up broken URLs in a backend module."
+2026-12-19T11:41:06Z,madorin/barcode,0.1.0,Marcodor,"Barcode generator in pure PHP: no dependencies, no extensions; QR code, SVG and PNG output"
+2026-12-19T11:54:17Z,cycle/skills,1.0.0,Aleksei Gagarin,AI agent skills for building PHP applications with Cycle ORM
+2026-12-19T11:54:18Z,worldcash/worldcash-php,v1.1.0,EURO INVESTING PAY LTD,Official PHP library for the World Cash API
+2026-12-19T12:07:10Z,sw6dock/core,1.0.0,Sw6Dock,Sw6Dock app support for Shopware 6: the extension manifest and push notifications
