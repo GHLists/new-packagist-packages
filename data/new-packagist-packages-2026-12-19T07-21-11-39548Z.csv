@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-19T06:24:05Z,eol-network/librenms-lifecycle,v0.1.0,eol.network,"LibreNMS plugin: end of sale, end of support and CISA KEV exposure for every device, with lifecycle plans. Data from eol.network."
+2026-12-19T06:28:12Z,unwahas/error-managements,v1.0.6,Brian,Error logging and protected error-log API for Laravel applications
+2026-12-19T06:42:49Z,sirius/utils,v2.0.0,Sirius: Code; Fathul Husnan,Immutable data helpers for Laravel applications.
+2026-12-19T06:52:57Z,mailtd/mailtd,v3.0.0,,PHP client for Mail.td mailboxes and private email testing

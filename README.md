@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 06:20 UTC
+## Latest list — 2026-12-19 07:21 UTC
 
-New packages created between 2026-12-19 05:19 UTC and 2026-12-19 06:20 UTC.
+New packages created between 2026-12-19 06:20 UTC and 2026-12-19 07:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-19T06-20-40-027371Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-19T07-21-11-39548Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 05:29:40 | [fraudz/fraudz-php](https://www.nuget.org/packages/fraudz%2Ffraudz-php) | v0.1.0 | Fraudz | Official PHP SDK for Fraudz: detect AI bots, fake leads and click fraud. Score… |
-| 2026-12-19 05:53:20 | [mage2expert/hyva-compat-hot-spot](https://www.nuget.org/packages/mage2expert%2Fhyva-compat-hot-spot) | 1.0.0 | Magento Expert | Hyvä Theme compatibility module for Mage2Expert Image Hotspots & Quickview (mag… |
-| 2026-12-19 06:19:07 | [adachsoft/secrets-keeper-connection-oauth](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-connection-oauth) | v0.1.0 | Arkadiusz Adach | OAuth connection provider integration for Secrets Keeper applications. |
+| 2026-12-19 06:24:05 | [eol-network/librenms-lifecycle](https://www.nuget.org/packages/eol-network%2Flibrenms-lifecycle) | v0.1.0 | eol.network | LibreNMS plugin: end of sale, end of support and CISA KEV exposure for every de… |
+| 2026-12-19 06:28:12 | [unwahas/error-managements](https://www.nuget.org/packages/unwahas%2Ferror-managements) | v1.0.6 | Brian | Error logging and protected error-log API for Laravel applications |
+| 2026-12-19 06:42:49 | [sirius/utils](https://www.nuget.org/packages/sirius%2Futils) | v2.0.0 | Sirius: Code; Fathul Husnan | Immutable data helpers for Laravel applications. |
+| 2026-12-19 06:52:57 | [mailtd/mailtd](https://www.nuget.org/packages/mailtd%2Fmailtd) | v3.0.0 |  | PHP client for Mail.td mailboxes and private email testing |
 
 ## Data source
 
