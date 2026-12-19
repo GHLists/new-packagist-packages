@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-19T18:27:22Z,wotnak/mago-drupal-extras,1.0.0,,Opinionated Mago rules for Drupal based projects.
+2026-12-19T18:36:43Z,jurager/bridge,1.0,Yuri Gerassimov,PHP extension for fast binary exchange of data between services
+2026-12-19T18:42:15Z,twig/clock-extra,v4.0.0-BETA2,Fabien Potencier,A Twig extension for PSR-20 clocks
+2026-12-19T18:46:12Z,dilshad4/worx-currency-sdk,v1.0.0,WORX Team,"PHP SDK for the WORX Currency Exchange API: exchange rates, gold and silver prices"
+2026-12-19T18:57:14Z,codeit/payment,2.0.0,Alexander Gerasimov,"CodeIT payments and subscriptions for Laminas MVC and Mezzio: PayPal, Authorize.Net, eWay, coupons, invoices."
+2026-12-19T19:06:51Z,andersstaleker/simple-livewire-modals,1.0.0,Awayn,"Simple, accessible Tailwind modals for Livewire, built on the native dialog element."
+2026-12-19T19:15:50Z,karelialabs/statamic-folder-permissions,v1.0.0,Karelia Labs,"Folder permissions for Statamic assets. Give each role or user group its own asset folders: hidden, view only or full access, in the asset browser, search, uploads and every file action."
