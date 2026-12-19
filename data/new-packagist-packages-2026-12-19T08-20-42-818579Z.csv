@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-19T07:38:07Z,lionsmantle/heartbeat,v0.1.0,LionsMantle,A SaloonPHP SDK for the Heartbeat Chat community API
+2026-12-19T07:54:06Z,pierotto/api-platform-utils,1.0.0-beta1,Petr Gala,"Symfony bundle with shared helpers for API Platform: typed URI variable, query and request parsing, message binding and PHPStan rules."
+2026-12-19T07:56:23Z,depage/publisher,v1.0.0,Frank Hellenkamp,depage-publisher tracks the published state of files and urls and copies files to the publish target
+2026-12-19T07:57:25Z,danishb01/php-cdac-esign,v1.0.0,,"Framework-agnostic PHP eSign 2.1 (C-DAC e-Hastakshar / NIC eSign Gateway) library for Laravel, CodeIgniter, and plain PHP."
+2026-12-19T08:09:59Z,prashantbhandari/laravel-nepali-money,v0.1.0,Prashant Bhandari,Format Nepali Rupee (NPR) amounts in Laravel with lakh/crore grouping and Devanagari digits.

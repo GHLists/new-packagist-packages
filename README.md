@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 07:21 UTC
+## Latest list — 2026-12-19 08:20 UTC
 
-New packages created between 2026-12-19 06:20 UTC and 2026-12-19 07:21 UTC.
+New packages created between 2026-12-19 07:21 UTC and 2026-12-19 08:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-19T07-21-11-39548Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-19T08-20-42-818579Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 06:24:05 | [eol-network/librenms-lifecycle](https://www.nuget.org/packages/eol-network%2Flibrenms-lifecycle) | v0.1.0 | eol.network | LibreNMS plugin: end of sale, end of support and CISA KEV exposure for every de… |
-| 2026-12-19 06:28:12 | [unwahas/error-managements](https://www.nuget.org/packages/unwahas%2Ferror-managements) | v1.0.6 | Brian | Error logging and protected error-log API for Laravel applications |
-| 2026-12-19 06:42:49 | [sirius/utils](https://www.nuget.org/packages/sirius%2Futils) | v2.0.0 | Sirius: Code; Fathul Husnan | Immutable data helpers for Laravel applications. |
-| 2026-12-19 06:52:57 | [mailtd/mailtd](https://www.nuget.org/packages/mailtd%2Fmailtd) | v3.0.0 |  | PHP client for Mail.td mailboxes and private email testing |
+| 2026-12-19 07:38:07 | [lionsmantle/heartbeat](https://www.nuget.org/packages/lionsmantle%2Fheartbeat) | v0.1.0 | LionsMantle | A SaloonPHP SDK for the Heartbeat Chat community API |
+| 2026-12-19 07:54:06 | [pierotto/api-platform-utils](https://www.nuget.org/packages/pierotto%2Fapi-platform-utils) | 1.0.0-beta1 | Petr Gala | Symfony bundle with shared helpers for API Platform: typed URI variable, query… |
+| 2026-12-19 07:56:23 | [depage/publisher](https://www.nuget.org/packages/depage%2Fpublisher) | v1.0.0 | Frank Hellenkamp | depage-publisher tracks the published state of files and urls and copies files… |
+| 2026-12-19 07:57:25 | [danishb01/php-cdac-esign](https://www.nuget.org/packages/danishb01%2Fphp-cdac-esign) | v1.0.0 |  | Framework-agnostic PHP eSign 2.1 (C-DAC e-Hastakshar / NIC eSign Gateway) libra… |
+| 2026-12-19 08:09:59 | [prashantbhandari/laravel-nepali-money](https://www.nuget.org/packages/prashantbhandari%2Flaravel-nepali-money) | v0.1.0 | Prashant Bhandari | Format Nepali Rupee (NPR) amounts in Laravel with lakh/crore grouping and Devan… |
 
 ## Data source
 
