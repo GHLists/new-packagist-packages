@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-19T10:21:08Z,capell-app/filament-peek,v1.0.61.1,Capell Team,"Adds a Preview changes button to the Capell Page editor so editors see unsaved edits in the real theme on desktop, tablet and mobile."
+2026-12-19T10:21:08Z,capell-app/layout-builder,v1.0.64.1,Capell Team,"Compose Capell pages from reusable widgets in shared layouts, edited in place or rearranged, with bulk widget replacement."
+2026-12-19T10:32:17Z,invaise/invaise-php,v0.1.0,StackPros B.V.,"Official invAIse SDK for PHP and Laravel: hosted checkout, licence keys, webhook signatures and the REST API."
+2026-12-19T10:41:54Z,saucebase/get-started,v0.1.0,Saucebase,"A setup guide for a new Saucebase app: a launcher on every page that opens a list of first steps (your logo, your first module, an admin account, Stripe keys, an AI provider key), each ticked from the app's real state. Shown on the developer's machine only, and removed with one command. Vue and Rea…"
+2026-12-19T10:54:17Z,jszd2022/laravel-cookie-consent,v1.0.1,János-Széll Dávid,"Register, configure and ask for cookies consent in a EU-compliant way."
+2026-12-19T11:14:52Z,cormak/video,v1.0.1,,"Official Cormak AI Video Generation SDK for PHP with credit quotes, asynchronous jobs and MP4 results"
+2026-12-19T11:15:00Z,cormak/3d,v1.0.1,,"Official Cormak AI 3D Model Generation SDK for PHP with credit quotes, asynchronous jobs and GLB results"
