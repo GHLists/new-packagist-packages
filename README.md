@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 22:22 UTC
+## Latest list — 2026-12-19 23:23 UTC
 
-New packages created between 2026-12-19 21:22 UTC and 2026-12-19 22:22 UTC.
+New packages created between 2026-12-19 22:22 UTC and 2026-12-19 23:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-19T22-22-00-382958Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-19T23-23-13-745492Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 21:25:26 | [stream-preprocess/pipeline](https://www.nuget.org/packages/stream-preprocess%2Fpipeline) | v0.0.1 |  | A composable stream preprocessing pipeline for PHP |
-| 2026-12-19 21:28:01 | [stream-preprocess/php-parser-bridge](https://www.nuget.org/packages/stream-preprocess%2Fphp-parser-bridge) | v0.0.1 |  |  |
-| 2026-12-19 21:30:41 | [stream-preprocess/unfinal](https://www.nuget.org/packages/stream-preprocess%2Funfinal) | v0.0.1 |  |  |
-| 2026-12-19 22:00:58 | [blackcube/lockbot](https://www.nuget.org/packages/blackcube%2Flockbot) | 1.0.0 | Philippe Gaultier | Proof of work captcha for Yii3: challenge generation, solution verification and… |
-| 2026-12-19 22:10:18 | [steinhaug/email_routes_hq](https://www.nuget.org/packages/steinhaug%2Femail_routes_hq) | v1.0.0 | Kim Steinhaug | Transactional email dispatch with MySQL-backed volume limits and delivery histo… |
+| 2026-12-19 22:40:14 | [kynx/true-async-process](https://www.nuget.org/packages/kynx%2Ftrue-async-process) | 0.2.0 | Matt Kynaston | Pipe a processes input and output to TrueAsync channels |
+| 2026-12-19 22:40:43 | [legaci/installer](https://www.nuget.org/packages/legaci%2Finstaller) | v0.1.0 |  | Create Legaci apps with `legaci new`. |
+| 2026-12-19 22:49:05 | [berramou/bare](https://www.nuget.org/packages/berramou%2Fbare) | v0.1.0 | berramou | A lightweight and minimalistic PHP framework for building web applications with… |
+| 2026-12-19 23:17:18 | [tangible/wp-package-translations](https://www.nuget.org/packages/tangible%2Fwp-package-translations) | 0.1.0 |  | Translates the strings of Composer packages bundled in a WordPress plugin from… |
 
 ## Data source
 

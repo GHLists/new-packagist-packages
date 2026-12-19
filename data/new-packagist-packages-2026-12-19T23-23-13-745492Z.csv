@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-19T22:40:14Z,kynx/true-async-process,0.2.0,Matt Kynaston,Pipe a processes input and output to TrueAsync channels
+2026-12-19T22:40:43Z,legaci/installer,v0.1.0,,Create Legaci apps with `legaci new`.
+2026-12-19T22:49:05Z,berramou/bare,v0.1.0,berramou,A lightweight and minimalistic PHP framework for building web applications with simplicity and elegance.
+2026-12-19T23:17:18Z,tangible/wp-package-translations,0.1.0,,Translates the strings of Composer packages bundled in a WordPress plugin from that plugin's language pack.
