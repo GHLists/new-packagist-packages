@@ -15,22 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 21:22 UTC
+## Latest list — 2026-12-19 22:22 UTC
 
-New packages created between 2026-12-19 20:22 UTC and 2026-12-19 21:22 UTC.
+New packages created between 2026-12-19 21:22 UTC and 2026-12-19 22:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-19T21-22-20-179586Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-19T22-22-00-382958Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 20:22:53 | [discord-php/reactsh](https://www.nuget.org/packages/discord-php%2Freactsh) | v1.0.0 | David Cole | ReactPHP REPL that runs inside a live event loop, such as a DiscordPHP bot |
-| 2026-12-19 20:23:09 | [karelialabs/statamic-pdf-generator](https://www.nuget.org/packages/karelialabs%2Fstatamic-pdf-generator) | v1.0.0 | Karelia Labs | PDFs of Statamic entries and form submissions, without code. Download an entry… |
-| 2026-12-19 20:23:46 | [horngun/craft-horn-calc](https://www.nuget.org/packages/horngun%2Fcraft-horn-calc) | 1.0.0 | Horngun | Craft CMS Twig helpers for cordless train horn gun dB attenuation and battery r… |
-| 2026-12-19 20:27:44 | [nativia/passerelle](https://www.nuget.org/packages/nativia%2Fpasserelle) | 0.5.2 |  | PHP client for Passerelle, the open source API for mobile money in Africa: MTN… |
-| 2026-12-19 20:27:44 | [nativia/passerelle-laravel](https://www.nuget.org/packages/nativia%2Fpasserelle-laravel) | 0.5.2 |  | Passerelle for Laravel: mobile money payments in Africa with a configured clien… |
-| 2026-12-19 20:28:15 | [karelialabs/statamic-sso](https://www.nuget.org/packages/karelialabs%2Fstatamic-sso) | v1.0.0 | Karelia Labs | SAML 2.0 single sign-on for the Statamic Control Panel. Sign in with your organ… |
-| 2026-12-19 20:37:17 | [pricebee/pricebee-laravel-php](https://www.nuget.org/packages/pricebee%2Fpricebee-laravel-php) | v1.0.2 |  | Laravel integration for the PriceBee Shop API: site search, market prices and w… |
-| 2026-12-19 20:50:31 | [pricebee/pricebee-symfony](https://www.nuget.org/packages/pricebee%2Fpricebee-symfony) | v1.0.3 |  | Symfony bundle for the PriceBee Shop API: site search, market prices and webhoo… |
+| 2026-12-19 21:25:26 | [stream-preprocess/pipeline](https://www.nuget.org/packages/stream-preprocess%2Fpipeline) | v0.0.1 |  | A composable stream preprocessing pipeline for PHP |
+| 2026-12-19 21:28:01 | [stream-preprocess/php-parser-bridge](https://www.nuget.org/packages/stream-preprocess%2Fphp-parser-bridge) | v0.0.1 |  |  |
+| 2026-12-19 21:30:41 | [stream-preprocess/unfinal](https://www.nuget.org/packages/stream-preprocess%2Funfinal) | v0.0.1 |  |  |
+| 2026-12-19 22:00:58 | [blackcube/lockbot](https://www.nuget.org/packages/blackcube%2Flockbot) | 1.0.0 | Philippe Gaultier | Proof of work captcha for Yii3: challenge generation, solution verification and… |
+| 2026-12-19 22:10:18 | [steinhaug/email_routes_hq](https://www.nuget.org/packages/steinhaug%2Femail_routes_hq) | v1.0.0 | Kim Steinhaug | Transactional email dispatch with MySQL-backed volume limits and delivery histo… |
 
 ## Data source
 

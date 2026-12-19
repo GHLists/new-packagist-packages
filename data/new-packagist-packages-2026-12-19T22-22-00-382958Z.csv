@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-19T21:25:26Z,stream-preprocess/pipeline,v0.0.1,,A composable stream preprocessing pipeline for PHP
+2026-12-19T21:28:01Z,stream-preprocess/php-parser-bridge,v0.0.1,,
+2026-12-19T21:30:41Z,stream-preprocess/unfinal,v0.0.1,,
+2026-12-19T22:00:58Z,blackcube/lockbot,1.0.0,Philippe Gaultier,"Proof of work captcha for Yii3: challenge generation, solution verification and the two PSR-15 handlers the application routes"
+2026-12-19T22:10:18Z,steinhaug/email_routes_hq,v1.0.0,Kim Steinhaug,Transactional email dispatch with MySQL-backed volume limits and delivery history.
