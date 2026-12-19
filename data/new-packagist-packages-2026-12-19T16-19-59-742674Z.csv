@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-19T15:24:24Z,se7enxweb/test-core,v5.0.11.1,,
+2026-12-19T15:26:58Z,shoplygg/shoply-php,v0.13.13,,"Shoply's API from your own server: every route as a method, safe retries, pages, checking webhooks, and OAuth for apps."
+2026-12-19T15:27:48Z,duolabs/leggerio,0.1.1,Duo Labs,"Leggerio page-speed service for Magento 2: the connector and the Page Speed report, with the Duo Labs base module."
+2026-12-19T15:27:48Z,duolabs/module-base,0.1.3,Duo Labs,"Duo Labs base module: the Duo Labs admin menu with links to our sites, the list of installed Duo Labs extensions with available updates, and the feature request form. Every Duo Labs module depends on it."
+2026-12-19T15:27:48Z,duolabs/module-leggerio-connector,0.8.9,Duo Labs,"Leggerio page-speed service connector: serves optimized pages stored in the shop (origin delivery), field data (RUM) and a split test of copies against originals."
+2026-12-19T15:27:48Z,duolabs/module-leggerio-reports,0.7.9,Duo Labs,"Leggerio page-speed report in the Magento admin (Duo Labs > Page Speed): before/after metrics of the optimized pages, field data of real visitors, split test, competitor benchmark."
+2026-12-19T15:34:21Z,pouya1364/de-plz,v0.1.0,pouya1364,"German postal codes (PLZ) for PHP: validation, federal state (Bundesland) lookup and routing zone. No dependencies, no address dataset."
+2026-12-19T15:38:52Z,emakurer/module-shipping,v1.0.0,EMA Kurer ApS,EMA Kurer evening delivery carrier for Magento 2.4 and Adobe Commerce
+2026-12-19T15:44:49Z,pouya1364/de-plz-laravel,v0.1.0,pouya1364,"Laravel validation rule for German postal codes (PLZ), with an optional federal state (Bundesland) constraint."
