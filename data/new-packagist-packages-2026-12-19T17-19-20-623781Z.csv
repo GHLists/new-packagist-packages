@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-19T16:21:42Z,zeuscms/zeus-whmcs-module,v1.0.0,,Official WHMCS provisioning server module for the Zeus IPTV & OTT Panel Reseller Product API (/api/reseller/v1).
+2026-12-19T16:24:26Z,simplesent/laravel,v0.1.0,,"SimpleSent mail driver, facade and webhooks for Laravel"
+2026-12-19T16:31:16Z,jtargosz/laravel-wrapped,v0.1.1,Jarosław Targosz,"Your Laravel project's year in review: commits, rhythm, AI pair programming, Laravel upgrades and a security recap (CVEs patched, leaked secrets, SQL injection fixed, sensitive data and quantum readiness). A story in the browser, share cards, console output and JSON for AI agents."
+2026-12-19T16:32:58Z,simplesent/simplesent-php,v0.1.0,,"SimpleSent PHP SDK: send email, manage domains, verify webhooks"
+2026-12-19T16:36:49Z,fkrzski/php-tricky-api-sdk,0.1.0,Filip Krzyżanowski,"Framework-agnostic PHP client for the Dead by Daylight game data API at dbd.tricky.lol, built on Saloon."
+2026-12-19T16:48:35Z,oxigen/oxigen-auth,v0.1.1,,"Oxigen Auth for PHP servers: sign-in, token validation, machine tokens and the management API."
+2026-12-19T16:48:45Z,microscrap/scrapyard-ftdi,0.12.0,Angel Gonzalez,"FTDI connection drivers for the ScrapyardIO GPIO framework: I2C, SPI and digital pins on the MPSSE engine, and UART, on ext-ftdi"
