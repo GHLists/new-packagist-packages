@@ -15,25 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 16:21 UTC
+## Latest list — 2026-12-20 17:20 UTC
 
-New packages created between 2026-12-20 15:19 UTC and 2026-12-20 16:21 UTC.
+New packages created between 2026-12-20 16:21 UTC and 2026-12-20 17:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T16-21-35-741364Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T17-20-44-456953Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 15:23:32 | [gouveatech/console](https://www.nuget.org/packages/gouveatech%2Fconsole) | v0.1.1 | Angelo Gouvea | A PHP-first command line application library for the GouveaTech Framework. |
-| 2026-12-20 15:23:38 | [vnrlabs/identity-ui](https://www.nuget.org/packages/vnrlabs%2Fidentity-ui) | v1.0.0 |  | Browser session sign-in and sign-out for Beehive. |
-| 2026-12-20 15:28:00 | [vnrlabs/access-control-ui](https://www.nuget.org/packages/vnrlabs%2Faccess-control-ui) | v1.0.0 |  | Browser administration for Beehive Access Control. |
-| 2026-12-20 15:28:58 | [vps4you/sdk](https://www.nuget.org/packages/vps4you%2Fsdk) | v2.2.0 |  | Official zero-dependency PHP 8.1+ SDK for the VPS4You REST API v2. |
-| 2026-12-20 15:48:48 | [octavideo/octavideo-php](https://www.nuget.org/packages/octavideo%2Foctavideo-php) | v0.1.0 | OctaVideo | OctaVideo's PHP SDK: one-time playback passwords (OTPs) for secure video, and u… |
-| 2026-12-20 15:59:24 | [vnrlabs/platform-audit-ui](https://www.nuget.org/packages/vnrlabs%2Fplatform-audit-ui) | v1.0.0 |  | Protected audit history for the Beehive administration shell. |
-| 2026-12-20 16:04:52 | [artetecha/publishing-desk](https://www.nuget.org/packages/artetecha%2Fpublishing-desk) | v0.1.0 | ArteTecha | Lets any MCP-capable AI assistant hand a finished article to WordPress: blocks,… |
-| 2026-12-20 16:06:51 | [clesson-de/silverstripe-cookie-consent](https://www.nuget.org/packages/clesson-de%2Fsilverstripe-cookie-consent) | 0.1.0 | Kai Feldmaier | Show a free, self-hosted cookie consent banner in Silverstripe CMS and let edit… |
-| 2026-12-20 16:15:03 | [motownict/ux-disclosure](https://www.nuget.org/packages/motownict%2Fux-disclosure) | v0.2.0 | Motown ICT | Smooth opening and closing of native details elements, with an open all / close… |
-| 2026-12-20 16:15:03 | [motownict/ux-stepper](https://www.nuget.org/packages/motownict%2Fux-stepper) | v0.2.0 | Motown ICT | A themeable stepper that enhances a native number input with decrease and incre… |
-| 2026-12-20 16:15:03 | [motownict/ux-viewer](https://www.nuget.org/packages/motownict%2Fux-viewer) | v0.2.0 | Motown ICT | A themeable photo viewer that opens the images of a gallery full screen: Stimul… |
+| 2026-12-20 16:29:09 | [careem/laravel-multilingual](https://www.nuget.org/packages/careem%2Flaravel-multilingual) | 2.3.11 |  |  |
+| 2026-12-20 16:33:20 | [eznix86/pestphp-states-plugin](https://www.nuget.org/packages/eznix86%2Fpestphp-states-plugin) | v0.1.0 | Bruno Bernard | Arch tests for your business rules: explores every order of calls, outside-serv… |
+| 2026-12-20 16:33:36 | [sophisticatedmisfit/momentum-amp-php](https://www.nuget.org/packages/sophisticatedmisfit%2Fmomentum-amp-php) | V1.0.0 |  | Unofficial PHP client for the Momentum AMP Public API (JWT auth, OData lists, R… |
+| 2026-12-20 16:38:57 | [kullworks/blade-react-bridge](https://www.nuget.org/packages/kullworks%2Fblade-react-bridge) | v1.0.0 |  | Native Blade to React SPA without writing React, with automatic site lightening. |
+| 2026-12-20 16:52:39 | [motownict/ux-scrollspy](https://www.nuget.org/packages/motownict%2Fux-scrollspy) | v0.3.0 | Motown ICT | A sticky section bar for long pages: lists the sections, marks the one in view,… |
+| 2026-12-20 16:52:39 | [motownict/ux-sort](https://www.nuget.org/packages/motownict%2Fux-sort) | v0.3.0 | Motown ICT | Client-side sorting of a list or grid already on the page, with toggle buttons… |
+| 2026-12-20 16:52:39 | [motownict/ux-tabs](https://www.nuget.org/packages/motownict%2Fux-tabs) | v0.3.0 | Motown ICT | Accessible tabs after the WAI-ARIA tabs pattern, from markup that shows every p… |
+| 2026-12-20 17:01:30 | [ahinest/laravel-invoice-scanner](https://www.nuget.org/packages/ahinest%2Flaravel-invoice-scanner) | v1.0.0 |  | Núcleo Laravel para validar facturas estructuradas y exportar sus productos a X… |
+| 2026-12-20 17:07:47 | [vnrlabs/user-management-ui](https://www.nuget.org/packages/vnrlabs%2Fuser-management-ui) | v1.0.0 |  | Browser administration for Beehive User Management. |
+| 2026-12-20 17:12:29 | [flexible-ux/cookie-bundle](https://www.nuget.org/packages/flexible-ux%2Fcookie-bundle) | v1.0.0 | David Romaní | Cookie consent for Symfony: a banner with its categories, a consent cookie writ… |
 
 ## Data source
 

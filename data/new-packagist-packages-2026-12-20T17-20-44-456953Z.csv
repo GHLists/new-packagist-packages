@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-20T16:29:09Z,careem/laravel-multilingual,2.3.11,,
+2026-12-20T16:33:20Z,eznix86/pestphp-states-plugin,v0.1.0,Bruno Bernard,"Arch tests for your business rules: explores every order of calls, outside-service outcomes and refusals, and gives the shortest path to the bug."
+2026-12-20T16:33:36Z,sophisticatedmisfit/momentum-amp-php,V1.0.0,,"Unofficial PHP client for the Momentum AMP Public API (JWT auth, OData lists, REST endpoints)."
+2026-12-20T16:38:57Z,kullworks/blade-react-bridge,v1.0.0,,"Native Blade to React SPA without writing React, with automatic site lightening."
+2026-12-20T16:52:39Z,motownict/ux-scrollspy,v0.3.0,Motown ICT,"A sticky section bar for long pages: lists the sections, marks the one in view, jumps to any of them and folds into one line on a phone. Stimulus controller, stylesheet and Twig component for Symfony UX."
+2026-12-20T16:52:39Z,motownict/ux-sort,v0.3.0,Motown ICT,"Client-side sorting of a list or grid already on the page, with toggle buttons or a select: Stimulus controller, stylesheet and Twig component for Symfony UX."
+2026-12-20T16:52:39Z,motownict/ux-tabs,v0.3.0,Motown ICT,"Accessible tabs after the WAI-ARIA tabs pattern, from markup that shows every panel without JavaScript: Stimulus controller, stylesheet and Twig components for Symfony UX."
+2026-12-20T17:01:30Z,ahinest/laravel-invoice-scanner,v1.0.0,,Núcleo Laravel para validar facturas estructuradas y exportar sus productos a XLSX.
+2026-12-20T17:07:47Z,vnrlabs/user-management-ui,v1.0.0,,Browser administration for Beehive User Management.
+2026-12-20T17:12:29Z,flexible-ux/cookie-bundle,v1.0.0,David Romaní,"Cookie consent for Symfony: a banner with its categories, a consent cookie written by the server, an optional consent log and a Stimulus controller wired with AssetMapper."
