@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-20T14:31:01Z,vnrlabs/identity,v1.0.0,,Provider-backed authentication and scoped identity for Laravel.
+2026-12-20T14:40:11Z,netparamad/tool-promptpay,v0.2.0,,PromptPay QR — zero-dependency payload library for Thai QR Payment (PHP)
+2026-12-20T14:45:11Z,aeo-inspector/wp-cli-orphans,v1.0.0,Orion CMD LLC,Find published WordPress service and location pages missing incoming links in other published content.
+2026-12-20T14:46:03Z,fita-sh/fita,v0.1.0,Fita,"The Fita SDK for PHP: logs, errors, metrics, Analytics and Flags, with no dependencies."
+2026-12-20T14:46:06Z,fita-sh/fita-tracing,v0.1.0,Fita,"Traces for the Fita SDK for PHP, through OpenTelemetry."
+2026-12-20T14:47:44Z,vnrlabs/access-control,v1.0.0,,Native Laravel role and permission management for Beehive.
+2026-12-20T14:48:01Z,panoptid/argus-php,v1.0.0,,Official PHP SDK for PanoptID Argus - privacy-first antifraud for OTP and login flows. Framework-agnostic core with first-class Yii2 and Yii3 adapters.
+2026-12-20T14:52:41Z,vnrlabs/user-management,v1.0.0,,Local account and credential management for Laravel.
+2026-12-20T14:59:07Z,tkotosz/phpstan-extra-rules,0.1.0,,"PHPStan rules the strict rules don't have: value objects compared with equals(), not ===, and no object as a constructor parameter's default"
+2026-12-20T15:10:27Z,vnrlabs/ui-shell,v1.0.0,,Shared Laravel Blade shell for Beehive applications.
