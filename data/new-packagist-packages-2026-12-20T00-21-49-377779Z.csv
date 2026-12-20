@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-19T23:28:23Z,dougc/elastic_preview_pane_off,v1.0.1,Doug C,"Adds a ""Show preview pane"" option to Roundcube's Elastic skin, so users can use a full-width message list and open messages full-page instead of in a preview pane."
+2026-12-19T23:29:47Z,psr-components/all,0.11.0,,Every psr-components package in one install: PSR implementations for PHP 8.5.
+2026-12-19T23:29:47Z,psr-components/container,0.11.0,,"A PSR-11 autowiring container for PHP 8.5 with scopes, native lazy objects, an optional plan file, and a fake."
+2026-12-19T23:29:47Z,psr-components/http-handlers,0.11.0,,"A PSR-15 middleware pipeline with lazy container-resolved middleware, a response emitter, and a fake handler."
+2026-12-19T23:29:47Z,psr-components/link,0.11.0,,PSR-13 links with an RFC 8288 Link header parser and writer for PHP 8.5.
+2026-12-19T23:32:51Z,karelialabs/statamic-translation-export,v1.0.0,Karelia Labs,"Send Statamic multisite content to a translation agency and bring it back. Export entries as XLIFF 1.2 or CSV, then import the translated file with a preview before anything is saved."
+2026-12-19T23:36:21Z,smilecore/app,1.0.0-rc,,"SmileCore application starter: CRUD, REST API, queue, and notification examples."
+2026-12-20T00:09:06Z,astrodienst/swisseph3,v3.2.0,Astrodienst AG,"PHP extension for the Swiss Ephemeris 3 C library of Astrodienst: planets, houses, dates and times for astrological charts"

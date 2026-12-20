@@ -15,18 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 23:23 UTC
+## Latest list — 2026-12-20 00:21 UTC
 
-New packages created between 2026-12-19 22:22 UTC and 2026-12-19 23:23 UTC.
+New packages created between 2026-12-19 23:23 UTC and 2026-12-20 00:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-19T23-23-13-745492Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T00-21-49-377779Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 22:40:14 | [kynx/true-async-process](https://www.nuget.org/packages/kynx%2Ftrue-async-process) | 0.2.0 | Matt Kynaston | Pipe a processes input and output to TrueAsync channels |
-| 2026-12-19 22:40:43 | [legaci/installer](https://www.nuget.org/packages/legaci%2Finstaller) | v0.1.0 |  | Create Legaci apps with `legaci new`. |
-| 2026-12-19 22:49:05 | [berramou/bare](https://www.nuget.org/packages/berramou%2Fbare) | v0.1.0 | berramou | A lightweight and minimalistic PHP framework for building web applications with… |
-| 2026-12-19 23:17:18 | [tangible/wp-package-translations](https://www.nuget.org/packages/tangible%2Fwp-package-translations) | 0.1.0 |  | Translates the strings of Composer packages bundled in a WordPress plugin from… |
+| 2026-12-19 23:28:23 | [dougc/elastic_preview_pane_off](https://www.nuget.org/packages/dougc%2Felastic_preview_pane_off) | v1.0.1 | Doug C | Adds a "Show preview pane" option to Roundcube's Elastic skin, so users can use… |
+| 2026-12-19 23:29:47 | [psr-components/all](https://www.nuget.org/packages/psr-components%2Fall) | 0.11.0 |  | Every psr-components package in one install: PSR implementations for PHP 8.5. |
+| 2026-12-19 23:29:47 | [psr-components/container](https://www.nuget.org/packages/psr-components%2Fcontainer) | 0.11.0 |  | A PSR-11 autowiring container for PHP 8.5 with scopes, native lazy objects, an… |
+| 2026-12-19 23:29:47 | [psr-components/http-handlers](https://www.nuget.org/packages/psr-components%2Fhttp-handlers) | 0.11.0 |  | A PSR-15 middleware pipeline with lazy container-resolved middleware, a respons… |
+| 2026-12-19 23:29:47 | [psr-components/link](https://www.nuget.org/packages/psr-components%2Flink) | 0.11.0 |  | PSR-13 links with an RFC 8288 Link header parser and writer for PHP 8.5. |
+| 2026-12-19 23:32:51 | [karelialabs/statamic-translation-export](https://www.nuget.org/packages/karelialabs%2Fstatamic-translation-export) | v1.0.0 | Karelia Labs | Send Statamic multisite content to a translation agency and bring it back. Expo… |
+| 2026-12-19 23:36:21 | [smilecore/app](https://www.nuget.org/packages/smilecore%2Fapp) | 1.0.0-rc |  | SmileCore application starter: CRUD, REST API, queue, and notification examples. |
+| 2026-12-20 00:09:06 | [astrodienst/swisseph3](https://www.nuget.org/packages/astrodienst%2Fswisseph3) | v3.2.0 | Astrodienst AG | PHP extension for the Swiss Ephemeris 3 C library of Astrodienst: planets, hous… |
 
 ## Data source
 
