@@ -1,0 +1,25 @@
+created_at,package,version,author,description
+2026-12-20T17:37:59Z,careem/feature-toggle-sdk-php,99.9.9,,Careem feature toggle SDK for PHP
+2026-12-20T17:38:29Z,careem/hyperstore-php,99.9.9,,Careem Hyperstore PHP client
+2026-12-20T17:38:47Z,careem/laravel-prometheus-exporter,99.9.9,,Laravel Prometheus exporter for Careem
+2026-12-20T17:39:04Z,careem/entrust,99.9.9,,Careem entrust (role/permission) package
+2026-12-20T17:40:37Z,careem/date-locale-converter-internal,99.9.9,,Careem date locale converter
+2026-12-20T17:40:56Z,careem/laravel-partial-seeder-internal,99.9.9,,Careem Laravel partial seeder
+2026-12-20T17:41:13Z,careem/mot-shared,99.9.9,,Careem MOT shared library
+2026-12-20T17:41:17Z,legaci/eloquent,v0.1.0,,"Use Laravel's Eloquent ORM in Legaci apps, with typed output classes, shared transactions, and worker-safe state."
+2026-12-20T17:41:30Z,antoine-collard/laravel-irl,v1.0.0,Antoine Collard,"French rent revision for Laravel: official IRL indices from INSEE (mainland, Corsica, overseas departments), exact revised rent and the legal checks of the 1989 law."
+2026-12-20T17:41:32Z,careem/mot-shared-ops,99.9.9,,Careem MOT shared ops library
+2026-12-20T17:42:06Z,careem/api-gateway,99.9.9,,Careem API gateway package
+2026-12-20T17:42:22Z,careem/auth,99.9.9,,Careem auth package
+2026-12-20T17:42:37Z,careem/promotions,99.9.9,,Careem promotions package
+2026-12-20T17:42:48Z,walid1508/filament-tweak,v1.0.0,Walid DK,"Live UI & layout customizer for Filament v5 — presets, OKLCH accent & gray palettes, fonts, sidebar & topbar variants, density, radius, layout modes, RTL, and optional database persistence."
+2026-12-20T17:42:53Z,careem/merchants,99.9.9,,Careem merchants package
+2026-12-20T17:43:11Z,careem/reviews,99.9.9,,Careem reviews package
+2026-12-20T17:43:34Z,careem/supply-gate-services,99.9.9,,Careem supply gate services package
+2026-12-20T17:43:56Z,careem/translation,99.9.9,,Careem translation package
+2026-12-20T17:44:11Z,careem/date-locale-converter,99.9.9,,Careem date locale converter
+2026-12-20T17:44:27Z,careem/laravel-partial-seeder,99.9.9,,Careem Laravel partial seeder
+2026-12-20T17:44:28Z,testwbb4/arise-php-json-validator,v1.0.0,,A lightweight PHP 8.2+ library for validating JSON strings.
+2026-12-20T17:44:42Z,careem/hyperstore,99.9.9,,Careem hyperstore client
+2026-12-20T17:44:50Z,abdulmoueed6alvi/lunrjs,v0.1.0,Abdul Moueed Alvi,"Build and search lunr.js indexes in pure PHP. A port of lunr.js 2.3.9 that writes the same index JSON, so lunr.Index.load in the browser reads indexes built in PHP."
+2026-12-20T18:09:17Z,beepo/beepo-wp,v0.3.1,,"Phone alerts for your WordPress site: crashes, failed emails, forms, comments, WooCommerce and bookings, with buttons that act on the site."
