@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-20T07:45:33Z,oikaze/oikaze,v1.0.0,Oikaze Project,"Oikaze — a Yii2-like PHP framework with PSR compliance, Tailwind, middleware, and AI integration"
+2026-12-20T07:57:41Z,eii/laravel-document-vault,v1.1.0,,"Secure document archiving, immutable revisions, encryption and share links for Laravel."

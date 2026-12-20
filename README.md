@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 07:22 UTC
+## Latest list — 2026-12-20 08:21 UTC
 
-New packages created between 2026-12-20 06:20 UTC and 2026-12-20 07:22 UTC.
+New packages created between 2026-12-20 07:22 UTC and 2026-12-20 08:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T07-22-04-200682Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T08-21-27-442759Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 06:42:45 | [podvoyskiy/notifier](https://www.nuget.org/packages/podvoyskiy%2Fnotifier) | v0.1.0 | podvoyskiy | simple library for sending alerts via telegram / bark |
-| 2026-12-20 07:03:12 | [monkeyscloud/monkeyslegion-webauthn](https://www.nuget.org/packages/monkeyscloud%2Fmonkeyslegion-webauthn) | 1.0.0 | MonkeysCloud | Full WebAuthn/FIDO2 authentication — registration, assertion, CBOR decoding, an… |
+| 2026-12-20 07:45:33 | [oikaze/oikaze](https://www.nuget.org/packages/oikaze%2Foikaze) | v1.0.0 | Oikaze Project | Oikaze — a Yii2-like PHP framework with PSR compliance, Tailwind, middleware, a… |
+| 2026-12-20 07:57:41 | [eii/laravel-document-vault](https://www.nuget.org/packages/eii%2Flaravel-document-vault) | v1.1.0 |  | Secure document archiving, immutable revisions, encryption and share links for… |
 
 ## Data source
 
