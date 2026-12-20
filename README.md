@@ -15,24 +15,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 15:19 UTC
+## Latest list — 2026-12-20 16:21 UTC
 
-New packages created between 2026-12-20 14:19 UTC and 2026-12-20 15:19 UTC.
+New packages created between 2026-12-20 15:19 UTC and 2026-12-20 16:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T15-19-26-478292Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T16-21-35-741364Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 14:31:01 | [vnrlabs/identity](https://www.nuget.org/packages/vnrlabs%2Fidentity) | v1.0.0 |  | Provider-backed authentication and scoped identity for Laravel. |
-| 2026-12-20 14:40:11 | [netparamad/tool-promptpay](https://www.nuget.org/packages/netparamad%2Ftool-promptpay) | v0.2.0 |  | PromptPay QR — zero-dependency payload library for Thai QR Payment (PHP) |
-| 2026-12-20 14:45:11 | [aeo-inspector/wp-cli-orphans](https://www.nuget.org/packages/aeo-inspector%2Fwp-cli-orphans) | v1.0.0 | Orion CMD LLC | Find published WordPress service and location pages missing incoming links in o… |
-| 2026-12-20 14:46:03 | [fita-sh/fita](https://www.nuget.org/packages/fita-sh%2Ffita) | v0.1.0 | Fita | The Fita SDK for PHP: logs, errors, metrics, Analytics and Flags, with no depen… |
-| 2026-12-20 14:46:06 | [fita-sh/fita-tracing](https://www.nuget.org/packages/fita-sh%2Ffita-tracing) | v0.1.0 | Fita | Traces for the Fita SDK for PHP, through OpenTelemetry. |
-| 2026-12-20 14:47:44 | [vnrlabs/access-control](https://www.nuget.org/packages/vnrlabs%2Faccess-control) | v1.0.0 |  | Native Laravel role and permission management for Beehive. |
-| 2026-12-20 14:48:01 | [panoptid/argus-php](https://www.nuget.org/packages/panoptid%2Fargus-php) | v1.0.0 |  | Official PHP SDK for PanoptID Argus - privacy-first antifraud for OTP and login… |
-| 2026-12-20 14:52:41 | [vnrlabs/user-management](https://www.nuget.org/packages/vnrlabs%2Fuser-management) | v1.0.0 |  | Local account and credential management for Laravel. |
-| 2026-12-20 14:59:07 | [tkotosz/phpstan-extra-rules](https://www.nuget.org/packages/tkotosz%2Fphpstan-extra-rules) | 0.1.0 |  | PHPStan rules the strict rules don't have: value objects compared with equals()… |
-| 2026-12-20 15:10:27 | [vnrlabs/ui-shell](https://www.nuget.org/packages/vnrlabs%2Fui-shell) | v1.0.0 |  | Shared Laravel Blade shell for Beehive applications. |
+| 2026-12-20 15:23:32 | [gouveatech/console](https://www.nuget.org/packages/gouveatech%2Fconsole) | v0.1.1 | Angelo Gouvea | A PHP-first command line application library for the GouveaTech Framework. |
+| 2026-12-20 15:23:38 | [vnrlabs/identity-ui](https://www.nuget.org/packages/vnrlabs%2Fidentity-ui) | v1.0.0 |  | Browser session sign-in and sign-out for Beehive. |
+| 2026-12-20 15:28:00 | [vnrlabs/access-control-ui](https://www.nuget.org/packages/vnrlabs%2Faccess-control-ui) | v1.0.0 |  | Browser administration for Beehive Access Control. |
+| 2026-12-20 15:28:58 | [vps4you/sdk](https://www.nuget.org/packages/vps4you%2Fsdk) | v2.2.0 |  | Official zero-dependency PHP 8.1+ SDK for the VPS4You REST API v2. |
+| 2026-12-20 15:48:48 | [octavideo/octavideo-php](https://www.nuget.org/packages/octavideo%2Foctavideo-php) | v0.1.0 | OctaVideo | OctaVideo's PHP SDK: one-time playback passwords (OTPs) for secure video, and u… |
+| 2026-12-20 15:59:24 | [vnrlabs/platform-audit-ui](https://www.nuget.org/packages/vnrlabs%2Fplatform-audit-ui) | v1.0.0 |  | Protected audit history for the Beehive administration shell. |
+| 2026-12-20 16:04:52 | [artetecha/publishing-desk](https://www.nuget.org/packages/artetecha%2Fpublishing-desk) | v0.1.0 | ArteTecha | Lets any MCP-capable AI assistant hand a finished article to WordPress: blocks,… |
+| 2026-12-20 16:06:51 | [clesson-de/silverstripe-cookie-consent](https://www.nuget.org/packages/clesson-de%2Fsilverstripe-cookie-consent) | 0.1.0 | Kai Feldmaier | Show a free, self-hosted cookie consent banner in Silverstripe CMS and let edit… |
+| 2026-12-20 16:15:03 | [motownict/ux-disclosure](https://www.nuget.org/packages/motownict%2Fux-disclosure) | v0.2.0 | Motown ICT | Smooth opening and closing of native details elements, with an open all / close… |
+| 2026-12-20 16:15:03 | [motownict/ux-stepper](https://www.nuget.org/packages/motownict%2Fux-stepper) | v0.2.0 | Motown ICT | A themeable stepper that enhances a native number input with decrease and incre… |
+| 2026-12-20 16:15:03 | [motownict/ux-viewer](https://www.nuget.org/packages/motownict%2Fux-viewer) | v0.2.0 | Motown ICT | A themeable photo viewer that opens the images of a gallery full screen: Stimul… |
 
 ## Data source
 

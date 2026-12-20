@@ -1,0 +1,12 @@
+created_at,package,version,author,description
+2026-12-20T15:23:32Z,gouveatech/console,v0.1.1,Angelo Gouvea,A PHP-first command line application library for the GouveaTech Framework.
+2026-12-20T15:23:38Z,vnrlabs/identity-ui,v1.0.0,,Browser session sign-in and sign-out for Beehive.
+2026-12-20T15:28:00Z,vnrlabs/access-control-ui,v1.0.0,,Browser administration for Beehive Access Control.
+2026-12-20T15:28:58Z,vps4you/sdk,v2.2.0,,Official zero-dependency PHP 8.1+ SDK for the VPS4You REST API v2.
+2026-12-20T15:48:48Z,octavideo/octavideo-php,v0.1.0,OctaVideo,"OctaVideo's PHP SDK: one-time playback passwords (OTPs) for secure video, and uploads to your library."
+2026-12-20T15:59:24Z,vnrlabs/platform-audit-ui,v1.0.0,,Protected audit history for the Beehive administration shell.
+2026-12-20T16:04:52Z,artetecha/publishing-desk,v0.1.0,ArteTecha,"Lets any MCP-capable AI assistant hand a finished article to WordPress: blocks, native footnotes, taxonomies, excerpt and a generated, fully described hero image, saved as a draft."
+2026-12-20T16:06:51Z,clesson-de/silverstripe-cookie-consent,0.1.0,Kai Feldmaier,"Show a free, self-hosted cookie consent banner in Silverstripe CMS and let editors maintain its texts and categories in the settings."
+2026-12-20T16:15:03Z,motownict/ux-disclosure,v0.2.0,Motown ICT,"Smooth opening and closing of native details elements, with an open all / close all control: Stimulus controller, stylesheet and Twig components for Symfony UX."
+2026-12-20T16:15:03Z,motownict/ux-stepper,v0.2.0,Motown ICT,"A themeable stepper that enhances a native number input with decrease and increase buttons: Stimulus controller, stylesheet and Twig component for Symfony UX."
+2026-12-20T16:15:03Z,motownict/ux-viewer,v0.2.0,Motown ICT,"A themeable photo viewer that opens the images of a gallery full screen: Stimulus controller, stylesheet and Twig component for Symfony UX."
