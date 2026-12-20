@@ -1,0 +1,28 @@
+created_at,package,version,author,description
+2026-12-20T10:21:22Z,surfacephp/crash-reporting,v0.1.0,,Opt-in Sentry reporting on Android and iOS for native crashes and handled PHP exceptions
+2026-12-20T10:21:22Z,surfacephp/deep-links,v0.1.0,,Receive mobile and desktop links and validate OAuth callbacks
+2026-12-20T10:21:22Z,surfacephp/document-scanner,v0.1.0,,Document scanning with optional OCR via Android ML Kit and iOS VisionKit
+2026-12-20T10:21:22Z,surfacephp/firebase,v0.1.0,,Firebase Cloud Messaging for SurfacePHP on Android and iOS
+2026-12-20T10:21:25Z,surfacephp/geofencing,v0.1.0,,Region entry and exit events via Google Play Services and Core Location
+2026-12-20T10:21:25Z,surfacephp/in-app-purchases,v0.2.0,,StoreKit and Google Play Billing for SurfacePHP
+2026-12-20T10:21:25Z,surfacephp/live-activities,v0.1.0,,ActivityKit progress on iOS and ongoing Android progress notifications
+2026-12-20T10:21:25Z,surfacephp/media-pipeline,v0.1.0,,Prepare app-private photos and videos for upload with SurfacePHP
+2026-12-20T10:21:27Z,surfacephp/media-player,v0.1.0,,Streaming audio and video for SurfacePHP on mobile and desktop
+2026-12-20T10:21:27Z,surfacephp/offline-sync,v0.2.0,,Persistent offline records and incremental synchronization for SurfacePHP
+2026-12-20T10:21:27Z,surfacephp/passkeys,v0.1.0,,Passkeys via Android Credential Manager and Apple AuthenticationServices
+2026-12-20T10:21:27Z,surfacephp/share-target,v0.1.0,,Receive Android shares and iOS Share Extension imports
+2026-12-20T10:21:29Z,surfacephp/social-auth,v0.1.0,,Google sign-in on Android and Sign in with Apple on iOS for SurfacePHP
+2026-12-20T10:21:29Z,surfacephp/sqlite,v0.1.0,,Transactional SQLite document collections for mobile and desktop
+2026-12-20T10:21:29Z,surfacephp/stripe,v0.1.0,,"Stripe PaymentSheet, Google Pay and Apple Pay for SurfacePHP"
+2026-12-20T10:21:29Z,surfacephp/widgets,v0.1.0,,Home screen text widgets for Android and iOS
+2026-12-20T10:22:42Z,mimmi20/filter-iterator,1.0.0,Thomas Müller; Contributors,Provides a filter iterator to filter files by extension
+2026-12-20T10:24:45Z,pixelperfectat/sylius-discount-lines,v0.1.0,,One line per discount in the Sylius cart and checkout totals
+2026-12-20T10:33:19Z,vnrlabs/platform-foundation,v1.0.0,,Shared Laravel foundation for Beehive packages.
+2026-12-20T10:33:23Z,laulamanapps/receipt-printer-cloudprnt-laravel,v1.0.0,Laurens Laman,Laravel package for the laulamanapps/receipt-printer-cloudprnt Star CloudPRNT server
+2026-12-20T10:41:59Z,vnrlabs/platform-hook-contracts,v1.0.0,,Framework-neutral lifecycle hook contracts for Beehive packages.
+2026-12-20T10:48:04Z,vnrlabs/platform-audit-database,v1.0.0,,Laravel database storage and inspection for Beehive audit entries.
+2026-12-20T10:51:43Z,horat1us/yii2-queue-dispatcher,1.0.0,horat1us,Dispatch Yii2 queue jobs after a database transaction commits
+2026-12-20T10:52:21Z,calmfox/neos-ip-blocklist-package,v1.0.1,Calmfox,"An IP blocklist for Neos CMS: addresses and networks blocked by hand in the backend, and automatically after repeated failed sign-ins, with an allowlist and blocks that end on their own."
+2026-12-20T10:53:48Z,apreezofficial/pillow-php,v1.1.0,,Authenticated encryption and image steganography for PHP
+2026-12-20T10:59:45Z,vnrlabs/platform-audit-laravel,v1.0.0,,Opt-in Laravel entity change auditing for Beehive.
+2026-12-20T11:11:32Z,adachsoft/workflow-worker-contract-tests,v0.1.0,Arkadiusz Adach,Reusable PHPUnit contract tests for workflow worker implementations
