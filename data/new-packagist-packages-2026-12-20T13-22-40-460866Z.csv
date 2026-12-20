@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-20T12:30:52Z,gondas33/evita-amenzi-php,v1.0.0,Evita Amenzi,"PHP client for the Evita Amenzi API: Romanian vehicle data by plate number (VIN, make, model, engine) and RCA, ITP, rovinieta and ARR expiry dates."
+2026-12-20T12:36:16Z,clesson-de/silverstripe-data-retention,0.1.0,Kai Feldmaier,"Delete Silverstripe CMS records automatically once their retention period has expired, with test runs and a log without personal data."
+2026-12-20T12:45:47Z,agencetwogether/datepicker-inline,v1.0.0,Agence Twogether,"Inline date, time and date-time picker field for Filament forms."
+2026-12-20T12:48:28Z,machinjiri/airtel-service,v1.0.0,Precious Lyson; Mlangeni Group,Airtel Service Library for Machinjiri Framework.
+2026-12-20T13:16:53Z,survos/image-analysis,2.47.39,,"OpenCV image measurements, classification, QR and ArUco geometry, straightening and paired scans."

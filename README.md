@@ -15,20 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 12:23 UTC
+## Latest list — 2026-12-20 13:22 UTC
 
-New packages created between 2026-12-20 11:20 UTC and 2026-12-20 12:23 UTC.
+New packages created between 2026-12-20 12:23 UTC and 2026-12-20 13:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T12-23-12-555028Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T13-22-40-460866Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 11:31:56 | [survos/voicestudio-php](https://www.nuget.org/packages/survos%2Fvoicestudio-php) | 2.47.38 |  | PSR-18 client for the native VoiceStudio API, portable personas, synthesis and… |
-| 2026-12-20 11:32:10 | [survos/voicestudio-bundle](https://www.nuget.org/packages/survos%2Fvoicestudio-bundle) | 2.47.36 |  | Symfony connections and HTTP caching for the VoiceStudio client |
-| 2026-12-20 11:43:35 | [paymos/fakerphp-paymos](https://www.nuget.org/packages/paymos%2Ffakerphp-paymos) | v1.0.0 | Paymos Labs | FakerPHP provider generating structurally valid test fixtures, signed webhook e… |
-| 2026-12-20 11:46:06 | [pierotto/phpunit-deprecation-filter](https://www.nuget.org/packages/pierotto%2Fphpunit-deprecation-filter) | 1.0.0 | Petr Gala | PHPUnit deprecation filter: fail on deprecated calls in your own code, ignore t… |
-| 2026-12-20 12:12:49 | [suri4uall/indic-pii-guard](https://www.nuget.org/packages/suri4uall%2Findic-pii-guard) | v0.1.0 | Suresh Grandhi | Mask Indian PII (Aadhaar, PAN, GSTIN, UPI, phone, ABHA, UAN...) before prompts… |
-| 2026-12-20 12:17:12 | [marktopper/dots-icons](https://www.nuget.org/packages/marktopper%2Fdots-icons) | v0.2.0 |  | Static Dots Icons for PHP and Laravel Blade |
+| 2026-12-20 12:30:52 | [gondas33/evita-amenzi-php](https://www.nuget.org/packages/gondas33%2Fevita-amenzi-php) | v1.0.0 | Evita Amenzi | PHP client for the Evita Amenzi API: Romanian vehicle data by plate number (VIN… |
+| 2026-12-20 12:36:16 | [clesson-de/silverstripe-data-retention](https://www.nuget.org/packages/clesson-de%2Fsilverstripe-data-retention) | 0.1.0 | Kai Feldmaier | Delete Silverstripe CMS records automatically once their retention period has e… |
+| 2026-12-20 12:45:47 | [agencetwogether/datepicker-inline](https://www.nuget.org/packages/agencetwogether%2Fdatepicker-inline) | v1.0.0 | Agence Twogether | Inline date, time and date-time picker field for Filament forms. |
+| 2026-12-20 12:48:28 | [machinjiri/airtel-service](https://www.nuget.org/packages/machinjiri%2Fairtel-service) | v1.0.0 | Precious Lyson; Mlangeni Group | Airtel Service Library for Machinjiri Framework. |
+| 2026-12-20 13:16:53 | [survos/image-analysis](https://www.nuget.org/packages/survos%2Fimage-analysis) | 2.47.39 |  | OpenCV image measurements, classification, QR and ArUco geometry, straightening… |
 
 ## Data source
 
