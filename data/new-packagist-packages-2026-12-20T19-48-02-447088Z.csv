@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-20T18:30:54Z,yampdf/yampdf,0.13.1,,YamPdf PHP binding distributed from the YamPdf monorepo root.
+2026-12-20T18:33:07Z,sabbirahmed/company-chat,v1.0.0,Sabbir Ahmed,Ready-to-use floating company knowledge base chatbot for Laravel
+2026-12-20T19:10:31Z,hogansdesign/logictapcraft-sources,v0.1.0-beta.2,,"Tapcraft Sources, for Logic Tapcraft: what other organizations publish, as values your rules read. US weather alerts by county, US drug shortages by medicine, and US car recalls by model."
