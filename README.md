@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 20:50 UTC
+## Latest list — 2026-12-20 22:19 UTC
 
-New packages created between 2026-12-20 19:48 UTC and 2026-12-20 20:50 UTC.
+New packages created between 2026-12-20 21:22 UTC and 2026-12-20 22:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T20-50-39-102803Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T22-19-49-1083Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 19:51:15 | [paymos/fusio-adapter-paymos](https://www.nuget.org/packages/paymos%2Ffusio-adapter-paymos) | v1.0.0 | Paymos Labs | Official Paymos crypto payment gateway adapter for Fusio API Management with Me… |
-| 2026-12-20 19:52:50 | [transcriptfetch/neuron-ai](https://www.nuget.org/packages/transcriptfetch%2Fneuron-ai) | v1.0.1 | TranscriptFetch | TranscriptFetch toolkit for Neuron AI: YouTube, TikTok and Instagram transcript… |
-| 2026-12-20 20:07:44 | [vojtechvanek/laravel-ai-idempotent-tools](https://www.nuget.org/packages/vojtechvanek%2Flaravel-ai-idempotent-tools) | v0.1.0 | Vojtěch Vaněk | At-most-once execution for side-effecting laravel/ai agent tools, across queue… |
-| 2026-12-20 20:12:20 | [core45/filament-spatie-media-alt](https://www.nuget.org/packages/core45%2Ffilament-spatie-media-alt) | v1.0.0 | core45 | Alt text editing for images uploaded with Filament's Spatie Media Library plugi… |
+| 2026-12-20 21:34:07 | [konkretny/yesframework](https://www.nuget.org/packages/konkretny%2Fyesframework) | 4.0.0 | Marcin Romanowicz | it's very, very simple PHP framework. |
+| 2026-12-20 21:55:15 | [tamga/tamga](https://www.nuget.org/packages/tamga%2Ftamga) | v0.1.0 |  | Fast, streaming, dependency-free XLSX writer for PHP with a typed, schema-first… |
+| 2026-12-20 22:03:40 | [dlbb/user-list-status](https://www.nuget.org/packages/dlbb%2Fuser-list-status) | v1.0.0 |  | Adds sortable Last Seen and Confirmed columns to the Flarum admin user list. |
 
 ## Data source
 
