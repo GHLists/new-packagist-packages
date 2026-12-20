@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-20T22:35:39Z,wapplersystems/commerce,14.0.1,Sven Wappler,"E-commerce for TYPO3 v14: catalog with attribute sets (EAV) and all Magento product types, cart, checkout and order processing, invoices (ZUGFeRD/XRechnung, Swiss QR bill), payment providers (PayPal, Stripe), multi-store, Meilisearch product search, REST API and webhooks"
+2026-12-20T22:43:46Z,grommasdietz/kirby-button-send,1.0.0,Grommas Dietz,A button that sends a page by mail
+2026-12-20T23:00:09Z,arsam/laravel,v1.0.0,,Official modern Laravel SDK for the Arsam M2M Fintech & Identity Verification API (v1).
+2026-12-20T23:02:35Z,tamga/excel,v0.1.0,,"Fast, streaming, dependency-free XLSX writer for PHP with a typed, schema-first export API."
+2026-12-20T23:08:20Z,marekskopal/typo3-gallery,v1.0.0,Marek Skopal,Gallery - Photo albums with a dependency-free lightbox for TYPO3 CMS

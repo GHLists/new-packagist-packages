@@ -15,17 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 22:19 UTC
+## Latest list — 2026-12-20 23:22 UTC
 
-New packages created between 2026-12-20 21:22 UTC and 2026-12-20 22:19 UTC.
+New packages created between 2026-12-20 22:19 UTC and 2026-12-20 23:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T22-19-49-1083Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T23-22-02-628329Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 21:34:07 | [konkretny/yesframework](https://www.nuget.org/packages/konkretny%2Fyesframework) | 4.0.0 | Marcin Romanowicz | it's very, very simple PHP framework. |
-| 2026-12-20 21:55:15 | [tamga/tamga](https://www.nuget.org/packages/tamga%2Ftamga) | v0.1.0 |  | Fast, streaming, dependency-free XLSX writer for PHP with a typed, schema-first… |
-| 2026-12-20 22:03:40 | [dlbb/user-list-status](https://www.nuget.org/packages/dlbb%2Fuser-list-status) | v1.0.0 |  | Adds sortable Last Seen and Confirmed columns to the Flarum admin user list. |
+| 2026-12-20 22:35:39 | [wapplersystems/commerce](https://www.nuget.org/packages/wapplersystems%2Fcommerce) | 14.0.1 | Sven Wappler | E-commerce for TYPO3 v14: catalog with attribute sets (EAV) and all Magento pro… |
+| 2026-12-20 22:43:46 | [grommasdietz/kirby-button-send](https://www.nuget.org/packages/grommasdietz%2Fkirby-button-send) | 1.0.0 | Grommas Dietz | A button that sends a page by mail |
+| 2026-12-20 23:00:09 | [arsam/laravel](https://www.nuget.org/packages/arsam%2Flaravel) | v1.0.0 |  | Official modern Laravel SDK for the Arsam M2M Fintech & Identity Verification A… |
+| 2026-12-20 23:02:35 | [tamga/excel](https://www.nuget.org/packages/tamga%2Fexcel) | v0.1.0 |  | Fast, streaming, dependency-free XLSX writer for PHP with a typed, schema-first… |
+| 2026-12-20 23:08:20 | [marekskopal/typo3-gallery](https://www.nuget.org/packages/marekskopal%2Ftypo3-gallery) | v1.0.0 | Marek Skopal | Gallery - Photo albums with a dependency-free lightbox for TYPO3 CMS |
 
 ## Data source
 
