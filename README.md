@@ -15,16 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 08:21 UTC
+## Latest list — 2026-12-20 09:19 UTC
 
-New packages created between 2026-12-20 07:22 UTC and 2026-12-20 08:21 UTC.
+New packages created between 2026-12-20 08:21 UTC and 2026-12-20 09:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T08-21-27-442759Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T09-19-33-127813Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 07:45:33 | [oikaze/oikaze](https://www.nuget.org/packages/oikaze%2Foikaze) | v1.0.0 | Oikaze Project | Oikaze — a Yii2-like PHP framework with PSR compliance, Tailwind, middleware, a… |
-| 2026-12-20 07:57:41 | [eii/laravel-document-vault](https://www.nuget.org/packages/eii%2Flaravel-document-vault) | v1.1.0 |  | Secure document archiving, immutable revisions, encryption and share links for… |
+| 2026-12-20 08:22:32 | [vnrlabs/platform-contracts](https://www.nuget.org/packages/vnrlabs%2Fplatform-contracts) | v1.0.0 |  | Framework-neutral contracts for the Beehive platform. |
+| 2026-12-20 08:48:03 | [se7enxweb/ibexa-xmltext-fieldtype](https://www.nuget.org/packages/se7enxweb%2Fibexa-xmltext-fieldtype) | 3.0.0.1 | Netgen; eZ dev-team & eZ Comm… | XmlText field type implementation for Ibexa OSS |
+| 2026-12-20 08:49:12 | [adachsoft/workflow-step-uhc](https://www.nuget.org/packages/adachsoft%2Fworkflow-step-uhc) | v0.1.0 | Arkadiusz Adach | UHC deployment workflow steps for PHP applications. |
+| 2026-12-20 09:03:09 | [skolaria/laravel-permission-kit](https://www.nuget.org/packages/skolaria%2Flaravel-permission-kit) | v0.1.0 |  | Generate, sync and enforce Spatie permissions by scanning controller methods. |
 
 ## Data source
 
