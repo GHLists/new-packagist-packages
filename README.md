@@ -15,41 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 11:20 UTC
+## Latest list — 2026-12-20 12:23 UTC
 
-New packages created between 2026-12-20 10:19 UTC and 2026-12-20 11:20 UTC.
+New packages created between 2026-12-20 11:20 UTC and 2026-12-20 12:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T11-20-10-063961Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T12-23-12-555028Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 10:21:22 | [surfacephp/crash-reporting](https://www.nuget.org/packages/surfacephp%2Fcrash-reporting) | v0.1.0 |  | Opt-in Sentry reporting on Android and iOS for native crashes and handled PHP e… |
-| 2026-12-20 10:21:22 | [surfacephp/deep-links](https://www.nuget.org/packages/surfacephp%2Fdeep-links) | v0.1.0 |  | Receive mobile and desktop links and validate OAuth callbacks |
-| 2026-12-20 10:21:22 | [surfacephp/document-scanner](https://www.nuget.org/packages/surfacephp%2Fdocument-scanner) | v0.1.0 |  | Document scanning with optional OCR via Android ML Kit and iOS VisionKit |
-| 2026-12-20 10:21:22 | [surfacephp/firebase](https://www.nuget.org/packages/surfacephp%2Ffirebase) | v0.1.0 |  | Firebase Cloud Messaging for SurfacePHP on Android and iOS |
-| 2026-12-20 10:21:25 | [surfacephp/geofencing](https://www.nuget.org/packages/surfacephp%2Fgeofencing) | v0.1.0 |  | Region entry and exit events via Google Play Services and Core Location |
-| 2026-12-20 10:21:25 | [surfacephp/in-app-purchases](https://www.nuget.org/packages/surfacephp%2Fin-app-purchases) | v0.2.0 |  | StoreKit and Google Play Billing for SurfacePHP |
-| 2026-12-20 10:21:25 | [surfacephp/live-activities](https://www.nuget.org/packages/surfacephp%2Flive-activities) | v0.1.0 |  | ActivityKit progress on iOS and ongoing Android progress notifications |
-| 2026-12-20 10:21:25 | [surfacephp/media-pipeline](https://www.nuget.org/packages/surfacephp%2Fmedia-pipeline) | v0.1.0 |  | Prepare app-private photos and videos for upload with SurfacePHP |
-| 2026-12-20 10:21:27 | [surfacephp/media-player](https://www.nuget.org/packages/surfacephp%2Fmedia-player) | v0.1.0 |  | Streaming audio and video for SurfacePHP on mobile and desktop |
-| 2026-12-20 10:21:27 | [surfacephp/offline-sync](https://www.nuget.org/packages/surfacephp%2Foffline-sync) | v0.2.0 |  | Persistent offline records and incremental synchronization for SurfacePHP |
-| 2026-12-20 10:21:27 | [surfacephp/passkeys](https://www.nuget.org/packages/surfacephp%2Fpasskeys) | v0.1.0 |  | Passkeys via Android Credential Manager and Apple AuthenticationServices |
-| 2026-12-20 10:21:27 | [surfacephp/share-target](https://www.nuget.org/packages/surfacephp%2Fshare-target) | v0.1.0 |  | Receive Android shares and iOS Share Extension imports |
-| 2026-12-20 10:21:29 | [surfacephp/social-auth](https://www.nuget.org/packages/surfacephp%2Fsocial-auth) | v0.1.0 |  | Google sign-in on Android and Sign in with Apple on iOS for SurfacePHP |
-| 2026-12-20 10:21:29 | [surfacephp/sqlite](https://www.nuget.org/packages/surfacephp%2Fsqlite) | v0.1.0 |  | Transactional SQLite document collections for mobile and desktop |
-| 2026-12-20 10:21:29 | [surfacephp/stripe](https://www.nuget.org/packages/surfacephp%2Fstripe) | v0.1.0 |  | Stripe PaymentSheet, Google Pay and Apple Pay for SurfacePHP |
-| 2026-12-20 10:21:29 | [surfacephp/widgets](https://www.nuget.org/packages/surfacephp%2Fwidgets) | v0.1.0 |  | Home screen text widgets for Android and iOS |
-| 2026-12-20 10:22:42 | [mimmi20/filter-iterator](https://www.nuget.org/packages/mimmi20%2Ffilter-iterator) | 1.0.0 | Thomas Müller; Contributors | Provides a filter iterator to filter files by extension |
-| 2026-12-20 10:24:45 | [pixelperfectat/sylius-discount-lines](https://www.nuget.org/packages/pixelperfectat%2Fsylius-discount-lines) | v0.1.0 |  | One line per discount in the Sylius cart and checkout totals |
-| 2026-12-20 10:33:19 | [vnrlabs/platform-foundation](https://www.nuget.org/packages/vnrlabs%2Fplatform-foundation) | v1.0.0 |  | Shared Laravel foundation for Beehive packages. |
-| 2026-12-20 10:33:23 | [laulamanapps/receipt-printer-cloudprnt-laravel](https://www.nuget.org/packages/laulamanapps%2Freceipt-printer-cloudprnt-laravel) | v1.0.0 | Laurens Laman | Laravel package for the laulamanapps/receipt-printer-cloudprnt Star CloudPRNT s… |
-| 2026-12-20 10:41:59 | [vnrlabs/platform-hook-contracts](https://www.nuget.org/packages/vnrlabs%2Fplatform-hook-contracts) | v1.0.0 |  | Framework-neutral lifecycle hook contracts for Beehive packages. |
-| 2026-12-20 10:48:04 | [vnrlabs/platform-audit-database](https://www.nuget.org/packages/vnrlabs%2Fplatform-audit-database) | v1.0.0 |  | Laravel database storage and inspection for Beehive audit entries. |
-| 2026-12-20 10:51:43 | [horat1us/yii2-queue-dispatcher](https://www.nuget.org/packages/horat1us%2Fyii2-queue-dispatcher) | 1.0.0 | horat1us | Dispatch Yii2 queue jobs after a database transaction commits |
-| 2026-12-20 10:52:21 | [calmfox/neos-ip-blocklist-package](https://www.nuget.org/packages/calmfox%2Fneos-ip-blocklist-package) | v1.0.1 | Calmfox | An IP blocklist for Neos CMS: addresses and networks blocked by hand in the bac… |
-| 2026-12-20 10:53:48 | [apreezofficial/pillow-php](https://www.nuget.org/packages/apreezofficial%2Fpillow-php) | v1.1.0 |  | Authenticated encryption and image steganography for PHP |
-| 2026-12-20 10:59:45 | [vnrlabs/platform-audit-laravel](https://www.nuget.org/packages/vnrlabs%2Fplatform-audit-laravel) | v1.0.0 |  | Opt-in Laravel entity change auditing for Beehive. |
-| 2026-12-20 11:11:32 | [adachsoft/workflow-worker-contract-tests](https://www.nuget.org/packages/adachsoft%2Fworkflow-worker-contract-tests) | v0.1.0 | Arkadiusz Adach | Reusable PHPUnit contract tests for workflow worker implementations |
+| 2026-12-20 11:31:56 | [survos/voicestudio-php](https://www.nuget.org/packages/survos%2Fvoicestudio-php) | 2.47.38 |  | PSR-18 client for the native VoiceStudio API, portable personas, synthesis and… |
+| 2026-12-20 11:32:10 | [survos/voicestudio-bundle](https://www.nuget.org/packages/survos%2Fvoicestudio-bundle) | 2.47.36 |  | Symfony connections and HTTP caching for the VoiceStudio client |
+| 2026-12-20 11:43:35 | [paymos/fakerphp-paymos](https://www.nuget.org/packages/paymos%2Ffakerphp-paymos) | v1.0.0 | Paymos Labs | FakerPHP provider generating structurally valid test fixtures, signed webhook e… |
+| 2026-12-20 11:46:06 | [pierotto/phpunit-deprecation-filter](https://www.nuget.org/packages/pierotto%2Fphpunit-deprecation-filter) | 1.0.0 | Petr Gala | PHPUnit deprecation filter: fail on deprecated calls in your own code, ignore t… |
+| 2026-12-20 12:12:49 | [suri4uall/indic-pii-guard](https://www.nuget.org/packages/suri4uall%2Findic-pii-guard) | v0.1.0 | Suresh Grandhi | Mask Indian PII (Aadhaar, PAN, GSTIN, UPI, phone, ABHA, UAN...) before prompts… |
+| 2026-12-20 12:17:12 | [marktopper/dots-icons](https://www.nuget.org/packages/marktopper%2Fdots-icons) | v0.2.0 |  | Static Dots Icons for PHP and Laravel Blade |
 
 ## Data source
 

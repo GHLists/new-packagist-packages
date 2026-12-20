@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-20T11:31:56Z,survos/voicestudio-php,2.47.38,,"PSR-18 client for the native VoiceStudio API, portable personas, synthesis and transcription"
+2026-12-20T11:32:10Z,survos/voicestudio-bundle,2.47.36,,Symfony connections and HTTP caching for the VoiceStudio client
+2026-12-20T11:43:35Z,paymos/fakerphp-paymos,v1.0.0,Paymos Labs,"FakerPHP provider generating structurally valid test fixtures, signed webhook envelopes, IDs, amounts, and API payloads for Paymos"
+2026-12-20T11:46:06Z,pierotto/phpunit-deprecation-filter,1.0.0,Petr Gala,"PHPUnit deprecation filter: fail on deprecated calls in your own code, ignore those inside third-party packages."
+2026-12-20T12:12:49Z,suri4uall/indic-pii-guard,v0.1.0,Suresh Grandhi,"Mask Indian PII (Aadhaar, PAN, GSTIN, UPI, phone, ABHA, UAN...) before prompts reach an LLM, and restore it after. Checksum-validated, offline, with Laravel support."
+2026-12-20T12:17:12Z,marktopper/dots-icons,v0.2.0,,Static Dots Icons for PHP and Laravel Blade
