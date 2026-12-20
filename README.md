@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 05:21 UTC
+## Latest list — 2026-12-20 07:22 UTC
 
-New packages created between 2026-12-20 04:21 UTC and 2026-12-20 05:21 UTC.
+New packages created between 2026-12-20 06:20 UTC and 2026-12-20 07:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T05-21-24-417108Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T07-22-04-200682Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 04:38:50 | [nettoweb/laravel-cms](https://www.nuget.org/packages/nettoweb%2Flaravel-cms) | v2.8.7 | Alexander Sidorenkov | 🌟 nettoweb: content management system for Laravel-based project |
-| 2026-12-20 04:40:39 | [monkeyscloud/monkeyslegion-runtime](https://www.nuget.org/packages/monkeyscloud%2Fmonkeyslegion-runtime) | 0.1.0 |  | Standalone PSR-15 worker adapters for FrankenPHP and RoadRunner. |
+| 2026-12-20 06:42:45 | [podvoyskiy/notifier](https://www.nuget.org/packages/podvoyskiy%2Fnotifier) | v0.1.0 | podvoyskiy | simple library for sending alerts via telegram / bark |
+| 2026-12-20 07:03:12 | [monkeyscloud/monkeyslegion-webauthn](https://www.nuget.org/packages/monkeyscloud%2Fmonkeyslegion-webauthn) | 1.0.0 | MonkeysCloud | Full WebAuthn/FIDO2 authentication — registration, assertion, CBOR decoding, an… |
 
 ## Data source
 

@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-20T06:42:45Z,podvoyskiy/notifier,v0.1.0,podvoyskiy,simple library for sending alerts via telegram / bark
+2026-12-20T07:03:12Z,monkeyscloud/monkeyslegion-webauthn,1.0.0,MonkeysCloud,"Full WebAuthn/FIDO2 authentication — registration, assertion, CBOR decoding, and attestation verification for MonkeysLegion."
