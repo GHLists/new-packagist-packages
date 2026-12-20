@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 02:22 UTC
+## Latest list — 2026-12-20 03:21 UTC
 
-New packages created between 2026-12-20 01:19 UTC and 2026-12-20 02:22 UTC.
+New packages created between 2026-12-20 02:22 UTC and 2026-12-20 03:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T02-22-06-68391Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T03-21-39-743329Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 01:46:33 | [filmstills/filmstills-php](https://www.nuget.org/packages/filmstills%2Ffilmstills-php) | v0.1.0 | filmstills | Official PHP and Laravel client for the filmstills API: search real film stills… |
-| 2026-12-20 02:02:10 | [uams-web/aether-wordpress-migration-redirects](https://www.nuget.org/packages/uams-web%2Faether-wordpress-migration-redirects) | v0.1.0 | UAMS Web Services; Josh Daugh… | Generate redirects from WordPress URLs while a site migrates to Statamic. |
+| 2026-12-20 03:09:21 | [paymos/omnipay-paymos](https://www.nuget.org/packages/paymos%2Fomnipay-paymos) | v1.0.0 | Alex Volkov | Paymos driver for the Omnipay PHP payment processing library |
 
 ## Data source
 

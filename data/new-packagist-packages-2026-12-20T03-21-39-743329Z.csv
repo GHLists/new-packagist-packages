@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-20T03:09:21Z,paymos/omnipay-paymos,v1.0.0,Alex Volkov,Paymos driver for the Omnipay PHP payment processing library
