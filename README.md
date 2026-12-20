@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 19:48 UTC
+## Latest list — 2026-12-20 20:50 UTC
 
-New packages created between 2026-12-20 18:21 UTC and 2026-12-20 19:48 UTC.
+New packages created between 2026-12-20 19:48 UTC and 2026-12-20 20:50 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T19-48-02-447088Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T20-50-39-102803Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 18:30:54 | [yampdf/yampdf](https://www.nuget.org/packages/yampdf%2Fyampdf) | 0.13.1 |  | YamPdf PHP binding distributed from the YamPdf monorepo root. |
-| 2026-12-20 18:33:07 | [sabbirahmed/company-chat](https://www.nuget.org/packages/sabbirahmed%2Fcompany-chat) | v1.0.0 | Sabbir Ahmed | Ready-to-use floating company knowledge base chatbot for Laravel |
-| 2026-12-20 19:10:31 | [hogansdesign/logictapcraft-sources](https://www.nuget.org/packages/hogansdesign%2Flogictapcraft-sources) | v0.1.0-beta.2 |  | Tapcraft Sources, for Logic Tapcraft: what other organizations publish, as valu… |
+| 2026-12-20 19:51:15 | [paymos/fusio-adapter-paymos](https://www.nuget.org/packages/paymos%2Ffusio-adapter-paymos) | v1.0.0 | Paymos Labs | Official Paymos crypto payment gateway adapter for Fusio API Management with Me… |
+| 2026-12-20 19:52:50 | [transcriptfetch/neuron-ai](https://www.nuget.org/packages/transcriptfetch%2Fneuron-ai) | v1.0.1 | TranscriptFetch | TranscriptFetch toolkit for Neuron AI: YouTube, TikTok and Instagram transcript… |
+| 2026-12-20 20:07:44 | [vojtechvanek/laravel-ai-idempotent-tools](https://www.nuget.org/packages/vojtechvanek%2Flaravel-ai-idempotent-tools) | v0.1.0 | Vojtěch Vaněk | At-most-once execution for side-effecting laravel/ai agent tools, across queue… |
+| 2026-12-20 20:12:20 | [core45/filament-spatie-media-alt](https://www.nuget.org/packages/core45%2Ffilament-spatie-media-alt) | v1.0.0 | core45 | Alt text editing for images uploaded with Filament's Spatie Media Library plugi… |
 
 ## Data source
 
