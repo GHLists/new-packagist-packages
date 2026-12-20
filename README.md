@@ -15,22 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 00:21 UTC
+## Latest list — 2026-12-20 02:22 UTC
 
-New packages created between 2026-12-19 23:23 UTC and 2026-12-20 00:21 UTC.
+New packages created between 2026-12-20 01:19 UTC and 2026-12-20 02:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T00-21-49-377779Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T02-22-06-68391Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-19 23:28:23 | [dougc/elastic_preview_pane_off](https://www.nuget.org/packages/dougc%2Felastic_preview_pane_off) | v1.0.1 | Doug C | Adds a "Show preview pane" option to Roundcube's Elastic skin, so users can use… |
-| 2026-12-19 23:29:47 | [psr-components/all](https://www.nuget.org/packages/psr-components%2Fall) | 0.11.0 |  | Every psr-components package in one install: PSR implementations for PHP 8.5. |
-| 2026-12-19 23:29:47 | [psr-components/container](https://www.nuget.org/packages/psr-components%2Fcontainer) | 0.11.0 |  | A PSR-11 autowiring container for PHP 8.5 with scopes, native lazy objects, an… |
-| 2026-12-19 23:29:47 | [psr-components/http-handlers](https://www.nuget.org/packages/psr-components%2Fhttp-handlers) | 0.11.0 |  | A PSR-15 middleware pipeline with lazy container-resolved middleware, a respons… |
-| 2026-12-19 23:29:47 | [psr-components/link](https://www.nuget.org/packages/psr-components%2Flink) | 0.11.0 |  | PSR-13 links with an RFC 8288 Link header parser and writer for PHP 8.5. |
-| 2026-12-19 23:32:51 | [karelialabs/statamic-translation-export](https://www.nuget.org/packages/karelialabs%2Fstatamic-translation-export) | v1.0.0 | Karelia Labs | Send Statamic multisite content to a translation agency and bring it back. Expo… |
-| 2026-12-19 23:36:21 | [smilecore/app](https://www.nuget.org/packages/smilecore%2Fapp) | 1.0.0-rc |  | SmileCore application starter: CRUD, REST API, queue, and notification examples. |
-| 2026-12-20 00:09:06 | [astrodienst/swisseph3](https://www.nuget.org/packages/astrodienst%2Fswisseph3) | v3.2.0 | Astrodienst AG | PHP extension for the Swiss Ephemeris 3 C library of Astrodienst: planets, hous… |
+| 2026-12-20 01:46:33 | [filmstills/filmstills-php](https://www.nuget.org/packages/filmstills%2Ffilmstills-php) | v0.1.0 | filmstills | Official PHP and Laravel client for the filmstills API: search real film stills… |
+| 2026-12-20 02:02:10 | [uams-web/aether-wordpress-migration-redirects](https://www.nuget.org/packages/uams-web%2Faether-wordpress-migration-redirects) | v0.1.0 | UAMS Web Services; Josh Daugh… | Generate redirects from WordPress URLs while a site migrates to Statamic. |
 
 ## Data source
 
