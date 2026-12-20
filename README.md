@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 03:21 UTC
+## Latest list — 2026-12-20 05:21 UTC
 
-New packages created between 2026-12-20 02:22 UTC and 2026-12-20 03:21 UTC.
+New packages created between 2026-12-20 04:21 UTC and 2026-12-20 05:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T03-21-39-743329Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T05-21-24-417108Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 03:09:21 | [paymos/omnipay-paymos](https://www.nuget.org/packages/paymos%2Fomnipay-paymos) | v1.0.0 | Alex Volkov | Paymos driver for the Omnipay PHP payment processing library |
+| 2026-12-20 04:38:50 | [nettoweb/laravel-cms](https://www.nuget.org/packages/nettoweb%2Flaravel-cms) | v2.8.7 | Alexander Sidorenkov | 🌟 nettoweb: content management system for Laravel-based project |
+| 2026-12-20 04:40:39 | [monkeyscloud/monkeyslegion-runtime](https://www.nuget.org/packages/monkeyscloud%2Fmonkeyslegion-runtime) | 0.1.0 |  | Standalone PSR-15 worker adapters for FrankenPHP and RoadRunner. |
 
 ## Data source
 
