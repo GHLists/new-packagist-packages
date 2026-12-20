@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-20T13:34:11Z,paymos/flight-paymos,v1.0.0,Paymos Labs,"FlightPHP v3 plugin for Paymos Merchant API v1 payments, payouts, and fail-closed HMAC-SHA256 webhook middleware"
+2026-12-20T13:40:59Z,adachsoft/workflow-worker,v0.1.0,Arkadiusz Adach,A manually advanced local worker pool for workflow runs.
+2026-12-20T14:08:53Z,survos/render-php,2.47.40,,"PSR-18 client for Render speech and scene requests, status and completion notifications"
+2026-12-20T14:08:54Z,survos/render-bundle,2.47.40,,Symfony configuration and Messenger notifications for Render
+2026-12-20T14:10:34Z,resumesats/proofrehearse,v1.0.0,,A WordPress shortcode for practicing concise STAR interview answers.

@@ -15,19 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 13:22 UTC
+## Latest list — 2026-12-20 14:19 UTC
 
-New packages created between 2026-12-20 12:23 UTC and 2026-12-20 13:22 UTC.
+New packages created between 2026-12-20 13:22 UTC and 2026-12-20 14:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T13-22-40-460866Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-20T14-19-12-55012Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 12:30:52 | [gondas33/evita-amenzi-php](https://www.nuget.org/packages/gondas33%2Fevita-amenzi-php) | v1.0.0 | Evita Amenzi | PHP client for the Evita Amenzi API: Romanian vehicle data by plate number (VIN… |
-| 2026-12-20 12:36:16 | [clesson-de/silverstripe-data-retention](https://www.nuget.org/packages/clesson-de%2Fsilverstripe-data-retention) | 0.1.0 | Kai Feldmaier | Delete Silverstripe CMS records automatically once their retention period has e… |
-| 2026-12-20 12:45:47 | [agencetwogether/datepicker-inline](https://www.nuget.org/packages/agencetwogether%2Fdatepicker-inline) | v1.0.0 | Agence Twogether | Inline date, time and date-time picker field for Filament forms. |
-| 2026-12-20 12:48:28 | [machinjiri/airtel-service](https://www.nuget.org/packages/machinjiri%2Fairtel-service) | v1.0.0 | Precious Lyson; Mlangeni Group | Airtel Service Library for Machinjiri Framework. |
-| 2026-12-20 13:16:53 | [survos/image-analysis](https://www.nuget.org/packages/survos%2Fimage-analysis) | 2.47.39 |  | OpenCV image measurements, classification, QR and ArUco geometry, straightening… |
+| 2026-12-20 13:34:11 | [paymos/flight-paymos](https://www.nuget.org/packages/paymos%2Fflight-paymos) | v1.0.0 | Paymos Labs | FlightPHP v3 plugin for Paymos Merchant API v1 payments, payouts, and fail-clos… |
+| 2026-12-20 13:40:59 | [adachsoft/workflow-worker](https://www.nuget.org/packages/adachsoft%2Fworkflow-worker) | v0.1.0 | Arkadiusz Adach | A manually advanced local worker pool for workflow runs. |
+| 2026-12-20 14:08:53 | [survos/render-php](https://www.nuget.org/packages/survos%2Frender-php) | 2.47.40 |  | PSR-18 client for Render speech and scene requests, status and completion notif… |
+| 2026-12-20 14:08:54 | [survos/render-bundle](https://www.nuget.org/packages/survos%2Frender-bundle) | 2.47.40 |  | Symfony configuration and Messenger notifications for Render |
+| 2026-12-20 14:10:34 | [resumesats/proofrehearse](https://www.nuget.org/packages/resumesats%2Fproofrehearse) | v1.0.0 |  | A WordPress shortcode for practicing concise STAR interview answers. |
 
 ## Data source
 
