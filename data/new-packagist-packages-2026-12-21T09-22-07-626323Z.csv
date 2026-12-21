@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-21T08:29:53Z,sho-sho-cloud/module-cloudflare-apo,v0.3.0,,Cloudflare Workers edge page cache for Magento 2 with customer-group vary buckets
+2026-12-21T08:41:50Z,alibabacloud/promotion,1.8.2354,Alibaba Cloud SDK,Alibaba Cloud Promotion SDK for PHP
+2026-12-21T08:56:03Z,webflare/shopware-demo-fixtures,1.0.0,Webflare,"Deterministic demo products, categories, media and CMS layouts for Shopware 6.7."

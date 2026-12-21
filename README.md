@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 08:21 UTC
+## Latest list — 2026-12-21 09:22 UTC
 
-New packages created between 2026-12-21 07:20 UTC and 2026-12-21 08:21 UTC.
+New packages created between 2026-12-21 08:21 UTC and 2026-12-21 09:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T08-21-08-536894Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T09-22-07-626323Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 07:25:58 | [tobento/service-cart](https://www.nuget.org/packages/tobento%2Fservice-cart) | 2.0 | Tobias Strub | Cart service for PHP applications. |
-| 2026-12-21 07:56:15 | [poyeshsoftware/tabular-import](https://www.nuget.org/packages/poyeshsoftware%2Ftabular-import) | v0.2.0 |  | Stream CSV and TSV files in PHP. Rename headers, select output columns and rout… |
-| 2026-12-21 08:01:48 | [poyeshsoftware/tabular-totals](https://www.nuget.org/packages/poyeshsoftware%2Ftabular-totals) | v0.2.0 |  | Group PHP iterables by one or more fields. Compute sums, counts, ranges, subtot… |
-| 2026-12-21 08:11:36 | [kalel1500/laravel-rich-text](https://www.nuget.org/packages/kalel1500%2Flaravel-rich-text) | v0.1.0-beta.0 | Adrian Canals Csefko | Profile-based rich text HTML sanitization, blank-content validation, and safe B… |
+| 2026-12-21 08:29:53 | [sho-sho-cloud/module-cloudflare-apo](https://www.nuget.org/packages/sho-sho-cloud%2Fmodule-cloudflare-apo) | v0.3.0 |  | Cloudflare Workers edge page cache for Magento 2 with customer-group vary bucke… |
+| 2026-12-21 08:41:50 | [alibabacloud/promotion](https://www.nuget.org/packages/alibabacloud%2Fpromotion) | 1.8.2354 | Alibaba Cloud SDK | Alibaba Cloud Promotion SDK for PHP |
+| 2026-12-21 08:56:03 | [webflare/shopware-demo-fixtures](https://www.nuget.org/packages/webflare%2Fshopware-demo-fixtures) | 1.0.0 | Webflare | Deterministic demo products, categories, media and CMS layouts for Shopware 6.7. |
 
 ## Data source
 
