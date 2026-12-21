@@ -15,24 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 17:23 UTC
+## Latest list — 2026-12-21 18:20 UTC
 
-New packages created between 2026-12-21 16:22 UTC and 2026-12-21 17:23 UTC.
+New packages created between 2026-12-21 17:23 UTC and 2026-12-21 18:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T17-23-27-803701Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T18-20-08-280067Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 16:25:28 | [vegas/laravel-schedule-spread](https://www.nuget.org/packages/vegas%2Flaravel-schedule-spread) | v1.0.2 | Vegas | Spread Laravel scheduled tasks across stable, per-site time slots without a que… |
-| 2026-12-21 16:25:49 | [adachsoft/uhc-tool](https://www.nuget.org/packages/adachsoft%2Fuhc-tool) | v0.1.0 | Arkadiusz Adach | AI tool (ai-tool-call) for the UHC (Universal Host Controller) API, generated f… |
-| 2026-12-21 16:27:08 | [jaggx/docplan](https://www.nuget.org/packages/jaggx%2Fdocplan) | v1.0.0 |  | Record PHPWord TemplateProcessor operations as JSON and replay them later. |
-| 2026-12-21 16:29:05 | [jovian/venusian-evdev](https://www.nuget.org/packages/jovian%2Fvenusian-evdev) | 0.12.0 | Angel Gonzalez | Linux evdev for Venusian Topside's Input (A VenusianPHP Framework): the machine… |
-| 2026-12-21 16:38:51 | [mishabachkur/laravel-dto](https://www.nuget.org/packages/mishabachkur%2Flaravel-dto) | v1.0.0 | Misha Bachkur | Data transfer objects with generated getters, setters and has-checks for a fixe… |
-| 2026-12-21 16:53:51 | [cloudprint/sdk](https://www.nuget.org/packages/cloudprint%2Fsdk) | v0.1.0 |  | PHP client for CloudPrint remote printing, Developer Platform and Managed Accou… |
-| 2026-12-21 16:58:03 | [rare-earth-digital/laravel-red-alert](https://www.nuget.org/packages/rare-earth-digital%2Flaravel-red-alert) | v0.1.0 | Rare Earth Digital; Ian Evera… | Alerts for Laravel applications and servers. |
-| 2026-12-21 17:08:59 | [adt/codeception-playwright](https://www.nuget.org/packages/adt%2Fcodeception-playwright) | v1.0.0 | Apps Dev Team | Codeception module for browser tests through a Playwright server (codeceptjs Pl… |
-| 2026-12-21 17:09:46 | [mishabachkur/php-cs-fixer-config](https://www.nuget.org/packages/mishabachkur%2Fphp-cs-fixer-config) | v1.0.0 | Misha Bachkur | php-cs-fixer config: tab indentation, aligned arrays, strict and multibyte-safe… |
-| 2026-12-21 17:12:25 | [dashifen/cache](https://www.nuget.org/packages/dashifen%2Fcache) | 1.0.0 | David Dashifen Kees | A very simple cache storing values so that they only need to be calculated once… |
+| 2026-12-21 17:26:09 | [bearsoup/bearsoup-php](https://www.nuget.org/packages/bearsoup%2Fbearsoup-php) | v0.1.0 | Bearsoup | The Bearsoup library for your PHP server: call the API, check webhooks and sign… |
+| 2026-12-21 17:31:53 | [dancasdev/schema-validator](https://www.nuget.org/packages/dancasdev%2Fschema-validator) | v1.0.0 | Daniel Castillo | Declarative schema validator and payload sanitizer for PHP with zero dependenci… |
+| 2026-12-21 17:34:22 | [zhylon/badges-laravel](https://www.nuget.org/packages/zhylon%2Fbadges-laravel) | v1.0.0 | Toby Maxham | Push live values from your Laravel app to Zhylon Badges for your GitHub READMEs. |
+| 2026-12-21 17:40:47 | [sdk-generator/sdk-client](https://www.nuget.org/packages/sdk-generator%2Fsdk-client) | v0.1.0 | David Moreno Falero | A PHP HTTP client with native cURL, independent request and response formats, a… |
+| 2026-12-21 17:47:06 | [skrynya/laravel-backup-restore](https://www.nuget.org/packages/skrynya%2Flaravel-backup-restore) | 2026.12.1 | Serhii Nekhaienko | Streaming archive primitives for Laravel backup and Restore. |
 
 ## Data source
 
