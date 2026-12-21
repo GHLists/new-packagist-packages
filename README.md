@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 04:20 UTC
+## Latest list — 2026-12-21 05:20 UTC
 
-New packages created between 2026-12-21 03:20 UTC and 2026-12-21 04:20 UTC.
+New packages created between 2026-12-21 04:20 UTC and 2026-12-21 05:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T04-20-22-692188Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T05-20-55-730161Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 03:23:01 | [php-io-extensions/spirv-cross](https://www.nuget.org/packages/php-io-extensions%2Fspirv-cross) | 0.12.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of SPIRV-Cross's C API: SPIR-V reflected and cross-compiled to… |
-| 2026-12-21 03:38:54 | [cometapi-dev/neuron-ai-cometapi](https://www.nuget.org/packages/cometapi-dev%2Fneuron-ai-cometapi) | v1.0.0 | CometAPI | CometAPI provider package for Neuron AI (PHP) with Chat Completions and Respons… |
+| 2026-12-21 04:45:21 | [alsbury/laravel-blog](https://www.nuget.org/packages/alsbury%2Flaravel-blog) | v0.1.1 | David Alsbury | A Markdown Blog for Laravel and Inertia React sites, with a dashboard editor an… |
+| 2026-12-21 05:07:23 | [kahvitarjous/kilohinta](https://www.nuget.org/packages/kahvitarjous%2Fkilohinta) | v1.0.0 | Kahvi Tarjous | Price-per-kilo (kilohinta) calculator library: compare grocery offers of differ… |
 
 ## Data source
 
