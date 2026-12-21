@@ -15,19 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 18:20 UTC
+## Latest list — 2026-12-21 19:19 UTC
 
-New packages created between 2026-12-21 17:23 UTC and 2026-12-21 18:20 UTC.
+New packages created between 2026-12-21 18:20 UTC and 2026-12-21 19:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T18-20-08-280067Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T19-19-13-728147Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 17:26:09 | [bearsoup/bearsoup-php](https://www.nuget.org/packages/bearsoup%2Fbearsoup-php) | v0.1.0 | Bearsoup | The Bearsoup library for your PHP server: call the API, check webhooks and sign… |
-| 2026-12-21 17:31:53 | [dancasdev/schema-validator](https://www.nuget.org/packages/dancasdev%2Fschema-validator) | v1.0.0 | Daniel Castillo | Declarative schema validator and payload sanitizer for PHP with zero dependenci… |
-| 2026-12-21 17:34:22 | [zhylon/badges-laravel](https://www.nuget.org/packages/zhylon%2Fbadges-laravel) | v1.0.0 | Toby Maxham | Push live values from your Laravel app to Zhylon Badges for your GitHub READMEs. |
-| 2026-12-21 17:40:47 | [sdk-generator/sdk-client](https://www.nuget.org/packages/sdk-generator%2Fsdk-client) | v0.1.0 | David Moreno Falero | A PHP HTTP client with native cURL, independent request and response formats, a… |
-| 2026-12-21 17:47:06 | [skrynya/laravel-backup-restore](https://www.nuget.org/packages/skrynya%2Flaravel-backup-restore) | 2026.12.1 | Serhii Nekhaienko | Streaming archive primitives for Laravel backup and Restore. |
+| 2026-12-21 18:25:37 | [neocommerce-dev/sw-theme-neocommerce](https://www.nuget.org/packages/neocommerce-dev%2Fsw-theme-neocommerce) | 0.1.0 | NeoCommerce Dev | Minimalist editorial Shopware 6.7 storefront theme with Shopping Experiences bl… |
+| 2026-12-21 18:26:33 | [sirix/mezzio-scheduler](https://www.nuget.org/packages/sirix%2Fmezzio-scheduler) | 0.1.0 | Sirix | Scheduler for Mezzio: runs laminas-cli console commands on a schedule declared… |
+| 2026-12-21 18:27:36 | [jovian/topside-freetype](https://www.nuget.org/packages/jovian%2Ftopside-freetype) | 0.12.0 | Angel Gonzalez | FreeType font loading for Venusian Topside (A VenusianPHP Framework) |
+| 2026-12-21 18:27:56 | [jovian/topside-fontconfig](https://www.nuget.org/packages/jovian%2Ftopside-fontconfig) | 0.12.0 | Angel Gonzalez | Fontconfig system font finder for Venusian Topside (A VenusianPHP Framework) |
+| 2026-12-21 18:50:14 | [jovian/topside-glslang](https://www.nuget.org/packages/jovian%2Ftopside-glslang) | 0.12.0 | Angel Gonzalez | Glslang shader compiler for Venusian Topside (A VenusianPHP Framework) |
+| 2026-12-21 18:55:38 | [ganda/page-builder](https://www.nuget.org/packages/ganda%2Fpage-builder) | v0.1.0 |  | Ganda Page Builder, a structured page editor for Filament |
+| 2026-12-21 18:55:57 | [chkltlabs/laravel-plaid](https://www.nuget.org/packages/chkltlabs%2Flaravel-plaid) | v1.0.0 |  | Locally synchronized Plaid accounts, balances, and transactions for Laravel. |
 
 ## Data source
 
