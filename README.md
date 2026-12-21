@@ -15,16 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 21:21 UTC
+## Latest list — 2026-12-21 22:19 UTC
 
-New packages created between 2026-12-21 20:19 UTC and 2026-12-21 21:21 UTC.
+New packages created between 2026-12-21 21:21 UTC and 2026-12-21 22:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T21-21-07-930217Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T22-19-00-66012Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 20:44:10 | [sunnysideup/security-basics](https://www.nuget.org/packages/sunnysideup%2Fsecurity-basics) | 1.0.0 | Nicolaas Thiemen Francken | Sensible security defaults for Silverstripe: password strength, forced SSL, str… |
-| 2026-12-21 21:11:33 | [wilycode/mapper](https://www.nuget.org/packages/wilycode%2Fmapper) | v0.1.0 | Simon Piter | Reusable mapper classes for converting arrays and objects into typed PHP DTOs. |
+| 2026-12-21 21:33:37 | [jovian/topside-spirv-cross](https://www.nuget.org/packages/jovian%2Ftopside-spirv-cross) | 0.12.0 | Angel Gonzalez | SPIRV-Cross shader compiler for Venusian Topside (A VenusianPHP Framework) |
+| 2026-12-21 21:38:37 | [jovian/topside-yuv](https://www.nuget.org/packages/jovian%2Ftopside-yuv) | 0.12.0 | Angel Gonzalez | libyuv pixel format conversion for Venusian Topside (A VenusianPHP Framework) |
+| 2026-12-21 22:14:19 | [pushinbr/pam-leaf](https://www.nuget.org/packages/pushinbr%2Fpam-leaf) | v0.1.0 |  | Leaf PHP bridge for the PAM runtime. |
 
 ## Data source
 
