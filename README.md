@@ -15,17 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 01:20 UTC
+## Latest list — 2026-12-21 02:20 UTC
 
-New packages created between 2026-12-21 00:19 UTC and 2026-12-21 01:20 UTC.
+New packages created between 2026-12-21 01:20 UTC and 2026-12-21 02:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T01-20-07-363185Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T02-20-54-601607Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 01:05:13 | [webso-online/arca-sdk](https://www.nuget.org/packages/webso-online%2Farca-sdk) | v0.1.1 | Webso | SDK PHP para la integración con los servicios web de ARCA (Argentina). |
-| 2026-12-21 01:08:04 | [dougc/nightride](https://www.nuget.org/packages/dougc%2Fnightride) | v0.5.0 | Doug C | Night Ride: a bolder skin for Roundcube, built on Elastic. Navy folder rail, am… |
-| 2026-12-21 01:10:47 | [b4n1/b4n1-server](https://www.nuget.org/packages/b4n1%2Fb4n1-server) | v0.1.0 | Bani Montoya | b4n1-server SDK for PHP - HTTP client and process control for an application se… |
+| 2026-12-21 01:20:47 | [cyanrock/laravel-horizon-cli](https://www.nuget.org/packages/cyanrock%2Flaravel-horizon-cli) | v1.0.0 | 青石 | k9s-style terminal UI for Laravel Horizon. |
+| 2026-12-21 01:27:04 | [afiqiqmal/malaysia-statutory](https://www.nuget.org/packages/afiqiqmal%2Fmalaysia-statutory) | v1.0.0 | Hafiq | Malaysian payroll contributions in PHP: EPF (KWSP), SOCSO (PERKESO), EIS (SIP),… |
+| 2026-12-21 01:28:10 | [php-io-extensions/pixman](https://www.nuget.org/packages/php-io-extensions%2Fpixman) | 0.12.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixel-manipulati… |
+| 2026-12-21 01:37:18 | [vber/sdk](https://www.nuget.org/packages/vber%2Fsdk) | 0.1.2 | vber.ai | Official PHP SDK for the vber.ai API: chat, embeddings, images, audio, video an… |
+| 2026-12-21 01:44:26 | [php-io-extensions/cairo](https://www.nuget.org/packages/php-io-extensions%2Fcairo) | v0.12.0 | Project Saturn Studios, LLC | 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer) |
+| 2026-12-21 01:47:13 | [afiqiqmal/sentry-pii-redactor](https://www.nuget.org/packages/afiqiqmal%2Fsentry-pii-redactor) | v1.0.0 | Hafiq | Removes personal data and secrets from Sentry events, breadcrumbs, spans, logs… |
+| 2026-12-21 02:11:36 | [afiqiqmal/laravel-signed-failed-jobs](https://www.nuget.org/packages/afiqiqmal%2Flaravel-signed-failed-jobs) | v1.0.0 | Hafiq | Signs Laravel's failed jobs, so a payload planted or changed in the failed_jobs… |
 
 ## Data source
 

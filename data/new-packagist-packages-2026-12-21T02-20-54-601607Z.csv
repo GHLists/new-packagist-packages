@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-21T01:20:47Z,cyanrock/laravel-horizon-cli,v1.0.0,青石,k9s-style terminal UI for Laravel Horizon.
+2026-12-21T01:27:04Z,afiqiqmal/malaysia-statutory,v1.0.0,Hafiq,"Malaysian payroll contributions in PHP: EPF (KWSP), SOCSO (PERKESO), EIS (SIP), HRD Corp levy and PCB/MTD, from the official rate tables."
+2026-12-21T01:28:10Z,php-io-extensions/pixman,0.12.0,"Project Saturn Studios, LLC","1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixel-manipulation library under cairo and the X server"
+2026-12-21T01:37:18Z,vber/sdk,0.1.2,vber.ai,"Official PHP SDK for the vber.ai API: chat, embeddings, images, audio, video and async tasks behind one key."
+2026-12-21T01:44:26Z,php-io-extensions/cairo,v0.12.0,"Project Saturn Studios, LLC",1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer)
+2026-12-21T01:47:13Z,afiqiqmal/sentry-pii-redactor,v1.0.0,Hafiq,"Removes personal data and secrets from Sentry events, breadcrumbs, spans, logs and metrics before PHP sends them: emails, phone and MyKad numbers, cards, tokens, passwords and SQL values."
+2026-12-21T02:11:36Z,afiqiqmal/laravel-signed-failed-jobs,v1.0.0,Hafiq,"Signs Laravel's failed jobs, so a payload planted or changed in the failed_jobs table is never unserialized by queue:retry."
