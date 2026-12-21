@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 09:22 UTC
+## Latest list — 2026-12-21 10:22 UTC
 
-New packages created between 2026-12-21 08:21 UTC and 2026-12-21 09:22 UTC.
+New packages created between 2026-12-21 09:22 UTC and 2026-12-21 10:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T09-22-07-626323Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T10-22-36-367575Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 08:29:53 | [sho-sho-cloud/module-cloudflare-apo](https://www.nuget.org/packages/sho-sho-cloud%2Fmodule-cloudflare-apo) | v0.3.0 |  | Cloudflare Workers edge page cache for Magento 2 with customer-group vary bucke… |
-| 2026-12-21 08:41:50 | [alibabacloud/promotion](https://www.nuget.org/packages/alibabacloud%2Fpromotion) | 1.8.2354 | Alibaba Cloud SDK | Alibaba Cloud Promotion SDK for PHP |
-| 2026-12-21 08:56:03 | [webflare/shopware-demo-fixtures](https://www.nuget.org/packages/webflare%2Fshopware-demo-fixtures) | 1.0.0 | Webflare | Deterministic demo products, categories, media and CMS layouts for Shopware 6.7. |
+| 2026-12-21 09:33:39 | [adachsoft/draftboard](https://www.nuget.org/packages/adachsoft%2Fdraftboard) | v0.1.0 | Arkadiusz Adach | Universal graph model (nodes, edges, icons, attributes) with validation, array… |
+| 2026-12-21 09:40:22 | [grommasdietz/kirby-pagepicker-status](https://www.nuget.org/packages/grommasdietz%2Fkirby-pagepicker-status) | 1.0.1 | Grommas Dietz | Adds a status option to the pagepicker field, which then offers pages of one st… |
+| 2026-12-21 10:05:23 | [keboola/identifier](https://www.nuget.org/packages/keboola%2Fidentifier) | v0.2.0 |  | Immutable offline Keboola Identifier (KID 1.0-draft) parser, validator and buil… |
 
 ## Data source
 

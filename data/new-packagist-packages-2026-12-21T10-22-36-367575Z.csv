@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-21T09:33:39Z,adachsoft/draftboard,v0.1.0,Arkadiusz Adach,"Universal graph model (nodes, edges, icons, attributes) with validation, array mapping and a storage port."
+2026-12-21T09:40:22Z,grommasdietz/kirby-pagepicker-status,1.0.1,Grommas Dietz,"Adds a status option to the pagepicker field, which then offers pages of one status on every level"
+2026-12-21T10:05:23Z,keboola/identifier,v0.2.0,,"Immutable offline Keboola Identifier (KID 1.0-draft) parser, validator and builder"
