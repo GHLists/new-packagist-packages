@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-21T15:22:36Z,e2k/pagination-bundle,7.0.1,Cedrick Oka; Ernest KOUASSI,"Symfony pagination bundle for Doctrine ORM and MongoDB ODM: page number and cursor (keyset) pagination, filters and sort. Fork of coka/pagination-bundle."
+2026-12-21T15:31:23Z,stijnhau/google-auth-bundle,v0.1.3,,"""Sign in with Google"" for Symfony apps: the OAuth2/OpenID Connect round trip, signing in (finding, linking by verified email, or creating the account) and linking a Google account to an account that is already signed in."
+2026-12-21T15:31:42Z,itspirit/pimcore-job-runner-bundle,v1.0.0-rc.1,SP Consult GmbH,"Job Runner for Pimcore Studio: define, start, schedule and monitor background jobs (console commands) with generated input forms, live progress and logs."
+2026-12-21T15:35:16Z,dancasdev/dqb-php,v1.0.0,Daniel Castillo,"Multi-engine Dynamic Query Builder for PHP with automatic minimal JOINs, IN/NOT IN, and partial query composition."
+2026-12-21T15:40:29Z,st-all-one/pkcs12,v0.1.0,St-all-one,"Pure PHP PKCS#12 reader with a fallback for legacy PBE (RC2-40/128, 3DES, 2DES, PBES2) for PHP 8.2+."
+2026-12-21T15:49:03Z,blackcube/webauthn,1.0.0,Philippe Gaultier,Passkeys for Yii3: WebAuthn ceremony options and verification
+2026-12-21T15:59:40Z,datomatic/laravel-artisan-mcp,v1.0.0,,"MCP server to let AI assistants run Artisan commands and read their output, with allow/deny lists and secret redaction."

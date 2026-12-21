@@ -15,24 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 15:19 UTC
+## Latest list — 2026-12-21 16:22 UTC
 
-New packages created between 2026-12-21 14:19 UTC and 2026-12-21 15:19 UTC.
+New packages created between 2026-12-21 15:19 UTC and 2026-12-21 16:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T15-19-41-714006Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T16-22-02-547159Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 14:22:09 | [roeia/arab-dev-kit](https://www.nuget.org/packages/roeia%2Farab-dev-kit) | v1.0.0 | Roeia | Roeia Arab Dev Kit for PHP & Laravel — Saudi/Egyptian/Arab validators, formatte… |
-| 2026-12-21 14:23:24 | [roeia/fake-arabic](https://www.nuget.org/packages/roeia%2Ffake-arabic) | v1.0.0 | Roeia | Seeded, deterministic fake Arabic commerce data for Saudi & Egyptian apps: peop… |
-| 2026-12-21 14:25:27 | [roeia/invoice-kit](https://www.nuget.org/packages/roeia%2Finvoice-kit) | v1.0.0 | Roeia | Roeia Invoice Kit for PHP — unified Saudi ZATCA + Egyptian ETA e-invoicing: inv… |
-| 2026-12-21 14:25:41 | [roeia/arabic-search](https://www.nuget.org/packages/roeia%2Farabic-search) | v1.0.0 | Roeia | Roeia Arabic Search Kit for PHP — Arabic-aware in-memory search that forgives h… |
-| 2026-12-21 14:25:43 | [ganakix/ganakix](https://www.nuget.org/packages/ganakix%2Fganakix) | v0.1.0 | Ganakix | A thin PHP client for the Ganakix astrology API: one method per route. |
-| 2026-12-21 15:01:03 | [onpay/dompdf-go](https://www.nuget.org/packages/onpay%2Fdompdf-go) | v0.1.0 |  | HTML to PDF for PHP and Laravel: the dompdf API and a drop-in replacement for b… |
-| 2026-12-21 15:09:18 | [adachsoft/image-generate-tool](https://www.nuget.org/packages/adachsoft%2Fimage-generate-tool) | v0.1.0 | Arkadiusz Adach | Provider-neutral image_generate AI tool for project-sandboxed image generation. |
-| 2026-12-21 15:09:18 | [skeeks/cms-ai](https://www.nuget.org/packages/skeeks%2Fcms-ai) | 1.0.0 |  | SkeekS AI chat panel for SkeekS CMS sites |
-| 2026-12-21 15:09:24 | [skeeks/cms-ai-service](https://www.nuget.org/packages/skeeks%2Fcms-ai-service) | 1.0.0 |  | SkeekS AI central service |
-| 2026-12-21 15:13:45 | [ombimo/laravel-paygate](https://www.nuget.org/packages/ombimo%2Flaravel-paygate) | v0.1.0 | Bimo Aji Pamungkas |  |
+| 2026-12-21 15:22:36 | [e2k/pagination-bundle](https://www.nuget.org/packages/e2k%2Fpagination-bundle) | 7.0.1 | Cedrick Oka; Ernest KOUASSI | Symfony pagination bundle for Doctrine ORM and MongoDB ODM: page number and cur… |
+| 2026-12-21 15:31:23 | [stijnhau/google-auth-bundle](https://www.nuget.org/packages/stijnhau%2Fgoogle-auth-bundle) | v0.1.3 |  | "Sign in with Google" for Symfony apps: the OAuth2/OpenID Connect round trip, s… |
+| 2026-12-21 15:31:42 | [itspirit/pimcore-job-runner-bundle](https://www.nuget.org/packages/itspirit%2Fpimcore-job-runner-bundle) | v1.0.0-rc.1 | SP Consult GmbH | Job Runner for Pimcore Studio: define, start, schedule and monitor background j… |
+| 2026-12-21 15:35:16 | [dancasdev/dqb-php](https://www.nuget.org/packages/dancasdev%2Fdqb-php) | v1.0.0 | Daniel Castillo | Multi-engine Dynamic Query Builder for PHP with automatic minimal JOINs, IN/NOT… |
+| 2026-12-21 15:40:29 | [st-all-one/pkcs12](https://www.nuget.org/packages/st-all-one%2Fpkcs12) | v0.1.0 | St-all-one | Pure PHP PKCS#12 reader with a fallback for legacy PBE (RC2-40/128, 3DES, 2DES,… |
+| 2026-12-21 15:49:03 | [blackcube/webauthn](https://www.nuget.org/packages/blackcube%2Fwebauthn) | 1.0.0 | Philippe Gaultier | Passkeys for Yii3: WebAuthn ceremony options and verification |
+| 2026-12-21 15:59:40 | [datomatic/laravel-artisan-mcp](https://www.nuget.org/packages/datomatic%2Flaravel-artisan-mcp) | v1.0.0 |  | MCP server to let AI assistants run Artisan commands and read their output, wit… |
 
 ## Data source
 
