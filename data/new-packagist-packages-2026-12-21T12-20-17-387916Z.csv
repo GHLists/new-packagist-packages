@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-21T11:43:02Z,ezai/laravel,v0.1.0,,"EZ AI support desk for Laravel platforms: start support chats for your signed-in users and let the AI read your own reports, for that user's account only. Or give your own tenants an inbox for Facebook, Instagram, WhatsApp and website chat inside your panel."
+2026-12-21T11:43:36Z,rhosono/dart-sass-compiler,1.0.0,Ryusei Hosono,Decorates Shopware's ScssPhpCompiler with a standalone native Dart Sass binary and falls back to ScssPhpCompiler.
+2026-12-21T11:43:37Z,rhosono/parallel-theme-compile,1.0.0,Ryusei Hosono,Decorates Shopware's theme:compile command with --parallel and --workers to compile themes concurrently across sales channels sharing the same theme.
+2026-12-21T11:50:56Z,qorkv/qorkv-php,v1.7.1,QorKV Contributors,"Zero-dependency PHP 8.3+ client & framework adapters (Raw PHP, Laravel, Symfony, PSR-16, CodeIgniter 4, WordPress) for QorKV."
+2026-12-21T11:51:57Z,slpxxv/cosmos-framework,v0.1.0,,"Cosmos core: module system, themes, JSON layouts, admin area, settings, users and ACL on Laravel."
+2026-12-21T11:52:37Z,slpxxv/cosmos,v0.1.0,,"Skeleton of a Cosmos application: modular Laravel with themes, JSON layouts and an admin area."
+2026-12-21T12:08:27Z,toolcms/toolcms-project,v1.0.0,Jason,TOOLCMS 内容管理系统初始工程骨架（基于 webman）

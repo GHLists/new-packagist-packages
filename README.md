@@ -15,20 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 11:21 UTC
+## Latest list — 2026-12-21 12:20 UTC
 
-New packages created between 2026-12-21 10:22 UTC and 2026-12-21 11:21 UTC.
+New packages created between 2026-12-21 11:21 UTC and 2026-12-21 12:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T11-21-13-436066Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T12-20-17-387916Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 10:24:01 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.102.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-21 10:30:24 | [adachsoft/draftboard-json](https://www.nuget.org/packages/adachsoft%2Fdraftboard-json) | v0.1.0 | Arkadiusz Adach | JSON file storage for adachsoft/draftboard graphs: one file per graph. |
-| 2026-12-21 10:36:09 | [wizardinosds/eu-driving-time](https://www.nuget.org/packages/wizardinosds%2Feu-driving-time) | v0.1.0 | WZD DEV SOLUTIONS SRL | EU 561/2006 truck driving-time simulator: ETA and ETD with breaks, daily and we… |
-| 2026-12-21 11:03:41 | [taketool/skilledmigration](https://www.nuget.org/packages/taketool%2Fskilledmigration) | 0.8.0 | Martin Keller | Console commands that import legacy-site content and bootstrap new tenant sites… |
-| 2026-12-21 11:10:08 | [boyfromhell/gametracker-api](https://www.nuget.org/packages/boyfromhell%2Fgametracker-api) | v1.0.0 |  | PHP client for the GameTracker.ro API: game servers with their map, players, ra… |
-| 2026-12-21 11:19:15 | [xbot-apps/guidelines](https://www.nuget.org/packages/xbot-apps%2Fguidelines) | v0.1.0 |  | Shared AI coding guidelines for Laravel Boost, published across xbot-apps Larav… |
+| 2026-12-21 11:43:02 | [ezai/laravel](https://www.nuget.org/packages/ezai%2Flaravel) | v0.1.0 |  | EZ AI support desk for Laravel platforms: start support chats for your signed-i… |
+| 2026-12-21 11:43:36 | [rhosono/dart-sass-compiler](https://www.nuget.org/packages/rhosono%2Fdart-sass-compiler) | 1.0.0 | Ryusei Hosono | Decorates Shopware's ScssPhpCompiler with a standalone native Dart Sass binary… |
+| 2026-12-21 11:43:37 | [rhosono/parallel-theme-compile](https://www.nuget.org/packages/rhosono%2Fparallel-theme-compile) | 1.0.0 | Ryusei Hosono | Decorates Shopware's theme:compile command with --parallel and --workers to com… |
+| 2026-12-21 11:50:56 | [qorkv/qorkv-php](https://www.nuget.org/packages/qorkv%2Fqorkv-php) | v1.7.1 | QorKV Contributors | Zero-dependency PHP 8.3+ client & framework adapters (Raw PHP, Laravel, Symfony… |
+| 2026-12-21 11:51:57 | [slpxxv/cosmos-framework](https://www.nuget.org/packages/slpxxv%2Fcosmos-framework) | v0.1.0 |  | Cosmos core: module system, themes, JSON layouts, admin area, settings, users a… |
+| 2026-12-21 11:52:37 | [slpxxv/cosmos](https://www.nuget.org/packages/slpxxv%2Fcosmos) | v0.1.0 |  | Skeleton of a Cosmos application: modular Laravel with themes, JSON layouts and… |
+| 2026-12-21 12:08:27 | [toolcms/toolcms-project](https://www.nuget.org/packages/toolcms%2Ftoolcms-project) | v1.0.0 | Jason | TOOLCMS 内容管理系统初始工程骨架（基于 webman） |
 
 ## Data source
 
