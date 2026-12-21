@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-21T10:24:01Z,nubos/starterkit,v1.102.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-21T10:30:24Z,adachsoft/draftboard-json,v0.1.0,Arkadiusz Adach,JSON file storage for adachsoft/draftboard graphs: one file per graph.
+2026-12-21T10:36:09Z,wizardinosds/eu-driving-time,v0.1.0,WZD DEV SOLUTIONS SRL,"EU 561/2006 truck driving-time simulator: ETA and ETD with breaks, daily and weekly rests, crew mode and driving bans."
+2026-12-21T11:03:41Z,taketool/skilledmigration,0.8.0,Martin Keller,"Console commands that import legacy-site content and bootstrap new tenant sites into TYPO3 via DataHandler, driven by the html2typo3 and newTenant Claude Code skills bundled in Resources/Skills"
+2026-12-21T11:10:08Z,boyfromhell/gametracker-api,v1.0.0,,"PHP client for the GameTracker.ro API: game servers with their map, players, rank and votes. Works on its own and in Laravel."
+2026-12-21T11:19:15Z,xbot-apps/guidelines,v0.1.0,,"Shared AI coding guidelines for Laravel Boost, published across xbot-apps Laravel projects."

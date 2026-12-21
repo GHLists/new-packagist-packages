@@ -15,17 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 10:22 UTC
+## Latest list — 2026-12-21 11:21 UTC
 
-New packages created between 2026-12-21 09:22 UTC and 2026-12-21 10:22 UTC.
+New packages created between 2026-12-21 10:22 UTC and 2026-12-21 11:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T10-22-36-367575Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T11-21-13-436066Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 09:33:39 | [adachsoft/draftboard](https://www.nuget.org/packages/adachsoft%2Fdraftboard) | v0.1.0 | Arkadiusz Adach | Universal graph model (nodes, edges, icons, attributes) with validation, array… |
-| 2026-12-21 09:40:22 | [grommasdietz/kirby-pagepicker-status](https://www.nuget.org/packages/grommasdietz%2Fkirby-pagepicker-status) | 1.0.1 | Grommas Dietz | Adds a status option to the pagepicker field, which then offers pages of one st… |
-| 2026-12-21 10:05:23 | [keboola/identifier](https://www.nuget.org/packages/keboola%2Fidentifier) | v0.2.0 |  | Immutable offline Keboola Identifier (KID 1.0-draft) parser, validator and buil… |
+| 2026-12-21 10:24:01 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.102.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-21 10:30:24 | [adachsoft/draftboard-json](https://www.nuget.org/packages/adachsoft%2Fdraftboard-json) | v0.1.0 | Arkadiusz Adach | JSON file storage for adachsoft/draftboard graphs: one file per graph. |
+| 2026-12-21 10:36:09 | [wizardinosds/eu-driving-time](https://www.nuget.org/packages/wizardinosds%2Feu-driving-time) | v0.1.0 | WZD DEV SOLUTIONS SRL | EU 561/2006 truck driving-time simulator: ETA and ETD with breaks, daily and we… |
+| 2026-12-21 11:03:41 | [taketool/skilledmigration](https://www.nuget.org/packages/taketool%2Fskilledmigration) | 0.8.0 | Martin Keller | Console commands that import legacy-site content and bootstrap new tenant sites… |
+| 2026-12-21 11:10:08 | [boyfromhell/gametracker-api](https://www.nuget.org/packages/boyfromhell%2Fgametracker-api) | v1.0.0 |  | PHP client for the GameTracker.ro API: game servers with their map, players, ra… |
+| 2026-12-21 11:19:15 | [xbot-apps/guidelines](https://www.nuget.org/packages/xbot-apps%2Fguidelines) | v0.1.0 |  | Shared AI coding guidelines for Laravel Boost, published across xbot-apps Larav… |
 
 ## Data source
 
