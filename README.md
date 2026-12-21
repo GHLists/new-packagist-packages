@@ -15,20 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 14:19 UTC
+## Latest list — 2026-12-21 15:19 UTC
 
-New packages created between 2026-12-21 13:19 UTC and 2026-12-21 14:19 UTC.
+New packages created between 2026-12-21 14:19 UTC and 2026-12-21 15:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T14-19-25-249093Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T15-19-41-714006Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 13:21:17 | [adachsoft/draftboard-tool](https://www.nuget.org/packages/adachsoft%2Fdraftboard-tool) | v0.1.0 | Arkadiusz Adach | AI tool for saving, reading, listing and deleting adachsoft/draftboard graphs. |
-| 2026-12-21 13:27:53 | [tobento/service-checkout](https://www.nuget.org/packages/tobento%2Fservice-checkout) | 2.0 | Tobias Strub | Checkout (commerce) service for PHP applications. |
-| 2026-12-21 13:38:54 | [qubrics/gateway](https://www.nuget.org/packages/qubrics%2Fgateway) | v1.0.0 |  | Generated PHP client for the Qubrics Gateway API. |
-| 2026-12-21 13:40:17 | [pqc-agility/pqc-agility](https://www.nuget.org/packages/pqc-agility%2Fpqc-agility) | v0.1.0-beta.2 |  | Post-quantum cryptographic agility for application data: protect fields, logs,… |
-| 2026-12-21 13:49:18 | [onzekapel/ok-deployer](https://www.nuget.org/packages/onzekapel%2Fok-deployer) | v1.0.0 |  | Shared Deployer recipes and deploy-time helpers for our projects. |
-| 2026-12-21 13:54:47 | [datomatic/laravel-health-mcp](https://www.nuget.org/packages/datomatic%2Flaravel-health-mcp) | v1.0.0 |  | Read-only MCP server to let AI assistants read the real-time health of a Larave… |
+| 2026-12-21 14:22:09 | [roeia/arab-dev-kit](https://www.nuget.org/packages/roeia%2Farab-dev-kit) | v1.0.0 | Roeia | Roeia Arab Dev Kit for PHP & Laravel — Saudi/Egyptian/Arab validators, formatte… |
+| 2026-12-21 14:23:24 | [roeia/fake-arabic](https://www.nuget.org/packages/roeia%2Ffake-arabic) | v1.0.0 | Roeia | Seeded, deterministic fake Arabic commerce data for Saudi & Egyptian apps: peop… |
+| 2026-12-21 14:25:27 | [roeia/invoice-kit](https://www.nuget.org/packages/roeia%2Finvoice-kit) | v1.0.0 | Roeia | Roeia Invoice Kit for PHP — unified Saudi ZATCA + Egyptian ETA e-invoicing: inv… |
+| 2026-12-21 14:25:41 | [roeia/arabic-search](https://www.nuget.org/packages/roeia%2Farabic-search) | v1.0.0 | Roeia | Roeia Arabic Search Kit for PHP — Arabic-aware in-memory search that forgives h… |
+| 2026-12-21 14:25:43 | [ganakix/ganakix](https://www.nuget.org/packages/ganakix%2Fganakix) | v0.1.0 | Ganakix | A thin PHP client for the Ganakix astrology API: one method per route. |
+| 2026-12-21 15:01:03 | [onpay/dompdf-go](https://www.nuget.org/packages/onpay%2Fdompdf-go) | v0.1.0 |  | HTML to PDF for PHP and Laravel: the dompdf API and a drop-in replacement for b… |
+| 2026-12-21 15:09:18 | [adachsoft/image-generate-tool](https://www.nuget.org/packages/adachsoft%2Fimage-generate-tool) | v0.1.0 | Arkadiusz Adach | Provider-neutral image_generate AI tool for project-sandboxed image generation. |
+| 2026-12-21 15:09:18 | [skeeks/cms-ai](https://www.nuget.org/packages/skeeks%2Fcms-ai) | 1.0.0 |  | SkeekS AI chat panel for SkeekS CMS sites |
+| 2026-12-21 15:09:24 | [skeeks/cms-ai-service](https://www.nuget.org/packages/skeeks%2Fcms-ai-service) | 1.0.0 |  | SkeekS AI central service |
+| 2026-12-21 15:13:45 | [ombimo/laravel-paygate](https://www.nuget.org/packages/ombimo%2Flaravel-paygate) | v0.1.0 | Bimo Aji Pamungkas |  |
 
 ## Data source
 

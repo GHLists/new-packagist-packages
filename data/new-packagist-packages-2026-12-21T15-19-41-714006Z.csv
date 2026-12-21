@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-21T14:22:09Z,roeia/arab-dev-kit,v1.0.0,Roeia,"Roeia Arab Dev Kit for PHP & Laravel — Saudi/Egyptian/Arab validators, formatters, Hijri conversion, tafqeet, ZATCA QR and Arabic text tools with Laravel validation rules."
+2026-12-21T14:23:24Z,roeia/fake-arabic,v1.0.0,Roeia,"Seeded, deterministic fake Arabic commerce data for Saudi & Egyptian apps: people, products, orders, addresses, reviews, companies, valid-format phones/IBANs/VAT/national IDs and Hijri dates, with JSON/CSV/SQL exporters. Zero dependencies, identical output across JS, PHP and Python."
+2026-12-21T14:25:27Z,roeia/invoice-kit,v1.0.0,Roeia,"Roeia Invoice Kit for PHP — unified Saudi ZATCA + Egyptian ETA e-invoicing: invoice totals, Phase 1 TLV QR, sandbox-grade Phase 2 UBL XML with hash/PIH chaining and a mock signer, ETA JSON documents with a mock submission client, and printable Arabic HTML invoices. Zero runtime dependencies beyond…"
+2026-12-21T14:25:41Z,roeia/arabic-search,v1.0.0,Roeia,"Roeia Arabic Search Kit for PHP — Arabic-aware in-memory search that forgives how people actually type: ة/ه and ي/ى variants, hamza forms, diacritics, Arabic-Indic digits, prefixes and typos (weighted Levenshtein with Arabic letter-confusion costs), deterministic TF-IDF-style ranking, <mark> highli…"
+2026-12-21T14:25:43Z,ganakix/ganakix,v0.1.0,Ganakix,A thin PHP client for the Ganakix astrology API: one method per route.
+2026-12-21T15:01:03Z,onpay/dompdf-go,v0.1.0,,"HTML to PDF for PHP and Laravel: the dompdf API and a drop-in replacement for barryvdh/laravel-dompdf, rendered by a Go port of dompdf."
+2026-12-21T15:09:18Z,adachsoft/image-generate-tool,v0.1.0,Arkadiusz Adach,Provider-neutral image_generate AI tool for project-sandboxed image generation.
+2026-12-21T15:09:18Z,skeeks/cms-ai,1.0.0,,SkeekS AI chat panel for SkeekS CMS sites
+2026-12-21T15:09:24Z,skeeks/cms-ai-service,1.0.0,,SkeekS AI central service
+2026-12-21T15:13:45Z,ombimo/laravel-paygate,v0.1.0,Bimo Aji Pamungkas,
