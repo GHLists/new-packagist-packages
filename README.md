@@ -15,21 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 19:19 UTC
+## Latest list — 2026-12-21 20:19 UTC
 
-New packages created between 2026-12-21 18:20 UTC and 2026-12-21 19:19 UTC.
+New packages created between 2026-12-21 19:19 UTC and 2026-12-21 20:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T19-19-13-728147Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T20-19-02-728007Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 18:25:37 | [neocommerce-dev/sw-theme-neocommerce](https://www.nuget.org/packages/neocommerce-dev%2Fsw-theme-neocommerce) | 0.1.0 | NeoCommerce Dev | Minimalist editorial Shopware 6.7 storefront theme with Shopping Experiences bl… |
-| 2026-12-21 18:26:33 | [sirix/mezzio-scheduler](https://www.nuget.org/packages/sirix%2Fmezzio-scheduler) | 0.1.0 | Sirix | Scheduler for Mezzio: runs laminas-cli console commands on a schedule declared… |
-| 2026-12-21 18:27:36 | [jovian/topside-freetype](https://www.nuget.org/packages/jovian%2Ftopside-freetype) | 0.12.0 | Angel Gonzalez | FreeType font loading for Venusian Topside (A VenusianPHP Framework) |
-| 2026-12-21 18:27:56 | [jovian/topside-fontconfig](https://www.nuget.org/packages/jovian%2Ftopside-fontconfig) | 0.12.0 | Angel Gonzalez | Fontconfig system font finder for Venusian Topside (A VenusianPHP Framework) |
-| 2026-12-21 18:50:14 | [jovian/topside-glslang](https://www.nuget.org/packages/jovian%2Ftopside-glslang) | 0.12.0 | Angel Gonzalez | Glslang shader compiler for Venusian Topside (A VenusianPHP Framework) |
-| 2026-12-21 18:55:38 | [ganda/page-builder](https://www.nuget.org/packages/ganda%2Fpage-builder) | v0.1.0 |  | Ganda Page Builder, a structured page editor for Filament |
-| 2026-12-21 18:55:57 | [chkltlabs/laravel-plaid](https://www.nuget.org/packages/chkltlabs%2Flaravel-plaid) | v1.0.0 |  | Locally synchronized Plaid accounts, balances, and transactions for Laravel. |
+| 2026-12-21 19:28:19 | [rewardcloud/rc-client-v2](https://www.nuget.org/packages/rewardcloud%2Frc-client-v2) | 1.0.9 | Felippe Ladeira | Reward Cloud Api client V2 |
+| 2026-12-21 19:28:39 | [allanmcarvalho/allancraft](https://www.nuget.org/packages/allanmcarvalho%2Fallancraft) | 1.0.0 |  | Uma coleção modular de skills e boas práticas para desenvolvimento web com agen… |
+| 2026-12-21 19:30:01 | [jovian/topside-pixman](https://www.nuget.org/packages/jovian%2Ftopside-pixman) | 0.12.0 | Angel Gonzalez | Pixman pixel format conversion for Venusian Topside (A VenusianPHP Framework) |
+| 2026-12-21 19:36:42 | [medienreaktor/neos-patches](https://www.nuget.org/packages/medienreaktor%2Fneos-patches) | 1.0.0 |  | Fixes for Neos and packages around it that are proposed upstream, applied throu… |
+| 2026-12-21 19:39:26 | [matecat/jagua-psr-http](https://www.nuget.org/packages/matecat%2Fjagua-psr-http) | v1.0.0 | Domenico Lupinetti | PSR-15 request handler for the Jagua router: it dispatches PSR-7 requests to Re… |
+| 2026-12-21 20:00:27 | [linkingtechnologies/grugletdb](https://www.nuget.org/packages/linkingtechnologies%2Fgrugletdb) | v0.1.0-alpha.35 |  | Serverless relational database built through software archaeology, for local st… |
+| 2026-12-21 20:06:28 | [bherila/mailerr-laravel](https://www.nuget.org/packages/bherila%2Fmailerr-laravel) | v0.1.0 |  | Laravel mail transport for mailerr, a small self-hosted mail service. |
 
 ## Data source
 

@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-21T19:28:19Z,rewardcloud/rc-client-v2,1.0.9,Felippe Ladeira,Reward Cloud Api client V2
+2026-12-21T19:28:39Z,allanmcarvalho/allancraft,1.0.0,,Uma coleção modular de skills e boas práticas para desenvolvimento web com agentes de IA.
+2026-12-21T19:30:01Z,jovian/topside-pixman,0.12.0,Angel Gonzalez,Pixman pixel format conversion for Venusian Topside (A VenusianPHP Framework)
+2026-12-21T19:36:42Z,medienreaktor/neos-patches,1.0.0,,"Fixes for Neos and packages around it that are proposed upstream, applied through cweagans/composer-patches until they are released"
+2026-12-21T19:39:26Z,matecat/jagua-psr-http,v1.0.0,Domenico Lupinetti,"PSR-15 request handler for the Jagua router: it dispatches PSR-7 requests to RequestHandlerInterface classes, with answers built by any PSR-17 factory"
+2026-12-21T20:00:27Z,linkingtechnologies/grugletdb,v0.1.0-alpha.35,,"Serverless relational database built through software archaeology, for local storage"
+2026-12-21T20:06:28Z,bherila/mailerr-laravel,v0.1.0,,"Laravel mail transport for mailerr, a small self-hosted mail service."
