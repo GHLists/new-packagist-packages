@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-21T22:28:36Z,milpa/form-sessions,v0.1.0,Rodrigo Vicente - TeamX Agency,"Opt-in PSR-15 multi-step forms with scoped server-side drafts, full revalidation and a single-use final submission."
+2026-12-21T23:03:26Z,darktoolz/yii2-over-tester,1.0.0,darktoolz,yii2 over tester interface with yaml support
+2026-12-21T23:04:26Z,blackcube/webauthn,1.0.0,Philippe Gaultier,Passkeys for Yii3: WebAuthn ceremony options and verification
+2026-12-21T23:08:55Z,samjuk/m2-security-suite,v0.0.1,Sam James,"Security monitoring, change auditing and request controls for Magento 2"
+2026-12-21T23:10:18Z,fisharebest/encoding,1.0.0,Greg Roach,"Convert between UTF-8 and legacy character encodings, including GEDCOM ANSEL"
+2026-12-21T23:13:39Z,wearepixel/laravel-conversions,v0.1.0,Pixel,"Send server-side conversions from Laravel to Meta, TikTok, Google Ads, LinkedIn and OpenAI Ads with one call"

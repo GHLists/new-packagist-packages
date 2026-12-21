@@ -15,17 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 22:19 UTC
+## Latest list — 2026-12-21 23:22 UTC
 
-New packages created between 2026-12-21 21:21 UTC and 2026-12-21 22:19 UTC.
+New packages created between 2026-12-21 22:19 UTC and 2026-12-21 23:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T22-19-00-66012Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T23-22-21-306587Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 21:33:37 | [jovian/topside-spirv-cross](https://www.nuget.org/packages/jovian%2Ftopside-spirv-cross) | 0.12.0 | Angel Gonzalez | SPIRV-Cross shader compiler for Venusian Topside (A VenusianPHP Framework) |
-| 2026-12-21 21:38:37 | [jovian/topside-yuv](https://www.nuget.org/packages/jovian%2Ftopside-yuv) | 0.12.0 | Angel Gonzalez | libyuv pixel format conversion for Venusian Topside (A VenusianPHP Framework) |
-| 2026-12-21 22:14:19 | [pushinbr/pam-leaf](https://www.nuget.org/packages/pushinbr%2Fpam-leaf) | v0.1.0 |  | Leaf PHP bridge for the PAM runtime. |
+| 2026-12-21 22:28:36 | [milpa/form-sessions](https://www.nuget.org/packages/milpa%2Fform-sessions) | v0.1.0 | Rodrigo Vicente - TeamX Agency | Opt-in PSR-15 multi-step forms with scoped server-side drafts, full revalidatio… |
+| 2026-12-21 23:03:26 | [darktoolz/yii2-over-tester](https://www.nuget.org/packages/darktoolz%2Fyii2-over-tester) | 1.0.0 | darktoolz | yii2 over tester interface with yaml support |
+| 2026-12-21 23:04:26 | [blackcube/webauthn](https://www.nuget.org/packages/blackcube%2Fwebauthn) | 1.0.0 | Philippe Gaultier | Passkeys for Yii3: WebAuthn ceremony options and verification |
+| 2026-12-21 23:08:55 | [samjuk/m2-security-suite](https://www.nuget.org/packages/samjuk%2Fm2-security-suite) | v0.0.1 | Sam James | Security monitoring, change auditing and request controls for Magento 2 |
+| 2026-12-21 23:10:18 | [fisharebest/encoding](https://www.nuget.org/packages/fisharebest%2Fencoding) | 1.0.0 | Greg Roach | Convert between UTF-8 and legacy character encodings, including GEDCOM ANSEL |
+| 2026-12-21 23:13:39 | [wearepixel/laravel-conversions](https://www.nuget.org/packages/wearepixel%2Flaravel-conversions) | v0.1.0 | Pixel | Send server-side conversions from Laravel to Meta, TikTok, Google Ads, LinkedIn… |
 
 ## Data source
 
