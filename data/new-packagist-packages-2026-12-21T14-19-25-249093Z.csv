@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-21T13:21:17Z,adachsoft/draftboard-tool,v0.1.0,Arkadiusz Adach,"AI tool for saving, reading, listing and deleting adachsoft/draftboard graphs."
+2026-12-21T13:27:53Z,tobento/service-checkout,2.0,Tobias Strub,Checkout (commerce) service for PHP applications.
+2026-12-21T13:38:54Z,qubrics/gateway,v1.0.0,,Generated PHP client for the Qubrics Gateway API.
+2026-12-21T13:40:17Z,pqc-agility/pqc-agility,v0.1.0-beta.2,,"Post-quantum cryptographic agility for application data: protect fields, logs, files, and messages with algorithms chosen by policy"
+2026-12-21T13:49:18Z,onzekapel/ok-deployer,v1.0.0,,Shared Deployer recipes and deploy-time helpers for our projects.
+2026-12-21T13:54:47Z,datomatic/laravel-health-mcp,v1.0.0,,"Read-only MCP server to let AI assistants read the real-time health of a Laravel application, built on spatie/laravel-health."
