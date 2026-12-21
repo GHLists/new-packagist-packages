@@ -15,16 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 05:20 UTC
+## Latest list — 2026-12-21 06:19 UTC
 
-New packages created between 2026-12-21 04:20 UTC and 2026-12-21 05:20 UTC.
+New packages created between 2026-12-21 05:20 UTC and 2026-12-21 06:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T05-20-55-730161Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T06-19-46-633932Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 04:45:21 | [alsbury/laravel-blog](https://www.nuget.org/packages/alsbury%2Flaravel-blog) | v0.1.1 | David Alsbury | A Markdown Blog for Laravel and Inertia React sites, with a dashboard editor an… |
-| 2026-12-21 05:07:23 | [kahvitarjous/kilohinta](https://www.nuget.org/packages/kahvitarjous%2Fkilohinta) | v1.0.0 | Kahvi Tarjous | Price-per-kilo (kilohinta) calculator library: compare grocery offers of differ… |
+| 2026-12-21 05:28:54 | [loogaroo/parry-waf](https://www.nuget.org/packages/loogaroo%2Fparry-waf) | v0.1.1 | Loogaroo | Web application firewall (WAF) for Laravel: blocks SQL injection, XSS, path tra… |
+| 2026-12-21 05:36:38 | [radwanalmsora/php-pii-log-redactor](https://www.nuget.org/packages/radwanalmsora%2Fphp-pii-log-redactor) | v1.0.0 | Radwan Almsora | Automatically redact sensitive data (e-mails, payment cards, phone numbers, IBA… |
+| 2026-12-21 05:46:07 | [novasemantics/payngin](https://www.nuget.org/packages/novasemantics%2Fpayngin) | v0.1.0 |  | Stateless, Laravel payment gateway SDK with one clean API for eSewa, Khalti, Fo… |
+| 2026-12-21 06:13:12 | [abdobostawe97/arabic-slug](https://www.nuget.org/packages/abdobostawe97%2Farabic-slug) | v1.0.0 | Abdalrhman Bostawe | Create clean URL slugs from Arabic text: transliteration, diacritic and tatweel… |
+| 2026-12-21 06:13:16 | [abdobostawe97/laravel-tafqit](https://www.nuget.org/packages/abdobostawe97%2Flaravel-tafqit) | v1.0.0 | Abdalrhman Bostawe | Arabic number to words (tafqit) for invoices and contracts, with currency agree… |
+| 2026-12-21 06:13:20 | [abdobostawe97/egypt-cities](https://www.nuget.org/packages/abdobostawe97%2Fegypt-cities) | v1.0.0 | Abdalrhman Bostawe | Egypt's governorates, markaz, cities and villages in Arabic and English with co… |
 
 ## Data source
 

@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-21T05:28:54Z,loogaroo/parry-waf,v0.1.1,Loogaroo,"Web application firewall (WAF) for Laravel: blocks SQL injection, XSS, path traversal and scanners, bans attackers, with an admin dashboard."
+2026-12-21T05:36:38Z,radwanalmsora/php-pii-log-redactor,v1.0.0,Radwan Almsora,"Automatically redact sensitive data (e-mails, payment cards, phone numbers, IBANs, tokens, API keys, passwords) from PSR-3 and Monolog logs before they are written."
+2026-12-21T05:46:07Z,novasemantics/payngin,v0.1.0,,"Stateless, Laravel payment gateway SDK with one clean API for eSewa, Khalti, Fonepay and ConnectIPS."
+2026-12-21T06:13:12Z,abdobostawe97/arabic-slug,v1.0.0,Abdalrhman Bostawe,"Create clean URL slugs from Arabic text: transliteration, diacritic and tatweel removal, Arabic-Indic digit support, and Laravel integration."
+2026-12-21T06:13:16Z,abdobostawe97/laravel-tafqit,v1.0.0,Abdalrhman Bostawe,"Arabic number to words (tafqit) for invoices and contracts, with currency agreement for EGP, SAR, AED, KWD, QAR and USD."
+2026-12-21T06:13:20Z,abdobostawe97/egypt-cities,v1.0.0,Abdalrhman Bostawe,"Egypt's governorates, markaz, cities and villages in Arabic and English with coordinates, ready for Laravel address forms and seeders."
