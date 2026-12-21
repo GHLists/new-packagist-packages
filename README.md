@@ -15,16 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 07:20 UTC
+## Latest list — 2026-12-21 08:21 UTC
 
-New packages created between 2026-12-21 06:19 UTC and 2026-12-21 07:20 UTC.
+New packages created between 2026-12-21 07:20 UTC and 2026-12-21 08:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T07-20-12-561557Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T08-21-08-536894Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 06:50:45 | [besnovatyj/yii2-cms-repertoire-creator](https://www.nuget.org/packages/besnovatyj%2Fyii2-cms-repertoire-creator) | v0.0.1 |  | Редактор печатного репертуара в админке Yii2 CMS |
-| 2026-12-21 06:54:15 | [newego/ne-ai-label](https://www.nuget.org/packages/newego%2Fne-ai-label) | 1.0.0 | NEW.EGO GmbH | AI Act transparency labelling for TYPO3. Editors mark images, videos, pages and… |
+| 2026-12-21 07:25:58 | [tobento/service-cart](https://www.nuget.org/packages/tobento%2Fservice-cart) | 2.0 | Tobias Strub | Cart service for PHP applications. |
+| 2026-12-21 07:56:15 | [poyeshsoftware/tabular-import](https://www.nuget.org/packages/poyeshsoftware%2Ftabular-import) | v0.2.0 |  | Stream CSV and TSV files in PHP. Rename headers, select output columns and rout… |
+| 2026-12-21 08:01:48 | [poyeshsoftware/tabular-totals](https://www.nuget.org/packages/poyeshsoftware%2Ftabular-totals) | v0.2.0 |  | Group PHP iterables by one or more fields. Compute sums, counts, ranges, subtot… |
+| 2026-12-21 08:11:36 | [kalel1500/laravel-rich-text](https://www.nuget.org/packages/kalel1500%2Flaravel-rich-text) | v0.1.0-beta.0 | Adrian Canals Csefko | Profile-based rich text HTML sanitization, blank-content validation, and safe B… |
 
 ## Data source
 

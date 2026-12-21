@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-21T07:25:58Z,tobento/service-cart,2.0,Tobias Strub,Cart service for PHP applications.
+2026-12-21T07:56:15Z,poyeshsoftware/tabular-import,v0.2.0,,"Stream CSV and TSV files in PHP. Rename headers, select output columns and route invalid rows to a callback with record numbers."
+2026-12-21T08:01:48Z,poyeshsoftware/tabular-totals,v0.2.0,,"Group PHP iterables by one or more fields. Compute sums, counts, ranges, subtotals and grand totals for several integer measures in one pass."
+2026-12-21T08:11:36Z,kalel1500/laravel-rich-text,v0.1.0-beta.0,Adrian Canals Csefko,"Profile-based rich text HTML sanitization, blank-content validation, and safe Blade rendering for Laravel."
