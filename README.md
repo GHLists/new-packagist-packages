@@ -15,19 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 23:22 UTC
+## Latest list — 2026-12-21 01:20 UTC
 
-New packages created between 2026-12-20 22:19 UTC and 2026-12-20 23:22 UTC.
+New packages created between 2026-12-21 00:19 UTC and 2026-12-21 01:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-20T23-22-02-628329Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T01-20-07-363185Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-20 22:35:39 | [wapplersystems/commerce](https://www.nuget.org/packages/wapplersystems%2Fcommerce) | 14.0.1 | Sven Wappler | E-commerce for TYPO3 v14: catalog with attribute sets (EAV) and all Magento pro… |
-| 2026-12-20 22:43:46 | [grommasdietz/kirby-button-send](https://www.nuget.org/packages/grommasdietz%2Fkirby-button-send) | 1.0.0 | Grommas Dietz | A button that sends a page by mail |
-| 2026-12-20 23:00:09 | [arsam/laravel](https://www.nuget.org/packages/arsam%2Flaravel) | v1.0.0 |  | Official modern Laravel SDK for the Arsam M2M Fintech & Identity Verification A… |
-| 2026-12-20 23:02:35 | [tamga/excel](https://www.nuget.org/packages/tamga%2Fexcel) | v0.1.0 |  | Fast, streaming, dependency-free XLSX writer for PHP with a typed, schema-first… |
-| 2026-12-20 23:08:20 | [marekskopal/typo3-gallery](https://www.nuget.org/packages/marekskopal%2Ftypo3-gallery) | v1.0.0 | Marek Skopal | Gallery - Photo albums with a dependency-free lightbox for TYPO3 CMS |
+| 2026-12-21 01:05:13 | [webso-online/arca-sdk](https://www.nuget.org/packages/webso-online%2Farca-sdk) | v0.1.1 | Webso | SDK PHP para la integración con los servicios web de ARCA (Argentina). |
+| 2026-12-21 01:08:04 | [dougc/nightride](https://www.nuget.org/packages/dougc%2Fnightride) | v0.5.0 | Doug C | Night Ride: a bolder skin for Roundcube, built on Elastic. Navy folder rail, am… |
+| 2026-12-21 01:10:47 | [b4n1/b4n1-server](https://www.nuget.org/packages/b4n1%2Fb4n1-server) | v0.1.0 | Bani Montoya | b4n1-server SDK for PHP - HTTP client and process control for an application se… |
 
 ## Data source
 
