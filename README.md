@@ -15,21 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 16:22 UTC
+## Latest list — 2026-12-21 17:23 UTC
 
-New packages created between 2026-12-21 15:19 UTC and 2026-12-21 16:22 UTC.
+New packages created between 2026-12-21 16:22 UTC and 2026-12-21 17:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T16-22-02-547159Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T17-23-27-803701Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 15:22:36 | [e2k/pagination-bundle](https://www.nuget.org/packages/e2k%2Fpagination-bundle) | 7.0.1 | Cedrick Oka; Ernest KOUASSI | Symfony pagination bundle for Doctrine ORM and MongoDB ODM: page number and cur… |
-| 2026-12-21 15:31:23 | [stijnhau/google-auth-bundle](https://www.nuget.org/packages/stijnhau%2Fgoogle-auth-bundle) | v0.1.3 |  | "Sign in with Google" for Symfony apps: the OAuth2/OpenID Connect round trip, s… |
-| 2026-12-21 15:31:42 | [itspirit/pimcore-job-runner-bundle](https://www.nuget.org/packages/itspirit%2Fpimcore-job-runner-bundle) | v1.0.0-rc.1 | SP Consult GmbH | Job Runner for Pimcore Studio: define, start, schedule and monitor background j… |
-| 2026-12-21 15:35:16 | [dancasdev/dqb-php](https://www.nuget.org/packages/dancasdev%2Fdqb-php) | v1.0.0 | Daniel Castillo | Multi-engine Dynamic Query Builder for PHP with automatic minimal JOINs, IN/NOT… |
-| 2026-12-21 15:40:29 | [st-all-one/pkcs12](https://www.nuget.org/packages/st-all-one%2Fpkcs12) | v0.1.0 | St-all-one | Pure PHP PKCS#12 reader with a fallback for legacy PBE (RC2-40/128, 3DES, 2DES,… |
-| 2026-12-21 15:49:03 | [blackcube/webauthn](https://www.nuget.org/packages/blackcube%2Fwebauthn) | 1.0.0 | Philippe Gaultier | Passkeys for Yii3: WebAuthn ceremony options and verification |
-| 2026-12-21 15:59:40 | [datomatic/laravel-artisan-mcp](https://www.nuget.org/packages/datomatic%2Flaravel-artisan-mcp) | v1.0.0 |  | MCP server to let AI assistants run Artisan commands and read their output, wit… |
+| 2026-12-21 16:25:28 | [vegas/laravel-schedule-spread](https://www.nuget.org/packages/vegas%2Flaravel-schedule-spread) | v1.0.2 | Vegas | Spread Laravel scheduled tasks across stable, per-site time slots without a que… |
+| 2026-12-21 16:25:49 | [adachsoft/uhc-tool](https://www.nuget.org/packages/adachsoft%2Fuhc-tool) | v0.1.0 | Arkadiusz Adach | AI tool (ai-tool-call) for the UHC (Universal Host Controller) API, generated f… |
+| 2026-12-21 16:27:08 | [jaggx/docplan](https://www.nuget.org/packages/jaggx%2Fdocplan) | v1.0.0 |  | Record PHPWord TemplateProcessor operations as JSON and replay them later. |
+| 2026-12-21 16:29:05 | [jovian/venusian-evdev](https://www.nuget.org/packages/jovian%2Fvenusian-evdev) | 0.12.0 | Angel Gonzalez | Linux evdev for Venusian Topside's Input (A VenusianPHP Framework): the machine… |
+| 2026-12-21 16:38:51 | [mishabachkur/laravel-dto](https://www.nuget.org/packages/mishabachkur%2Flaravel-dto) | v1.0.0 | Misha Bachkur | Data transfer objects with generated getters, setters and has-checks for a fixe… |
+| 2026-12-21 16:53:51 | [cloudprint/sdk](https://www.nuget.org/packages/cloudprint%2Fsdk) | v0.1.0 |  | PHP client for CloudPrint remote printing, Developer Platform and Managed Accou… |
+| 2026-12-21 16:58:03 | [rare-earth-digital/laravel-red-alert](https://www.nuget.org/packages/rare-earth-digital%2Flaravel-red-alert) | v0.1.0 | Rare Earth Digital; Ian Evera… | Alerts for Laravel applications and servers. |
+| 2026-12-21 17:08:59 | [adt/codeception-playwright](https://www.nuget.org/packages/adt%2Fcodeception-playwright) | v1.0.0 | Apps Dev Team | Codeception module for browser tests through a Playwright server (codeceptjs Pl… |
+| 2026-12-21 17:09:46 | [mishabachkur/php-cs-fixer-config](https://www.nuget.org/packages/mishabachkur%2Fphp-cs-fixer-config) | v1.0.0 | Misha Bachkur | php-cs-fixer config: tab indentation, aligned arrays, strict and multibyte-safe… |
+| 2026-12-21 17:12:25 | [dashifen/cache](https://www.nuget.org/packages/dashifen%2Fcache) | 1.0.0 | David Dashifen Kees | A very simple cache storing values so that they only need to be calculated once… |
 
 ## Data source
 
