@@ -1,0 +1,24 @@
+created_at,package,version,author,description
+2026-12-21T12:21:46Z,midadpdf/laravel,v0.1.0,,Modern multilingual PDF rendering for Laravel
+2026-12-21T12:24:56Z,heimseiten/contao-kontaktdaten-bundle,1.0.0,heimseiten.de - Webdesign aus Köln,"Kontaktdaten, Öffnungs- und Telefonzeiten an einer Stelle im Backend pflegen: Platzhalter für Texte ({{kontakt::telefon}}, {{kontakt::zeiten_satz}} …), Inhaltselement „Zeiten“ und strukturierte Daten (schema.org) für Google und KI-Suchen. Mehrsprachig."
+2026-12-21T12:29:46Z,zhangzhangzui/yii2-ocr,v0.0.1,张张嘴,Yii2 多厂商证件 OCR 识别组件 — 28 种证件类型统一接口 + 跨厂商故障转移 + sha256 去重
+2026-12-21T12:32:54Z,daun/processwire-lazy-image-variations,1.0.2,Philipp Daun,Defer image size variations until requested by a browser
+2026-12-21T12:42:18Z,ingv/ingv-logging,v1.0.0,Valentino Lauciani,"Laravel log channel with one file per day, server and client, and a command that rotates the files"
+2026-12-21T12:47:37Z,clientik/sdk,1.0.0,,"PHP SDK для публичного API Клиентика (Clientik): OAuth 2.0 + PKCE, запись клиентов, вебхуки"
+2026-12-21T12:57:02Z,se7enxweb/exponential-platform-multi-kernel-bundle,1.3.0.0,,
+2026-12-21T12:57:11Z,se7enxweb/exponential-platform-codeigniter-bridge,1.3.0.0,,
+2026-12-21T12:57:16Z,se7enxweb/exponential-platform-drupal-bridge,1.3.0.0,,
+2026-12-21T12:57:24Z,se7enxweb/exponential-platform-joomla-bridge,1.3.0.0,,
+2026-12-21T12:57:31Z,se7enxweb/exponential-platform-laravel-bridge,1.3.0.0,,
+2026-12-21T12:57:36Z,se7enxweb/exponential-platform-symfony-app-bridge,1.3.0.0,,
+2026-12-21T12:57:40Z,se7enxweb/exponential-platform-wordpress-bridge,1.3.0.0,,
+2026-12-21T12:57:46Z,se7enxweb/exponential-platform-multi-kernel-profile-codeigniter,1.0.0.0,7x,"Versioned CodeIgniter profile for the Exponential Platform Multi-Kernel bundle: supported CodeIgniter 4 releases, in-process and proxy transport, conformance probes and latency budgets, checked weekly against new upstream releases. Keeps CodeIgniter apps inside Exponential Platform verified."
+2026-12-21T12:57:47Z,se7enxweb/exponential-platform-multi-kernel-profile-drupal,1.0.0.0,7x,"Versioned Drupal profile for the Exponential Platform Multi-Kernel bundle: supported, deprecated and removed Drupal versions, transport, conformance probes and budgets, checked weekly against new upstream releases. Keeps Drupal 11 and 12 sites inside Exponential Platform verified."
+2026-12-21T12:57:48Z,se7enxweb/exponential-platform-multi-kernel-profile-exponential,1.0.0.0,7x,"Profile for Exponential installations as targets of the Exponential Platform Multi-Kernel bundle: run an Exponential 6 site or another platform line behind a newer platform, with signed identity, namespaced cache tags, one purge and conformance checks, from DXP 2.5 to 6.x."
+2026-12-21T12:57:48Z,se7enxweb/exponential-platform-multi-kernel-profile-generic,1.0.0.0,7x,"Generic profiles for the Exponential Platform Multi-Kernel bundle: bring any PHP app, Python WSGI or ASGI app, Ruby Rack app or Plone site behind Exponential Platform through its proxy path, with routing, signed identity, cache tags and conformance checks. JSON Schema validated."
+2026-12-21T12:57:50Z,se7enxweb/exponential-platform-multi-kernel-profile-joomla,1.0.0.0,7x,"Versioned Joomla profile for the Exponential Platform Multi-Kernel bundle: supported Joomla releases, proxy transport, CSRF and conformance probes with latency budgets, checked weekly against new upstream releases. Keeps Joomla sites next to Exponential Platform verified."
+2026-12-21T12:57:51Z,se7enxweb/exponential-platform-multi-kernel-profile-laravel,1.0.0.0,7x,"Versioned Laravel profile for the Exponential Platform Multi-Kernel bundle: supported Laravel versions, in-process and proxy transport, conformance probes and latency budgets, checked weekly against new upstream releases. Keeps Laravel apps inside Exponential Platform verified."
+2026-12-21T12:57:52Z,se7enxweb/exponential-platform-multi-kernel-profile-symfony-app,1.0.0.0,7x,"Versioned Symfony app profile for the Exponential Platform Multi-Kernel bundle: supported Symfony 6.4, 7 and 8 applications, in-process and proxy transport, conformance probes and latency budgets, checked weekly against new upstream releases. Keeps Symfony apps inside Exponential Platform verified."
+2026-12-21T12:57:54Z,se7enxweb/exponential-platform-multi-kernel-profile-wordpress,1.0.0.0,7x,"Versioned WordPress profile for the Exponential Platform Multi-Kernel bundle: supported, deprecated and removed WordPress versions, transport, conformance probes and budgets, checked weekly against new upstream releases. Keeps WordPress 6 and 7 installs inside Exponential Platform verified."
+2026-12-21T13:10:44Z,mirze/mz_tp_db,v1.0.0,mirze,ThinkPHP 6/8 通用数据库访问封装：统一 CRUD API、单库与多库（主从）直接调用、跨版本兼容与安全防护。
+2026-12-21T13:17:36Z,nubos/starterkit,v1.104.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
