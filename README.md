@@ -15,21 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 02:20 UTC
+## Latest list — 2026-12-21 03:20 UTC
 
-New packages created between 2026-12-21 01:20 UTC and 2026-12-21 02:20 UTC.
+New packages created between 2026-12-21 02:20 UTC and 2026-12-21 03:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T02-20-54-601607Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-21T03-20-13-720521Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 01:20:47 | [cyanrock/laravel-horizon-cli](https://www.nuget.org/packages/cyanrock%2Flaravel-horizon-cli) | v1.0.0 | 青石 | k9s-style terminal UI for Laravel Horizon. |
-| 2026-12-21 01:27:04 | [afiqiqmal/malaysia-statutory](https://www.nuget.org/packages/afiqiqmal%2Fmalaysia-statutory) | v1.0.0 | Hafiq | Malaysian payroll contributions in PHP: EPF (KWSP), SOCSO (PERKESO), EIS (SIP),… |
-| 2026-12-21 01:28:10 | [php-io-extensions/pixman](https://www.nuget.org/packages/php-io-extensions%2Fpixman) | 0.12.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixel-manipulati… |
-| 2026-12-21 01:37:18 | [vber/sdk](https://www.nuget.org/packages/vber%2Fsdk) | 0.1.2 | vber.ai | Official PHP SDK for the vber.ai API: chat, embeddings, images, audio, video an… |
-| 2026-12-21 01:44:26 | [php-io-extensions/cairo](https://www.nuget.org/packages/php-io-extensions%2Fcairo) | v0.12.0 | Project Saturn Studios, LLC | 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer) |
-| 2026-12-21 01:47:13 | [afiqiqmal/sentry-pii-redactor](https://www.nuget.org/packages/afiqiqmal%2Fsentry-pii-redactor) | v1.0.0 | Hafiq | Removes personal data and secrets from Sentry events, breadcrumbs, spans, logs… |
-| 2026-12-21 02:11:36 | [afiqiqmal/laravel-signed-failed-jobs](https://www.nuget.org/packages/afiqiqmal%2Flaravel-signed-failed-jobs) | v1.0.0 | Hafiq | Signs Laravel's failed jobs, so a payload planted or changed in the failed_jobs… |
+| 2026-12-21 02:28:43 | [afiqiqmal/malaysia-statutory-files](https://www.nuget.org/packages/afiqiqmal%2Fmalaysia-statutory-files) | v0.1.0 | Hafiq | Writes the monthly text files a Malaysian employer uploads: EPF Form A, PERKESO… |
+| 2026-12-21 02:31:03 | [aldyimam03/coretax-xml](https://www.nuget.org/packages/aldyimam03%2Fcoretax-xml) | v0.2.0 |  | Membuat XML impor Faktur Pajak Keluaran Coretax dari data faktur, dengan angka… |
+| 2026-12-21 02:32:58 | [php-mpf/mpf](https://www.nuget.org/packages/php-mpf%2Fmpf) | v3.0.4 | YK Low | MPF PHP Framework - a modern, lightweight PHP framework |
+| 2026-12-21 02:54:08 | [wearepixel/laravel-australia](https://www.nuget.org/packages/wearepixel%2Flaravel-australia) | v1.0.0 | Pixel | Australian validation rules and business helpers for Laravel: ABN, ACN, TFN, BS… |
 
 ## Data source
 

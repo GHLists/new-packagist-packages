@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-21T02:28:43Z,afiqiqmal/malaysia-statutory-files,v0.1.0,Hafiq,"Writes the monthly text files a Malaysian employer uploads: EPF Form A, PERKESO (SOCSO, EIS and SKBBK), LHDN PCB/CP39, and the Bank Muamalat payroll file."
+2026-12-21T02:31:03Z,aldyimam03/coretax-xml,v0.2.0,,"Membuat XML impor Faktur Pajak Keluaran Coretax dari data faktur, dengan angka pajak dihitung dan divalidasi."
+2026-12-21T02:32:58Z,php-mpf/mpf,v3.0.4,YK Low,"MPF PHP Framework - a modern, lightweight PHP framework"
+2026-12-21T02:54:08Z,wearepixel/laravel-australia,v1.0.0,Pixel,"Australian validation rules and business helpers for Laravel: ABN, ACN, TFN, BSB, Medicare, ABR lookups, GST, states and financial years"
