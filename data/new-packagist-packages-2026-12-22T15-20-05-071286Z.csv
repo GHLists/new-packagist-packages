@@ -1,0 +1,12 @@
+created_at,package,version,author,description
+2026-12-22T14:21:17Z,skrynya/laravel-shortflake,2026.12.1,Serhii Nekhaienko,JavaScript-safe 53-bit Snowflake identifiers for Laravel with datacenter and worker IDs.
+2026-12-22T14:36:23Z,nubos/starterkit,v1.110.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-22T14:37:11Z,adachsoft/ai-agent-memory-contracts,v0.1.0,Arkadiusz Adach,Typed contracts and immutable data types for layered AI agent memory.
+2026-12-22T14:41:27Z,logicarray/9radius,v0.3.0,,"PHP SDK for the 9radius (Radius Server) API: typed client, retries with idempotency keys, durable outbox and webhook verification. PHP 7.4 to 8.4."
+2026-12-22T14:41:31Z,logicarray/9radius-laravel,v0.3.0,,"Laravel integration for the 9radius (Radius Server) PHP SDK: client binding and facade, outbox worker commands, webhook route with Laravel events. Laravel 7 to 13, PHP 7.4+."
+2026-12-22T14:47:53Z,upturnstudio/module-aeo,1.0.0,Brideo,"Answer engine optimisation for Magento: an OpenAI (ChatGPT) product feed, JSON-LD structured data, AI crawler rules in robots.txt and AI referral capture on orders."
+2026-12-22T14:48:07Z,upturnstudio/module-ai-commerce,1.0.0,Brideo,"Product feeds for AI shopping surfaces, starting with the OpenAI (ChatGPT) product feed: every field mappable to a static value, product attribute, category attribute or built-in source, with AI-assisted mapping."
+2026-12-22T14:57:03Z,skrynya/laravel-json-extra,2026.12.1,Serhii Nekhaienko,"Reusable JSON extra attributes, pivot metadata and virtual Eloquent columns."
+2026-12-22T15:05:00Z,damienharper/auditor-filament,1.0.0,Damien Harper,"Filament plugin for the auditor audit-log library: the audit log viewer in a panel, and the history of a record in its pages."
+2026-12-22T15:11:38Z,ekumanov/flarum-ext-back-to-list,v1.0.0,ekumanov,"Moves a discussion to the top of the list when you reply to it, and adds a one-tap home button on phones."
+2026-12-22T15:14:17Z,survos/notifier-bundle,2.47.51,,"Send registration, tenant and comment activity to Mattermost through Symfony Notifier."

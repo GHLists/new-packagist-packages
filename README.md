@@ -15,21 +15,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 14:19 UTC
+## Latest list — 2026-12-22 15:20 UTC
 
-New packages created between 2026-12-22 13:22 UTC and 2026-12-22 14:19 UTC.
+New packages created between 2026-12-22 14:19 UTC and 2026-12-22 15:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T14-19-52-518693Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T15-20-05-071286Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 13:29:21 | [dept-of-scrapyard-robotics/apds9930](https://www.nuget.org/packages/dept-of-scrapyard-robotics%2Fapds9930) | 0.12.0 | Angel Gonzalez | Read the APDS-9930 ambient light and proximity sensor over I2C with scrapyard-i… |
-| 2026-12-22 13:35:56 | [pierreminiggio/tiktok-reposter](https://www.nuget.org/packages/pierreminiggio%2Ftiktok-reposter) | 1.0.0 | Pierre MINIGGIO | What the projects that repost TikTok videos elsewhere share: linked channels, n… |
-| 2026-12-22 13:39:01 | [pierreminiggio/threads-poster](https://www.nuget.org/packages/pierreminiggio%2Fthreads-poster) | 1.0.0 | Pierre MINIGGIO | Publishes text, image, video, carousel, reply and quote posts on Threads, and l… |
-| 2026-12-22 14:11:13 | [icemanfx/seocheckup](https://www.nuget.org/packages/icemanfx%2Fseocheckup) | 2.0.0-beta.1 | Falko Müller | SEO-CheckUp: Analyse wichtiger SEO-Kriterien der Livedaten eines Artikels, in d… |
-| 2026-12-22 14:14:37 | [adachsoft/agent-machine-setup](https://www.nuget.org/packages/adachsoft%2Fagent-machine-setup) | v0.1.0 | Arkadiusz Adach | Declarative Linux workstation setup using extensible module profiles and idempo… |
-| 2026-12-22 14:15:44 | [adachsoft/usage-cost-contracts](https://www.nuget.org/packages/adachsoft%2Fusage-cost-contracts) | v0.1.0 | Arkadiusz Adach | Framework-independent contracts and value objects for recording usage and cost… |
-| 2026-12-22 14:18:43 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.109.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-22 14:21:17 | [skrynya/laravel-shortflake](https://www.nuget.org/packages/skrynya%2Flaravel-shortflake) | 2026.12.1 | Serhii Nekhaienko | JavaScript-safe 53-bit Snowflake identifiers for Laravel with datacenter and wo… |
+| 2026-12-22 14:36:23 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.110.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-22 14:37:11 | [adachsoft/ai-agent-memory-contracts](https://www.nuget.org/packages/adachsoft%2Fai-agent-memory-contracts) | v0.1.0 | Arkadiusz Adach | Typed contracts and immutable data types for layered AI agent memory. |
+| 2026-12-22 14:41:27 | [logicarray/9radius](https://www.nuget.org/packages/logicarray%2F9radius) | v0.3.0 |  | PHP SDK for the 9radius (Radius Server) API: typed client, retries with idempot… |
+| 2026-12-22 14:41:31 | [logicarray/9radius-laravel](https://www.nuget.org/packages/logicarray%2F9radius-laravel) | v0.3.0 |  | Laravel integration for the 9radius (Radius Server) PHP SDK: client binding and… |
+| 2026-12-22 14:47:53 | [upturnstudio/module-aeo](https://www.nuget.org/packages/upturnstudio%2Fmodule-aeo) | 1.0.0 | Brideo | Answer engine optimisation for Magento: an OpenAI (ChatGPT) product feed, JSON-… |
+| 2026-12-22 14:48:07 | [upturnstudio/module-ai-commerce](https://www.nuget.org/packages/upturnstudio%2Fmodule-ai-commerce) | 1.0.0 | Brideo | Product feeds for AI shopping surfaces, starting with the OpenAI (ChatGPT) prod… |
+| 2026-12-22 14:57:03 | [skrynya/laravel-json-extra](https://www.nuget.org/packages/skrynya%2Flaravel-json-extra) | 2026.12.1 | Serhii Nekhaienko | Reusable JSON extra attributes, pivot metadata and virtual Eloquent columns. |
+| 2026-12-22 15:05:00 | [damienharper/auditor-filament](https://www.nuget.org/packages/damienharper%2Fauditor-filament) | 1.0.0 | Damien Harper | Filament plugin for the auditor audit-log library: the audit log viewer in a pa… |
+| 2026-12-22 15:11:38 | [ekumanov/flarum-ext-back-to-list](https://www.nuget.org/packages/ekumanov%2Fflarum-ext-back-to-list) | v1.0.0 | ekumanov | Moves a discussion to the top of the list when you reply to it, and adds a one-… |
+| 2026-12-22 15:14:17 | [survos/notifier-bundle](https://www.nuget.org/packages/survos%2Fnotifier-bundle) | 2.47.51 |  | Send registration, tenant and comment activity to Mattermost through Symfony No… |
 
 ## Data source
 
