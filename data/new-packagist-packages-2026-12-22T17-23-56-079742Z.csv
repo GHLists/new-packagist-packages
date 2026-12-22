@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-22T16:33:52Z,metalinked/laravel-mcp-undo,v0.1.0,Metalinked,"Undo what an AI agent changed in your Laravel database through MCP. Keeps the values from before and after each write, and refuses an undo that would overwrite later edits."
+2026-12-22T16:43:49Z,codersfree/ws,v1.0.0,Giancarlos Salas,WebServices Sunat Facturación Electrónica - Perú
+2026-12-22T16:50:50Z,pierotto/dev-standards,1.0.0,Petr Gala,Shared PHP CS Fixer configuration and PHPStan rules for layered Symfony applications.
+2026-12-22T16:54:17Z,explicit-sql/laravel,v0.1.0,Takuya Kurosawa,SQL-first data access library for Laravel
+2026-12-22T16:54:26Z,pierotto/symfony-core,1.0.0,Petr Gala,Shared building blocks of layered Symfony applications: a testable clock and a read-only generic Doctrine repository.
+2026-12-22T16:56:20Z,skrynya/laravel-id-generator,2026.12.1,Serhii Nekhaienko,Shared integer identifier generator contract for Laravel packages and PHP applications.
+2026-12-22T16:59:20Z,dept-of-scrapyard-robotics/pn532,0.12.0,Angel Gonzalez,"Read and write NFC tags with the PN532 over SPI, I2C or its UART with scrapyard-io: Type A scans, MIFARE blocks, every host command and register, and each tag as mail on the event loop."
+2026-12-22T17:18:33Z,skrynya/laravel-versioning,2026.12.1,Serhii Nekhaienko,Framework-independent version validation and comparison for Semantic Versioning and calendar releases.
+2026-12-22T17:19:17Z,audunru/monolog-ntfy,v1.0.0,Audun Rundberg,Monolog handler that uses a HTTP client to send log messages to ntfy

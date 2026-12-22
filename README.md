@@ -15,24 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 16:22 UTC
+## Latest list — 2026-12-22 17:23 UTC
 
-New packages created between 2026-12-22 15:20 UTC and 2026-12-22 16:22 UTC.
+New packages created between 2026-12-22 16:22 UTC and 2026-12-22 17:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T16-22-32-495073Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T17-23-56-079742Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 15:20:29 | [skrynya/laravel-organizations](https://www.nuget.org/packages/skrynya%2Flaravel-organizations) | 2026.12.1 | Serhii Nekhaienko | Organization membership, scoped roles and permissions for Laravel. |
-| 2026-12-22 15:23:17 | [schenkcode/contao-gutscheine](https://www.nuget.org/packages/schenkcode%2Fcontao-gutscheine) | 1.0.0 | VersaMedia UG (haftungsbeschr… | Gutschein-Shop von Schenkcode in Contao einbinden: kompletter Shop oder Knopf „… |
-| 2026-12-22 15:25:36 | [franciscodlxdev/nativephp-meta-glasses](https://www.nuget.org/packages/franciscodlxdev%2Fnativephp-meta-glasses) | v0.1.0 | Francisco | Ray-Ban Meta glasses for NativePHP Mobile: the Meta Wearables Device Access Too… |
-| 2026-12-22 15:45:25 | [pushimo/pushimo-symfony](https://www.nuget.org/packages/pushimo%2Fpushimo-symfony) | v1.0.0 |  | Official Symfony bundle for Pushimo: send push notifications to your phone from… |
-| 2026-12-22 15:45:32 | [finity-labs/fin-protector](https://www.nuget.org/packages/finity-labs%2Ffin-protector) | v0.1.0 | Finity Labs | Roles and permissions for Filament, declared on the resource, with a grouped ro… |
-| 2026-12-22 15:49:36 | [goletter/hyperf-secure](https://www.nuget.org/packages/goletter%2Fhyperf-secure) | v1.1.0 | goletter | Hyperf 会话级加密通道：RSA 握手、AES-256-GCM 加解密与用户绑定。 |
-| 2026-12-22 15:55:56 | [taketool/members](https://www.nuget.org/packages/taketool%2Fmembers) | 1.0.0 | Martin Keller | Filterable frontend directory of members (fe_users) with list and detail views |
-| 2026-12-22 16:05:25 | [epickod/epicmail](https://www.nuget.org/packages/epickod%2Fepicmail) | v0.1.0 |  | PHP client for the EpicMail Sending API |
-| 2026-12-22 16:09:09 | [skrynya/laravel-onboarding](https://www.nuget.org/packages/skrynya%2Flaravel-onboarding) | 2026.12.1 | Serhii Nekhaienko | Configurable first-run Laravel onboarding with atomic completion, validated ste… |
-| 2026-12-22 16:14:26 | [thelia/catalog-assistant-module](https://www.nuget.org/packages/thelia%2Fcatalog-assistant-module) | 1.0.1 |  | Builds and updates product sheets from supplier files, on top of CsvImporter. |
+| 2026-12-22 16:33:52 | [metalinked/laravel-mcp-undo](https://www.nuget.org/packages/metalinked%2Flaravel-mcp-undo) | v0.1.0 | Metalinked | Undo what an AI agent changed in your Laravel database through MCP. Keeps the v… |
+| 2026-12-22 16:43:49 | [codersfree/ws](https://www.nuget.org/packages/codersfree%2Fws) | v1.0.0 | Giancarlos Salas | WebServices Sunat Facturación Electrónica - Perú |
+| 2026-12-22 16:50:50 | [pierotto/dev-standards](https://www.nuget.org/packages/pierotto%2Fdev-standards) | 1.0.0 | Petr Gala | Shared PHP CS Fixer configuration and PHPStan rules for layered Symfony applica… |
+| 2026-12-22 16:54:17 | [explicit-sql/laravel](https://www.nuget.org/packages/explicit-sql%2Flaravel) | v0.1.0 | Takuya Kurosawa | SQL-first data access library for Laravel |
+| 2026-12-22 16:54:26 | [pierotto/symfony-core](https://www.nuget.org/packages/pierotto%2Fsymfony-core) | 1.0.0 | Petr Gala | Shared building blocks of layered Symfony applications: a testable clock and a… |
+| 2026-12-22 16:56:20 | [skrynya/laravel-id-generator](https://www.nuget.org/packages/skrynya%2Flaravel-id-generator) | 2026.12.1 | Serhii Nekhaienko | Shared integer identifier generator contract for Laravel packages and PHP appli… |
+| 2026-12-22 16:59:20 | [dept-of-scrapyard-robotics/pn532](https://www.nuget.org/packages/dept-of-scrapyard-robotics%2Fpn532) | 0.12.0 | Angel Gonzalez | Read and write NFC tags with the PN532 over SPI, I2C or its UART with scrapyard… |
+| 2026-12-22 17:18:33 | [skrynya/laravel-versioning](https://www.nuget.org/packages/skrynya%2Flaravel-versioning) | 2026.12.1 | Serhii Nekhaienko | Framework-independent version validation and comparison for Semantic Versioning… |
+| 2026-12-22 17:19:17 | [audunru/monolog-ntfy](https://www.nuget.org/packages/audunru%2Fmonolog-ntfy) | v1.0.0 | Audun Rundberg | Monolog handler that uses a HTTP client to send log messages to ntfy |
 
 ## Data source
 
