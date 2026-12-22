@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 02:22 UTC
+## Latest list — 2026-12-22 03:21 UTC
 
-New packages created between 2026-12-22 01:19 UTC and 2026-12-22 02:22 UTC.
+New packages created between 2026-12-22 02:22 UTC and 2026-12-22 03:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T02-22-38-589795Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T03-21-07-062906Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 01:19:39 | [dept-of-scrapyard-robotics/seesaw](https://www.nuget.org/packages/dept-of-scrapyard-robotics%2Fseesaw) | 0.12.0 | Angel Gonzalez | Talk to Adafruit seesaw firmware over I2C with scrapyard-io: checked register t… |
-| 2026-12-22 02:12:53 | [saudiwe/saudi-arabia-ai-statistics](https://www.nuget.org/packages/saudiwe%2Fsaudi-arabia-ai-statistics) | v1.0.0 | Khaled Al-Turki | Saudi Arabia AI Statistics 2026 open dataset accessor (19 official indicators,… |
-| 2026-12-22 02:13:23 | [ismailelbery/laravel-migration-data-check](https://www.nuget.org/packages/ismailelbery%2Flaravel-migration-data-check) | v0.1.0 | Ismail Elbery | Check existing MySQL rows against the constraints a Laravel migration proposes,… |
+| 2026-12-22 03:00:43 | [amaristany/yii2-outbox](https://www.nuget.org/packages/amaristany%2Fyii2-outbox) | v1.0.0 |  | Transactional Outbox for Yii2: store events in the business transaction, delive… |
+| 2026-12-22 03:07:12 | [humxuan/qdrant-client](https://www.nuget.org/packages/humxuan%2Fqdrant-client) | 0.0.4 |  |  |
 
 ## Data source
 
