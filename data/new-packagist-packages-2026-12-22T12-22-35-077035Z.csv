@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-22T11:21:11Z,realtimeregister/realtimeregister,v0.1.1,Realtime Register BV,"PHP client for the Realtime Register API: domains, DNS, SSL certificates, contacts and the rest of it"
+2026-12-22T11:23:23Z,tiparna/configs,v2.0.0,Tiparna contributors,"Shared tooling that lets WordPress projects be checked, scoped and released the same way."
+2026-12-22T11:37:02Z,wenprise/wpzhiku-license-client,v1.0.0,Amos Lee,"Reusable WordPress license activation, one-time domain trial, and PUC update-auth client for WPZhiku License Manager."
+2026-12-22T11:55:18Z,webgriffe/sylius-fixtures-plugin,v1.0.0,Webgriffe SRL,"Sylius fixtures with fixed prices, per locale translations, stock, shipping categories, plus a complete demo store."
+2026-12-22T12:02:11Z,samir-gamal/whatsapp-platform,v1.0.0,Samir Gamal,منصة إرسال رسائل واتساب لمشاريع لارافل: جلسات وحملات ومحادثات وأدوار، تركب تحت مسار واحد
+2026-12-22T12:05:50Z,morpheusadam/elanak,v1.0.0,Morpheus,allinone sms sender
+2026-12-22T12:09:16Z,skrynya/laravel-translations,2026.12.1,,Database-backed localized Eloquent attributes and plural forms.
