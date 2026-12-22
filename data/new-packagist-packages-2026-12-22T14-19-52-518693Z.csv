@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-22T13:29:21Z,dept-of-scrapyard-robotics/apds9930,0.12.0,Angel Gonzalez,"Read the APDS-9930 ambient light and proximity sensor over I2C with scrapyard-io: lux, proximity, and window interrupts on its INT pin by poll, wait or event loop."
+2026-12-22T13:35:56Z,pierreminiggio/tiktok-reposter,1.0.0,Pierre MINIGGIO,"What the projects that repost TikTok videos elsewhere share: linked channels, next video to post, public video URL, bookkeeping"
+2026-12-22T13:39:01Z,pierreminiggio/threads-poster,1.0.0,Pierre MINIGGIO,"Publishes text, image, video, carousel, reply and quote posts on Threads, and looks after the access tokens"
+2026-12-22T14:11:13Z,icemanfx/seocheckup,2.0.0-beta.1,Falko Müller,"SEO-CheckUp: Analyse wichtiger SEO-Kriterien der Livedaten eines Artikels, in der Sidebar und als Übersicht, für REDAXO 6"
+2026-12-22T14:14:37Z,adachsoft/agent-machine-setup,v0.1.0,Arkadiusz Adach,Declarative Linux workstation setup using extensible module profiles and idempotent steps.
+2026-12-22T14:15:44Z,adachsoft/usage-cost-contracts,v0.1.0,Arkadiusz Adach,Framework-independent contracts and value objects for recording usage and cost data in PHP applications.
+2026-12-22T14:18:43Z,nubos/starterkit,v1.109.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."

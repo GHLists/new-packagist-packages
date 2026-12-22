@@ -15,20 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 13:22 UTC
+## Latest list — 2026-12-22 14:19 UTC
 
-New packages created between 2026-12-22 12:22 UTC and 2026-12-22 13:22 UTC.
+New packages created between 2026-12-22 13:22 UTC and 2026-12-22 14:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T13-22-26-319783Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T14-19-52-518693Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 12:23:06 | [pw/bpjs](https://www.nuget.org/packages/pw%2Fbpjs) | v2.1.0 | Purwadi | Bpjs Vclaim Integration |
-| 2026-12-22 12:28:22 | [hosni/scramble-model-examples](https://www.nuget.org/packages/hosni%2Fscramble-model-examples) | v0.1.0 | Hossein Hosni | Generate OpenAPI examples in Scramble from Laravel model factories and custom e… |
-| 2026-12-22 12:48:39 | [survos/ner](https://www.nuget.org/packages/survos%2Fner) | 2.47.49 |  | Local named entity recognition with source spans for PHP |
-| 2026-12-22 12:52:18 | [jonathannaylor/abstract-check](https://www.nuget.org/packages/jonathannaylor%2Fabstract-check) | v1.0.0 | Jonathan Naylor | Check a dissertation or thesis abstract for length, future tense, citations, un… |
-| 2026-12-22 13:02:30 | [sydgren/laravel-ai-harness](https://www.nuget.org/packages/sydgren%2Flaravel-ai-harness) | v0.1.0 |  | A fast, uncompromising AI harness for Laravel: code quality, security, database… |
-| 2026-12-22 13:18:06 | [matecat/jagua-psr-http](https://www.nuget.org/packages/matecat%2Fjagua-psr-http) | v1.0.1 | Domenico Lupinetti | PSR-15 request handler for the Jagua router: it dispatches PSR-7 requests to Re… |
+| 2026-12-22 13:29:21 | [dept-of-scrapyard-robotics/apds9930](https://www.nuget.org/packages/dept-of-scrapyard-robotics%2Fapds9930) | 0.12.0 | Angel Gonzalez | Read the APDS-9930 ambient light and proximity sensor over I2C with scrapyard-i… |
+| 2026-12-22 13:35:56 | [pierreminiggio/tiktok-reposter](https://www.nuget.org/packages/pierreminiggio%2Ftiktok-reposter) | 1.0.0 | Pierre MINIGGIO | What the projects that repost TikTok videos elsewhere share: linked channels, n… |
+| 2026-12-22 13:39:01 | [pierreminiggio/threads-poster](https://www.nuget.org/packages/pierreminiggio%2Fthreads-poster) | 1.0.0 | Pierre MINIGGIO | Publishes text, image, video, carousel, reply and quote posts on Threads, and l… |
+| 2026-12-22 14:11:13 | [icemanfx/seocheckup](https://www.nuget.org/packages/icemanfx%2Fseocheckup) | 2.0.0-beta.1 | Falko Müller | SEO-CheckUp: Analyse wichtiger SEO-Kriterien der Livedaten eines Artikels, in d… |
+| 2026-12-22 14:14:37 | [adachsoft/agent-machine-setup](https://www.nuget.org/packages/adachsoft%2Fagent-machine-setup) | v0.1.0 | Arkadiusz Adach | Declarative Linux workstation setup using extensible module profiles and idempo… |
+| 2026-12-22 14:15:44 | [adachsoft/usage-cost-contracts](https://www.nuget.org/packages/adachsoft%2Fusage-cost-contracts) | v0.1.0 | Arkadiusz Adach | Framework-independent contracts and value objects for recording usage and cost… |
+| 2026-12-22 14:18:43 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.109.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
 
 ## Data source
 
