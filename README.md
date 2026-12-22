@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 04:20 UTC
+## Latest list — 2026-12-22 05:19 UTC
 
-New packages created between 2026-12-22 03:21 UTC and 2026-12-22 04:20 UTC.
+New packages created between 2026-12-22 04:20 UTC and 2026-12-22 05:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T04-20-32-803793Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T05-19-38-649853Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 03:26:55 | [humxuan/odin](https://www.nuget.org/packages/humxuan%2Fodin) | 1.0.0 |  |  |
-| 2026-12-22 03:30:18 | [jzaaa/php-apk-parser](https://www.nuget.org/packages/jzaaa%2Fphp-apk-parser) | v1.0.0 | Tufan Baris YILDIRIM | Read basic info about an application from .apk file. |
-| 2026-12-22 03:43:03 | [edulazaro/laramask](https://www.nuget.org/packages/edulazaro%2Flaramask) | 1.0.1 | Edu Lazaro | Superadmins and user impersonation for Laravel, with a record of every visit an… |
+| 2026-12-22 04:24:29 | [ericklabs/laravel-route-policy](https://www.nuget.org/packages/ericklabs%2Flaravel-route-policy) | v0.1.0 | ErickLabs | Framework-agnostic route authorization core (roles and scopes) for Laravel apps… |
+| 2026-12-22 04:43:10 | [pushimo/pushimo-laravel](https://www.nuget.org/packages/pushimo%2Fpushimo-laravel) | v1.0.0 |  | Official Laravel integration for Pushimo: send push notifications to your phone… |
+| 2026-12-22 04:47:27 | [maomaope/ngc](https://www.nuget.org/packages/maomaope%2Fngc) | v1.3 |  | 1.0.0 ~ 1.1.7 server based GenisysPro |
 
 ## Data source
 

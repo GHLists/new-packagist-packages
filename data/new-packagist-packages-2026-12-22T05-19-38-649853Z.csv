@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-22T04:24:29Z,ericklabs/laravel-route-policy,v0.1.0,ErickLabs,"Framework-agnostic route authorization core (roles and scopes) for Laravel apps; tenant isolation, ownership, and Laravel middleware are on the roadmap."
+2026-12-22T04:43:10Z,pushimo/pushimo-laravel,v1.0.0,,Official Laravel integration for Pushimo: send push notifications to your phone with a facade or Laravel's native notification system.
+2026-12-22T04:47:27Z,maomaope/ngc,v1.3,,1.0.0 ~ 1.1.7 server based GenisysPro
