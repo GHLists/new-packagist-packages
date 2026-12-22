@@ -15,16 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 03:21 UTC
+## Latest list — 2026-12-22 04:20 UTC
 
-New packages created between 2026-12-22 02:22 UTC and 2026-12-22 03:21 UTC.
+New packages created between 2026-12-22 03:21 UTC and 2026-12-22 04:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T03-21-07-062906Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T04-20-32-803793Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 03:00:43 | [amaristany/yii2-outbox](https://www.nuget.org/packages/amaristany%2Fyii2-outbox) | v1.0.0 |  | Transactional Outbox for Yii2: store events in the business transaction, delive… |
-| 2026-12-22 03:07:12 | [humxuan/qdrant-client](https://www.nuget.org/packages/humxuan%2Fqdrant-client) | 0.0.4 |  |  |
+| 2026-12-22 03:26:55 | [humxuan/odin](https://www.nuget.org/packages/humxuan%2Fodin) | 1.0.0 |  |  |
+| 2026-12-22 03:30:18 | [jzaaa/php-apk-parser](https://www.nuget.org/packages/jzaaa%2Fphp-apk-parser) | v1.0.0 | Tufan Baris YILDIRIM | Read basic info about an application from .apk file. |
+| 2026-12-22 03:43:03 | [edulazaro/laramask](https://www.nuget.org/packages/edulazaro%2Flaramask) | 1.0.1 | Edu Lazaro | Superadmins and user impersonation for Laravel, with a record of every visit an… |
 
 ## Data source
 
