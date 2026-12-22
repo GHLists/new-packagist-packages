@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-22T20:31:56Z,besmartand-pro/tiktok-business-bundle,v0.1.0,,Symfony integration for the TikTok Business SDK.
+2026-12-22T20:31:56Z,besmartand-pro/tiktok-business-sdk,v0.1.0,,Framework-independent PHP client for selected TikTok Marketing API v1.3 endpoints.
+2026-12-22T20:33:14Z,eugene-erg/assert-countries,v0.2.0,,"Phone numbers, postal codes and national IDs by country for eugene-erg/assert"
+2026-12-22T20:39:41Z,nubos/starterkit,v1.112.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-22T20:50:40Z,skrynya/laravel-localization-data,2026.12.1,Serhii Nekhaienko,Reusable country and currency reference data for Laravel.
+2026-12-22T20:56:17Z,n5s/wp-cli-clean,0.1.0,Nicolas Lemoine,"Housekeeping for the WordPress database: revisions, trash, spam, expired transients, orphaned and duplicated metadata, in batches and without flushing a persistent object cache."
+2026-12-22T21:09:04Z,phel-lang/web-skeleton,v1.0.0,,A minimalistic skeleton to build your web-app using Phel Lang.
+2026-12-22T21:09:54Z,multifactor/multifactor,v0.1.0,,Multifactor's SDK for PHP. Install it with: composer require multifactor/multifactor
+2026-12-22T21:15:11Z,php-io-extensions/mindbrix,v0.12.0,"Project Saturn Studios, LLC","1:1 PHP bindings of mindbrix/Rasterizer, a Metal vector renderer, as classes named after their Objective-C counterparts, on the extension's own object model"

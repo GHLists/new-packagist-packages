@@ -15,22 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 20:23 UTC
+## Latest list — 2026-12-22 21:21 UTC
 
-New packages created between 2026-12-22 19:20 UTC and 2026-12-22 20:23 UTC.
+New packages created between 2026-12-22 20:23 UTC and 2026-12-22 21:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T20-23-46-782777Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T21-21-29-526058Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 19:27:34 | [stijnhau/notification-bundle](https://www.nuget.org/packages/stijnhau%2Fnotification-bundle) | v0.1.0 |  | In-app notifications for Symfony apps: a list per user, browser push and email,… |
-| 2026-12-22 19:29:34 | [qwiktest/qwiktest-php](https://www.nuget.org/packages/qwiktest%2Fqwiktest-php) | v0.1.1 | Qwiktest | Official PHP library for the Qwiktest API: tests, enrolments, SSO launch links,… |
-| 2026-12-22 19:32:48 | [dmlab/module-profit-google-ads](https://www.nuget.org/packages/dmlab%2Fmodule-profit-google-ads) | 0.0.1 |  | Google Ads channel of the DMLab profit suite for Magento 2: sends the profit of… |
-| 2026-12-22 19:32:53 | [dmlab/module-profit-meta](https://www.nuget.org/packages/dmlab%2Fmodule-profit-meta) | 0.0.1 |  | Meta channel of the DMLab profit suite for Magento 2: sends the profit of an or… |
-| 2026-12-22 19:32:58 | [dmlab/module-profit-ga4](https://www.nuget.org/packages/dmlab%2Fmodule-profit-ga4) | 0.0.1 |  | Google Analytics 4 channel of the DMLab profit suite for Magento 2: adds the pr… |
-| 2026-12-22 19:37:42 | [ecourty/markdown-negotiation-bundle](https://www.nuget.org/packages/ecourty%2Fmarkdown-negotiation-bundle) | 1.0.0 | Edouard Courty | Symfony bundle serving Markdown (Accept: text/markdown or .md) from Twig-render… |
-| 2026-12-22 19:58:21 | [zippendo/module-shipping](https://www.nuget.org/packages/zippendo%2Fmodule-shipping) | v0.1.0 |  | Live shipping rates and service point selection at your Magento 2 checkout, and… |
-| 2026-12-22 20:17:40 | [zadro/sendy](https://www.nuget.org/packages/zadro%2Fsendy) | v1.0.0 | Dario Zadro | PHP client for the Sendy.co API: subscribers, lists, brands and campaigns. Need… |
+| 2026-12-22 20:31:56 | [besmartand-pro/tiktok-business-bundle](https://www.nuget.org/packages/besmartand-pro%2Ftiktok-business-bundle) | v0.1.0 |  | Symfony integration for the TikTok Business SDK. |
+| 2026-12-22 20:31:56 | [besmartand-pro/tiktok-business-sdk](https://www.nuget.org/packages/besmartand-pro%2Ftiktok-business-sdk) | v0.1.0 |  | Framework-independent PHP client for selected TikTok Marketing API v1.3 endpoin… |
+| 2026-12-22 20:33:14 | [eugene-erg/assert-countries](https://www.nuget.org/packages/eugene-erg%2Fassert-countries) | v0.2.0 |  | Phone numbers, postal codes and national IDs by country for eugene-erg/assert |
+| 2026-12-22 20:39:41 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.112.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-22 20:50:40 | [skrynya/laravel-localization-data](https://www.nuget.org/packages/skrynya%2Flaravel-localization-data) | 2026.12.1 | Serhii Nekhaienko | Reusable country and currency reference data for Laravel. |
+| 2026-12-22 20:56:17 | [n5s/wp-cli-clean](https://www.nuget.org/packages/n5s%2Fwp-cli-clean) | 0.1.0 | Nicolas Lemoine | Housekeeping for the WordPress database: revisions, trash, spam, expired transi… |
+| 2026-12-22 21:09:04 | [phel-lang/web-skeleton](https://www.nuget.org/packages/phel-lang%2Fweb-skeleton) | v1.0.0 |  | A minimalistic skeleton to build your web-app using Phel Lang. |
+| 2026-12-22 21:09:54 | [multifactor/multifactor](https://www.nuget.org/packages/multifactor%2Fmultifactor) | v0.1.0 |  | Multifactor's SDK for PHP. Install it with: composer require multifactor/multif… |
+| 2026-12-22 21:15:11 | [php-io-extensions/mindbrix](https://www.nuget.org/packages/php-io-extensions%2Fmindbrix) | v0.12.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of mindbrix/Rasterizer, a Metal vector renderer, as classes na… |
 
 ## Data source
 
