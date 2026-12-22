@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-22T22:21:36Z,mehmetbeyhz/easy-json-mapper,v1.0.1,mehmetbeyhz,PHP Easy Json Mapper
+2026-12-22T22:21:36Z,mt-ks/easy-json-mapper,v1.0.1,mehmetbeyhz,PHP Easy Json Mapper
+2026-12-22T22:26:29Z,deskline/deskline-php,v0.1.0,Deskline LLC,"PHP SDK for Deskline unified API: connectors, Vault, REST dispatch, MCP, custom fields, webhooks, and change feed."
+2026-12-22T22:50:40Z,tales-from-a-dev/geocoder-php-geoapify-provider,v1.0.0,Romain Monteil,Geocoder Geoapify provider

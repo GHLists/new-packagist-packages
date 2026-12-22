@@ -15,22 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 22:20 UTC
+## Latest list — 2026-12-22 23:20 UTC
 
-New packages created between 2026-12-22 21:21 UTC and 2026-12-22 22:20 UTC.
+New packages created between 2026-12-22 22:20 UTC and 2026-12-22 23:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T22-20-58-527926Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T23-20-02-108181Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 21:23:34 | [upturnstudio/module-checkout](https://www.nuget.org/packages/upturnstudio%2Fmodule-checkout) | 1.0.0 | Brideo | A cleaner step-by-step Luma checkout for Magento / Mage-OS: Account (guest or l… |
-| 2026-12-22 21:27:47 | [stijnhau/health-bundle](https://www.nuget.org/packages/stijnhau%2Fhealth-bundle) | v0.1.0 |  | Health checks for Symfony apps in containers: a /health page that asks the data… |
-| 2026-12-22 21:32:35 | [jovian/topside-mindbrix](https://www.nuget.org/packages/jovian%2Ftopside-mindbrix) | 0.12.0 | Angel Gonzalez | Mindbrix Rasterizer Graphics Engine integration for Venusian Topside (A Venusia… |
-| 2026-12-22 21:33:45 | [drupal/diyar](https://www.nuget.org/packages/drupal%2Fdiyar) | 1.0.0 |  | A multilingual real estate site template for Drupal CMS. |
-| 2026-12-22 21:42:00 | [villesoftware/villeui-laravel-starter-kit](https://www.nuget.org/packages/villesoftware%2Fvilleui-laravel-starter-kit) | v1.0.1 | Chris Eskew | The Ville UI community starter kit for Laravel 13 and Inertia. |
-| 2026-12-22 21:44:18 | [pushimo/pushimo-laravel-dashboard](https://www.nuget.org/packages/pushimo%2Fpushimo-laravel-dashboard) | v1.0.0 |  | Laravel notification dashboard for Pushimo: get errors, failed jobs, logins and… |
-| 2026-12-22 21:47:28 | [miracledb/sdk](https://www.nuget.org/packages/miracledb%2Fsdk) | v1.0.0 |  | Official PHP client for MiracleDB, the SQL database that keeps every version of… |
-| 2026-12-22 22:07:14 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.113.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
+| 2026-12-22 22:21:36 | [mehmetbeyhz/easy-json-mapper](https://www.nuget.org/packages/mehmetbeyhz%2Feasy-json-mapper) | v1.0.1 | mehmetbeyhz | PHP Easy Json Mapper |
+| 2026-12-22 22:21:36 | [mt-ks/easy-json-mapper](https://www.nuget.org/packages/mt-ks%2Feasy-json-mapper) | v1.0.1 | mehmetbeyhz | PHP Easy Json Mapper |
+| 2026-12-22 22:26:29 | [deskline/deskline-php](https://www.nuget.org/packages/deskline%2Fdeskline-php) | v0.1.0 | Deskline LLC | PHP SDK for Deskline unified API: connectors, Vault, REST dispatch, MCP, custom… |
+| 2026-12-22 22:50:40 | [tales-from-a-dev/geocoder-php-geoapify-provider](https://www.nuget.org/packages/tales-from-a-dev%2Fgeocoder-php-geoapify-provider) | v1.0.0 | Romain Monteil | Geocoder Geoapify provider |
 
 ## Data source
 
