@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 07:22 UTC
+## Latest list — 2026-12-22 08:23 UTC
 
-New packages created between 2026-12-22 06:19 UTC and 2026-12-22 07:22 UTC.
+New packages created between 2026-12-22 07:22 UTC and 2026-12-22 08:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T07-22-00-937193Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T08-23-16-671737Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 06:20:25 | [edulazaro/lararex](https://www.nuget.org/packages/edulazaro%2Flararex) | 1.1.1 | Edu Lazaro | Run an AffiliateRex affiliate program from Laravel: signups, Stripe payments an… |
-| 2026-12-22 06:21:52 | [aiub-computer-club/local-smtp-mailer](https://www.nuget.org/packages/aiub-computer-club%2Flocal-smtp-mailer) | v1.0.0 | Mazedul Islam Rion; AIUB Comp… | Zero-dependency PHP socket mailer and WordPress drop-in fix for servers where n… |
+| 2026-12-22 08:01:13 | [inova/nova-rewrite](https://www.nuget.org/packages/inova%2Fnova-rewrite) | v1.0.0 |  | 多站点复用的通用内容改写内核：规则基座、确定性门禁、AI 网关客户端、HTML 组装与后台设置（Laravel 12 + Filament 5）。 |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-22T08:01:13Z,inova/nova-rewrite,v1.0.0,,多站点复用的通用内容改写内核：规则基座、确定性门禁、AI 网关客户端、HTML 组装与后台设置（Laravel 12 + Filament 5）。
