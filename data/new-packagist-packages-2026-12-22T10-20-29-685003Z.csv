@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-22T09:39:11Z,silvershop-suite/order-notifications,1.0.0,Remy Vaartjes; SilverShop-Suite Contributors,"A CMS-editable list of order statuses, each driving one configurable customer (and/or admin) email with safe token substitution, fired on order status change. Complements core's single receipt; optionally attaches the invoice PDF and surfaces the shipping tracking code."
+2026-12-22T09:40:16Z,samjuk/m2-security-suite,v0.0.2,Sam James,"Security monitoring, change auditing and request controls for Magento 2"
+2026-12-22T10:03:57Z,nubos/starterkit,v1.108.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-22T10:06:33Z,new-basalam/php-sdk,v1.2.1,Basalam Development Team,Basalam PHP SDK for interacting with Basalam API services
