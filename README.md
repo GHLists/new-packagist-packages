@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 06:19 UTC
+## Latest list — 2026-12-22 07:22 UTC
 
-New packages created between 2026-12-22 05:19 UTC and 2026-12-22 06:19 UTC.
+New packages created between 2026-12-22 06:19 UTC and 2026-12-22 07:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T06-19-46-639444Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T07-22-00-937193Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 05:55:57 | [edulazaro/affiliaterex-sdk](https://www.nuget.org/packages/edulazaro%2Faffiliaterex-sdk) | 1.0.0 | Edu Lazaro | The official PHP client for the AffiliateRex affiliate program API. |
-| 2026-12-22 05:59:58 | [adachsoft/secrets-keeper-generator-auth-password](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-generator-auth-password) | v0.1.0 | Arkadiusz Adach | Generates and manages delegated account passwords through an Auth API. |
-| 2026-12-22 06:07:35 | [ruvelo/laravel-imagecache](https://www.nuget.org/packages/ruvelo%2Flaravel-imagecache) | v1.0.0 | François Bultez | Cached image templates and Image::cache() for Laravel 12 and 13: a drop-in succ… |
+| 2026-12-22 06:20:25 | [edulazaro/lararex](https://www.nuget.org/packages/edulazaro%2Flararex) | 1.1.1 | Edu Lazaro | Run an AffiliateRex affiliate program from Laravel: signups, Stripe payments an… |
+| 2026-12-22 06:21:52 | [aiub-computer-club/local-smtp-mailer](https://www.nuget.org/packages/aiub-computer-club%2Flocal-smtp-mailer) | v1.0.0 | Mazedul Islam Rion; AIUB Comp… | Zero-dependency PHP socket mailer and WordPress drop-in fix for servers where n… |
 
 ## Data source
 

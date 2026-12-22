@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-22T06:20:25Z,edulazaro/lararex,1.1.1,Edu Lazaro,"Run an AffiliateRex affiliate program from Laravel: signups, Stripe payments and refunds reported through your queue."
+2026-12-22T06:21:52Z,aiub-computer-club/local-smtp-mailer,v1.0.0,Mazedul Islam Rion; AIUB Computer Club (ACC) Dev Team,Zero-dependency PHP socket mailer and WordPress drop-in fix for servers where native mail() is disabled.
