@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-22T18:21:22Z,chekit/chekit-php,v1.0.0,RD Projects,PHP client for the Chekit API: Armenian fiscal receipts (SRC e-HDM) for online stores.
+2026-12-22T18:27:15Z,skrynya/laravel-settings,2026.12.1,Serhii Nekhaienko,"Typed, scoped database settings for Laravel."
+2026-12-22T18:47:36Z,cengizkemec/flarum-ext-ai-agent,1.1.0,,"Let an AI agent manage a Flarum 2.1 forum through expiring API keys with full or restricted permissions, plus a complete audit log."
+2026-12-22T18:53:17Z,diepxuan/laravel-catalog,3.3.6,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-22T19:01:23Z,stijnhau/recaptcha-bundle,v0.1.0,,"Google reCAPTCHA v3 for Symfony forms and JSON APIs: a form field that checks itself, and a verifier to call yourself. Switched off until you set the keys."
+2026-12-22T19:06:59Z,tsitsishvili/audit-file,v1.0.0,tsitsishvili,The file storage driver for Elastic Audit: HTTP and activity audit logs in daily JSON Lines files.
