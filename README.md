@@ -15,20 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 23:22 UTC
+## Latest list — 2026-12-22 00:20 UTC
 
-New packages created between 2026-12-21 22:19 UTC and 2026-12-21 23:22 UTC.
+New packages created between 2026-12-21 23:22 UTC and 2026-12-22 00:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-21T23-22-21-306587Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T00-20-11-089672Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-21 22:28:36 | [milpa/form-sessions](https://www.nuget.org/packages/milpa%2Fform-sessions) | v0.1.0 | Rodrigo Vicente - TeamX Agency | Opt-in PSR-15 multi-step forms with scoped server-side drafts, full revalidatio… |
-| 2026-12-21 23:03:26 | [darktoolz/yii2-over-tester](https://www.nuget.org/packages/darktoolz%2Fyii2-over-tester) | 1.0.0 | darktoolz | yii2 over tester interface with yaml support |
-| 2026-12-21 23:04:26 | [blackcube/webauthn](https://www.nuget.org/packages/blackcube%2Fwebauthn) | 1.0.0 | Philippe Gaultier | Passkeys for Yii3: WebAuthn ceremony options and verification |
-| 2026-12-21 23:08:55 | [samjuk/m2-security-suite](https://www.nuget.org/packages/samjuk%2Fm2-security-suite) | v0.0.1 | Sam James | Security monitoring, change auditing and request controls for Magento 2 |
-| 2026-12-21 23:10:18 | [fisharebest/encoding](https://www.nuget.org/packages/fisharebest%2Fencoding) | 1.0.0 | Greg Roach | Convert between UTF-8 and legacy character encodings, including GEDCOM ANSEL |
-| 2026-12-21 23:13:39 | [wearepixel/laravel-conversions](https://www.nuget.org/packages/wearepixel%2Flaravel-conversions) | v0.1.0 | Pixel | Send server-side conversions from Laravel to Meta, TikTok, Google Ads, LinkedIn… |
+| 2026-12-21 23:33:48 | [drnixx/yii2-telegram](https://www.nuget.org/packages/drnixx%2Fyii2-telegram) | 10.5.0 | Nick Panteleeff | The Telegram integration for the Yii framework |
+| 2026-12-22 00:07:27 | [bugfix666/laravel-postgres-rls](https://www.nuget.org/packages/bugfix666%2Flaravel-postgres-rls) | v0.1.0 |  | Explicit PostgreSQL row-level security context and policy management for Laravel |
 
 ## Data source
 
