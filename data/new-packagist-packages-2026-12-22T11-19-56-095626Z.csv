@@ -1,0 +1,13 @@
+created_at,package,version,author,description
+2026-12-22T10:23:13Z,lapis/ai-assistant,v1.0.0,,"AI writing assistant for Lapis CMS (rewrite, meta descriptions, alt text)"
+2026-12-22T10:23:13Z,lapis/ai-translate,v1.0.0,,AI translation for Lapis CMS (DeepL and OpenAI-compatible LLMs into drafts)
+2026-12-22T10:23:14Z,lapis/ab-test,v1.0.0,,Cookie-based A/B testing with conversion tracking and significance for Lapis CMS
+2026-12-22T10:23:14Z,lapis/agency-dashboard,v1.0.0,,"Multi-site monitoring dashboard for Lapis CMS agencies (uptime, versions, backups, doctor)"
+2026-12-22T10:23:14Z,lapis/newsletter,v1.0.0,,Newsletter signup component and Mailchimp/Brevo sync for Lapis CMS
+2026-12-22T10:36:51Z,podcasthosting/podscribe-sdk,v1.0.1,,"PHP SDK for the Podscribe API of podscribe.de: podcast transcription, show notes, chapters and exports."
+2026-12-22T10:37:32Z,genie/tree,v0.1.0,,A framework-independent PHP library for building and traversing hierarchical trees.
+2026-12-22T10:41:24Z,icemanfx/articletemplates,2.0.0-beta.4,Falko Müller,"Vordefinierte Artikelvorlagen (Artikel mit Modulblöcken) in leere Artikel einfügen, für REDAXO 6"
+2026-12-22T10:41:33Z,veselo/client,v1.0.0,Veselo AI,"Zero-dependency PHP client for Veselo AI (veselo.ai) — unified OpenAI & Anthropic AI API (205 models), OAuth 2.1 remote MCP server, AI Studio, and 83 free tools."
+2026-12-22T10:50:48Z,stijnhau/locale-bundle,v0.1.0,,"Language switcher for Symfony apps: a visitor's pick is kept in the session, a signed-in user's on their account, and everyone else gets their browser's language."
+2026-12-22T11:13:07Z,ladumor/laravel-veil,v0.1.0,Shailesh Ladumor,"Keep personal data out of your AI prompts. Masks national IDs, tax numbers, phones, emails and cards before they reach the LLM, and restores them in the reply."
+2026-12-22T11:17:53Z,teletraff/telegram-mcp-php,v0.1.0,TeleTraff Research,"Minimal PHP client for TeleTraff Remote MCP (Streamable HTTP 2025-11-25) with optional Mcp-Session-Id, dry_run support, and flat-tier quota guards."
