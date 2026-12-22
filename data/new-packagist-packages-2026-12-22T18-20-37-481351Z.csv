@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-22T17:25:17Z,jul6art/doctrine-mcp,v1.0.0,Jul6Art,Read-only MCP server that explains the Doctrine model of a Symfony application to coding agents
+2026-12-22T17:26:30Z,skrynya/laravel-changelog,2026.12.1,Serhii Nekhaienko,"Localized immutable release manifests, configurable version schemes, database synchronization and read-only changelog API for Laravel."
+2026-12-22T17:29:18Z,dept-of-scrapyard-robotics/ws281x,0.12.0,Angel Gonzalez,"Drive WS2811, WS2812B and SK6812 addressable lights, as strings, rings and matrices, over SPI with the ScrapyardIO GPIO framework."
+2026-12-22T17:34:47Z,navinprakash/laravel-workflow-engine,v0.2.0,Navin Riyaz,"A versioned, graph-based workflow engine for Laravel applications."
+2026-12-22T17:35:23Z,xavizera/laravel-cloud-domains,v0.1.0,Henrique Xavier,Let your customers connect their own domains to your multi-tenant Laravel application on Laravel Cloud.
+2026-12-22T17:42:02Z,skrynya/laravel-measurements,2026.12.1,Serhii Nekhaienko,"Immutable physical measurements, exact decimal unit conversions, JSON casts and schema macros for Laravel."
+2026-12-22T17:54:40Z,bonker85/ai-context-packer,v1.0.0,Bonker85,Zero-config AI Context Packer (Code + MySQL schema/data) into a single LLM-ready .txt file for Laravel
+2026-12-22T17:55:48Z,skrynya/laravel-gtin,2026.12.1,Serhii Nekhaienko,"GTIN-8, GTIN-12, GTIN-13 and GTIN-14 checksums, normalization and Laravel integration."
+2026-12-22T18:07:20Z,skrynya/laravel-userstamps,2026.12.1,Serhii Nekhaienko,Configurable Eloquent creator and editor stamps with safe nullable foreign keys.
+2026-12-22T18:13:18Z,ruvelo/laravel-model,v1.0.0,François Bultez,"Eloquent-style models without a database, for Laravel 12 and 13: a drop-in successor to jenssegers/model. Casts, accessors, hidden and fillable attributes, toArray() and toJson()."

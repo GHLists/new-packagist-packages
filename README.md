@@ -15,23 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 17:23 UTC
+## Latest list — 2026-12-22 18:20 UTC
 
-New packages created between 2026-12-22 16:22 UTC and 2026-12-22 17:23 UTC.
+New packages created between 2026-12-22 17:23 UTC and 2026-12-22 18:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T17-23-56-079742Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T18-20-37-481351Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 16:33:52 | [metalinked/laravel-mcp-undo](https://www.nuget.org/packages/metalinked%2Flaravel-mcp-undo) | v0.1.0 | Metalinked | Undo what an AI agent changed in your Laravel database through MCP. Keeps the v… |
-| 2026-12-22 16:43:49 | [codersfree/ws](https://www.nuget.org/packages/codersfree%2Fws) | v1.0.0 | Giancarlos Salas | WebServices Sunat Facturación Electrónica - Perú |
-| 2026-12-22 16:50:50 | [pierotto/dev-standards](https://www.nuget.org/packages/pierotto%2Fdev-standards) | 1.0.0 | Petr Gala | Shared PHP CS Fixer configuration and PHPStan rules for layered Symfony applica… |
-| 2026-12-22 16:54:17 | [explicit-sql/laravel](https://www.nuget.org/packages/explicit-sql%2Flaravel) | v0.1.0 | Takuya Kurosawa | SQL-first data access library for Laravel |
-| 2026-12-22 16:54:26 | [pierotto/symfony-core](https://www.nuget.org/packages/pierotto%2Fsymfony-core) | 1.0.0 | Petr Gala | Shared building blocks of layered Symfony applications: a testable clock and a… |
-| 2026-12-22 16:56:20 | [skrynya/laravel-id-generator](https://www.nuget.org/packages/skrynya%2Flaravel-id-generator) | 2026.12.1 | Serhii Nekhaienko | Shared integer identifier generator contract for Laravel packages and PHP appli… |
-| 2026-12-22 16:59:20 | [dept-of-scrapyard-robotics/pn532](https://www.nuget.org/packages/dept-of-scrapyard-robotics%2Fpn532) | 0.12.0 | Angel Gonzalez | Read and write NFC tags with the PN532 over SPI, I2C or its UART with scrapyard… |
-| 2026-12-22 17:18:33 | [skrynya/laravel-versioning](https://www.nuget.org/packages/skrynya%2Flaravel-versioning) | 2026.12.1 | Serhii Nekhaienko | Framework-independent version validation and comparison for Semantic Versioning… |
-| 2026-12-22 17:19:17 | [audunru/monolog-ntfy](https://www.nuget.org/packages/audunru%2Fmonolog-ntfy) | v1.0.0 | Audun Rundberg | Monolog handler that uses a HTTP client to send log messages to ntfy |
+| 2026-12-22 17:25:17 | [jul6art/doctrine-mcp](https://www.nuget.org/packages/jul6art%2Fdoctrine-mcp) | v1.0.0 | Jul6Art | Read-only MCP server that explains the Doctrine model of a Symfony application… |
+| 2026-12-22 17:26:30 | [skrynya/laravel-changelog](https://www.nuget.org/packages/skrynya%2Flaravel-changelog) | 2026.12.1 | Serhii Nekhaienko | Localized immutable release manifests, configurable version schemes, database s… |
+| 2026-12-22 17:29:18 | [dept-of-scrapyard-robotics/ws281x](https://www.nuget.org/packages/dept-of-scrapyard-robotics%2Fws281x) | 0.12.0 | Angel Gonzalez | Drive WS2811, WS2812B and SK6812 addressable lights, as strings, rings and matr… |
+| 2026-12-22 17:34:47 | [navinprakash/laravel-workflow-engine](https://www.nuget.org/packages/navinprakash%2Flaravel-workflow-engine) | v0.2.0 | Navin Riyaz | A versioned, graph-based workflow engine for Laravel applications. |
+| 2026-12-22 17:35:23 | [xavizera/laravel-cloud-domains](https://www.nuget.org/packages/xavizera%2Flaravel-cloud-domains) | v0.1.0 | Henrique Xavier | Let your customers connect their own domains to your multi-tenant Laravel appli… |
+| 2026-12-22 17:42:02 | [skrynya/laravel-measurements](https://www.nuget.org/packages/skrynya%2Flaravel-measurements) | 2026.12.1 | Serhii Nekhaienko | Immutable physical measurements, exact decimal unit conversions, JSON casts and… |
+| 2026-12-22 17:54:40 | [bonker85/ai-context-packer](https://www.nuget.org/packages/bonker85%2Fai-context-packer) | v1.0.0 | Bonker85 | Zero-config AI Context Packer (Code + MySQL schema/data) into a single LLM-read… |
+| 2026-12-22 17:55:48 | [skrynya/laravel-gtin](https://www.nuget.org/packages/skrynya%2Flaravel-gtin) | 2026.12.1 | Serhii Nekhaienko | GTIN-8, GTIN-12, GTIN-13 and GTIN-14 checksums, normalization and Laravel integ… |
+| 2026-12-22 18:07:20 | [skrynya/laravel-userstamps](https://www.nuget.org/packages/skrynya%2Flaravel-userstamps) | 2026.12.1 | Serhii Nekhaienko | Configurable Eloquent creator and editor stamps with safe nullable foreign keys. |
+| 2026-12-22 18:13:18 | [ruvelo/laravel-model](https://www.nuget.org/packages/ruvelo%2Flaravel-model) | v1.0.0 | François Bultez | Eloquent-style models without a database, for Laravel 12 and 13: a drop-in succ… |
 
 ## Data source
 
