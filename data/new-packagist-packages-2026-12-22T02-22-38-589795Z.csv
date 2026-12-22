@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-22T01:19:39Z,dept-of-scrapyard-robotics/seesaw,0.12.0,Angel Gonzalez,"Talk to Adafruit seesaw firmware over I2C with scrapyard-io: checked register transactions, identity and reset, GPIO pin masks, interrupts and ADC reads, shared by every seesaw board package."
+2026-12-22T02:12:53Z,saudiwe/saudi-arabia-ai-statistics,v1.0.0,Khaled Al-Turki,"Saudi Arabia AI Statistics 2026 open dataset accessor (19 official indicators, CC BY 4.0 data)"
+2026-12-22T02:13:23Z,ismailelbery/laravel-migration-data-check,v0.1.0,Ismail Elbery,"Check existing MySQL rows against the constraints a Laravel migration proposes, without running the migration."

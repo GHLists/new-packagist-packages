@@ -15,22 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 01:19 UTC
+## Latest list — 2026-12-22 02:22 UTC
 
-New packages created between 2026-12-22 00:20 UTC and 2026-12-22 01:19 UTC.
+New packages created between 2026-12-22 01:19 UTC and 2026-12-22 02:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T01-19-12-715281Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T02-22-38-589795Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 00:23:11 | [ruvelo/laravel-pivot-events](https://www.nuget.org/packages/ruvelo%2Flaravel-pivot-events) | v1.0.0 | François Bultez | Eloquent events for attach(), detach(), sync(), toggle() and updateExistingPivo… |
-| 2026-12-22 00:29:02 | [ruvelo/laravel-dump-server](https://www.nuget.org/packages/ruvelo%2Flaravel-dump-server) | v1.0.0 | François Bultez | Send dump() output to a terminal instead of the page, in Laravel 12 and 13: a d… |
-| 2026-12-22 00:45:24 | [pierreminiggio/github-action-run-starter](https://www.nuget.org/packages/pierreminiggio%2Fgithub-action-run-starter) | 1.0.0 |  | Starts a Github Action (workflow_dispatch) run, locates it, waits for completio… |
-| 2026-12-22 00:48:01 | [pierreminiggio/github-api-client](https://www.nuget.org/packages/pierreminiggio%2Fgithub-api-client) | 1.0.0 |  | A tiny Github REST API client on top of pierreminiggio/http-transport, shared b… |
-| 2026-12-22 00:50:51 | [pierreminiggio/github-release-detailer](https://www.nuget.org/packages/pierreminiggio%2Fgithub-release-detailer) | 1.0.0 |  | Finds a Github release by tag and lists its assets |
-| 2026-12-22 00:53:20 | [pierreminiggio/github-release-asset-downloader](https://www.nuget.org/packages/pierreminiggio%2Fgithub-release-asset-downloader) | 1.0.0 |  | Downloads a Github release asset to a local file, without leaking the token to… |
-| 2026-12-22 00:55:25 | [pierreminiggio/github-release-deleter](https://www.nuget.org/packages/pierreminiggio%2Fgithub-release-deleter) | 1.0.0 |  | Deletes a Github release (and optionally its git tag) |
-| 2026-12-22 01:05:07 | [pierreminiggio/voice-generator](https://www.nuget.org/packages/pierreminiggio%2Fvoice-generator) | 1.0.0 |  | Generates speech in a cloned voice: runs the voice-generator Github Action, wai… |
+| 2026-12-22 01:19:39 | [dept-of-scrapyard-robotics/seesaw](https://www.nuget.org/packages/dept-of-scrapyard-robotics%2Fseesaw) | 0.12.0 | Angel Gonzalez | Talk to Adafruit seesaw firmware over I2C with scrapyard-io: checked register t… |
+| 2026-12-22 02:12:53 | [saudiwe/saudi-arabia-ai-statistics](https://www.nuget.org/packages/saudiwe%2Fsaudi-arabia-ai-statistics) | v1.0.0 | Khaled Al-Turki | Saudi Arabia AI Statistics 2026 open dataset accessor (19 official indicators,… |
+| 2026-12-22 02:13:23 | [ismailelbery/laravel-migration-data-check](https://www.nuget.org/packages/ismailelbery%2Flaravel-migration-data-check) | v0.1.0 | Ismail Elbery | Check existing MySQL rows against the constraints a Laravel migration proposes,… |
 
 ## Data source
 
