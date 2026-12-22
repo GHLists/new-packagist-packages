@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-22T15:20:29Z,skrynya/laravel-organizations,2026.12.1,Serhii Nekhaienko,"Organization membership, scoped roles and permissions for Laravel."
+2026-12-22T15:23:17Z,schenkcode/contao-gutscheine,1.0.0,VersaMedia UG (haftungsbeschränkt),Gutschein-Shop von Schenkcode in Contao einbinden: kompletter Shop oder Knopf „Gutschein kaufen“ als Inhaltselement.
+2026-12-22T15:25:36Z,franciscodlxdev/nativephp-meta-glasses,v0.1.0,Francisco,"Ray-Ban Meta glasses for NativePHP Mobile: the Meta Wearables Device Access Toolkit (iOS + Android) behind one Laravel API — register with Meta AI, camera permission, photos, audio route and simulated glasses."
+2026-12-22T15:45:25Z,pushimo/pushimo-symfony,v1.0.0,,Official Symfony bundle for Pushimo: send push notifications to your phone from a service or a Messenger queue.
+2026-12-22T15:45:32Z,finity-labs/fin-protector,v0.1.0,Finity Labs,"Roles and permissions for Filament, declared on the resource, with a grouped role editor"
+2026-12-22T15:49:36Z,goletter/hyperf-secure,v1.1.0,goletter,Hyperf 会话级加密通道：RSA 握手、AES-256-GCM 加解密与用户绑定。
+2026-12-22T15:55:56Z,taketool/members,1.0.0,Martin Keller,Filterable frontend directory of members (fe_users) with list and detail views
+2026-12-22T16:05:25Z,epickod/epicmail,v0.1.0,,PHP client for the EpicMail Sending API
+2026-12-22T16:09:09Z,skrynya/laravel-onboarding,2026.12.1,Serhii Nekhaienko,"Configurable first-run Laravel onboarding with atomic completion, validated steps and opt-in HTTP endpoints."
+2026-12-22T16:14:26Z,thelia/catalog-assistant-module,1.0.1,,"Builds and updates product sheets from supplier files, on top of CsvImporter."
