@@ -15,23 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 21:21 UTC
+## Latest list — 2026-12-22 22:20 UTC
 
-New packages created between 2026-12-22 20:23 UTC and 2026-12-22 21:21 UTC.
+New packages created between 2026-12-22 21:21 UTC and 2026-12-22 22:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T21-21-29-526058Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T22-20-58-527926Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 20:31:56 | [besmartand-pro/tiktok-business-bundle](https://www.nuget.org/packages/besmartand-pro%2Ftiktok-business-bundle) | v0.1.0 |  | Symfony integration for the TikTok Business SDK. |
-| 2026-12-22 20:31:56 | [besmartand-pro/tiktok-business-sdk](https://www.nuget.org/packages/besmartand-pro%2Ftiktok-business-sdk) | v0.1.0 |  | Framework-independent PHP client for selected TikTok Marketing API v1.3 endpoin… |
-| 2026-12-22 20:33:14 | [eugene-erg/assert-countries](https://www.nuget.org/packages/eugene-erg%2Fassert-countries) | v0.2.0 |  | Phone numbers, postal codes and national IDs by country for eugene-erg/assert |
-| 2026-12-22 20:39:41 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.112.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-22 20:50:40 | [skrynya/laravel-localization-data](https://www.nuget.org/packages/skrynya%2Flaravel-localization-data) | 2026.12.1 | Serhii Nekhaienko | Reusable country and currency reference data for Laravel. |
-| 2026-12-22 20:56:17 | [n5s/wp-cli-clean](https://www.nuget.org/packages/n5s%2Fwp-cli-clean) | 0.1.0 | Nicolas Lemoine | Housekeeping for the WordPress database: revisions, trash, spam, expired transi… |
-| 2026-12-22 21:09:04 | [phel-lang/web-skeleton](https://www.nuget.org/packages/phel-lang%2Fweb-skeleton) | v1.0.0 |  | A minimalistic skeleton to build your web-app using Phel Lang. |
-| 2026-12-22 21:09:54 | [multifactor/multifactor](https://www.nuget.org/packages/multifactor%2Fmultifactor) | v0.1.0 |  | Multifactor's SDK for PHP. Install it with: composer require multifactor/multif… |
-| 2026-12-22 21:15:11 | [php-io-extensions/mindbrix](https://www.nuget.org/packages/php-io-extensions%2Fmindbrix) | v0.12.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of mindbrix/Rasterizer, a Metal vector renderer, as classes na… |
+| 2026-12-22 21:23:34 | [upturnstudio/module-checkout](https://www.nuget.org/packages/upturnstudio%2Fmodule-checkout) | 1.0.0 | Brideo | A cleaner step-by-step Luma checkout for Magento / Mage-OS: Account (guest or l… |
+| 2026-12-22 21:27:47 | [stijnhau/health-bundle](https://www.nuget.org/packages/stijnhau%2Fhealth-bundle) | v0.1.0 |  | Health checks for Symfony apps in containers: a /health page that asks the data… |
+| 2026-12-22 21:32:35 | [jovian/topside-mindbrix](https://www.nuget.org/packages/jovian%2Ftopside-mindbrix) | 0.12.0 | Angel Gonzalez | Mindbrix Rasterizer Graphics Engine integration for Venusian Topside (A Venusia… |
+| 2026-12-22 21:33:45 | [drupal/diyar](https://www.nuget.org/packages/drupal%2Fdiyar) | 1.0.0 |  | A multilingual real estate site template for Drupal CMS. |
+| 2026-12-22 21:42:00 | [villesoftware/villeui-laravel-starter-kit](https://www.nuget.org/packages/villesoftware%2Fvilleui-laravel-starter-kit) | v1.0.1 | Chris Eskew | The Ville UI community starter kit for Laravel 13 and Inertia. |
+| 2026-12-22 21:44:18 | [pushimo/pushimo-laravel-dashboard](https://www.nuget.org/packages/pushimo%2Fpushimo-laravel-dashboard) | v1.0.0 |  | Laravel notification dashboard for Pushimo: get errors, failed jobs, logins and… |
+| 2026-12-22 21:47:28 | [miracledb/sdk](https://www.nuget.org/packages/miracledb%2Fsdk) | v1.0.0 |  | Official PHP client for MiracleDB, the SQL database that keeps every version of… |
+| 2026-12-22 22:07:14 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.113.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
 
 ## Data source
 
