@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 05:19 UTC
+## Latest list — 2026-12-22 06:19 UTC
 
-New packages created between 2026-12-22 04:20 UTC and 2026-12-22 05:19 UTC.
+New packages created between 2026-12-22 05:19 UTC and 2026-12-22 06:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-22T05-19-38-649853Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-22T06-19-46-639444Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-22 04:24:29 | [ericklabs/laravel-route-policy](https://www.nuget.org/packages/ericklabs%2Flaravel-route-policy) | v0.1.0 | ErickLabs | Framework-agnostic route authorization core (roles and scopes) for Laravel apps… |
-| 2026-12-22 04:43:10 | [pushimo/pushimo-laravel](https://www.nuget.org/packages/pushimo%2Fpushimo-laravel) | v1.0.0 |  | Official Laravel integration for Pushimo: send push notifications to your phone… |
-| 2026-12-22 04:47:27 | [maomaope/ngc](https://www.nuget.org/packages/maomaope%2Fngc) | v1.3 |  | 1.0.0 ~ 1.1.7 server based GenisysPro |
+| 2026-12-22 05:55:57 | [edulazaro/affiliaterex-sdk](https://www.nuget.org/packages/edulazaro%2Faffiliaterex-sdk) | 1.0.0 | Edu Lazaro | The official PHP client for the AffiliateRex affiliate program API. |
+| 2026-12-22 05:59:58 | [adachsoft/secrets-keeper-generator-auth-password](https://www.nuget.org/packages/adachsoft%2Fsecrets-keeper-generator-auth-password) | v0.1.0 | Arkadiusz Adach | Generates and manages delegated account passwords through an Auth API. |
+| 2026-12-22 06:07:35 | [ruvelo/laravel-imagecache](https://www.nuget.org/packages/ruvelo%2Flaravel-imagecache) | v1.0.0 | François Bultez | Cached image templates and Image::cache() for Laravel 12 and 13: a drop-in succ… |
 
 ## Data source
 

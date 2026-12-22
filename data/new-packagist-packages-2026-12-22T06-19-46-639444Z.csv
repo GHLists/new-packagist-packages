@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-22T05:55:57Z,edulazaro/affiliaterex-sdk,1.0.0,Edu Lazaro,The official PHP client for the AffiliateRex affiliate program API.
+2026-12-22T05:59:58Z,adachsoft/secrets-keeper-generator-auth-password,v0.1.0,Arkadiusz Adach,Generates and manages delegated account passwords through an Auth API.
+2026-12-22T06:07:35Z,ruvelo/laravel-imagecache,v1.0.0,François Bultez,"Cached image templates and Image::cache() for Laravel 12 and 13: a drop-in successor to intervention/imagecache. Same config, route and class names, on Intervention Image 2 or 3, without opis/closure."
