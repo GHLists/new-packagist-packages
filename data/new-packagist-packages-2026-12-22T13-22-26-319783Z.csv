@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-22T12:23:06Z,pw/bpjs,v2.1.0,Purwadi,Bpjs Vclaim Integration
+2026-12-22T12:28:22Z,hosni/scramble-model-examples,v0.1.0,Hossein Hosni,Generate OpenAPI examples in Scramble from Laravel model factories and custom example providers.
+2026-12-22T12:48:39Z,survos/ner,2.47.49,,Local named entity recognition with source spans for PHP
+2026-12-22T12:52:18Z,jonathannaylor/abstract-check,v1.0.0,Jonathan Naylor,"Check a dissertation or thesis abstract for length, future tense, citations, unexplained acronyms and formatting."
+2026-12-22T13:02:30Z,sydgren/laravel-ai-harness,v0.1.0,,"A fast, uncompromising AI harness for Laravel: code quality, security, database performance and a trustworthy git history."
+2026-12-22T13:18:06Z,matecat/jagua-psr-http,v1.0.1,Domenico Lupinetti,"PSR-15 request handler for the Jagua router: it dispatches PSR-7 requests to RequestHandlerInterface classes, with answers built by any PSR-17 factory"
