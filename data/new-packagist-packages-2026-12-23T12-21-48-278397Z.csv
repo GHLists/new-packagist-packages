@@ -1,0 +1,13 @@
+created_at,package,version,author,description
+2026-12-23T11:21:39Z,stijnhau/rich-text-bundle,v0.1.0,,"One set of rich text rules for Symfony apps: which HTML a post or a page may hold and how long it may be, enforced by a sanitizer and offered by the editor."
+2026-12-23T11:27:20Z,alexandrebulete/ddd-portfolio-bundle,1.1.0,Alexandre Bulete,"A portfolio as a reusable DDD Bounded Context: works (drawings, paintings, apps…) with their pictures, facts and categories, written per language in a Sylius back office, read on the site through public queries, handed to Claude through MCP tools."
+2026-12-23T11:31:13Z,paticonnect/laravel,v1.0.0,,Send managed WhatsApp updates through PatiConnect
+2026-12-23T11:35:14Z,easysendsms/laravel-notification-channel,v1.0.0,easysendsms,Send SMS notifications in Laravel through the easysendsms REST API.
+2026-12-23T11:39:27Z,receiptedit/receiptedit,v1.0.0,ReceiptEdit,"Official PHP client for the free ReceiptEdit API: invoice and receipt PDFs, EU e-invoices, document totals and US sales tax rates."
+2026-12-23T11:44:24Z,apermo/food-with-friends,v0.1.0,Christoph Daum,"Plan a meal with friends: requests, pledges and a shopping list."
+2026-12-23T11:45:28Z,concrete5-community/mcp_server,0.1.0,Michele Locati,"A ConcreteCMS package that lets AI agents work with a website, by making it a Model Context Protocol (MCP) server"
+2026-12-23T11:50:21Z,beepyio/beepy-laravel,v0.1.0,Joystery Ltd,"Beepy for Laravel: a notification channel, a facade and a webhook check for the Beepy mobile app."
+2026-12-23T12:01:05Z,krombox/module-sat-shipping,1.0.0,Roman Kapustian,Magento 2 module for SAT shipping carrier integration
+2026-12-23T12:02:38Z,s2j/wp-help-tab,v0.0.2,Koutarou ISHIKAWA,WordPress contextual help tab renderer for Markdown and plain-text documents.
+2026-12-23T12:08:01Z,spotgoldvalue/scrap-lot,v0.1.0,SpotGoldValue,Add up a mixed lot of scrap gold and see what percentage of melt value a buyer is offering.
+2026-12-23T12:18:13Z,lufox/lf-be-email-confirm,v0.1.0,Lufox Digital GmbH,"Backend email change confirmation - Backend users confirm a change of their own email address with the password and two codes, one sent to the current and one to the new address. Administrators can forbid the change."
