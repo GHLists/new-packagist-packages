@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-23T15:32:04Z,crudkit/crudkit-bundle,v0.1.0,,"Secure, overridable CRUD foundation for Symfony applications."
+2026-12-23T15:33:27Z,stijnhau/mentoring-bundle,v0.1.0,,"Mentoring for Symfony games: veterans guide newcomers, milestones pay both, and the newcomer graduates."
+2026-12-23T15:34:05Z,knppy/ubl,0.1.0,Michael Beers,"Framework-agnostic data objects, code lists and totals calculation for Peppol BIS Billing 3.0 (UBL) e-invoices."
+2026-12-23T15:34:43Z,anish/nested-navigation,v1.0.0,Anish Regmi,"Navigation items nested to any depth for Filament v5 panels, in the sidebar and the top navigation, with side menus and a background per level. Plain CSS, no asset build."
+2026-12-23T15:53:21Z,crudkit/crudkit-skeleton,v0.1.2,,A blank Symfony application with crudkit/crudkit-bundle installed: start a back-office with composer create-project.
+2026-12-23T15:58:29Z,ortho-code/wordpress-coding-standards,v0.1.0,,"OrthoCode's coding standards for WordPress plugins, themes and libraries, distributed with standards-sync"
+2026-12-23T16:01:16Z,neapoli/gephyra,1.0.0,Crescenzo Velleca,"Gephýra, dal greco ponte, collega il sito della scuola ai gestionali e registri elettronici (Argo, Axios…) tramite le loro API"
+2026-12-23T16:01:52Z,accessibletoagents/laravel,v0.1.0,Danny The Dev,"Make a Laravel site easy and safe for AI agents to read: Markdown versions of every page, llms.txt, AI crawler rules, agent search, a read-only MCP server and A2A agent, and counting AI agents' visits."
+2026-12-23T16:04:42Z,accessibletoagents/core,v0.1.0,Danny The Dev,"Make any PHP website easy and safe for AI agents to read: Markdown versions of pages, llms.txt, AI crawler rules, agent search, a read-only MCP server and A2A agent, and counting AI agents' visits. Framework-agnostic; see accessibletoagents/laravel for Laravel."

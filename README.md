@@ -15,21 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 15:19 UTC
+## Latest list — 2026-12-23 16:20 UTC
 
-New packages created between 2026-12-23 14:22 UTC and 2026-12-23 15:19 UTC.
+New packages created between 2026-12-23 15:19 UTC and 2026-12-23 16:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T15-19-08-535557Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T16-20-14-86814Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 14:29:23 | [element119/module-magevulndb-checker](https://www.nuget.org/packages/element119%2Fmodule-magevulndb-checker) | 0.1.0 | element119 | Scans installed Magento 2 modules against the sansecio/magevulndb advisory data… |
-| 2026-12-23 14:30:00 | [eugene-erg/framework](https://www.nuget.org/packages/eugene-erg%2Fframework) | v0.1.0 |  | PHP framework assembled from independent libraries: explicit modules, the whole… |
-| 2026-12-23 14:35:35 | [eugene-erg/dialogs](https://www.nuget.org/packages/eugene-erg%2Fdialogs) | v0.1.0 |  | Scripted dialogs with people in messengers: scenarios of typed steps, replies,… |
-| 2026-12-23 14:44:03 | [solution25/x-commerce-sulu-bundle](https://www.nuget.org/packages/solution25%2Fx-commerce-sulu-bundle) | v1.0.0 | solution25 GmbH | X-Commerce AI Shopping Assistant for Sulu 3: website chat widget, search integr… |
-| 2026-12-23 14:51:55 | [typephp/lang](https://www.nuget.org/packages/typephp%2Flang) | v0.1.0 |  | Typed PHP (.tphp) transpiler with runtime-first reified generics and enforce ty… |
-| 2026-12-23 14:58:56 | [typephp/lang-symfony-bundle](https://www.nuget.org/packages/typephp%2Flang-symfony-bundle) | v1.0.0 |  | Zero-config Symfony integration for TypePHP (.tphp) controllers, services, Doct… |
-| 2026-12-23 14:59:59 | [eugene-erg/assert-console](https://www.nuget.org/packages/eugene-erg%2Fassert-console) | v0.1.0 |  | Console commands by eugene-erg/assert: the arguments of a command are a class,… |
+| 2026-12-23 15:32:04 | [crudkit/crudkit-bundle](https://www.nuget.org/packages/crudkit%2Fcrudkit-bundle) | v0.1.0 |  | Secure, overridable CRUD foundation for Symfony applications. |
+| 2026-12-23 15:33:27 | [stijnhau/mentoring-bundle](https://www.nuget.org/packages/stijnhau%2Fmentoring-bundle) | v0.1.0 |  | Mentoring for Symfony games: veterans guide newcomers, milestones pay both, and… |
+| 2026-12-23 15:34:05 | [knppy/ubl](https://www.nuget.org/packages/knppy%2Fubl) | 0.1.0 | Michael Beers | Framework-agnostic data objects, code lists and totals calculation for Peppol B… |
+| 2026-12-23 15:34:43 | [anish/nested-navigation](https://www.nuget.org/packages/anish%2Fnested-navigation) | v1.0.0 | Anish Regmi | Navigation items nested to any depth for Filament v5 panels, in the sidebar and… |
+| 2026-12-23 15:53:21 | [crudkit/crudkit-skeleton](https://www.nuget.org/packages/crudkit%2Fcrudkit-skeleton) | v0.1.2 |  | A blank Symfony application with crudkit/crudkit-bundle installed: start a back… |
+| 2026-12-23 15:58:29 | [ortho-code/wordpress-coding-standards](https://www.nuget.org/packages/ortho-code%2Fwordpress-coding-standards) | v0.1.0 |  | OrthoCode's coding standards for WordPress plugins, themes and libraries, distr… |
+| 2026-12-23 16:01:16 | [neapoli/gephyra](https://www.nuget.org/packages/neapoli%2Fgephyra) | 1.0.0 | Crescenzo Velleca | Gephýra, dal greco ponte, collega il sito della scuola ai gestionali e registri… |
+| 2026-12-23 16:01:52 | [accessibletoagents/laravel](https://www.nuget.org/packages/accessibletoagents%2Flaravel) | v0.1.0 | Danny The Dev | Make a Laravel site easy and safe for AI agents to read: Markdown versions of e… |
+| 2026-12-23 16:04:42 | [accessibletoagents/core](https://www.nuget.org/packages/accessibletoagents%2Fcore) | v0.1.0 | Danny The Dev | Make any PHP website easy and safe for AI agents to read: Markdown versions of… |
 
 ## Data source
 
