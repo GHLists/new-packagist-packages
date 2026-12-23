@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-23T14:29:23Z,element119/module-magevulndb-checker,0.1.0,element119,Scans installed Magento 2 modules against the sansecio/magevulndb advisory database and reports vulnerable extensions.
+2026-12-23T14:30:00Z,eugene-erg/framework,v0.1.0,,"PHP framework assembled from independent libraries: explicit modules, the whole wiring checked before the first request, no facades and no global state"
+2026-12-23T14:35:35Z,eugene-erg/dialogs,v0.1.0,,"Scripted dialogs with people in messengers: scenarios of typed steps, replies, a safe delivery of messages"
+2026-12-23T14:44:03Z,solution25/x-commerce-sulu-bundle,v1.0.0,solution25 GmbH,"X-Commerce AI Shopping Assistant for Sulu 3: website chat widget, search integration, assistant tools and tool endpoints."
+2026-12-23T14:51:55Z,typephp/lang,v0.1.0,,Typed PHP (.tphp) transpiler with runtime-first reified generics and enforce typing powered by TypePHP
+2026-12-23T14:58:56Z,typephp/lang-symfony-bundle,v1.0.0,,"Zero-config Symfony integration for TypePHP (.tphp) controllers, services, Doctrine entities, and AOT dist builds"
+2026-12-23T14:59:59Z,eugene-erg/assert-console,v0.1.0,,"Console commands by eugene-erg/assert: the arguments of a command are a class, typed and checked at once"

@@ -15,20 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 14:22 UTC
+## Latest list — 2026-12-23 15:19 UTC
 
-New packages created between 2026-12-23 13:21 UTC and 2026-12-23 14:22 UTC.
+New packages created between 2026-12-23 14:22 UTC and 2026-12-23 15:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T14-22-23-398926Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T15-19-08-535557Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 13:22:39 | [christopheraseidl/laravel-email-composer](https://www.nuget.org/packages/christopheraseidl%2Flaravel-email-composer) | v1.0.0 | Chris Seidl | A simple Laravel package to compose email drafts and send to recipients. |
-| 2026-12-23 13:32:05 | [eugeneerg/preparer-pdo](https://www.nuget.org/packages/eugeneerg%2Fpreparer-pdo) | 0.1.0 | EugeneErg | Runs eugeneerg/preparer queries on PDO: PostgreSQL and MySQL, nested transactio… |
-| 2026-12-23 13:50:49 | [abdulwahhabkhan/react-compact-ui](https://www.nuget.org/packages/abdulwahhabkhan%2Freact-compact-ui) | v0.1.0 |  | The skeleton application for the Laravel framework. |
-| 2026-12-23 14:06:13 | [nikba/laravel-999](https://www.nuget.org/packages/nikba%2Flaravel-999) | v1.1.0 |  | Publish and synchronize Laravel listings with the 999.md Partners API |
-| 2026-12-23 14:10:57 | [arkatek/filament-schema-org](https://www.nuget.org/packages/arkatek%2Ffilament-schema-org) | v1.0.0 | Raka Haikal | Visual JSON-LD & Structured Data Studio for Filament v5, powered by spatie/sche… |
-| 2026-12-23 14:15:09 | [eugene-erg/auths](https://www.nuget.org/packages/eugene-erg%2Fauths) | v0.1.0 |  | Framework-agnostic authentication core: proves that a person owns an address, b… |
+| 2026-12-23 14:29:23 | [element119/module-magevulndb-checker](https://www.nuget.org/packages/element119%2Fmodule-magevulndb-checker) | 0.1.0 | element119 | Scans installed Magento 2 modules against the sansecio/magevulndb advisory data… |
+| 2026-12-23 14:30:00 | [eugene-erg/framework](https://www.nuget.org/packages/eugene-erg%2Fframework) | v0.1.0 |  | PHP framework assembled from independent libraries: explicit modules, the whole… |
+| 2026-12-23 14:35:35 | [eugene-erg/dialogs](https://www.nuget.org/packages/eugene-erg%2Fdialogs) | v0.1.0 |  | Scripted dialogs with people in messengers: scenarios of typed steps, replies,… |
+| 2026-12-23 14:44:03 | [solution25/x-commerce-sulu-bundle](https://www.nuget.org/packages/solution25%2Fx-commerce-sulu-bundle) | v1.0.0 | solution25 GmbH | X-Commerce AI Shopping Assistant for Sulu 3: website chat widget, search integr… |
+| 2026-12-23 14:51:55 | [typephp/lang](https://www.nuget.org/packages/typephp%2Flang) | v0.1.0 |  | Typed PHP (.tphp) transpiler with runtime-first reified generics and enforce ty… |
+| 2026-12-23 14:58:56 | [typephp/lang-symfony-bundle](https://www.nuget.org/packages/typephp%2Flang-symfony-bundle) | v1.0.0 |  | Zero-config Symfony integration for TypePHP (.tphp) controllers, services, Doct… |
+| 2026-12-23 14:59:59 | [eugene-erg/assert-console](https://www.nuget.org/packages/eugene-erg%2Fassert-console) | v0.1.0 |  | Console commands by eugene-erg/assert: the arguments of a command are a class,… |
 
 ## Data source
 
