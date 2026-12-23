@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-23T20:24:01Z,putrafajarh/short-uuid,v1.0.0,Putra Fajar H,"Shorten standard UUIDs (v7, v4, ...) into compact strings and restore them losslessly. Compatible with the short-uuid npm package."
+2026-12-23T20:36:38Z,padmission/data-lens,v4.0.0,Padmission,Provides a Custom Report Resource for your Filament application that allows users to build their own tables and export the data to CSV.
+2026-12-23T20:36:51Z,thefrosty/wp-resend,1.0.0,Austin Passy,"Send all WordPress email through Resend, using the official Resend PHP SDK."
+2026-12-23T20:42:36Z,magetips/module-odoo,0.1.0,Muhammad Umar,"Queue-based Magento 2 connector for Odoo 17 to 20: orders, customers, payments, products, prices, stock and shipments."
+2026-12-23T21:08:28Z,stijnhau/inactive-account-bundle,v0.1.0,,"Inactive accounts for Symfony apps: remembers when users were last active, warns the ones who stay away, and closes the account if they don't come back."
