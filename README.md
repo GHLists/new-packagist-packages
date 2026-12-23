@@ -15,22 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 19:20 UTC
+## Latest list — 2026-12-23 20:19 UTC
 
-New packages created between 2026-12-23 18:22 UTC and 2026-12-23 19:20 UTC.
+New packages created between 2026-12-23 19:20 UTC and 2026-12-23 20:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T19-20-06-068184Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T20-19-59-219544Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 18:28:52 | [idempotencykit/sqlite](https://www.nuget.org/packages/idempotencykit%2Fsqlite) | v0.1.0-beta.1 |  | Local file-backed SQLite Standard and Transactional idempotency provider for PHP |
-| 2026-12-23 18:34:18 | [idempotencykit/sqlserver](https://www.nuget.org/packages/idempotencykit%2Fsqlserver) | v0.1.0-beta.1 |  | SQL Server Standard and Transactional idempotency provider for PHP |
-| 2026-12-23 18:39:47 | [eugene-erg/sessions](https://www.nuget.org/packages/eugene-erg%2Fsessions) | v0.1.0 |  | Remembers who has signed in: opaque tokens in a cookie, a list of the sign-ins… |
-| 2026-12-23 18:44:34 | [idempotencykit/laravel](https://www.nuget.org/packages/idempotencykit%2Flaravel) | v0.1.0-beta.1 |  | Laravel middleware for IdempotencyKit HTTP v1 |
-| 2026-12-23 18:48:16 | [goldnead/statamic-tickets](https://www.nuget.org/packages/goldnead%2Fstatamic-tickets) | v0.1.0 | Adrian Goldner | Sell event tickets on your own Statamic site: capacity that cannot be oversold,… |
-| 2026-12-23 18:50:48 | [genie/hd-image](https://www.nuget.org/packages/genie%2Fhd-image) | v1.0.0 |  | Generate multi-resolution tiled images for high-resolution image viewing |
-| 2026-12-23 18:59:07 | [skrynya/laravel-form-schema](https://www.nuget.org/packages/skrynya%2Flaravel-form-schema) | 2026.12.1 | Serhii Nekhaienko | Declarative frontend-independent form schemas from PHP model attributes. |
-| 2026-12-23 19:02:12 | [venne-app/venne-php](https://www.nuget.org/packages/venne-app%2Fvenne-php) | v0.1.1 | Venne | Official PHP SDK for the Venne API which provides real-time fraud intelligence. |
+| 2026-12-23 19:34:19 | [struktal/struktal-jsonc-parser](https://www.nuget.org/packages/struktal%2Fstruktal-jsonc-parser) | 1.0.0 |  | PHP library to parse JSONC into JSON |
+| 2026-12-23 20:09:46 | [stijnhau/referral-bundle](https://www.nuget.org/packages/stijnhau%2Freferral-bundle) | v0.1.0 |  | Referrals for Symfony games: invite links, who invited whom, and a reward for b… |
+| 2026-12-23 20:13:09 | [spline/json-api](https://www.nuget.org/packages/spline%2Fjson-api) | v0.1.0 | Maarten Thiebou | JSON:API implementation for Doctrine ORM |
 
 ## Data source
 
