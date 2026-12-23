@@ -15,15 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 03:21 UTC
+## Latest list — 2026-12-23 04:22 UTC
 
-New packages created between 2026-12-23 02:19 UTC and 2026-12-23 03:21 UTC.
+New packages created between 2026-12-23 03:21 UTC and 2026-12-23 04:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T03-21-12-3183Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T04-22-38-986025Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 02:38:14 | [drunkencure/pdf2html](https://www.nuget.org/packages/drunkencure%2Fpdf2html) | v0.2.0 |  | 글자 좌표를 이용해 PDF를 문단·표·그림·각주가 살아 있는 본문 HTML로 바꾼다. 한국어 문서에 맞춘 규칙을 포함한다. |
+| 2026-12-23 03:56:50 | [musevideoai/shot-timeline](https://www.nuget.org/packages/musevideoai%2Fshot-timeline) | v0.1.0 |  | Plan frame-accurate clip ranges with cuts and pairwise crossfades. |
+| 2026-12-23 04:05:57 | [vikdon/brandx](https://www.nuget.org/packages/vikdon%2Fbrandx) | v1.0.0 | Viktor Donner | Read, validate, edit and write BRANDX 1.0 brand kits in PHP. |
+| 2026-12-23 04:20:40 | [qudslab/commonssl](https://www.nuget.org/packages/qudslab%2Fcommonssl) | v0.0.3 | QudsLab | CommonSSL (Common Standard Security Library): standard post-quantum TLS 1.3 and… |
+| 2026-12-23 04:20:41 | [qudslab/tinyssl](https://www.nuget.org/packages/qudslab%2Ftinyssl) | v0.0.3 | QudsLab | TinySSL (Tiny Super Secure Layer): small post-quantum TLS 1.3 and crypto librar… |
 
 ## Data source
 
