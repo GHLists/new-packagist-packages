@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 06:21 UTC
+## Latest list — 2026-12-23 07:23 UTC
 
-New packages created between 2026-12-23 05:19 UTC and 2026-12-23 06:21 UTC.
+New packages created between 2026-12-23 06:21 UTC and 2026-12-23 07:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T06-21-17-791723Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T07-23-14-850181Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 05:28:30 | [exora/app](https://www.nuget.org/packages/exora%2Fapp) | v1.0.0 |  | Exora application |
-| 2026-12-23 05:41:07 | [eugene-erg/assert-container](https://www.nuget.org/packages/eugene-erg%2Fassert-container) | v0.2.0 |  | A container on eugene-erg/assert: services are built from what you give and wha… |
-| 2026-12-23 05:52:32 | [itmosoft/laravel-support-center](https://www.nuget.org/packages/itmosoft%2Flaravel-support-center) | v0.1.1 |  | Reusable Laravel support center with customer and guest tickets, agent workflow… |
-| 2026-12-23 06:14:01 | [asciito/facturama](https://www.nuget.org/packages/asciito%2Ffacturama) | v1.0.0 |  | A typed PHP client for the Facturama Multiemisor API (CFDI 4.0) over the HTTP c… |
+| 2026-12-23 06:27:08 | [eugene-erg/assert-env](https://www.nuget.org/packages/eugene-erg%2Fassert-env) | v0.1.0 |  | Settings from the environment by eugene-erg/assert: a class says which variable… |
+| 2026-12-23 06:29:17 | [ossomaster/centinela](https://www.nuget.org/packages/ossomaster%2Fcentinela) | v1.0.0 |  | Reporta los errores de una aplicación Laravel a Centinela. |
+| 2026-12-23 07:05:49 | [xgdd1988/webman-sensitive](https://www.nuget.org/packages/xgdd1988%2Fwebman-sensitive) | 0.1 | isszz | Webman 敏感词检测，过滤，标记 |
 
 ## Data source
 

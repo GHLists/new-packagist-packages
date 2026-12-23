@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-23T06:27:08Z,eugene-erg/assert-env,v0.1.0,,"Settings from the environment by eugene-erg/assert: a class says which variables it takes, of what types and within what limits, and secrets do not get into logs"
+2026-12-23T06:29:17Z,ossomaster/centinela,v1.0.0,,Reporta los errores de una aplicación Laravel a Centinela.
+2026-12-23T07:05:49Z,xgdd1988/webman-sensitive,0.1,isszz,Webman 敏感词检测，过滤，标记
