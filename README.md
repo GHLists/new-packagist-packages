@@ -15,21 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 10:21 UTC
+## Latest list — 2026-12-23 11:21 UTC
 
-New packages created between 2026-12-23 09:19 UTC and 2026-12-23 10:21 UTC.
+New packages created between 2026-12-23 10:21 UTC and 2026-12-23 11:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T10-21-47-452148Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T11-21-37-35623Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 09:22:33 | [skrynya/laravel-permissions](https://www.nuget.org/packages/skrynya%2Flaravel-permissions) | 2026.12.1 | Serhii Nekhaienko | Discover PHP permission attributes and synchronize global and organization perm… |
-| 2026-12-23 09:35:32 | [dock/sdk](https://www.nuget.org/packages/dock%2Fsdk) | v3.2.1 | Dock Engineering | Official PHP SDK for the Dock API v1: delivery infrastructure for businesses |
-| 2026-12-23 09:53:36 | [ttbooking/laravel-opcache](https://www.nuget.org/packages/ttbooking%2Flaravel-opcache) | 4.0.3 | Olav van Schie | PHP OPcache Artisan commands for Laravel. |
-| 2026-12-23 09:55:46 | [firstlightui/chunked-recorder](https://www.nuget.org/packages/firstlightui%2Fchunked-recorder) | v1.0.0 |  | Encrypted chunked audio capture and resumable HTTPS uploads for NativePHP Mobil… |
-| 2026-12-23 09:58:25 | [kemypay/kemypay-php](https://www.nuget.org/packages/kemypay%2Fkemypay-php) | v0.1.0 | Kemite Group, LLC | Official PHP library for the KemyPay API: accept crypto payments worldwide and… |
-| 2026-12-23 10:00:39 | [stijnhau/account-data-bundle](https://www.nuget.org/packages/stijnhau%2Faccount-data-bundle) | v0.1.0 |  | GDPR account data for Symfony apps: a data export built from the Doctrine mappi… |
-| 2026-12-23 10:07:36 | [aurosk-star/im-sdk-php](https://www.nuget.org/packages/aurosk-star%2Fim-sdk-php) | 1.0.0 | aurosk-star | Server-side SDK for the aurosk-IM server API (/api/im/v1) |
+| 2026-12-23 10:32:28 | [phinor/chart](https://www.nuget.org/packages/phinor%2Fchart) | v0.1.0 |  | Draws line, area, bar, combination, variable-width bar and scatter charts as SV… |
+| 2026-12-23 10:38:30 | [think-digital-agency/contao-auto-backup](https://www.nuget.org/packages/think-digital-agency%2Fcontao-auto-backup) | v1.0.0 | Think Digital Agency | Contao Auto Backup — creates a daily database backup without any configuration,… |
+| 2026-12-23 10:40:04 | [markocupic/zugferd](https://www.nuget.org/packages/markocupic%2Fzugferd) | 1.0.0 | Marko Cupic | A lightweight and standards-compliant EN16931 (ZUGFeRD / Factur-X) invoice gene… |
 
 ## Data source
 

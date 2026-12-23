@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-23T10:32:28Z,phinor/chart,v0.1.0,,"Draws line, area, bar, combination, variable-width bar and scatter charts as SVG or PNG"
+2026-12-23T10:38:30Z,think-digital-agency/contao-auto-backup,v1.0.0,Think Digital Agency,"Contao Auto Backup — creates a daily database backup without any configuration, server cron job or external PHP process. Contao 4.13, 5 and 6."
+2026-12-23T10:40:04Z,markocupic/zugferd,1.0.0,Marko Cupic,"A lightweight and standards-compliant EN16931 (ZUGFeRD / Factur-X) invoice generator for Contao, featuring clean domain models, VAT categories, UN/ECE unit codes, payment terms, and extensible XML rendering."
