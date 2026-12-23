@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-23T22:28:27Z,gouveatech/workers,v0.1.0,Angelo Gouvea,"Long-running PHP workers, supervision and graceful shutdown for GouveaTech Queues."
+2026-12-23T22:42:11Z,stablecoin-hot/submit-sdk,v0.1.0,,Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.
+2026-12-23T22:52:19Z,alicerce/at-qrcode,v0.2.0,Alicerce,Generator and validator for the QR code the Portuguese Tax Authority (AT) requires on invoices and other fiscal documents.
