@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-23T18:28:52Z,idempotencykit/sqlite,v0.1.0-beta.1,,Local file-backed SQLite Standard and Transactional idempotency provider for PHP
+2026-12-23T18:34:18Z,idempotencykit/sqlserver,v0.1.0-beta.1,,SQL Server Standard and Transactional idempotency provider for PHP
+2026-12-23T18:39:47Z,eugene-erg/sessions,v0.1.0,,"Remembers who has signed in: opaque tokens in a cookie, a list of the sign-ins and their end; the storage is a contract"
+2026-12-23T18:44:34Z,idempotencykit/laravel,v0.1.0-beta.1,,Laravel middleware for IdempotencyKit HTTP v1
+2026-12-23T18:48:16Z,goldnead/statamic-tickets,v0.1.0,Adrian Goldner,"Sell event tickets on your own Statamic site: capacity that cannot be oversold, tickets by e-mail and check-in on a phone."
+2026-12-23T18:50:48Z,genie/hd-image,v1.0.0,,Generate multi-resolution tiled images for high-resolution image viewing
+2026-12-23T18:59:07Z,skrynya/laravel-form-schema,2026.12.1,Serhii Nekhaienko,Declarative frontend-independent form schemas from PHP model attributes.
+2026-12-23T19:02:12Z,venne-app/venne-php,v0.1.1,Venne,Official PHP SDK for the Venne API which provides real-time fraud intelligence.

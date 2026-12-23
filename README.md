@@ -15,21 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 18:22 UTC
+## Latest list — 2026-12-23 19:20 UTC
 
-New packages created between 2026-12-23 17:19 UTC and 2026-12-23 18:22 UTC.
+New packages created between 2026-12-23 18:22 UTC and 2026-12-23 19:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T18-22-17-103252Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T19-20-06-068184Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 17:20:41 | [idempotencykit/postgres](https://www.nuget.org/packages/idempotencykit%2Fpostgres) | v0.1.0-beta.1 |  | PostgreSQL Standard and Transactional idempotency provider for PHP |
-| 2026-12-23 17:22:57 | [idempotencykit/mysql](https://www.nuget.org/packages/idempotencykit%2Fmysql) | v0.1.0-beta.1 |  | MySQL and MariaDB Standard and Transactional idempotency provider for PHP |
-| 2026-12-23 17:31:55 | [letsdeploy/statamic-basecamp](https://www.nuget.org/packages/letsdeploy%2Fstatamic-basecamp) | v0.1.1 |  |  |
-| 2026-12-23 17:38:16 | [veldhost/sdk](https://www.nuget.org/packages/veldhost%2Fsdk) | v0.1.0 | veldhost | Official PHP SDK for veldhost, managed web hosting in the EU: sites, deploys, D… |
-| 2026-12-23 17:59:03 | [gouveatech/queues](https://www.nuget.org/packages/gouveatech%2Fqueues) | v0.1.0 | Angelo Gouvea | Reliable asynchronous PHP job queues with tenant isolation and multiple drivers. |
-| 2026-12-23 18:01:20 | [rodrigoborges/python-parser](https://www.nuget.org/packages/rodrigoborges%2Fpython-parser) | v0.1.0 |  | Python 3 parser written in PHP: tokens and the same AST as Python's ast module,… |
-| 2026-12-23 18:08:10 | [edisonlabs/database_sanitize](https://www.nuget.org/packages/edisonlabs%2Fdatabase_sanitize) | 4.0.0 |  | Provides drush commands for yaml sanitization files checks and generation. |
+| 2026-12-23 18:28:52 | [idempotencykit/sqlite](https://www.nuget.org/packages/idempotencykit%2Fsqlite) | v0.1.0-beta.1 |  | Local file-backed SQLite Standard and Transactional idempotency provider for PHP |
+| 2026-12-23 18:34:18 | [idempotencykit/sqlserver](https://www.nuget.org/packages/idempotencykit%2Fsqlserver) | v0.1.0-beta.1 |  | SQL Server Standard and Transactional idempotency provider for PHP |
+| 2026-12-23 18:39:47 | [eugene-erg/sessions](https://www.nuget.org/packages/eugene-erg%2Fsessions) | v0.1.0 |  | Remembers who has signed in: opaque tokens in a cookie, a list of the sign-ins… |
+| 2026-12-23 18:44:34 | [idempotencykit/laravel](https://www.nuget.org/packages/idempotencykit%2Flaravel) | v0.1.0-beta.1 |  | Laravel middleware for IdempotencyKit HTTP v1 |
+| 2026-12-23 18:48:16 | [goldnead/statamic-tickets](https://www.nuget.org/packages/goldnead%2Fstatamic-tickets) | v0.1.0 | Adrian Goldner | Sell event tickets on your own Statamic site: capacity that cannot be oversold,… |
+| 2026-12-23 18:50:48 | [genie/hd-image](https://www.nuget.org/packages/genie%2Fhd-image) | v1.0.0 |  | Generate multi-resolution tiled images for high-resolution image viewing |
+| 2026-12-23 18:59:07 | [skrynya/laravel-form-schema](https://www.nuget.org/packages/skrynya%2Flaravel-form-schema) | 2026.12.1 | Serhii Nekhaienko | Declarative frontend-independent form schemas from PHP model attributes. |
+| 2026-12-23 19:02:12 | [venne-app/venne-php](https://www.nuget.org/packages/venne-app%2Fvenne-php) | v0.1.1 | Venne | Official PHP SDK for the Venne API which provides real-time fraud intelligence. |
 
 ## Data source
 
