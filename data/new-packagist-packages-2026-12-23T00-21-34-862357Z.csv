@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-22T23:32:08Z,noerd/framework,v0.2.0,Johannes Brock,"YAML-driven framework for multi-tenant Laravel applications on Inertia: resources, generic list and detail pages, tenant apps and install/update tooling. The frontend is a package of its own (@noerd/react)."
+2026-12-22T23:32:14Z,noerd/mcp-php,v0.2.0,,"The MCP endpoint of noerd/framework applications: an assistant such as Claude works with the records, actions and settings of the application as the person who connected it"
+2026-12-22T23:32:16Z,b13/anchors,1.0.0,b13 GmbH,"Readable jump anchors for TYPO3 content elements: #pricing instead of #c123, with link browser support, per-language values, and duplicate warnings."
+2026-12-22T23:33:02Z,siteinel/core,v1.1.1,James Johnson,Shared Siteinel core for plugins and packages
+2026-12-22T23:36:53Z,nubos/starterkit,v1.114.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-22T23:38:12Z,siteinel/laravel,v0.1.0-beta.4,James Johnson,Keeps AI bots out of Laravel sites
+2026-12-22T23:42:13Z,siteinel/guard,v0.1.1-beta.1,James Johnson,Siteinel AI bot protection module for InEngine
+2026-12-22T23:42:14Z,siteinel/laravel-ui,v0.1.0-beta.2,,Settings screen for Siteinel on Laravel
+2026-12-22T23:45:04Z,siteinel/guard-ui,v0.1.1-beta.1,,Settings screen for Siteinel as an InEngine module
+2026-12-22T23:51:38Z,noerd/agents-php,v0.2.0,,"AI run logging, budgets, human-in-the-loop confirmations and agents with record tools for noerd/framework applications."
