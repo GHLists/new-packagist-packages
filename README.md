@@ -15,18 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 05:19 UTC
+## Latest list — 2026-12-23 06:21 UTC
 
-New packages created between 2026-12-23 04:22 UTC and 2026-12-23 05:19 UTC.
+New packages created between 2026-12-23 05:19 UTC and 2026-12-23 06:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T05-19-13-799039Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T06-21-17-791723Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 04:26:18 | [pushimo/pushimo-magento2](https://www.nuget.org/packages/pushimo%2Fpushimo-magento2) | v1.0.0 |  | Official Pushimo module for Magento 2 and Adobe Commerce: new orders, customers… |
-| 2026-12-23 04:46:53 | [hamzi/mooring](https://www.nuget.org/packages/hamzi%2Fmooring) | v0.2.2 | Hamzi | Zero-config offline mode & automatic background sync for any Laravel applicatio… |
-| 2026-12-23 05:09:12 | [exora/exora](https://www.nuget.org/packages/exora%2Fexora) | 1.0.0 |  | Exora Framework - lightweight PHP + JavaScript framework with a Laravel-like AP… |
-| 2026-12-23 05:10:50 | [iftekharmahmudhimu-coder/laravel-countersign](https://www.nuget.org/packages/iftekharmahmudhimu-coder%2Flaravel-countersign) | v0.1.0 | iftekharmahmudhimu-coder | Human approval for AI agent actions in Laravel: roles, multiple approvers, sepa… |
+| 2026-12-23 05:28:30 | [exora/app](https://www.nuget.org/packages/exora%2Fapp) | v1.0.0 |  | Exora application |
+| 2026-12-23 05:41:07 | [eugene-erg/assert-container](https://www.nuget.org/packages/eugene-erg%2Fassert-container) | v0.2.0 |  | A container on eugene-erg/assert: services are built from what you give and wha… |
+| 2026-12-23 05:52:32 | [itmosoft/laravel-support-center](https://www.nuget.org/packages/itmosoft%2Flaravel-support-center) | v0.1.1 |  | Reusable Laravel support center with customer and guest tickets, agent workflow… |
+| 2026-12-23 06:14:01 | [asciito/facturama](https://www.nuget.org/packages/asciito%2Ffacturama) | v1.0.0 |  | A typed PHP client for the Facturama Multiemisor API (CFDI 4.0) over the HTTP c… |
 
 ## Data source
 

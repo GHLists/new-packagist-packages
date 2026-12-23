@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-23T05:28:30Z,exora/app,v1.0.0,,Exora application
+2026-12-23T05:41:07Z,eugene-erg/assert-container,v0.2.0,,"A container on eugene-erg/assert: services are built from what you give and what their constructors ask for, and the whole wiring is checked without building anything"
+2026-12-23T05:52:32Z,itmosoft/laravel-support-center,v0.1.1,,"Reusable Laravel support center with customer and guest tickets, agent workflows, and real-time-ready customer support chat."
+2026-12-23T06:14:01Z,asciito/facturama,v1.0.0,,"A typed PHP client for the Facturama Multiemisor API (CFDI 4.0) over the HTTP client you choose: Laravel, Guzzle or any other PSR-18 client."
