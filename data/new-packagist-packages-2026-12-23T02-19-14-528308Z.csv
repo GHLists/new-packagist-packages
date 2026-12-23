@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-23T01:35:25Z,unity-league/bracket,v0.1.0,michaelbany,"Tournament brackets for Laravel: elimination, groups and Swiss, drawn, played and changed by hand."

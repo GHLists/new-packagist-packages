@@ -15,17 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 01:19 UTC
+## Latest list — 2026-12-23 02:19 UTC
 
-New packages created between 2026-12-23 00:21 UTC and 2026-12-23 01:19 UTC.
+New packages created between 2026-12-23 01:19 UTC and 2026-12-23 02:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T01-19-32-588029Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T02-19-14-528308Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 00:37:53 | [dotbonzaga/requests](https://www.nuget.org/packages/dotbonzaga%2Frequests) | v1.1.0 | dotbonzaga | Php Curl wrapper for easy use |
-| 2026-12-23 00:43:41 | [siteinel/php](https://www.nuget.org/packages/siteinel%2Fphp) | v0.1.0-beta.1 | James Johnson | Keeps AI bots out of PHP sites without a framework |
-| 2026-12-23 01:11:52 | [dotbonzaga/netscape-cookie](https://www.nuget.org/packages/dotbonzaga%2Fnetscape-cookie) | v1.0.0 |  | Netscape HTTP cookie file generator and parser for cURL |
+| 2026-12-23 01:35:25 | [unity-league/bracket](https://www.nuget.org/packages/unity-league%2Fbracket) | v0.1.0 | michaelbany | Tournament brackets for Laravel: elimination, groups and Swiss, drawn, played a… |
 
 ## Data source
 
