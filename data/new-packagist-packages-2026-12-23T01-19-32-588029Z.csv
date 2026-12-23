@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-23T00:37:53Z,dotbonzaga/requests,v1.1.0,dotbonzaga,Php Curl wrapper for easy use
+2026-12-23T00:43:41Z,siteinel/php,v0.1.0-beta.1,James Johnson,Keeps AI bots out of PHP sites without a framework
+2026-12-23T01:11:52Z,dotbonzaga/netscape-cookie,v1.0.0,,Netscape HTTP cookie file generator and parser for cURL
