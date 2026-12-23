@@ -15,16 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 08:21 UTC
+## Latest list — 2026-12-23 09:19 UTC
 
-New packages created between 2026-12-23 07:23 UTC and 2026-12-23 08:21 UTC.
+New packages created between 2026-12-23 08:21 UTC and 2026-12-23 09:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T08-21-35-686076Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T09-19-29-644661Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 07:52:26 | [tobento/service-order](https://www.nuget.org/packages/tobento%2Fservice-order) | 2.0 | Tobias Strub | Order (commerce) service for PHP applications. |
-| 2026-12-23 08:11:26 | [concept24/freeform-preview](https://www.nuget.org/packages/concept24%2Ffreeform-preview) | 1.0.0 |  | Laravel Nova field: live preview + AI edit chat for freeform blockText bands |
+| 2026-12-23 08:29:43 | [layer1/layer1-sdk-php-digital](https://www.nuget.org/packages/layer1%2Flayer1-sdk-php-digital) | 1.0.0 |  | Placeholder package for authorized dependency-confusion verification (task 27 i… |
+| 2026-12-23 08:46:43 | [getperfwatch/laravel](https://www.nuget.org/packages/getperfwatch%2Flaravel) | v1.0.0 | Ben Wake | Show PerfWatch web performance figures in your own Laravel app, with Blade, Liv… |
+| 2026-12-23 08:50:01 | [xumaflux/filterable](https://www.nuget.org/packages/xumaflux%2Ffilterable) | 0.1.0 | Leonardo Yanes Batista | Apply attribute-based filters to Laravel Eloquent queries using HTTP QUERY JSON… |
+| 2026-12-23 09:00:57 | [eugene-erg/sync-preparer](https://www.nuget.org/packages/eugene-erg%2Fsync-preparer) | v0.1.0 |  | The storage of eugene-erg/sync on PostgreSQL and MySQL by eugeneerg/preparer: t… |
+| 2026-12-23 09:01:04 | [eugene-erg/router](https://www.nuget.org/packages/eugene-erg%2Frouter) | v0.1.0 |  | Routes for PSR-7 and PSR-15: nobody forgets to say who may open an address, and… |
+| 2026-12-23 09:02:04 | [klxm/fonts](https://www.nuget.org/packages/klxm%2Ffonts) | 1.0.0-beta.1 | Thomas Skerbis; KLXM Crossmed… | Self-hosted Google Fonts for REDAXO 6: installed on demand through klxm/proxy,… |
+| 2026-12-23 09:05:27 | [zc-center/thinkphp5-sdk](https://www.nuget.org/packages/zc-center%2Fthinkphp5-sdk) | v1.0.0 |  | ZC Center SAPI SDK for ThinkPHP 5.1 |
 
 ## Data source
 
