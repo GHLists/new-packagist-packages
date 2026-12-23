@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-23T13:22:39Z,christopheraseidl/laravel-email-composer,v1.0.0,Chris Seidl,A simple Laravel package to compose email drafts and send to recipients.
+2026-12-23T13:32:05Z,eugeneerg/preparer-pdo,0.1.0,EugeneErg,"Runs eugeneerg/preparer queries on PDO: PostgreSQL and MySQL, nested transactions, cursors, typed rows"
+2026-12-23T13:50:49Z,abdulwahhabkhan/react-compact-ui,v0.1.0,,The skeleton application for the Laravel framework.
+2026-12-23T14:06:13Z,nikba/laravel-999,v1.1.0,,Publish and synchronize Laravel listings with the 999.md Partners API
+2026-12-23T14:10:57Z,arkatek/filament-schema-org,v1.0.0,Raka Haikal,"Visual JSON-LD & Structured Data Studio for Filament v5, powered by spatie/schema-org."
+2026-12-23T14:15:09Z,eugene-erg/auths,v0.1.0,,"Framework-agnostic authentication core: proves that a person owns an address, by a code, OAuth or a messenger, and checks passwords"

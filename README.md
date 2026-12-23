@@ -15,19 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 13:21 UTC
+## Latest list — 2026-12-23 14:22 UTC
 
-New packages created between 2026-12-23 12:21 UTC and 2026-12-23 13:21 UTC.
+New packages created between 2026-12-23 13:21 UTC and 2026-12-23 14:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T13-21-20-539293Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T14-22-23-398926Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 12:24:46 | [stijnhau/security-headers-bundle](https://www.nuget.org/packages/stijnhau%2Fsecurity-headers-bundle) | v0.1.0 |  | One set of security headers for Symfony apps: a strict, nonce-based Content-Sec… |
-| 2026-12-23 12:29:13 | [abather/filament-panel-customizer](https://www.nuget.org/packages/abather%2Ffilament-panel-customizer) | v1.0.1 | Mohammed Sadiq | Let users customize their Filament panel (language, navigation, theme, tables a… |
-| 2026-12-23 12:53:04 | [mfmukut/banglish-detector](https://www.nuget.org/packages/mfmukut%2Fbanglish-detector) | v0.1.0 |  | Offline rule-based detection of Bengali script, romanized Bangla and English-li… |
-| 2026-12-23 12:53:04 | [mfmukut/laravel-bd-toolkit](https://www.nuget.org/packages/mfmukut%2Flaravel-bd-toolkit) | v0.1.0 |  | Bangladesh mobile formats, digits, districts and Laravel validation closures. |
-| 2026-12-23 12:59:54 | [tla-php/tla](https://www.nuget.org/packages/tla-php%2Ftla) | v0.1.0 |  | Finds race conditions and broken invariants in PHP applications by running them… |
+| 2026-12-23 13:22:39 | [christopheraseidl/laravel-email-composer](https://www.nuget.org/packages/christopheraseidl%2Flaravel-email-composer) | v1.0.0 | Chris Seidl | A simple Laravel package to compose email drafts and send to recipients. |
+| 2026-12-23 13:32:05 | [eugeneerg/preparer-pdo](https://www.nuget.org/packages/eugeneerg%2Fpreparer-pdo) | 0.1.0 | EugeneErg | Runs eugeneerg/preparer queries on PDO: PostgreSQL and MySQL, nested transactio… |
+| 2026-12-23 13:50:49 | [abdulwahhabkhan/react-compact-ui](https://www.nuget.org/packages/abdulwahhabkhan%2Freact-compact-ui) | v0.1.0 |  | The skeleton application for the Laravel framework. |
+| 2026-12-23 14:06:13 | [nikba/laravel-999](https://www.nuget.org/packages/nikba%2Flaravel-999) | v1.1.0 |  | Publish and synchronize Laravel listings with the 999.md Partners API |
+| 2026-12-23 14:10:57 | [arkatek/filament-schema-org](https://www.nuget.org/packages/arkatek%2Ffilament-schema-org) | v1.0.0 | Raka Haikal | Visual JSON-LD & Structured Data Studio for Filament v5, powered by spatie/sche… |
+| 2026-12-23 14:15:09 | [eugene-erg/auths](https://www.nuget.org/packages/eugene-erg%2Fauths) | v0.1.0 |  | Framework-agnostic authentication core: proves that a person owns an address, b… |
 
 ## Data source
 
