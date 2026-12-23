@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-23T02:38:14Z,drunkencure/pdf2html,v0.2.0,,글자 좌표를 이용해 PDF를 문단·표·그림·각주가 살아 있는 본문 HTML로 바꾼다. 한국어 문서에 맞춘 규칙을 포함한다.
