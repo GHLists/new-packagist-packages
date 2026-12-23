@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-23T12:24:46Z,stijnhau/security-headers-bundle,v0.1.0,,"One set of security headers for Symfony apps: a strict, nonce-based Content-Security-Policy, HSTS, framing, referrer and permissions policies."
+2026-12-23T12:29:13Z,abather/filament-panel-customizer,v1.0.1,Mohammed Sadiq,"Let users customize their Filament panel (language, navigation, theme, tables and modals) from the user menu, stored in the session."
+2026-12-23T12:53:04Z,mfmukut/banglish-detector,v0.1.0,,"Offline rule-based detection of Bengali script, romanized Bangla and English-like text."
+2026-12-23T12:53:04Z,mfmukut/laravel-bd-toolkit,v0.1.0,,"Bangladesh mobile formats, digits, districts and Laravel validation closures."
+2026-12-23T12:59:54Z,tla-php/tla,v0.1.0,,"Finds race conditions and broken invariants in PHP applications by running them in every order. Model checking with TLA+, in PHP."
