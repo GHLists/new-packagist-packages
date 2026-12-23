@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-23T17:20:41Z,idempotencykit/postgres,v0.1.0-beta.1,,PostgreSQL Standard and Transactional idempotency provider for PHP
+2026-12-23T17:22:57Z,idempotencykit/mysql,v0.1.0-beta.1,,MySQL and MariaDB Standard and Transactional idempotency provider for PHP
+2026-12-23T17:31:55Z,letsdeploy/statamic-basecamp,v0.1.1,,
+2026-12-23T17:38:16Z,veldhost/sdk,v0.1.0,veldhost,"Official PHP SDK for veldhost, managed web hosting in the EU: sites, deploys, DNS, domains, email and a SQL data warehouse."
+2026-12-23T17:59:03Z,gouveatech/queues,v0.1.0,Angelo Gouvea,Reliable asynchronous PHP job queues with tenant isolation and multiple drivers.
+2026-12-23T18:01:20Z,rodrigoborges/python-parser,v0.1.0,,"Python 3 parser written in PHP: tokens and the same AST as Python's ast module, without Python installed."
+2026-12-23T18:08:10Z,edisonlabs/database_sanitize,4.0.0,,Provides drush commands for yaml sanitization files checks and generation.

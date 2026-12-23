@@ -15,19 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 17:19 UTC
+## Latest list — 2026-12-23 18:22 UTC
 
-New packages created between 2026-12-23 16:20 UTC and 2026-12-23 17:19 UTC.
+New packages created between 2026-12-23 17:19 UTC and 2026-12-23 18:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T17-19-07-825346Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T18-22-17-103252Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 16:42:28 | [biallo/copyrighter](https://www.nuget.org/packages/biallo%2Fcopyrighter) | 1.0.1 |  | Neos plugin drawing the copyright notice of an image into the image |
-| 2026-12-23 16:47:39 | [tryhackx/flarum-advanced-pages](https://www.nuget.org/packages/tryhackx%2Fflarum-advanced-pages) | 2.4.4 | TryHackX | Create advanced custom pages with HTML, BBCode, Markdown, PHP, or plain text, f… |
-| 2026-12-23 17:12:24 | [idempotencykit/core](https://www.nuget.org/packages/idempotencykit%2Fcore) | v0.1.0-beta.1 |  | Framework-independent IdempotencyKit identity and provider contracts |
-| 2026-12-23 17:12:45 | [nubos/starterkit](https://www.nuget.org/packages/nubos%2Fstarterkit) | v1.115.0 |  | A Laravel starter kit for multi-tenant business applications. Start with teams,… |
-| 2026-12-23 17:16:19 | [idempotencykit/http](https://www.nuget.org/packages/idempotencykit%2Fhttp) | v0.1.0-beta.1 |  | Framework-independent Standard and Transactional HTTP integration for PHP |
+| 2026-12-23 17:20:41 | [idempotencykit/postgres](https://www.nuget.org/packages/idempotencykit%2Fpostgres) | v0.1.0-beta.1 |  | PostgreSQL Standard and Transactional idempotency provider for PHP |
+| 2026-12-23 17:22:57 | [idempotencykit/mysql](https://www.nuget.org/packages/idempotencykit%2Fmysql) | v0.1.0-beta.1 |  | MySQL and MariaDB Standard and Transactional idempotency provider for PHP |
+| 2026-12-23 17:31:55 | [letsdeploy/statamic-basecamp](https://www.nuget.org/packages/letsdeploy%2Fstatamic-basecamp) | v0.1.1 |  |  |
+| 2026-12-23 17:38:16 | [veldhost/sdk](https://www.nuget.org/packages/veldhost%2Fsdk) | v0.1.0 | veldhost | Official PHP SDK for veldhost, managed web hosting in the EU: sites, deploys, D… |
+| 2026-12-23 17:59:03 | [gouveatech/queues](https://www.nuget.org/packages/gouveatech%2Fqueues) | v0.1.0 | Angelo Gouvea | Reliable asynchronous PHP job queues with tenant isolation and multiple drivers. |
+| 2026-12-23 18:01:20 | [rodrigoborges/python-parser](https://www.nuget.org/packages/rodrigoborges%2Fpython-parser) | v0.1.0 |  | Python 3 parser written in PHP: tokens and the same AST as Python's ast module,… |
+| 2026-12-23 18:08:10 | [edisonlabs/database_sanitize](https://www.nuget.org/packages/edisonlabs%2Fdatabase_sanitize) | 4.0.0 |  | Provides drush commands for yaml sanitization files checks and generation. |
 
 ## Data source
 
