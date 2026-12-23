@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 07:23 UTC
+## Latest list — 2026-12-23 08:21 UTC
 
-New packages created between 2026-12-23 06:21 UTC and 2026-12-23 07:23 UTC.
+New packages created between 2026-12-23 07:23 UTC and 2026-12-23 08:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T07-23-14-850181Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T08-21-35-686076Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 06:27:08 | [eugene-erg/assert-env](https://www.nuget.org/packages/eugene-erg%2Fassert-env) | v0.1.0 |  | Settings from the environment by eugene-erg/assert: a class says which variable… |
-| 2026-12-23 06:29:17 | [ossomaster/centinela](https://www.nuget.org/packages/ossomaster%2Fcentinela) | v1.0.0 |  | Reporta los errores de una aplicación Laravel a Centinela. |
-| 2026-12-23 07:05:49 | [xgdd1988/webman-sensitive](https://www.nuget.org/packages/xgdd1988%2Fwebman-sensitive) | 0.1 | isszz | Webman 敏感词检测，过滤，标记 |
+| 2026-12-23 07:52:26 | [tobento/service-order](https://www.nuget.org/packages/tobento%2Fservice-order) | 2.0 | Tobias Strub | Order (commerce) service for PHP applications. |
+| 2026-12-23 08:11:26 | [concept24/freeform-preview](https://www.nuget.org/packages/concept24%2Ffreeform-preview) | 1.0.0 |  | Laravel Nova field: live preview + AI edit chat for freeform blockText bands |
 
 ## Data source
 

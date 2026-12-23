@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-23T07:52:26Z,tobento/service-order,2.0,Tobias Strub,Order (commerce) service for PHP applications.
+2026-12-23T08:11:26Z,concept24/freeform-preview,1.0.0,,Laravel Nova field: live preview + AI edit chat for freeform blockText bands
