@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-23T04:26:18Z,pushimo/pushimo-magento2,v1.0.0,,"Official Pushimo module for Magento 2 and Adobe Commerce: new orders, customers and low stock as push notifications on your phone."
+2026-12-23T04:46:53Z,hamzi/mooring,v0.2.2,Hamzi,Zero-config offline mode & automatic background sync for any Laravel application.
+2026-12-23T05:09:12Z,exora/exora,1.0.0,,"Exora Framework - lightweight PHP + JavaScript framework with a Laravel-like API, AI-ready."
+2026-12-23T05:10:50Z,iftekharmahmudhimu-coder/laravel-countersign,v0.1.0,iftekharmahmudhimu-coder,"Human approval for AI agent actions in Laravel: roles, multiple approvers, separation of duties, deadlines, escalation and a tamper-evident audit log. Works with laravel/ai and laravel/mcp."

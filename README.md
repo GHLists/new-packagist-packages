@@ -15,18 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 04:22 UTC
+## Latest list — 2026-12-23 05:19 UTC
 
-New packages created between 2026-12-23 03:21 UTC and 2026-12-23 04:22 UTC.
+New packages created between 2026-12-23 04:22 UTC and 2026-12-23 05:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T04-22-38-986025Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T05-19-13-799039Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 03:56:50 | [musevideoai/shot-timeline](https://www.nuget.org/packages/musevideoai%2Fshot-timeline) | v0.1.0 |  | Plan frame-accurate clip ranges with cuts and pairwise crossfades. |
-| 2026-12-23 04:05:57 | [vikdon/brandx](https://www.nuget.org/packages/vikdon%2Fbrandx) | v1.0.0 | Viktor Donner | Read, validate, edit and write BRANDX 1.0 brand kits in PHP. |
-| 2026-12-23 04:20:40 | [qudslab/commonssl](https://www.nuget.org/packages/qudslab%2Fcommonssl) | v0.0.3 | QudsLab | CommonSSL (Common Standard Security Library): standard post-quantum TLS 1.3 and… |
-| 2026-12-23 04:20:41 | [qudslab/tinyssl](https://www.nuget.org/packages/qudslab%2Ftinyssl) | v0.0.3 | QudsLab | TinySSL (Tiny Super Secure Layer): small post-quantum TLS 1.3 and crypto librar… |
+| 2026-12-23 04:26:18 | [pushimo/pushimo-magento2](https://www.nuget.org/packages/pushimo%2Fpushimo-magento2) | v1.0.0 |  | Official Pushimo module for Magento 2 and Adobe Commerce: new orders, customers… |
+| 2026-12-23 04:46:53 | [hamzi/mooring](https://www.nuget.org/packages/hamzi%2Fmooring) | v0.2.2 | Hamzi | Zero-config offline mode & automatic background sync for any Laravel applicatio… |
+| 2026-12-23 05:09:12 | [exora/exora](https://www.nuget.org/packages/exora%2Fexora) | 1.0.0 |  | Exora Framework - lightweight PHP + JavaScript framework with a Laravel-like AP… |
+| 2026-12-23 05:10:50 | [iftekharmahmudhimu-coder/laravel-countersign](https://www.nuget.org/packages/iftekharmahmudhimu-coder%2Flaravel-countersign) | v0.1.0 | iftekharmahmudhimu-coder | Human approval for AI agent actions in Laravel: roles, multiple approvers, sepa… |
 
 ## Data source
 
