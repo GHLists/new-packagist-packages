@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-23T09:22:33Z,skrynya/laravel-permissions,2026.12.1,Serhii Nekhaienko,Discover PHP permission attributes and synchronize global and organization permission catalogs in Laravel.
+2026-12-23T09:35:32Z,dock/sdk,v3.2.1,Dock Engineering,Official PHP SDK for the Dock API v1: delivery infrastructure for businesses
+2026-12-23T09:53:36Z,ttbooking/laravel-opcache,4.0.3,Olav van Schie,PHP OPcache Artisan commands for Laravel.
+2026-12-23T09:55:46Z,firstlightui/chunked-recorder,v1.0.0,,Encrypted chunked audio capture and resumable HTTPS uploads for NativePHP Mobile.
+2026-12-23T09:58:25Z,kemypay/kemypay-php,v0.1.0,"Kemite Group, LLC","Official PHP library for the KemyPay API: accept crypto payments worldwide and mobile money, verify webhooks."
+2026-12-23T10:00:39Z,stijnhau/account-data-bundle,v0.1.0,,"GDPR account data for Symfony apps: a data export built from the Doctrine mapping, account erasure with an optional grace period, and a check that no user data is forgotten."
+2026-12-23T10:07:36Z,aurosk-star/im-sdk-php,1.0.0,aurosk-star,Server-side SDK for the aurosk-IM server API (/api/im/v1)
