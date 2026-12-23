@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-23T16:42:28Z,biallo/copyrighter,1.0.1,,Neos plugin drawing the copyright notice of an image into the image
+2026-12-23T16:47:39Z,tryhackx/flarum-advanced-pages,2.4.4,TryHackX,"Create advanced custom pages with HTML, BBCode, Markdown, PHP, or plain text, featuring nested hierarchies, breadcrumbs, and granular console-managed permissions for Flarum 2.x."
+2026-12-23T17:12:24Z,idempotencykit/core,v0.1.0-beta.1,,Framework-independent IdempotencyKit identity and provider contracts
+2026-12-23T17:12:45Z,nubos/starterkit,v1.115.0,,"A Laravel starter kit for multi-tenant business applications. Start with teams, permissions, and a flexible data model — and make it your own."
+2026-12-23T17:16:19Z,idempotencykit/http,v0.1.0-beta.1,,Framework-independent Standard and Transactional HTTP integration for PHP
