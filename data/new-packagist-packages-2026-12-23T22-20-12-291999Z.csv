@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-23T21:37:20Z,adachsoft/draftboard-bundle,v0.1.0,Arkadiusz Adach,A Symfony bundle that exposes Draftboard graph operations over HTTP.
+2026-12-23T21:55:13Z,heptapod/php-runtime-health-check,v0.1.0,Heptapod,Laravel Health checks that warn when PHP-FPM runs out of workers or OPcache is full
+2026-12-23T21:56:49Z,skeeks/cms-ai-client,1.0.0,,"SkeekS AI chat of a client on a separate SkeekS CMS site, and the chat window shared with skeeks/cms-ai"
+2026-12-23T22:00:38Z,dashifen/cache,1.0.0,David Dashifen Kees,A rudimentary caching mechanism that stores expensive-to-compute information in memory while producing an HTTP response.
+2026-12-23T22:11:14Z,markocupic/contao-row-wizard-date-picker,1.0.0,Marko Cupic,"Adds a date and time picker to the text columns of the Contao row wizard (rgxp date, time and datim) and stores the value as timestamp."

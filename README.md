@@ -15,19 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 21:20 UTC
+## Latest list — 2026-12-23 22:20 UTC
 
-New packages created between 2026-12-23 20:19 UTC and 2026-12-23 21:20 UTC.
+New packages created between 2026-12-23 21:20 UTC and 2026-12-23 22:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T21-20-52-124772Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-23T22-20-12-291999Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 20:24:01 | [putrafajarh/short-uuid](https://www.nuget.org/packages/putrafajarh%2Fshort-uuid) | v1.0.0 | Putra Fajar H | Shorten standard UUIDs (v7, v4, ...) into compact strings and restore them loss… |
-| 2026-12-23 20:36:38 | [padmission/data-lens](https://www.nuget.org/packages/padmission%2Fdata-lens) | v4.0.0 | Padmission | Provides a Custom Report Resource for your Filament application that allows use… |
-| 2026-12-23 20:36:51 | [thefrosty/wp-resend](https://www.nuget.org/packages/thefrosty%2Fwp-resend) | 1.0.0 | Austin Passy | Send all WordPress email through Resend, using the official Resend PHP SDK. |
-| 2026-12-23 20:42:36 | [magetips/module-odoo](https://www.nuget.org/packages/magetips%2Fmodule-odoo) | 0.1.0 | Muhammad Umar | Queue-based Magento 2 connector for Odoo 17 to 20: orders, customers, payments,… |
-| 2026-12-23 21:08:28 | [stijnhau/inactive-account-bundle](https://www.nuget.org/packages/stijnhau%2Finactive-account-bundle) | v0.1.0 |  | Inactive accounts for Symfony apps: remembers when users were last active, warn… |
+| 2026-12-23 21:37:20 | [adachsoft/draftboard-bundle](https://www.nuget.org/packages/adachsoft%2Fdraftboard-bundle) | v0.1.0 | Arkadiusz Adach | A Symfony bundle that exposes Draftboard graph operations over HTTP. |
+| 2026-12-23 21:55:13 | [heptapod/php-runtime-health-check](https://www.nuget.org/packages/heptapod%2Fphp-runtime-health-check) | v0.1.0 | Heptapod | Laravel Health checks that warn when PHP-FPM runs out of workers or OPcache is… |
+| 2026-12-23 21:56:49 | [skeeks/cms-ai-client](https://www.nuget.org/packages/skeeks%2Fcms-ai-client) | 1.0.0 |  | SkeekS AI chat of a client on a separate SkeekS CMS site, and the chat window s… |
+| 2026-12-23 22:00:38 | [dashifen/cache](https://www.nuget.org/packages/dashifen%2Fcache) | 1.0.0 | David Dashifen Kees | A rudimentary caching mechanism that stores expensive-to-compute information in… |
+| 2026-12-23 22:11:14 | [markocupic/contao-row-wizard-date-picker](https://www.nuget.org/packages/markocupic%2Fcontao-row-wizard-date-picker) | 1.0.0 | Marko Cupic | Adds a date and time picker to the text columns of the Contao row wizard (rgxp… |
 
 ## Data source
 
