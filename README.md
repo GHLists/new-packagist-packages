@@ -15,23 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 14:22 UTC
+## Latest list — 2026-12-24 15:21 UTC
 
-New packages created between 2026-12-24 13:22 UTC and 2026-12-24 14:22 UTC.
+New packages created between 2026-12-24 14:22 UTC and 2026-12-24 15:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T14-22-47-664276Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T15-21-42-33754Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 13:24:48 | [mohmad-dev/laravel-arabic-numbers](https://www.nuget.org/packages/mohmad-dev%2Flaravel-arabic-numbers) | v1.0.0 | mohmad-dev | Arabic number-to-words (Tafqeet) and currency spelling for Laravel 10, 11, and… |
-| 2026-12-24 13:24:58 | [mohmad-dev/laravel-egypt-id](https://www.nuget.org/packages/mohmad-dev%2Flaravel-egypt-id) | v1.0.0 | mohmad-dev | Egyptian 14-digit National ID validator, birth date/governorate/gender parser,… |
-| 2026-12-24 13:38:29 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.7.4 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-24 13:43:01 | [mohmad-dev/laravel-idempotency](https://www.nuget.org/packages/mohmad-dev%2Flaravel-idempotency) | v1.0.0 | mohmad-dev | Production-ready IETF Idempotency-Key middleware for Laravel 10, 11, and 12 wit… |
-| 2026-12-24 13:44:06 | [mohmad-dev/laravel-stateflow](https://www.nuget.org/packages/mohmad-dev%2Flaravel-stateflow) | v1.0.0 | mohmad-dev | Lightweight PHP 8.1+ Enum-backed state machine for Laravel Eloquent models with… |
-| 2026-12-24 13:47:14 | [inanepain/acl](https://www.nuget.org/packages/inanepain%2Facl) | 0.1.0 | Philip Michael Raab | Create, manage and query access control lists with roles, resources and privile… |
-| 2026-12-24 13:51:39 | [vaksudha/learning-platform](https://www.nuget.org/packages/vaksudha%2Flearning-platform) | 1.0.0 |  | Reusable Laravel client for Vaksudha integrations |
-| 2026-12-24 13:52:14 | [adawat-ar/arabic-match](https://www.nuget.org/packages/adawat-ar%2Farabic-match) | v0.6.0 | Saad Alshamrani | Arabic text normalization and fuzzy matching: spelling variants, typos, wrong k… |
-| 2026-12-24 14:19:48 | [rapidez/statamic-semantic-search](https://www.nuget.org/packages/rapidez%2Fstatamic-semantic-search) | 1.0.0 | indy koning | Manage the Rapidez semantic search settings with Statamic globals |
+| 2026-12-24 14:29:56 | [minhloc1806/laravel-vn-payments](https://www.nuget.org/packages/minhloc1806%2Flaravel-vn-payments) | v0.1.0 |  | Thanh toán VNPay và MoMo cho Laravel, có chẩn đoán lỗi sai chữ ký. |
+| 2026-12-24 14:31:38 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.7.7 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-24 14:44:49 | [0x15b3f/laravel-egypt-payments](https://www.nuget.org/packages/0x15b3f%2Flaravel-egypt-payments) | v1.0.0 | Ismail Mohamed | One Laravel API for Egyptian payment gateways: Paymob, Kashier (cards, wallets,… |
+| 2026-12-24 15:04:04 | [naqlasehia/naqlaphp-core](https://www.nuget.org/packages/naqlasehia%2Fnaqlaphp-core) | v1.0.2 | Fares Khalid | Core HTTP, database, CORS, localization, and helper library for NaqlaPHP backen… |
+| 2026-12-24 15:07:46 | [genie/eloquent-image](https://www.nuget.org/packages/genie%2Feloquent-image) | v1.0.0 |  | Eloquent model integration for image storage and derivatives |
+| 2026-12-24 15:16:33 | [scottimariano/laravel-single-session](https://www.nuget.org/packages/scottimariano%2Flaravel-single-session) | v1.0.0 | scottimariano | One active session per user in Laravel: the last login wins, and the displaced… |
 
 ## Data source
 

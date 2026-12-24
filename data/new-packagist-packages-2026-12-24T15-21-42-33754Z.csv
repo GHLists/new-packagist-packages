@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-24T14:29:56Z,minhloc1806/laravel-vn-payments,v0.1.0,,"Thanh toán VNPay và MoMo cho Laravel, có chẩn đoán lỗi sai chữ ký."
+2026-12-24T14:31:38Z,diepxuan/laravel-catalog,3.7.7,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-24T14:44:49Z,0x15b3f/laravel-egypt-payments,v1.0.0,Ismail Mohamed,"One Laravel API for Egyptian payment gateways: Paymob, Kashier (cards, wallets, InstaPay), Fawry, Geidea, and Stripe for non-Egyptian entities."
+2026-12-24T15:04:04Z,naqlasehia/naqlaphp-core,v1.0.2,Fares Khalid,"Core HTTP, database, CORS, localization, and helper library for NaqlaPHP backend APIs."
+2026-12-24T15:07:46Z,genie/eloquent-image,v1.0.0,,Eloquent model integration for image storage and derivatives
+2026-12-24T15:16:33Z,scottimariano/laravel-single-session,v1.0.0,scottimariano,"One active session per user in Laravel: the last login wins, and the displaced device is told why."
