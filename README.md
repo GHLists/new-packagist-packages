@@ -15,18 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 11:19 UTC
+## Latest list — 2026-12-24 12:21 UTC
 
-New packages created between 2026-12-24 10:20 UTC and 2026-12-24 11:19 UTC.
+New packages created between 2026-12-24 11:19 UTC and 2026-12-24 12:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T11-19-57-473355Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T12-21-23-581996Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 10:39:37 | [rasuvaeff/outbox](https://www.nuget.org/packages/rasuvaeff%2Foutbox) | v0.1.0 | Victor Razuvaev | Transactional outbox pattern: framework-agnostic core with claiming, retries an… |
-| 2026-12-24 10:39:40 | [rasuvaeff/webhooks](https://www.nuget.org/packages/rasuvaeff%2Fwebhooks) | v0.1.0 | Victor Razuvaev | HMAC-signed webhook infrastructure — outbound signing, inbound verification, re… |
-| 2026-12-24 10:53:28 | [rasuvaeff/outbox-testing](https://www.nuget.org/packages/rasuvaeff%2Foutbox-testing) | v0.1.0 | Victor Razuvaev | Framework-agnostic contract checks for rasuvaeff/outbox storages |
-| 2026-12-24 10:55:07 | [suppo/suppo-php](https://www.nuget.org/packages/suppo%2Fsuppo-php) | v0.1.0 |  | Answer Suppo tool calls, register tools, and sign widget identity tokens from P… |
+| 2026-12-24 11:24:52 | [zawenpay/zawenpay-connect-laravel](https://www.nuget.org/packages/zawenpay%2Fzawenpay-connect-laravel) | v0.1.0 |  | SDK serveur PHP / Laravel pour ZawenConnect : place de marché, commissions, rem… |
+| 2026-12-24 11:33:29 | [apimediaru/filament-quick-login](https://www.nuget.org/packages/apimediaru%2Ffilament-quick-login) | v0.1.1 |  | Quick login and account switching for local Filament development. |
+| 2026-12-24 11:36:56 | [rasuvaeff/outbox-webhooks-bridge](https://www.nuget.org/packages/rasuvaeff%2Foutbox-webhooks-bridge) | v0.1.0 | Victor Razuvaev | Bridge between rasuvaeff/outbox and rasuvaeff/webhooks for durable at-least-onc… |
+| 2026-12-24 11:46:51 | [saucebase/cookie-consent](https://www.nuget.org/packages/saucebase%2Fcookie-consent) | v0.1.0 | Saucebase | Laravel cookie consent for Saucebase: a banner with Accept, Reject and Preferen… |
+| 2026-12-24 12:08:02 | [bnsware/ugiapi](https://www.nuget.org/packages/bnsware%2Fugiapi) | v1.4.0 |  | PHP client for ugiAPI, an unofficial Valorant API: rank, RR history, matches, a… |
+| 2026-12-24 12:09:35 | [bankork/laravel-auth-token-fallback](https://www.nuget.org/packages/bankork%2Flaravel-auth-token-fallback) | v1.0.0 | Bankork | Restores the Authorization header from X-Auth-Token on hosts that strip it, so… |
+| 2026-12-24 12:10:10 | [pdik/laravel-exact-online](https://www.nuget.org/packages/pdik%2Flaravel-exact-online) | v2.0.0-beta.1 | Pepijn Dik | Typed Laravel SDK for the Exact Online REST API: OAuth, OData queries, rate lim… |
 
 ## Data source
 

@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-24T11:24:52Z,zawenpay/zawenpay-connect-laravel,v0.1.0,,"SDK serveur PHP / Laravel pour ZawenConnect : place de marché, commissions, remboursements, événements signés. Aucune dépendance."
+2026-12-24T11:33:29Z,apimediaru/filament-quick-login,v0.1.1,,Quick login and account switching for local Filament development.
+2026-12-24T11:36:56Z,rasuvaeff/outbox-webhooks-bridge,v0.1.0,Victor Razuvaev,Bridge between rasuvaeff/outbox and rasuvaeff/webhooks for durable at-least-once webhook delivery
+2026-12-24T11:46:51Z,saucebase/cookie-consent,v0.1.0,Saucebase,"Laravel cookie consent for Saucebase: a banner with Accept, Reject and Preferences, categories you set in config, and one consent check on the server and in the browser, so analytics and marketing scripts start only once a visitor agrees. Vue and React (Inertia)."
+2026-12-24T12:08:02Z,bnsware/ugiapi,v1.4.0,,"PHP client for ugiAPI, an unofficial Valorant API: rank, RR history, matches, agent stats, leaderboards and webhooks."
+2026-12-24T12:09:35Z,bankork/laravel-auth-token-fallback,v1.0.0,Bankork,"Restores the Authorization header from X-Auth-Token on hosts that strip it, so Passport, Sanctum, JWT and HTTP Basic auth keep working."
+2026-12-24T12:10:10Z,pdik/laravel-exact-online,v2.0.0-beta.1,Pepijn Dik,"Typed Laravel SDK for the Exact Online REST API: OAuth, OData queries, rate limiting, webhooks, incremental sync and customisable events."
