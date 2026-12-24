@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-24T22:32:59Z,philsquare/dev-login,v1.0.0,Phil Mareu,"A one-click developer login button for Laravel apps running locally, on any hostname."
+2026-12-24T22:36:45Z,matheu46/moodle-mod_dialoguebuilder,v0.1.3,Matheus Mathias,"Moodle activity module where students create, play back, and export interactive conversational scripts."
+2026-12-24T22:41:35Z,urgesta/craft-hotspots,1.0.0,Urgesta AS,"An image hotspots field for Craft CMS: pick an image, click to place labelled pins, read them back in Twig."
+2026-12-24T22:42:04Z,iqson/iqson,v0.1.0,IQ Son,"PHP client for the IQ Son API: ask AI models, stream answers, list models and read your wallet balance."
+2026-12-24T22:51:35Z,urgesta/craft-page-lock,1.0.0,Urgesta AS,"Password-protect front-end pages in Craft CMS by entry, section or URL pattern, with hashed passwords and no visitor data kept."
+2026-12-24T22:51:43Z,urgesta/craft-default-text,1.0.0,Urgesta AS,"A plain text field for Craft CMS 5 that falls back to a default the author sets, with Twig in the default."
+2026-12-24T22:51:51Z,urgesta/craft-dummy-content,1.0.0,Urgesta AS,"Fills chosen sections with made-up entries for every field type, and removes only what it made."
+2026-12-24T23:11:37Z,urgesta/craft-stars,1.0.0,Urgesta AS,"Star or thumbs ratings for Craft entries, one vote per browser, no IP address stored."
+2026-12-24T23:11:44Z,urgesta/craft-activity-log,1.0.0,Urgesta AS,"An activity log for Craft CMS 5: who saved, deleted, restored or moved content, and who signed in. Field names only by default, no IP address."
+2026-12-24T23:11:52Z,urgesta/craft-srcset,1.0.0,Urgesta AS,A Twig function that builds responsive img and picture markup from Craft's own image transforms.

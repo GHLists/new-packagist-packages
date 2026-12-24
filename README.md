@@ -15,20 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 22:22 UTC
+## Latest list — 2026-12-24 23:20 UTC
 
-New packages created between 2026-12-24 21:20 UTC and 2026-12-24 22:22 UTC.
+New packages created between 2026-12-24 22:22 UTC and 2026-12-24 23:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T22-22-41-634221Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T23-20-45-493779Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 21:27:04 | [sagitta/router](https://www.nuget.org/packages/sagitta%2Frouter) | v1.0.0 | Mohammadmahdi Taheri | A fast HTTP router for PHP that compiles your routes to plain PHP code |
-| 2026-12-24 21:50:11 | [gouveatech/charts](https://www.nuget.org/packages/gouveatech%2Fcharts) | v0.1.0 | Angelo Gouvea | Accessible server-rendered SVG sparklines and simple bar charts for PHP. |
-| 2026-12-24 22:09:43 | [urgesta/craft-option-source](https://www.nuget.org/packages/urgesta%2Fcraft-option-source) | 1.0.0 | Urgesta AS | Dropdown, radio button, checkbox and multi-select fields whose options come fro… |
-| 2026-12-24 22:09:52 | [urgesta/craft-language-door](https://www.nuget.org/packages/urgesta%2Fcraft-language-door) | 1.0.0 | Urgesta AS | Sends a first-time visitor to the site in their browser's language, once, with… |
-| 2026-12-24 22:10:01 | [urgesta/craft-polls](https://www.nuget.org/packages/urgesta%2Fcraft-polls) | 1.0.0 | Urgesta AS | Polls for Craft CMS 5: one question, 2 to 10 answers, repeat votes stopped with… |
-| 2026-12-24 22:10:09 | [urgesta/craft-minify](https://www.nuget.org/packages/urgesta%2Fcraft-minify) | 1.0.0 | Urgesta AS | Shrinks the HTML of your Craft CMS pages with a {% minify %} Twig tag or one sw… |
+| 2026-12-24 22:32:59 | [philsquare/dev-login](https://www.nuget.org/packages/philsquare%2Fdev-login) | v1.0.0 | Phil Mareu | A one-click developer login button for Laravel apps running locally, on any hos… |
+| 2026-12-24 22:36:45 | [matheu46/moodle-mod_dialoguebuilder](https://www.nuget.org/packages/matheu46%2Fmoodle-mod_dialoguebuilder) | v0.1.3 | Matheus Mathias | Moodle activity module where students create, play back, and export interactive… |
+| 2026-12-24 22:41:35 | [urgesta/craft-hotspots](https://www.nuget.org/packages/urgesta%2Fcraft-hotspots) | 1.0.0 | Urgesta AS | An image hotspots field for Craft CMS: pick an image, click to place labelled p… |
+| 2026-12-24 22:42:04 | [iqson/iqson](https://www.nuget.org/packages/iqson%2Fiqson) | v0.1.0 | IQ Son | PHP client for the IQ Son API: ask AI models, stream answers, list models and r… |
+| 2026-12-24 22:51:35 | [urgesta/craft-page-lock](https://www.nuget.org/packages/urgesta%2Fcraft-page-lock) | 1.0.0 | Urgesta AS | Password-protect front-end pages in Craft CMS by entry, section or URL pattern,… |
+| 2026-12-24 22:51:43 | [urgesta/craft-default-text](https://www.nuget.org/packages/urgesta%2Fcraft-default-text) | 1.0.0 | Urgesta AS | A plain text field for Craft CMS 5 that falls back to a default the author sets… |
+| 2026-12-24 22:51:51 | [urgesta/craft-dummy-content](https://www.nuget.org/packages/urgesta%2Fcraft-dummy-content) | 1.0.0 | Urgesta AS | Fills chosen sections with made-up entries for every field type, and removes on… |
+| 2026-12-24 23:11:37 | [urgesta/craft-stars](https://www.nuget.org/packages/urgesta%2Fcraft-stars) | 1.0.0 | Urgesta AS | Star or thumbs ratings for Craft entries, one vote per browser, no IP address s… |
+| 2026-12-24 23:11:44 | [urgesta/craft-activity-log](https://www.nuget.org/packages/urgesta%2Fcraft-activity-log) | 1.0.0 | Urgesta AS | An activity log for Craft CMS 5: who saved, deleted, restored or moved content,… |
+| 2026-12-24 23:11:52 | [urgesta/craft-srcset](https://www.nuget.org/packages/urgesta%2Fcraft-srcset) | 1.0.0 | Urgesta AS | A Twig function that builds responsive img and picture markup from Craft's own… |
 
 ## Data source
 
