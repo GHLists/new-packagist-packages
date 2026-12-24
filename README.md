@@ -15,25 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 16:20 UTC
+## Latest list — 2026-12-24 17:22 UTC
 
-New packages created between 2026-12-24 15:21 UTC and 2026-12-24 16:20 UTC.
+New packages created between 2026-12-24 16:20 UTC and 2026-12-24 17:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T16-20-44-055017Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T17-22-07-582548Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 15:29:40 | [apihorseracing/horse-racing-api-php](https://www.nuget.org/packages/apihorseracing%2Fhorse-racing-api-php) | v1.0.0 | APIHorseRacing.com | Official PHP client for the Horse Racing API: results, form, starting prices an… |
-| 2026-12-24 15:31:00 | [harness-racing/php-sdk](https://www.nuget.org/packages/harness-racing%2Fphp-sdk) | v1.0.0 | Harness Racing API | Official PHP SDK for the Harness Racing API: trotting and pacing racecards, res… |
-| 2026-12-24 15:32:58 | [alexvansteenhoven/laravel-boost-extended](https://www.nuget.org/packages/alexvansteenhoven%2Flaravel-boost-extended) | v1.0.0 | Alex van Steenhoven | Syncs subagents and commands from .ai/ to every AI agent configured in Laravel… |
-| 2026-12-24 15:33:12 | [tvguideapi/php-sdk](https://www.nuget.org/packages/tvguideapi%2Fphp-sdk) | v1.0.0 | TV Guide API | PHP client for the TV Guide API: worldwide TV listings, what is on now, sport o… |
-| 2026-12-24 15:35:32 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.8.0 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-24 15:40:25 | [genie/eloquent-toolkit](https://www.nuget.org/packages/genie%2Feloquent-toolkit) | v1.0.0 |  | Reusable Eloquent model traits and query helpers for Laravel applications |
-| 2026-12-24 15:58:03 | [rasuvaeff/idempotency](https://www.nuget.org/packages/rasuvaeff%2Fidempotency) | v0.1.0 | Victor Razuvaev | Idempotency keys for PSR-15 applications: framework-agnostic middleware with cl… |
-| 2026-12-24 16:01:39 | [jenexio/cli](https://www.nuget.org/packages/jenexio%2Fcli) | v1.0.0 |  | Work on a Jenexio store's theme from your computer: pull, check, push. |
-| 2026-12-24 16:02:12 | [rasuvaeff/idempotency-redis](https://www.nuget.org/packages/rasuvaeff%2Fidempotency-redis) | v0.1.0 | Victor Razuvaev | Redis storage for rasuvaeff/idempotency: atomic claims and fenced writes in Lua… |
-| 2026-12-24 16:11:13 | [tady-eu/deploy](https://www.nuget.org/packages/tady-eu%2Fdeploy) | v1.0.0 |  | Blue/green Docker Compose deploy recipe for Deployer |
-| 2026-12-24 16:13:57 | [astroeph/astroeph](https://www.nuget.org/packages/astroeph%2Fastroeph) | 0.1.0 | Laxman Adhikari | AstroEph ephemeris engine for PHP: planets, houses, ayanamshas, sunrise and ecl… |
+| 2026-12-24 16:25:05 | [tiny-blocks/bsuid](https://www.nuget.org/packages/tiny-blocks%2Fbsuid) | 1.0.0 | Gustavo Freze de Araujo Santos | Models the WhatsApp business-scoped user ID (BSUID) as an immutable value objec… |
+| 2026-12-24 16:27:36 | [forumwright/core](https://www.nuget.org/packages/forumwright%2Fcore) | v0.1.0-alpha.311 | Ernest Defoe | Forumwright core: self-hosted social + forum software on the open social web. |
+| 2026-12-24 16:28:12 | [forumwright/forumwright](https://www.nuget.org/packages/forumwright%2Fforumwright) | v0.1.0-alpha.311 | Ernest Defoe | Forumwright: your community, on the open social web. |
+| 2026-12-24 16:30:56 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.8.3 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-24 16:33:06 | [narimangardi/laravel-disposable-guard](https://www.nuget.org/packages/narimangardi%2Flaravel-disposable-guard) | v1.0.0 | Nariman Gardi | Blocks disposable / temporary email addresses in Laravel using an always up-to-… |
+| 2026-12-24 16:36:48 | [uams-web/aether-media-embeds](https://www.nuget.org/packages/uams-web%2Faether-media-embeds) | v0.1.0 | UAMS Web Services; Josh Daugh… | Video and audio URL rules, RSS feed reading, a lite video facade and podcast ep… |
+| 2026-12-24 16:38:10 | [wcps/craft-responsive-chart-builder](https://www.nuget.org/packages/wcps%2Fcraft-responsive-chart-builder) | 1.0.0-beta.1 | Web Compositions | Responsive Chart Builder — native Craft 6 plugin. |
+| 2026-12-24 16:44:44 | [uams-web/aether-infographic](https://www.nuget.org/packages/uams-web%2Faether-infographic) | v0.1.0 | UAMS Web Services; Josh Daugh… | An Infographic page builder block for Statamic: stat tiles and bar charts rende… |
 
 ## Data source
 

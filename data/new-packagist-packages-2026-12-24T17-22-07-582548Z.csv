@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-24T16:25:05Z,tiny-blocks/bsuid,1.0.0,Gustavo Freze de Araujo Santos,"Models the WhatsApp business-scoped user ID (BSUID) as an immutable value object for PHP, with ISO 3166-1 country validation."
+2026-12-24T16:27:36Z,forumwright/core,v0.1.0-alpha.311,Ernest Defoe,Forumwright core: self-hosted social + forum software on the open social web.
+2026-12-24T16:28:12Z,forumwright/forumwright,v0.1.0-alpha.311,Ernest Defoe,"Forumwright: your community, on the open social web."
+2026-12-24T16:30:56Z,diepxuan/laravel-catalog,3.8.3,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-24T16:33:06Z,narimangardi/laravel-disposable-guard,v1.0.0,Nariman Gardi,Blocks disposable / temporary email addresses in Laravel using an always up-to-date domain list.
+2026-12-24T16:36:48Z,uams-web/aether-media-embeds,v0.1.0,UAMS Web Services; Josh Daugherty,"Video and audio URL rules, RSS feed reading, a lite video facade and podcast episode sync for UAMS Statamic sites."
+2026-12-24T16:38:10Z,wcps/craft-responsive-chart-builder,1.0.0-beta.1,Web Compositions,Responsive Chart Builder — native Craft 6 plugin.
+2026-12-24T16:44:44Z,uams-web/aether-infographic,v0.1.0,UAMS Web Services; Josh Daugherty,"An Infographic page builder block for Statamic: stat tiles and bar charts rendered as live text, each number with a source and an as-of date."
