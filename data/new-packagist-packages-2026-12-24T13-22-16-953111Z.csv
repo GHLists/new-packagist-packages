@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-24T12:37:37Z,diepxuan/laravel-catalog,3.7.1,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-24T12:50:05Z,doppar/cynosure,v4.0.0,Mahedi Hasan,"A live dashboard for Doppar queues, with graphs, failed job retries, worker control and alerts."
+2026-12-24T12:52:59Z,exactplaces/php-sdk,v1.0.0,Marsel Nenaj,"Zero-dependency strict PHP 8.1+ SDK for the ExactPlaces v2 Geocoding, Address Validation, Deliverability, Routing, and Logistics API (Shopware 6, Magento 2, Laravel, Symfony)."
+2026-12-24T12:53:15Z,exactplaces/shopware6-checkout,1.0.0,Marsel Nenaj,Official-style Shopware 6 starter plugin for ExactPlaces checkout address validation and deliverability verification.
+2026-12-24T12:54:46Z,alexandrebulete/ddd-payment-bundle,1.0.0,Alexandre Bulete,"Online payment as a reusable DDD Bounded Context: a hosted checkout page opened at the price the site sets, the payment recorded when the provider confirms it, an event to react to, a read-only list of sales in a Sylius back office. Stripe Checkout included."
+2026-12-24T13:01:33Z,zawenpay/zawenpay-php,v0.1.0,,"SDK serveur PHP pour l'API ZawenPay : paiements, webhooks signés, aucune dépendance."
+2026-12-24T13:06:04Z,zip-fa/posthog-php,4.33.3.1,PostHog <engineering@posthog.com>,PostHog PHP Library
+2026-12-24T13:14:58Z,mohmad-dev/laravel-arabic-invoices,v1.0.0,mohmad-dev,"RTL Arabic HTML invoice renderer and ZATCA Phase 1 TLV QR encoder/decoder for Laravel 10, 11, and 12."

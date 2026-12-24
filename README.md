@@ -15,21 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 12:21 UTC
+## Latest list — 2026-12-24 13:22 UTC
 
-New packages created between 2026-12-24 11:19 UTC and 2026-12-24 12:21 UTC.
+New packages created between 2026-12-24 12:21 UTC and 2026-12-24 13:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T12-21-23-581996Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T13-22-16-953111Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 11:24:52 | [zawenpay/zawenpay-connect-laravel](https://www.nuget.org/packages/zawenpay%2Fzawenpay-connect-laravel) | v0.1.0 |  | SDK serveur PHP / Laravel pour ZawenConnect : place de marché, commissions, rem… |
-| 2026-12-24 11:33:29 | [apimediaru/filament-quick-login](https://www.nuget.org/packages/apimediaru%2Ffilament-quick-login) | v0.1.1 |  | Quick login and account switching for local Filament development. |
-| 2026-12-24 11:36:56 | [rasuvaeff/outbox-webhooks-bridge](https://www.nuget.org/packages/rasuvaeff%2Foutbox-webhooks-bridge) | v0.1.0 | Victor Razuvaev | Bridge between rasuvaeff/outbox and rasuvaeff/webhooks for durable at-least-onc… |
-| 2026-12-24 11:46:51 | [saucebase/cookie-consent](https://www.nuget.org/packages/saucebase%2Fcookie-consent) | v0.1.0 | Saucebase | Laravel cookie consent for Saucebase: a banner with Accept, Reject and Preferen… |
-| 2026-12-24 12:08:02 | [bnsware/ugiapi](https://www.nuget.org/packages/bnsware%2Fugiapi) | v1.4.0 |  | PHP client for ugiAPI, an unofficial Valorant API: rank, RR history, matches, a… |
-| 2026-12-24 12:09:35 | [bankork/laravel-auth-token-fallback](https://www.nuget.org/packages/bankork%2Flaravel-auth-token-fallback) | v1.0.0 | Bankork | Restores the Authorization header from X-Auth-Token on hosts that strip it, so… |
-| 2026-12-24 12:10:10 | [pdik/laravel-exact-online](https://www.nuget.org/packages/pdik%2Flaravel-exact-online) | v2.0.0-beta.1 | Pepijn Dik | Typed Laravel SDK for the Exact Online REST API: OAuth, OData queries, rate lim… |
+| 2026-12-24 12:37:37 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.7.1 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-24 12:50:05 | [doppar/cynosure](https://www.nuget.org/packages/doppar%2Fcynosure) | v4.0.0 | Mahedi Hasan | A live dashboard for Doppar queues, with graphs, failed job retries, worker con… |
+| 2026-12-24 12:52:59 | [exactplaces/php-sdk](https://www.nuget.org/packages/exactplaces%2Fphp-sdk) | v1.0.0 | Marsel Nenaj | Zero-dependency strict PHP 8.1+ SDK for the ExactPlaces v2 Geocoding, Address V… |
+| 2026-12-24 12:53:15 | [exactplaces/shopware6-checkout](https://www.nuget.org/packages/exactplaces%2Fshopware6-checkout) | 1.0.0 | Marsel Nenaj | Official-style Shopware 6 starter plugin for ExactPlaces checkout address valid… |
+| 2026-12-24 12:54:46 | [alexandrebulete/ddd-payment-bundle](https://www.nuget.org/packages/alexandrebulete%2Fddd-payment-bundle) | 1.0.0 | Alexandre Bulete | Online payment as a reusable DDD Bounded Context: a hosted checkout page opened… |
+| 2026-12-24 13:01:33 | [zawenpay/zawenpay-php](https://www.nuget.org/packages/zawenpay%2Fzawenpay-php) | v0.1.0 |  | SDK serveur PHP pour l'API ZawenPay : paiements, webhooks signés, aucune dépend… |
+| 2026-12-24 13:06:04 | [zip-fa/posthog-php](https://www.nuget.org/packages/zip-fa%2Fposthog-php) | 4.33.3.1 | PostHog <engineering@posthog.… | PostHog PHP Library |
+| 2026-12-24 13:14:58 | [mohmad-dev/laravel-arabic-invoices](https://www.nuget.org/packages/mohmad-dev%2Flaravel-arabic-invoices) | v1.0.0 | mohmad-dev | RTL Arabic HTML invoice renderer and ZATCA Phase 1 TLV QR encoder/decoder for L… |
 
 ## Data source
 
