@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-24T09:19:14Z,overtrue/flysystem-oss,v1.0.0,overtrue,Flysystem adapter for Alibaba Cloud OSS storage.
+2026-12-24T09:22:50Z,alibabacloud/qwen2bscan-20261109,1.0.0,Alibaba Cloud SDK,Alibaba Cloud Qwen2BScan (20261109) SDK Library for PHP
+2026-12-24T09:25:50Z,diepxuan/laravel-catalog,3.6.4,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-24T09:34:26Z,overtrue/laravel-filesystem-oss,v1.0.0,overtrue,Alibaba Cloud OSS storage filesystem for Laravel.
+2026-12-24T09:49:11Z,dshovchko/flarum-lazy-xslt,v1.0.0,Dmytro Shovchko,"Defer Flarum 2.1's WASM XSLT polyfill until the post composer is opened, removing render-blocking document.write() from <head>."
+2026-12-24T10:04:33Z,oriel/oriel,v0.1.0,P. K. Tharindu,Server-driven UI for Laravel: PHP schema builders that serialise to a wire tree a Vue renderer draws
+2026-12-24T10:10:36Z,uams-web/aether-lms,v0.1.0,UAMS Web Services; Josh Daugherty,"Courses, lessons, topics, quizzes, enrollment, progress and certificates for UAMS Statamic sites."
+2026-12-24T10:18:28Z,zdenekgebauer/codeception-email-mailpit,1.0.0,Eric Martel; Lamoda developers; Eric Braun; Albrecht Köhnlein,Provides test helpers for Codeception when testing email functionality with Mailpit
