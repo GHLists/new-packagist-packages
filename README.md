@@ -15,22 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 19:22 UTC
+## Latest list — 2026-12-24 20:20 UTC
 
-New packages created between 2026-12-24 18:19 UTC and 2026-12-24 19:22 UTC.
+New packages created between 2026-12-24 19:22 UTC and 2026-12-24 20:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T19-22-23-874026Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T20-20-14-73101Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 18:26:47 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.8.8 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-24 18:42:06 | [footballsoccerapi/client](https://www.nuget.org/packages/footballsoccerapi%2Fclient) | v1.0.0 | Football Soccer API | Official PHP client for the Football Soccer API: football results since 2012, l… |
-| 2026-12-24 18:46:23 | [thiagogomesverissimo/moodle-mod_iassign](https://www.nuget.org/packages/thiagogomesverissimo%2Fmoodle-mod_iassign) | 1.0.1 |  | iAssign (Interactive Assignment) activity module for Moodle |
-| 2026-12-24 18:46:37 | [kramkit/module-checkout-fields](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-fields) | v2.0.0 |  | Conditional checkout fields and order attributes for Magento 2 |
-| 2026-12-24 18:47:52 | [thiagogomesverissimo/moodle-block_iassign_block](https://www.nuget.org/packages/thiagogomesverissimo%2Fmoodle-block_iassign_block) | 1.0.2 |  | iAssign block for Moodle |
-| 2026-12-24 18:48:07 | [thiagogomesverissimo/moodle-filter_iassign_filter](https://www.nuget.org/packages/thiagogomesverissimo%2Fmoodle-filter_iassign_filter) | 1.0.2 |  | iAssign filter for Moodle |
-| 2026-12-24 19:13:13 | [odiseoteam/sylius-theme-editor-plugin](https://www.nuget.org/packages/odiseoteam%2Fsylius-theme-editor-plugin) | v0.1.0 |  | Visual theme editor for Sylius: sections, blocks and theme settings with live p… |
-| 2026-12-24 19:15:46 | [sanzgrapher/swippable-notification](https://www.nuget.org/packages/sanzgrapher%2Fswippable-notification) | v1.0.0 | Narayan Dhakal | A Filament plugin for swipe-to-close notifications. By Narayan Dhakal (sanzgrap… |
+| 2026-12-24 19:23:07 | [tronergy/tronergy-php](https://www.nuget.org/packages/tronergy%2Ftronergy-php) | v1.0.1 | Tronergy | TRON energy API client: rent energy before a USDT (TRC-20) transfer, or send US… |
+| 2026-12-24 19:23:28 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.9.1 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-24 19:32:46 | [eugene-erg/assert-sync](https://www.nuget.org/packages/eugene-erg%2Fassert-sync) | v0.1.0 |  | Checks the arguments of eugene-erg/sync by the attributes of eugene-erg/assert,… |
+| 2026-12-24 19:43:41 | [pishift/chebeka-php](https://www.nuget.org/packages/pishift%2Fchebeka-php) | v0.1.0 |  | PHP client for the Chebeka API: accept Bankily, Sedad, BimBank and BCI Pay in M… |
+| 2026-12-24 19:43:51 | [pishift/chebeka-laravel](https://www.nuget.org/packages/pishift%2Fchebeka-laravel) | v0.1.0 |  | Laravel integration for Chebeka: config, facade and a signed webhook route that… |
+| 2026-12-24 19:49:12 | [kramkit/module-shipping-payment-restrictions](https://www.nuget.org/packages/kramkit%2Fmodule-shipping-payment-restrictions) | v2.1.0 |  | Shipping and payment restrictions with a checkout simulator and versioned rules… |
+| 2026-12-24 20:10:27 | [gouveatech/notifications](https://www.nuget.org/packages/gouveatech%2Fnotifications) | v0.1.0 | Angelo Gouvea | Multichannel, tenant-isolated notifications for PHP: email, in-app inbox, signe… |
+| 2026-12-24 20:15:46 | [leuyim/ifmup](https://www.nuget.org/packages/leuyim%2Fifmup) | v4.0.1 | Oliver Leuyim Angel | Security-hardened file manager & resumable chunked media uploader for TinyMCE 7… |
 
 ## Data source
 

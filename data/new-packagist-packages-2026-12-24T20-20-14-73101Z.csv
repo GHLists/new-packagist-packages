@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-24T19:23:07Z,tronergy/tronergy-php,v1.0.1,Tronergy,"TRON energy API client: rent energy before a USDT (TRC-20) transfer, or send USDT from a wallet that holds no TRX. Official Tronergy SDK."
+2026-12-24T19:23:28Z,diepxuan/laravel-catalog,3.9.1,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-24T19:32:46Z,eugene-erg/assert-sync,v0.1.0,,"Checks the arguments of eugene-erg/sync by the attributes of eugene-erg/assert, and tells their rules to the front"
+2026-12-24T19:43:41Z,pishift/chebeka-php,v0.1.0,,"PHP client for the Chebeka API: accept Bankily, Sedad, BimBank and BCI Pay in Mauritania."
+2026-12-24T19:43:51Z,pishift/chebeka-laravel,v0.1.0,,"Laravel integration for Chebeka: config, facade and a signed webhook route that fires events."
+2026-12-24T19:49:12Z,kramkit/module-shipping-payment-restrictions,v2.1.0,,Shipping and payment restrictions with a checkout simulator and versioned rules for Magento 2
+2026-12-24T20:10:27Z,gouveatech/notifications,v0.1.0,Angelo Gouvea,"Multichannel, tenant-isolated notifications for PHP: email, in-app inbox, signed webhooks and custom channels, sync or queued."
+2026-12-24T20:15:46Z,leuyim/ifmup,v4.0.1,Oliver Leuyim Angel,"Security-hardened file manager & resumable chunked media uploader for TinyMCE 7+ (Standalone & Dim Works Kernel adapter, 6 languages, OWASP Top 10)."
