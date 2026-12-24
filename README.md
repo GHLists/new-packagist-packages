@@ -15,17 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 04:20 UTC
+## Latest list — 2026-12-24 05:22 UTC
 
-New packages created between 2026-12-24 03:20 UTC and 2026-12-24 04:20 UTC.
+New packages created between 2026-12-24 04:20 UTC and 2026-12-24 05:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T04-20-30-728669Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T05-22-57-353764Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 03:41:57 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.4.7 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-24 04:09:52 | [easybdit/easysslcommerz](https://www.nuget.org/packages/easybdit%2Feasysslcommerz) | v1.0.0 | Md Murad Hosen | SSLCommerz payment gateway for Laravel 9, 10, 11, 12 and 13. Hosted checkout, I… |
-| 2026-12-24 04:11:11 | [uams-web/aether-campus-wayfinding](https://www.nuget.org/packages/uams-web%2Faether-campus-wayfinding) | v0.1.0 | UAMS Web Services; Josh Daugh… | Accessible campus wayfinding for Statamic: a place directory, outdoor routes, f… |
+| 2026-12-24 04:34:45 | [fileable/fileable-php](https://www.nuget.org/packages/fileable%2Ffileable-php) | v0.1.0 | Vexsyn Pty Ltd | PHP SDK for the Fileable API: compress, convert, merge and finish files from yo… |
+| 2026-12-24 04:36:44 | [sunrice/saas](https://www.nuget.org/packages/sunrice%2Fsaas) | v0.1.1 |  | Workspaces, plans, invoices and payments for SaaS products built on Sunrice. Si… |
+| 2026-12-24 04:49:01 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.5.2 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-24 04:49:26 | [agent-penguin/laravel](https://www.nuget.org/packages/agent-penguin%2Flaravel) | v1.0.0 | Edna Labs LLC | Agent Penguin Laravel SDK for privacy-conscious server-side request analytics |
+| 2026-12-24 05:04:56 | [uams-web/aether-map-embeds](https://www.nuget.org/packages/uams-web%2Faether-map-embeds) | v0.1.0 | UAMS Web Services; Josh Daugh… | Map embeds for UAMS Statamic sites: the map viewer partial, the static map URL… |
+| 2026-12-24 05:05:15 | [uams-web/aether-seo](https://www.nuget.org/packages/uams-web%2Faether-seo) | v0.1.0 | UAMS Web Services; Josh Daugh… | SEO fields, head tags, document titles, robots.txt, sitemaps and a metadata aud… |
+| 2026-12-24 05:13:05 | [uams-web/aether-filtered-list](https://www.nuget.org/packages/uams-web%2Faether-filtered-list) | v0.1.0 | UAMS Web Services; Josh Daugh… | A page builder block that shows a table as a searchable, filterable list of car… |
 
 ## Data source
 

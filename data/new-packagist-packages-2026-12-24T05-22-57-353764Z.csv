@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-24T04:34:45Z,fileable/fileable-php,v0.1.0,Vexsyn Pty Ltd,"PHP SDK for the Fileable API: compress, convert, merge and finish files from your own code."
+2026-12-24T04:36:44Z,sunrice/saas,v0.1.1,,"Workspaces, plans, invoices and payments for SaaS products built on Sunrice. Single tenant until multi-tenant is turned on."
+2026-12-24T04:49:01Z,diepxuan/laravel-catalog,3.5.2,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-24T04:49:26Z,agent-penguin/laravel,v1.0.0,Edna Labs LLC,Agent Penguin Laravel SDK for privacy-conscious server-side request analytics
+2026-12-24T05:04:56Z,uams-web/aether-map-embeds,v0.1.0,UAMS Web Services; Josh Daugherty,"Map embeds for UAMS Statamic sites: the map viewer partial, the static map URL tag, and the Map Page Builder block and Bard set."
+2026-12-24T05:05:15Z,uams-web/aether-seo,v0.1.0,UAMS Web Services; Josh Daugherty,"SEO fields, head tags, document titles, robots.txt, sitemaps and a metadata audit for Aether sites."
+2026-12-24T05:13:05Z,uams-web/aether-filtered-list,v0.1.0,UAMS Web Services; Josh Daugherty,"A page builder block that shows a table as a searchable, filterable list of cards in UAMS branding."
