@@ -15,16 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 03:20 UTC
+## Latest list — 2026-12-24 04:20 UTC
 
-New packages created between 2026-12-24 02:19 UTC and 2026-12-24 03:20 UTC.
+New packages created between 2026-12-24 03:20 UTC and 2026-12-24 04:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T03-20-10-640005Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T04-20-30-728669Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 02:49:58 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.4.3 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-24 03:00:09 | [uams-web/aether-frontend-users](https://www.nuget.org/packages/uams-web%2Faether-frontend-users) | v0.1.0 | UAMS Web Services; Josh Daugh… | A Statamic add-on for public-site member accounts: sign-in, password reset, mem… |
+| 2026-12-24 03:41:57 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.4.7 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-24 04:09:52 | [easybdit/easysslcommerz](https://www.nuget.org/packages/easybdit%2Feasysslcommerz) | v1.0.0 | Md Murad Hosen | SSLCommerz payment gateway for Laravel 9, 10, 11, 12 and 13. Hosted checkout, I… |
+| 2026-12-24 04:11:11 | [uams-web/aether-campus-wayfinding](https://www.nuget.org/packages/uams-web%2Faether-campus-wayfinding) | v0.1.0 | UAMS Web Services; Josh Daugh… | Accessible campus wayfinding for Statamic: a place directory, outdoor routes, f… |
 
 ## Data source
 
