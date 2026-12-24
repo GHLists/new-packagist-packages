@@ -15,21 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 05:22 UTC
+## Latest list — 2026-12-24 06:20 UTC
 
-New packages created between 2026-12-24 04:20 UTC and 2026-12-24 05:22 UTC.
+New packages created between 2026-12-24 05:22 UTC and 2026-12-24 06:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T05-22-57-353764Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T06-20-25-925144Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 04:34:45 | [fileable/fileable-php](https://www.nuget.org/packages/fileable%2Ffileable-php) | v0.1.0 | Vexsyn Pty Ltd | PHP SDK for the Fileable API: compress, convert, merge and finish files from yo… |
-| 2026-12-24 04:36:44 | [sunrice/saas](https://www.nuget.org/packages/sunrice%2Fsaas) | v0.1.1 |  | Workspaces, plans, invoices and payments for SaaS products built on Sunrice. Si… |
-| 2026-12-24 04:49:01 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.5.2 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-24 04:49:26 | [agent-penguin/laravel](https://www.nuget.org/packages/agent-penguin%2Flaravel) | v1.0.0 | Edna Labs LLC | Agent Penguin Laravel SDK for privacy-conscious server-side request analytics |
-| 2026-12-24 05:04:56 | [uams-web/aether-map-embeds](https://www.nuget.org/packages/uams-web%2Faether-map-embeds) | v0.1.0 | UAMS Web Services; Josh Daugh… | Map embeds for UAMS Statamic sites: the map viewer partial, the static map URL… |
-| 2026-12-24 05:05:15 | [uams-web/aether-seo](https://www.nuget.org/packages/uams-web%2Faether-seo) | v0.1.0 | UAMS Web Services; Josh Daugh… | SEO fields, head tags, document titles, robots.txt, sitemaps and a metadata aud… |
-| 2026-12-24 05:13:05 | [uams-web/aether-filtered-list](https://www.nuget.org/packages/uams-web%2Faether-filtered-list) | v0.1.0 | UAMS Web Services; Josh Daugh… | A page builder block that shows a table as a searchable, filterable list of car… |
+| 2026-12-24 05:48:44 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.5.6 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-24 05:49:10 | [mimon/kafka-filter](https://www.nuget.org/packages/mimon%2Fkafka-filter) | v1.0.0 | Mimon | Reusable Filament (v3, v4 & v5) plugin and Laravel filter engine for filtering… |
+| 2026-12-24 06:13:58 | [psolutions/enzona-api-bundle](https://www.nuget.org/packages/psolutions%2Fenzona-api-bundle) | v0.1.0 | Francisco Izquierdo | SDK de la Payment API de ENZONA para Symfony. |
 
 ## Data source
 

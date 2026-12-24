@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-24T05:48:44Z,diepxuan/laravel-catalog,3.5.6,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-24T05:49:10Z,mimon/kafka-filter,v1.0.0,Mimon,"Reusable Filament (v3, v4 & v5) plugin and Laravel filter engine for filtering Kafka consumer records, projecting allowed fields, and syncing rules over Kafka."
+2026-12-24T06:13:58Z,psolutions/enzona-api-bundle,v0.1.0,Francisco Izquierdo,SDK de la Payment API de ENZONA para Symfony.
