@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-24T20:25:50Z,pushinbr/pam-codeigniter,v0.1.0,,CodeIgniter 4 worker mode on the PAM runtime.
+2026-12-24T20:25:57Z,pushinbr/pam-symfony-runtime,v0.1.0,,Symfony Runtime for PAM: serve Symfony applications from PAM's native HTTP workers.
+2026-12-24T21:03:11Z,1tomany/file-bundle,v0.0.2,Vic Cherubini,Symfony bundle for managing files
