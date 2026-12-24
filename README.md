@@ -15,22 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 13:22 UTC
+## Latest list — 2026-12-24 14:22 UTC
 
-New packages created between 2026-12-24 12:21 UTC and 2026-12-24 13:22 UTC.
+New packages created between 2026-12-24 13:22 UTC and 2026-12-24 14:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T13-22-16-953111Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T14-22-47-664276Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 12:37:37 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.7.1 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-24 12:50:05 | [doppar/cynosure](https://www.nuget.org/packages/doppar%2Fcynosure) | v4.0.0 | Mahedi Hasan | A live dashboard for Doppar queues, with graphs, failed job retries, worker con… |
-| 2026-12-24 12:52:59 | [exactplaces/php-sdk](https://www.nuget.org/packages/exactplaces%2Fphp-sdk) | v1.0.0 | Marsel Nenaj | Zero-dependency strict PHP 8.1+ SDK for the ExactPlaces v2 Geocoding, Address V… |
-| 2026-12-24 12:53:15 | [exactplaces/shopware6-checkout](https://www.nuget.org/packages/exactplaces%2Fshopware6-checkout) | 1.0.0 | Marsel Nenaj | Official-style Shopware 6 starter plugin for ExactPlaces checkout address valid… |
-| 2026-12-24 12:54:46 | [alexandrebulete/ddd-payment-bundle](https://www.nuget.org/packages/alexandrebulete%2Fddd-payment-bundle) | 1.0.0 | Alexandre Bulete | Online payment as a reusable DDD Bounded Context: a hosted checkout page opened… |
-| 2026-12-24 13:01:33 | [zawenpay/zawenpay-php](https://www.nuget.org/packages/zawenpay%2Fzawenpay-php) | v0.1.0 |  | SDK serveur PHP pour l'API ZawenPay : paiements, webhooks signés, aucune dépend… |
-| 2026-12-24 13:06:04 | [zip-fa/posthog-php](https://www.nuget.org/packages/zip-fa%2Fposthog-php) | 4.33.3.1 | PostHog <engineering@posthog.… | PostHog PHP Library |
-| 2026-12-24 13:14:58 | [mohmad-dev/laravel-arabic-invoices](https://www.nuget.org/packages/mohmad-dev%2Flaravel-arabic-invoices) | v1.0.0 | mohmad-dev | RTL Arabic HTML invoice renderer and ZATCA Phase 1 TLV QR encoder/decoder for L… |
+| 2026-12-24 13:24:48 | [mohmad-dev/laravel-arabic-numbers](https://www.nuget.org/packages/mohmad-dev%2Flaravel-arabic-numbers) | v1.0.0 | mohmad-dev | Arabic number-to-words (Tafqeet) and currency spelling for Laravel 10, 11, and… |
+| 2026-12-24 13:24:58 | [mohmad-dev/laravel-egypt-id](https://www.nuget.org/packages/mohmad-dev%2Flaravel-egypt-id) | v1.0.0 | mohmad-dev | Egyptian 14-digit National ID validator, birth date/governorate/gender parser,… |
+| 2026-12-24 13:38:29 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.7.4 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-24 13:43:01 | [mohmad-dev/laravel-idempotency](https://www.nuget.org/packages/mohmad-dev%2Flaravel-idempotency) | v1.0.0 | mohmad-dev | Production-ready IETF Idempotency-Key middleware for Laravel 10, 11, and 12 wit… |
+| 2026-12-24 13:44:06 | [mohmad-dev/laravel-stateflow](https://www.nuget.org/packages/mohmad-dev%2Flaravel-stateflow) | v1.0.0 | mohmad-dev | Lightweight PHP 8.1+ Enum-backed state machine for Laravel Eloquent models with… |
+| 2026-12-24 13:47:14 | [inanepain/acl](https://www.nuget.org/packages/inanepain%2Facl) | 0.1.0 | Philip Michael Raab | Create, manage and query access control lists with roles, resources and privile… |
+| 2026-12-24 13:51:39 | [vaksudha/learning-platform](https://www.nuget.org/packages/vaksudha%2Flearning-platform) | 1.0.0 |  | Reusable Laravel client for Vaksudha integrations |
+| 2026-12-24 13:52:14 | [adawat-ar/arabic-match](https://www.nuget.org/packages/adawat-ar%2Farabic-match) | v0.6.0 | Saad Alshamrani | Arabic text normalization and fuzzy matching: spelling variants, typos, wrong k… |
+| 2026-12-24 14:19:48 | [rapidez/statamic-semantic-search](https://www.nuget.org/packages/rapidez%2Fstatamic-semantic-search) | 1.0.0 | indy koning | Manage the Rapidez semantic search settings with Statamic globals |
 
 ## Data source
 

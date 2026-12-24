@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-24T13:24:48Z,mohmad-dev/laravel-arabic-numbers,v1.0.0,mohmad-dev,"Arabic number-to-words (Tafqeet) and currency spelling for Laravel 10, 11, and 12 (EGP, SAR, AED, KWD, QAR, USD)."
+2026-12-24T13:24:58Z,mohmad-dev/laravel-egypt-id,v1.0.0,mohmad-dev,"Egyptian 14-digit National ID validator, birth date/governorate/gender parser, and Laravel validation rule."
+2026-12-24T13:38:29Z,diepxuan/laravel-catalog,3.7.4,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-24T13:43:01Z,mohmad-dev/laravel-idempotency,v1.0.0,mohmad-dev,"Production-ready IETF Idempotency-Key middleware for Laravel 10, 11, and 12 with payload fingerprinting, concurrent lock protection, and response replay."
+2026-12-24T13:44:06Z,mohmad-dev/laravel-stateflow,v1.0.0,mohmad-dev,Lightweight PHP 8.1+ Enum-backed state machine for Laravel Eloquent models with transition guards and before/after hooks.
+2026-12-24T13:47:14Z,inanepain/acl,0.1.0,Philip Michael Raab,"Create, manage and query access control lists with roles, resources and privileges."
+2026-12-24T13:51:39Z,vaksudha/learning-platform,1.0.0,,Reusable Laravel client for Vaksudha integrations
+2026-12-24T13:52:14Z,adawat-ar/arabic-match,v0.6.0,Saad Alshamrani,"Arabic text normalization and fuzzy matching: spelling variants, typos, wrong keyboard layout, and Arabic/English names (Mohammed = محمد)"
+2026-12-24T14:19:48Z,rapidez/statamic-semantic-search,1.0.0,indy koning,Manage the Rapidez semantic search settings with Statamic globals
