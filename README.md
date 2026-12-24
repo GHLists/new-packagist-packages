@@ -15,22 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 10:20 UTC
+## Latest list — 2026-12-24 11:19 UTC
 
-New packages created between 2026-12-24 09:19 UTC and 2026-12-24 10:20 UTC.
+New packages created between 2026-12-24 10:20 UTC and 2026-12-24 11:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T10-20-01-934285Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T11-19-57-473355Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 09:19:14 | [overtrue/flysystem-oss](https://www.nuget.org/packages/overtrue%2Fflysystem-oss) | v1.0.0 | overtrue | Flysystem adapter for Alibaba Cloud OSS storage. |
-| 2026-12-24 09:22:50 | [alibabacloud/qwen2bscan-20261109](https://www.nuget.org/packages/alibabacloud%2Fqwen2bscan-20261109) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud Qwen2BScan (20261109) SDK Library for PHP |
-| 2026-12-24 09:25:50 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.6.4 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-24 09:34:26 | [overtrue/laravel-filesystem-oss](https://www.nuget.org/packages/overtrue%2Flaravel-filesystem-oss) | v1.0.0 | overtrue | Alibaba Cloud OSS storage filesystem for Laravel. |
-| 2026-12-24 09:49:11 | [dshovchko/flarum-lazy-xslt](https://www.nuget.org/packages/dshovchko%2Fflarum-lazy-xslt) | v1.0.0 | Dmytro Shovchko | Defer Flarum 2.1's WASM XSLT polyfill until the post composer is opened, removi… |
-| 2026-12-24 10:04:33 | [oriel/oriel](https://www.nuget.org/packages/oriel%2Foriel) | v0.1.0 | P. K. Tharindu | Server-driven UI for Laravel: PHP schema builders that serialise to a wire tree… |
-| 2026-12-24 10:10:36 | [uams-web/aether-lms](https://www.nuget.org/packages/uams-web%2Faether-lms) | v0.1.0 | UAMS Web Services; Josh Daugh… | Courses, lessons, topics, quizzes, enrollment, progress and certificates for UA… |
-| 2026-12-24 10:18:28 | [zdenekgebauer/codeception-email-mailpit](https://www.nuget.org/packages/zdenekgebauer%2Fcodeception-email-mailpit) | 1.0.0 | Eric Martel; Lamoda developer… | Provides test helpers for Codeception when testing email functionality with Mai… |
+| 2026-12-24 10:39:37 | [rasuvaeff/outbox](https://www.nuget.org/packages/rasuvaeff%2Foutbox) | v0.1.0 | Victor Razuvaev | Transactional outbox pattern: framework-agnostic core with claiming, retries an… |
+| 2026-12-24 10:39:40 | [rasuvaeff/webhooks](https://www.nuget.org/packages/rasuvaeff%2Fwebhooks) | v0.1.0 | Victor Razuvaev | HMAC-signed webhook infrastructure — outbound signing, inbound verification, re… |
+| 2026-12-24 10:53:28 | [rasuvaeff/outbox-testing](https://www.nuget.org/packages/rasuvaeff%2Foutbox-testing) | v0.1.0 | Victor Razuvaev | Framework-agnostic contract checks for rasuvaeff/outbox storages |
+| 2026-12-24 10:55:07 | [suppo/suppo-php](https://www.nuget.org/packages/suppo%2Fsuppo-php) | v0.1.0 |  | Answer Suppo tool calls, register tools, and sign widget identity tokens from P… |
 
 ## Data source
 

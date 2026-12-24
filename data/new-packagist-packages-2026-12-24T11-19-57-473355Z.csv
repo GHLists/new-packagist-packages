@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-24T10:39:37Z,rasuvaeff/outbox,v0.1.0,Victor Razuvaev,"Transactional outbox pattern: framework-agnostic core with claiming, retries and a batch processor"
+2026-12-24T10:39:40Z,rasuvaeff/webhooks,v0.1.0,Victor Razuvaev,"HMAC-signed webhook infrastructure — outbound signing, inbound verification, replay protection, retry policy"
+2026-12-24T10:53:28Z,rasuvaeff/outbox-testing,v0.1.0,Victor Razuvaev,Framework-agnostic contract checks for rasuvaeff/outbox storages
+2026-12-24T10:55:07Z,suppo/suppo-php,v0.1.0,,"Answer Suppo tool calls, register tools, and sign widget identity tokens from PHP, with Laravel support built in."
