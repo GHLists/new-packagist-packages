@@ -1,0 +1,12 @@
+created_at,package,version,author,description
+2026-12-24T15:29:40Z,apihorseracing/horse-racing-api-php,v1.0.0,APIHorseRacing.com,"Official PHP client for the Horse Racing API: results, form, starting prices and price movement across Britain, Ireland and beyond, back to 2017."
+2026-12-24T15:31:00Z,harness-racing/php-sdk,v1.0.0,Harness Racing API,"Official PHP SDK for the Harness Racing API: trotting and pacing racecards, results, odds, pool games, horse ratings, statistics and a full archive from 19 countries, with webhooks, live streaming and MCP."
+2026-12-24T15:32:58Z,alexvansteenhoven/laravel-boost-extended,v1.0.0,Alex van Steenhoven,Syncs subagents and commands from .ai/ to every AI agent configured in Laravel Boost.
+2026-12-24T15:33:12Z,tvguideapi/php-sdk,v1.0.0,TV Guide API,"PHP client for the TV Guide API: worldwide TV listings, what is on now, sport on TV and schedule history for 250 countries."
+2026-12-24T15:35:32Z,diepxuan/laravel-catalog,3.8.0,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-24T15:40:25Z,genie/eloquent-toolkit,v1.0.0,,Reusable Eloquent model traits and query helpers for Laravel applications
+2026-12-24T15:58:03Z,rasuvaeff/idempotency,v0.1.0,Victor Razuvaev,"Idempotency keys for PSR-15 applications: framework-agnostic middleware with claiming, replay, key scopes and failure classification"
+2026-12-24T16:01:39Z,jenexio/cli,v1.0.0,,"Work on a Jenexio store's theme from your computer: pull, check, push."
+2026-12-24T16:02:12Z,rasuvaeff/idempotency-redis,v0.1.0,Victor Razuvaev,"Redis storage for rasuvaeff/idempotency: atomic claims and fenced writes in Lua, over ext-redis or predis"
+2026-12-24T16:11:13Z,tady-eu/deploy,v1.0.0,,Blue/green Docker Compose deploy recipe for Deployer
+2026-12-24T16:13:57Z,astroeph/astroeph,0.1.0,Laxman Adhikari,"AstroEph ephemeris engine for PHP: planets, houses, ayanamshas, sunrise and eclipses, offline and with the data built in."
