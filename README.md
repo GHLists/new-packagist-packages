@@ -15,21 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 00:23 UTC
+## Latest list — 2026-12-24 02:19 UTC
 
-New packages created between 2026-12-23 23:21 UTC and 2026-12-24 00:23 UTC.
+New packages created between 2026-12-24 01:19 UTC and 2026-12-24 02:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T00-23-32-284996Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T02-19-10-717089Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 23:22:45 | [ruvelo/laravel-generators](https://www.nuget.org/packages/ruvelo%2Flaravel-generators) | v1.0.0 | François Bultez | make:migration:schema and make:migration:pivot for Laravel 12 and 13: a drop-in… |
-| 2026-12-23 23:26:08 | [venshack/venshack-php](https://www.nuget.org/packages/venshack%2Fvenshack-php) | v0.1.1 | Venshack Technologies Limited | Official Venshack developer API library for PHP: electricity vending, access co… |
-| 2026-12-23 23:32:57 | [tryhackx/flarum-advanced-pages](https://www.nuget.org/packages/tryhackx%2Fflarum-advanced-pages) | 2.5.0 | TryHackX | Create advanced custom pages with HTML, BBCode, Markdown, PHP, or plain text, f… |
-| 2026-12-23 23:48:11 | [atldays/sitemap-parser](https://www.nuget.org/packages/atldays%2Fsitemap-parser) | v1.0.0 | Anjey Tsibylskij | PHP sitemap parser for XML sitemaps, nested sitemap indexes and gzip files. Rea… |
-| 2026-12-24 00:02:55 | [rguezque/route-engine](https://www.nuget.org/packages/rguezque%2Froute-engine) | v1.0.1 | Luis Rodriguez | A simple router implementation for PHP |
-| 2026-12-24 00:12:06 | [ruvelo/laravel-errors](https://www.nuget.org/packages/ruvelo%2Flaravel-errors) | v1.0.0-beta.1 | François Bultez | Error tracking inside your Laravel app: production errors grouped by where they… |
-| 2026-12-24 00:21:21 | [sunnysideup/elemental-search](https://www.nuget.org/packages/sunnysideup%2Felemental-search) | 1.0.0 | Nivanka Fonseka | Full text search for elemental module |
+| 2026-12-24 01:26:02 | [drengi/php-sdk](https://www.nuget.org/packages/drengi%2Fphp-sdk) | v0.1.0 |  | PHP client for the Drengi v1 API |
+| 2026-12-24 01:30:31 | [spaceinvoices/php-sdk](https://www.nuget.org/packages/spaceinvoices%2Fphp-sdk) | v0.1.0 | Space Invoices | Official PHP SDK for the Space Invoices API |
+| 2026-12-24 02:15:01 | [eii/filament-pdf-viewer](https://www.nuget.org/packages/eii%2Ffilament-pdf-viewer) | v1.0.0 |  | A reusable PDF viewer for Laravel and Filament applications. |
 
 ## Data source
 
