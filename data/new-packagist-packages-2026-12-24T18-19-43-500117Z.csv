@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-24T17:30:51Z,leafs/seev,v5.0,Michael Darko,Seev integration for Leaf Billing
+2026-12-24T17:34:11Z,uams-web/aether-sso,v0.1.0,UAMS Web Services; Josh Daugherty,"Single sign-on for Statamic, with just-in-time user registration for the Control Panel and front-end accounts."
+2026-12-24T17:34:51Z,forumwright/badges,1.0.0,Forumwright,"Badges people earn or are given, with a page of their own and a place on each profile."
+2026-12-24T17:39:51Z,slpxxv/cosmos-cms,0.1.1,,CMS pages and blocks for Cosmos.
+2026-12-24T17:48:21Z,sait/rtc,v0.1.0,Helal Uddin,"Realtime voice calls, video calls and chat for any PHP website, with a server written in PHP"
+2026-12-24T17:51:47Z,facturisimo/facturisimo-php,v0.1.0,,"Clientul PHP oficial pentru API-ul Facturisimo: facturi, PDF, încasări, stornare, eFactura (ANAF) și webhooks."
+2026-12-24T17:58:31Z,tgpaycrypto/merchant-api,v0.1.0,TgPay Crypto,"PHP client for the TgPay Crypto Merchant API: crypto invoices, payouts, checks, subscriptions and signed webhooks in Telegram"

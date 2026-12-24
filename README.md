@@ -15,22 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 17:22 UTC
+## Latest list — 2026-12-24 18:19 UTC
 
-New packages created between 2026-12-24 16:20 UTC and 2026-12-24 17:22 UTC.
+New packages created between 2026-12-24 17:22 UTC and 2026-12-24 18:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T17-22-07-582548Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T18-19-43-500117Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 16:25:05 | [tiny-blocks/bsuid](https://www.nuget.org/packages/tiny-blocks%2Fbsuid) | 1.0.0 | Gustavo Freze de Araujo Santos | Models the WhatsApp business-scoped user ID (BSUID) as an immutable value objec… |
-| 2026-12-24 16:27:36 | [forumwright/core](https://www.nuget.org/packages/forumwright%2Fcore) | v0.1.0-alpha.311 | Ernest Defoe | Forumwright core: self-hosted social + forum software on the open social web. |
-| 2026-12-24 16:28:12 | [forumwright/forumwright](https://www.nuget.org/packages/forumwright%2Fforumwright) | v0.1.0-alpha.311 | Ernest Defoe | Forumwright: your community, on the open social web. |
-| 2026-12-24 16:30:56 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.8.3 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-24 16:33:06 | [narimangardi/laravel-disposable-guard](https://www.nuget.org/packages/narimangardi%2Flaravel-disposable-guard) | v1.0.0 | Nariman Gardi | Blocks disposable / temporary email addresses in Laravel using an always up-to-… |
-| 2026-12-24 16:36:48 | [uams-web/aether-media-embeds](https://www.nuget.org/packages/uams-web%2Faether-media-embeds) | v0.1.0 | UAMS Web Services; Josh Daugh… | Video and audio URL rules, RSS feed reading, a lite video facade and podcast ep… |
-| 2026-12-24 16:38:10 | [wcps/craft-responsive-chart-builder](https://www.nuget.org/packages/wcps%2Fcraft-responsive-chart-builder) | 1.0.0-beta.1 | Web Compositions | Responsive Chart Builder — native Craft 6 plugin. |
-| 2026-12-24 16:44:44 | [uams-web/aether-infographic](https://www.nuget.org/packages/uams-web%2Faether-infographic) | v0.1.0 | UAMS Web Services; Josh Daugh… | An Infographic page builder block for Statamic: stat tiles and bar charts rende… |
+| 2026-12-24 17:30:51 | [leafs/seev](https://www.nuget.org/packages/leafs%2Fseev) | v5.0 | Michael Darko | Seev integration for Leaf Billing |
+| 2026-12-24 17:34:11 | [uams-web/aether-sso](https://www.nuget.org/packages/uams-web%2Faether-sso) | v0.1.0 | UAMS Web Services; Josh Daugh… | Single sign-on for Statamic, with just-in-time user registration for the Contro… |
+| 2026-12-24 17:34:51 | [forumwright/badges](https://www.nuget.org/packages/forumwright%2Fbadges) | 1.0.0 | Forumwright | Badges people earn or are given, with a page of their own and a place on each p… |
+| 2026-12-24 17:39:51 | [slpxxv/cosmos-cms](https://www.nuget.org/packages/slpxxv%2Fcosmos-cms) | 0.1.1 |  | CMS pages and blocks for Cosmos. |
+| 2026-12-24 17:48:21 | [sait/rtc](https://www.nuget.org/packages/sait%2Frtc) | v0.1.0 | Helal Uddin | Realtime voice calls, video calls and chat for any PHP website, with a server w… |
+| 2026-12-24 17:51:47 | [facturisimo/facturisimo-php](https://www.nuget.org/packages/facturisimo%2Ffacturisimo-php) | v0.1.0 |  | Clientul PHP oficial pentru API-ul Facturisimo: facturi, PDF, încasări, stornar… |
+| 2026-12-24 17:58:31 | [tgpaycrypto/merchant-api](https://www.nuget.org/packages/tgpaycrypto%2Fmerchant-api) | v0.1.0 | TgPay Crypto | PHP client for the TgPay Crypto Merchant API: crypto invoices, payouts, checks,… |
 
 ## Data source
 
