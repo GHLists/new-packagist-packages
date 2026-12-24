@@ -15,21 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 18:19 UTC
+## Latest list — 2026-12-24 19:22 UTC
 
-New packages created between 2026-12-24 17:22 UTC and 2026-12-24 18:19 UTC.
+New packages created between 2026-12-24 18:19 UTC and 2026-12-24 19:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T18-19-43-500117Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T19-22-23-874026Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 17:30:51 | [leafs/seev](https://www.nuget.org/packages/leafs%2Fseev) | v5.0 | Michael Darko | Seev integration for Leaf Billing |
-| 2026-12-24 17:34:11 | [uams-web/aether-sso](https://www.nuget.org/packages/uams-web%2Faether-sso) | v0.1.0 | UAMS Web Services; Josh Daugh… | Single sign-on for Statamic, with just-in-time user registration for the Contro… |
-| 2026-12-24 17:34:51 | [forumwright/badges](https://www.nuget.org/packages/forumwright%2Fbadges) | 1.0.0 | Forumwright | Badges people earn or are given, with a page of their own and a place on each p… |
-| 2026-12-24 17:39:51 | [slpxxv/cosmos-cms](https://www.nuget.org/packages/slpxxv%2Fcosmos-cms) | 0.1.1 |  | CMS pages and blocks for Cosmos. |
-| 2026-12-24 17:48:21 | [sait/rtc](https://www.nuget.org/packages/sait%2Frtc) | v0.1.0 | Helal Uddin | Realtime voice calls, video calls and chat for any PHP website, with a server w… |
-| 2026-12-24 17:51:47 | [facturisimo/facturisimo-php](https://www.nuget.org/packages/facturisimo%2Ffacturisimo-php) | v0.1.0 |  | Clientul PHP oficial pentru API-ul Facturisimo: facturi, PDF, încasări, stornar… |
-| 2026-12-24 17:58:31 | [tgpaycrypto/merchant-api](https://www.nuget.org/packages/tgpaycrypto%2Fmerchant-api) | v0.1.0 | TgPay Crypto | PHP client for the TgPay Crypto Merchant API: crypto invoices, payouts, checks,… |
+| 2026-12-24 18:26:47 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.8.8 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-24 18:42:06 | [footballsoccerapi/client](https://www.nuget.org/packages/footballsoccerapi%2Fclient) | v1.0.0 | Football Soccer API | Official PHP client for the Football Soccer API: football results since 2012, l… |
+| 2026-12-24 18:46:23 | [thiagogomesverissimo/moodle-mod_iassign](https://www.nuget.org/packages/thiagogomesverissimo%2Fmoodle-mod_iassign) | 1.0.1 |  | iAssign (Interactive Assignment) activity module for Moodle |
+| 2026-12-24 18:46:37 | [kramkit/module-checkout-fields](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-fields) | v2.0.0 |  | Conditional checkout fields and order attributes for Magento 2 |
+| 2026-12-24 18:47:52 | [thiagogomesverissimo/moodle-block_iassign_block](https://www.nuget.org/packages/thiagogomesverissimo%2Fmoodle-block_iassign_block) | 1.0.2 |  | iAssign block for Moodle |
+| 2026-12-24 18:48:07 | [thiagogomesverissimo/moodle-filter_iassign_filter](https://www.nuget.org/packages/thiagogomesverissimo%2Fmoodle-filter_iassign_filter) | 1.0.2 |  | iAssign filter for Moodle |
+| 2026-12-24 19:13:13 | [odiseoteam/sylius-theme-editor-plugin](https://www.nuget.org/packages/odiseoteam%2Fsylius-theme-editor-plugin) | v0.1.0 |  | Visual theme editor for Sylius: sections, blocks and theme settings with live p… |
+| 2026-12-24 19:15:46 | [sanzgrapher/swippable-notification](https://www.nuget.org/packages/sanzgrapher%2Fswippable-notification) | v1.0.0 | Narayan Dhakal | A Filament plugin for swipe-to-close notifications. By Narayan Dhakal (sanzgrap… |
 
 ## Data source
 

@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-24T18:26:47Z,diepxuan/laravel-catalog,3.8.8,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-24T18:42:06Z,footballsoccerapi/client,v1.0.0,Football Soccer API,"Official PHP client for the Football Soccer API: football results since 2012, live scores, fixtures, league tables, lineups and team statistics."
+2026-12-24T18:46:23Z,thiagogomesverissimo/moodle-mod_iassign,1.0.1,,iAssign (Interactive Assignment) activity module for Moodle
+2026-12-24T18:46:37Z,kramkit/module-checkout-fields,v2.0.0,,Conditional checkout fields and order attributes for Magento 2
+2026-12-24T18:47:52Z,thiagogomesverissimo/moodle-block_iassign_block,1.0.2,,iAssign block for Moodle
+2026-12-24T18:48:07Z,thiagogomesverissimo/moodle-filter_iassign_filter,1.0.2,,iAssign filter for Moodle
+2026-12-24T19:13:13Z,odiseoteam/sylius-theme-editor-plugin,v0.1.0,,"Visual theme editor for Sylius: sections, blocks and theme settings with live preview, draft and publish"
+2026-12-24T19:15:46Z,sanzgrapher/swippable-notification,v1.0.0,Narayan Dhakal,A Filament plugin for swipe-to-close notifications. By Narayan Dhakal (sanzgrapher)
