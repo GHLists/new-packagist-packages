@@ -15,17 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 06:20 UTC
+## Latest list — 2026-12-24 08:21 UTC
 
-New packages created between 2026-12-24 05:22 UTC and 2026-12-24 06:20 UTC.
+New packages created between 2026-12-24 07:20 UTC and 2026-12-24 08:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T06-20-25-925144Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T08-21-34-028777Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 05:48:44 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.5.6 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-24 05:49:10 | [mimon/kafka-filter](https://www.nuget.org/packages/mimon%2Fkafka-filter) | v1.0.0 | Mimon | Reusable Filament (v3, v4 & v5) plugin and Laravel filter engine for filtering… |
-| 2026-12-24 06:13:58 | [psolutions/enzona-api-bundle](https://www.nuget.org/packages/psolutions%2Fenzona-api-bundle) | v0.1.0 | Francisco Izquierdo | SDK de la Payment API de ENZONA para Symfony. |
+| 2026-12-24 07:22:57 | [bherila/ui](https://www.nuget.org/packages/bherila%2Fui) | v0.1.0 |  | Shared look and Blade components for BWH applications. |
+| 2026-12-24 07:29:53 | [tientryteam/tientry](https://www.nuget.org/packages/tientryteam%2Ftientry) | 1.13.2 | Plamen Petkov | Tientry - Wallet-ready tickets for TYPO3 events: registers Powermail form submi… |
+| 2026-12-24 07:43:16 | [1tomany/saas-bundle](https://www.nuget.org/packages/1tomany%2Fsaas-bundle) | v0.0.1 | Vic Cherubini | Symfony bundle for building SaaS applications |
 
 ## Data source
 
