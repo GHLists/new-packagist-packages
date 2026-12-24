@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-23T23:22:45Z,ruvelo/laravel-generators,v1.0.0,François Bultez,"make:migration:schema and make:migration:pivot for Laravel 12 and 13: a drop-in successor to laracasts/generators. The same commands and --schema syntax, migrations in today's Laravel style, and foreign keys that roll back."
+2026-12-23T23:26:08Z,venshack/venshack-php,v0.1.1,Venshack Technologies Limited,"Official Venshack developer API library for PHP: electricity vending, access codes, meters and address checks."
+2026-12-23T23:32:57Z,tryhackx/flarum-advanced-pages,2.5.0,TryHackX,"Create advanced custom pages with HTML, BBCode, Markdown, PHP, or plain text, featuring nested hierarchies, breadcrumbs, and granular console-managed permissions for Flarum 2.x."
+2026-12-23T23:48:11Z,atldays/sitemap-parser,v1.0.0,Anjey Tsibylskij,"PHP sitemap parser for XML sitemaps, nested sitemap indexes and gzip files. Read URLs and metadata from HTTP, XML strings or streams with XMLReader and PSR-18."
+2026-12-24T00:02:55Z,rguezque/route-engine,v1.0.1,Luis Rodriguez,A simple router implementation for PHP
+2026-12-24T00:12:06Z,ruvelo/laravel-errors,v1.0.0-beta.1,François Bultez,"Error tracking inside your Laravel app: production errors grouped by where they come from in your code, with the trace, request and release, resolve and regression alerts. Your own database, no service, no JavaScript build."
+2026-12-24T00:21:21Z,sunnysideup/elemental-search,1.0.0,Nivanka Fonseka,Full text search for elemental module

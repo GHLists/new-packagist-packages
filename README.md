@@ -15,17 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 23:21 UTC
+## Latest list — 2026-12-24 00:23 UTC
 
-New packages created between 2026-12-23 22:20 UTC and 2026-12-23 23:21 UTC.
+New packages created between 2026-12-23 23:21 UTC and 2026-12-24 00:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-23T23-21-21-341127Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T00-23-32-284996Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-23 22:28:27 | [gouveatech/workers](https://www.nuget.org/packages/gouveatech%2Fworkers) | v0.1.0 | Angelo Gouvea | Long-running PHP workers, supervision and graceful shutdown for GouveaTech Queu… |
-| 2026-12-23 22:42:11 | [stablecoin-hot/submit-sdk](https://www.nuget.org/packages/stablecoin-hot%2Fsubmit-sdk) | v0.1.0 |  | Submit stablecoin businesses and products to the stablecoin.hot directory using… |
-| 2026-12-23 22:52:19 | [alicerce/at-qrcode](https://www.nuget.org/packages/alicerce%2Fat-qrcode) | v0.2.0 | Alicerce | Generator and validator for the QR code the Portuguese Tax Authority (AT) requi… |
+| 2026-12-23 23:22:45 | [ruvelo/laravel-generators](https://www.nuget.org/packages/ruvelo%2Flaravel-generators) | v1.0.0 | François Bultez | make:migration:schema and make:migration:pivot for Laravel 12 and 13: a drop-in… |
+| 2026-12-23 23:26:08 | [venshack/venshack-php](https://www.nuget.org/packages/venshack%2Fvenshack-php) | v0.1.1 | Venshack Technologies Limited | Official Venshack developer API library for PHP: electricity vending, access co… |
+| 2026-12-23 23:32:57 | [tryhackx/flarum-advanced-pages](https://www.nuget.org/packages/tryhackx%2Fflarum-advanced-pages) | 2.5.0 | TryHackX | Create advanced custom pages with HTML, BBCode, Markdown, PHP, or plain text, f… |
+| 2026-12-23 23:48:11 | [atldays/sitemap-parser](https://www.nuget.org/packages/atldays%2Fsitemap-parser) | v1.0.0 | Anjey Tsibylskij | PHP sitemap parser for XML sitemaps, nested sitemap indexes and gzip files. Rea… |
+| 2026-12-24 00:02:55 | [rguezque/route-engine](https://www.nuget.org/packages/rguezque%2Froute-engine) | v1.0.1 | Luis Rodriguez | A simple router implementation for PHP |
+| 2026-12-24 00:12:06 | [ruvelo/laravel-errors](https://www.nuget.org/packages/ruvelo%2Flaravel-errors) | v1.0.0-beta.1 | François Bultez | Error tracking inside your Laravel app: production errors grouped by where they… |
+| 2026-12-24 00:21:21 | [sunnysideup/elemental-search](https://www.nuget.org/packages/sunnysideup%2Felemental-search) | 1.0.0 | Nivanka Fonseka | Full text search for elemental module |
 
 ## Data source
 
