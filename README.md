@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 02:19 UTC
+## Latest list — 2026-12-24 03:20 UTC
 
-New packages created between 2026-12-24 01:19 UTC and 2026-12-24 02:19 UTC.
+New packages created between 2026-12-24 02:19 UTC and 2026-12-24 03:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T02-19-10-717089Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T03-20-10-640005Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 01:26:02 | [drengi/php-sdk](https://www.nuget.org/packages/drengi%2Fphp-sdk) | v0.1.0 |  | PHP client for the Drengi v1 API |
-| 2026-12-24 01:30:31 | [spaceinvoices/php-sdk](https://www.nuget.org/packages/spaceinvoices%2Fphp-sdk) | v0.1.0 | Space Invoices | Official PHP SDK for the Space Invoices API |
-| 2026-12-24 02:15:01 | [eii/filament-pdf-viewer](https://www.nuget.org/packages/eii%2Ffilament-pdf-viewer) | v1.0.0 |  | A reusable PDF viewer for Laravel and Filament applications. |
+| 2026-12-24 02:49:58 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.4.3 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-24 03:00:09 | [uams-web/aether-frontend-users](https://www.nuget.org/packages/uams-web%2Faether-frontend-users) | v0.1.0 | UAMS Web Services; Josh Daugh… | A Statamic add-on for public-site member accounts: sign-in, password reset, mem… |
 
 ## Data source
 
