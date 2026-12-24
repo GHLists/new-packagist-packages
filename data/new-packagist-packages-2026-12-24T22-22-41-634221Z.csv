@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-24T21:27:04Z,sagitta/router,v1.0.0,Mohammadmahdi Taheri,A fast HTTP router for PHP that compiles your routes to plain PHP code
+2026-12-24T21:50:11Z,gouveatech/charts,v0.1.0,Angelo Gouvea,Accessible server-rendered SVG sparklines and simple bar charts for PHP.
+2026-12-24T22:09:43Z,urgesta/craft-option-source,1.0.0,Urgesta AS,"Dropdown, radio button, checkbox and multi-select fields whose options come from a Twig snippet."
+2026-12-24T22:09:52Z,urgesta/craft-language-door,1.0.0,Urgesta AS,"Sends a first-time visitor to the site in their browser's language, once, with a cookie that holds only a site handle."
+2026-12-24T22:10:01Z,urgesta/craft-polls,1.0.0,Urgesta AS,"Polls for Craft CMS 5: one question, 2 to 10 answers, repeat votes stopped without storing an IP address or user agent."
+2026-12-24T22:10:09Z,urgesta/craft-minify,1.0.0,Urgesta AS,Shrinks the HTML of your Craft CMS pages with a {% minify %} Twig tag or one switch for every front-end page.

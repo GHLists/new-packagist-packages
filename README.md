@@ -15,17 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 21:20 UTC
+## Latest list — 2026-12-24 22:22 UTC
 
-New packages created between 2026-12-24 20:20 UTC and 2026-12-24 21:20 UTC.
+New packages created between 2026-12-24 21:20 UTC and 2026-12-24 22:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T21-20-29-805051Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T22-22-41-634221Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 20:25:50 | [pushinbr/pam-codeigniter](https://www.nuget.org/packages/pushinbr%2Fpam-codeigniter) | v0.1.0 |  | CodeIgniter 4 worker mode on the PAM runtime. |
-| 2026-12-24 20:25:57 | [pushinbr/pam-symfony-runtime](https://www.nuget.org/packages/pushinbr%2Fpam-symfony-runtime) | v0.1.0 |  | Symfony Runtime for PAM: serve Symfony applications from PAM's native HTTP work… |
-| 2026-12-24 21:03:11 | [1tomany/file-bundle](https://www.nuget.org/packages/1tomany%2Ffile-bundle) | v0.0.2 | Vic Cherubini | Symfony bundle for managing files |
+| 2026-12-24 21:27:04 | [sagitta/router](https://www.nuget.org/packages/sagitta%2Frouter) | v1.0.0 | Mohammadmahdi Taheri | A fast HTTP router for PHP that compiles your routes to plain PHP code |
+| 2026-12-24 21:50:11 | [gouveatech/charts](https://www.nuget.org/packages/gouveatech%2Fcharts) | v0.1.0 | Angelo Gouvea | Accessible server-rendered SVG sparklines and simple bar charts for PHP. |
+| 2026-12-24 22:09:43 | [urgesta/craft-option-source](https://www.nuget.org/packages/urgesta%2Fcraft-option-source) | 1.0.0 | Urgesta AS | Dropdown, radio button, checkbox and multi-select fields whose options come fro… |
+| 2026-12-24 22:09:52 | [urgesta/craft-language-door](https://www.nuget.org/packages/urgesta%2Fcraft-language-door) | 1.0.0 | Urgesta AS | Sends a first-time visitor to the site in their browser's language, once, with… |
+| 2026-12-24 22:10:01 | [urgesta/craft-polls](https://www.nuget.org/packages/urgesta%2Fcraft-polls) | 1.0.0 | Urgesta AS | Polls for Craft CMS 5: one question, 2 to 10 answers, repeat votes stopped with… |
+| 2026-12-24 22:10:09 | [urgesta/craft-minify](https://www.nuget.org/packages/urgesta%2Fcraft-minify) | 1.0.0 | Urgesta AS | Shrinks the HTML of your Craft CMS pages with a {% minify %} Twig tag or one sw… |
 
 ## Data source
 
