@@ -15,17 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 08:21 UTC
+## Latest list — 2026-12-24 09:19 UTC
 
-New packages created between 2026-12-24 07:20 UTC and 2026-12-24 08:21 UTC.
+New packages created between 2026-12-24 08:21 UTC and 2026-12-24 09:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-24T08-21-34-028777Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-24T09-19-11-621811Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 07:22:57 | [bherila/ui](https://www.nuget.org/packages/bherila%2Fui) | v0.1.0 |  | Shared look and Blade components for BWH applications. |
-| 2026-12-24 07:29:53 | [tientryteam/tientry](https://www.nuget.org/packages/tientryteam%2Ftientry) | 1.13.2 | Plamen Petkov | Tientry - Wallet-ready tickets for TYPO3 events: registers Powermail form submi… |
-| 2026-12-24 07:43:16 | [1tomany/saas-bundle](https://www.nuget.org/packages/1tomany%2Fsaas-bundle) | v0.0.1 | Vic Cherubini | Symfony bundle for building SaaS applications |
+| 2026-12-24 08:27:10 | [prolaxu/flutter-php](https://www.nuget.org/packages/prolaxu%2Fflutter-php) | v0.1.0 | Laxman Adhikari | Write Flutter pages in PHP. One page of an app you already have, or the whole a… |
+| 2026-12-24 08:27:10 | [prolaxu/pixavel](https://www.nuget.org/packages/prolaxu%2Fpixavel) | v0.1.0 | Laxman Adhikari | Write Flutter pages in PHP. One page of an app you already have, or the whole a… |
+| 2026-12-24 08:27:37 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 3.6.1 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-24 08:43:40 | [jc-it/yii2-oauth2-server](https://www.nuget.org/packages/jc-it%2Fyii2-oauth2-server) | v2.0.0 | Joey Claessen | The PHP League OAuth2 Server implementation for Yii2 |
+| 2026-12-24 08:55:46 | [skrynya/laravel-background-tasks](https://www.nuget.org/packages/skrynya%2Flaravel-background-tasks) | 2026.12.1 | Serhii Nekhaienko | Declarative Laravel background tasks, execution history, progress and scoped AP… |
 
 ## Data source
 

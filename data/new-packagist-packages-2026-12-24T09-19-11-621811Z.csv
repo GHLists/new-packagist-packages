@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-24T08:27:10Z,prolaxu/flutter-php,v0.1.0,Laxman Adhikari,"Write Flutter pages in PHP. One page of an app you already have, or the whole app."
+2026-12-24T08:27:10Z,prolaxu/pixavel,v0.1.0,Laxman Adhikari,"Write Flutter pages in PHP. One page of an app you already have, or the whole app."
+2026-12-24T08:27:37Z,diepxuan/laravel-catalog,3.6.1,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-24T08:43:40Z,jc-it/yii2-oauth2-server,v2.0.0,Joey Claessen,The PHP League OAuth2 Server implementation for Yii2
+2026-12-24T08:55:46Z,skrynya/laravel-background-tasks,2026.12.1,Serhii Nekhaienko,"Declarative Laravel background tasks, execution history, progress and scoped APIs."
