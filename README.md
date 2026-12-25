@@ -15,16 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 19:20 UTC
+## Latest list — 2026-12-25 20:22 UTC
 
-New packages created between 2026-12-25 18:21 UTC and 2026-12-25 19:20 UTC.
+New packages created between 2026-12-25 19:20 UTC and 2026-12-25 20:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T19-20-00-786244Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T20-22-27-063394Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 18:23:11 | [vanchisto/php-testing](https://www.nuget.org/packages/vanchisto%2Fphp-testing) | 1.0.0 | Ivan Chistyakov | Vanchisto PHP Testing |
-| 2026-12-25 18:46:24 | [uams-web/aether-scholarly](https://www.nuget.org/packages/uams-web%2Faether-scholarly) | v0.1.0 | UAMS Web Services; Josh Daugh… | A Statamic add-on that aggregates research publications and routes them to veri… |
+| 2026-12-25 19:21:53 | [prebit/prebit-php](https://www.nuget.org/packages/prebit%2Fprebit-php) | v0.1.0 | Prebit | Prebit's official PHP package: read and change a Prebit store with one access t… |
+| 2026-12-25 19:28:18 | [gouveatech/dashboards](https://www.nuget.org/packages/gouveatech%2Fdashboards) | v0.1.0 | Angelo Gouvea | Composable, server-rendered PHP dashboards with optional lazy UI Live widgets. |
+| 2026-12-25 20:10:29 | [bfsgradar/laravel-widerrufsbutton](https://www.nuget.org/packages/bfsgradar%2Flaravel-widerrufsbutton) | v1.0.0 | BFSG-Radar | Laravel: Widerrufsbutton nach § 356a BGB mit barrierefreiem Formular, Speicheru… |
 
 ## Data source
 

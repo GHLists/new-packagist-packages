@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-25T19:21:53Z,prebit/prebit-php,v0.1.0,Prebit,Prebit's official PHP package: read and change a Prebit store with one access token.
+2026-12-25T19:28:18Z,gouveatech/dashboards,v0.1.0,Angelo Gouvea,"Composable, server-rendered PHP dashboards with optional lazy UI Live widgets."
+2026-12-25T20:10:29Z,bfsgradar/laravel-widerrufsbutton,v1.0.0,BFSG-Radar,"Laravel: Widerrufsbutton nach § 356a BGB mit barrierefreiem Formular, Speicherung mit Zeitstempel und Eingangsbestätigung per E-Mail. EU withdrawal button (Directive (EU) 2023/2673, Art. 11a) for Laravel shops, SaaS and subscriptions."
