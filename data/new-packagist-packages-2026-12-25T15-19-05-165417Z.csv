@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-25T14:30:15Z,eugene-erg/sync-centrifugo,v0.1.0,,Sends the signals of eugene-erg/sync through Centrifugo: whoever looks at the data reads them again at once
+2026-12-25T14:30:28Z,sevoda/relay-laravel,v0.1.0,,"Send your Laravel mail with Sevoda Relay, and hear what happened to it."
+2026-12-25T14:30:43Z,amjadiqbal/filament-document-signing,v1.0.0,Amjad Iqbal,"Document signing workflow for Filament 4/5: send a Record PDF or any PDF to signers, collect drawn or typed simple electronic signatures on a public page, get a stamped PDF with an audit certificate."
+2026-12-25T14:34:43Z,amjadiqbal/filament-timekeeper,v1.0.0,Amjad Iqbal,"Time tracking and timesheets for Filament 4 and 5: a topbar timer linked to any model, a weekly timesheet grid, billable rates, a time relation manager, totals and CSV/XLSX export."
+2026-12-25T14:37:12Z,hertel/json-schema-to-php,0.2.0,Christopher Hertel,"Generate immutable PHP classes and enums from JSON Schema, a PHP port of json-schema-to-typescript"

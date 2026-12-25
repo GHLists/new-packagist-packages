@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 14:22 UTC
+## Latest list — 2026-12-25 15:19 UTC
 
-New packages created between 2026-12-25 13:20 UTC and 2026-12-25 14:22 UTC.
+New packages created between 2026-12-25 14:22 UTC and 2026-12-25 15:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T14-22-20-277438Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T15-19-05-165417Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 13:36:22 | [yu-dev/module-nova-poshta-graph-ql](https://www.nuget.org/packages/yu-dev%2Fmodule-nova-poshta-graph-ql) | v1.0.0 | Yuriy Akishin | GraphQL for the Nova Poshta shipping module: city, street and point search, the… |
-| 2026-12-25 14:03:49 | [omnipayment/php](https://www.nuget.org/packages/omnipayment%2Fphp) | 0.1.0 | OmniPayment | PHP SDK for accepting domestic and international payments |
-| 2026-12-25 14:14:01 | [jevo/jreviews](https://www.nuget.org/packages/jevo%2Fjreviews) | 1.0.0 |  | Modern Eloquent reviews and Wilson-score ratings for Evolution CMS (SiteContent… |
-| 2026-12-25 14:17:10 | [tomvondracek/bolt-error-alerts](https://www.nuget.org/packages/tomvondracek%2Fbolt-error-alerts) | v1.0.0 | Tomáš Vondráček | Bolt CMS extension that emails you when production breaks: uncaught exceptions,… |
+| 2026-12-25 14:30:15 | [eugene-erg/sync-centrifugo](https://www.nuget.org/packages/eugene-erg%2Fsync-centrifugo) | v0.1.0 |  | Sends the signals of eugene-erg/sync through Centrifugo: whoever looks at the d… |
+| 2026-12-25 14:30:28 | [sevoda/relay-laravel](https://www.nuget.org/packages/sevoda%2Frelay-laravel) | v0.1.0 |  | Send your Laravel mail with Sevoda Relay, and hear what happened to it. |
+| 2026-12-25 14:30:43 | [amjadiqbal/filament-document-signing](https://www.nuget.org/packages/amjadiqbal%2Ffilament-document-signing) | v1.0.0 | Amjad Iqbal | Document signing workflow for Filament 4/5: send a Record PDF or any PDF to sig… |
+| 2026-12-25 14:34:43 | [amjadiqbal/filament-timekeeper](https://www.nuget.org/packages/amjadiqbal%2Ffilament-timekeeper) | v1.0.0 | Amjad Iqbal | Time tracking and timesheets for Filament 4 and 5: a topbar timer linked to any… |
+| 2026-12-25 14:37:12 | [hertel/json-schema-to-php](https://www.nuget.org/packages/hertel%2Fjson-schema-to-php) | 0.2.0 | Christopher Hertel | Generate immutable PHP classes and enums from JSON Schema, a PHP port of json-s… |
 
 ## Data source
 
