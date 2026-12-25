@@ -15,18 +15,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 16:21 UTC
+## Latest list — 2026-12-25 17:20 UTC
 
-New packages created between 2026-12-25 15:19 UTC and 2026-12-25 16:21 UTC.
+New packages created between 2026-12-25 16:21 UTC and 2026-12-25 17:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T16-21-03-320294Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T17-20-23-184463Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 15:24:40 | [uams-web/aether-faqs](https://www.nuget.org/packages/uams-web%2Faether-faqs) | v0.1.0 | UAMS Web Services; Josh Daugh… | A global FAQ library for Statamic, with page-level curation. |
-| 2026-12-25 15:47:23 | [amjadiqbal/filament-merge-duplicates](https://www.nuget.org/packages/amjadiqbal%2Ffilament-merge-duplicates) | v1.0.0 | Amjad Iqbal | Find and merge duplicate records in Filament 4 and 5: exact and fuzzy matching,… |
-| 2026-12-25 15:54:00 | [halogen/halogen](https://www.nuget.org/packages/halogen%2Fhalogen) | v0.7.0 |  | Open-source admin panels for Laravel. |
-| 2026-12-25 15:57:55 | [9hz-xyz/flarum-9hz-xyz](https://www.nuget.org/packages/9hz-xyz%2Fflarum-9hz-xyz) | v1.0.1 |  | 9号站内容流扩展，提供首页信息流、发帖增强和讨论体验优化。 |
+| 2026-12-25 16:31:04 | [xumaflux/recaptcha](https://www.nuget.org/packages/xumaflux%2Frecaptcha) | 0.1.0 | Leonardo Yanes Batista | Simple, fast, plug and play reCAPTCHA package for Laravel |
+| 2026-12-25 16:32:40 | [eugene-erg/uploads](https://www.nuget.org/packages/eugene-erg%2Fuploads) | v0.2.0 |  | Resumable uploads for PSR-15 by tus 1.0: a file is kept in the same transaction… |
+| 2026-12-25 16:34:06 | [bcmath-decimal/bcmath-decimal](https://www.nuget.org/packages/bcmath-decimal%2Fbcmath-decimal) | v0.1.0 |  | Decimal-style arbitrary-precision arithmetic backed by PHP BCMath |
+| 2026-12-25 16:43:49 | [rhosono/cms-kit](https://www.nuget.org/packages/rhosono%2Fcms-kit) | 1.1.0 | Ryusei Hosono | Modular Bootstrap 5 CMS element and block library for Shopware 6.7 with grid an… |
+| 2026-12-25 16:44:17 | [0x15f/laravel-redis-id-queue](https://www.nuget.org/packages/0x15f%2Flaravel-redis-id-queue) | v0.2.0 | Jake Casto | Binary Redis queues for Laravel with token-checked leases, Zstd or LZ4 and opti… |
+| 2026-12-25 16:44:28 | [halogen/translatable](https://www.nuget.org/packages/halogen%2Ftranslatable) | v0.3.0 |  | The translation driver of a Halogen panel over spatie/laravel-translatable. |
+| 2026-12-25 16:45:18 | [halogen/settings](https://www.nuget.org/packages/halogen%2Fsettings) | v0.3.0 |  | Settings pages for a Halogen panel, over spatie/laravel-settings. |
+| 2026-12-25 16:45:24 | [halogen/backup](https://www.nuget.org/packages/halogen%2Fbackup) | v0.3.0 |  | The application's backups on a page of a Halogen panel, over spatie/laravel-bac… |
+| 2026-12-25 16:46:59 | [halogen/health](https://www.nuget.org/packages/halogen%2Fhealth) | v0.3.0 |  | The application's health checks on a page of a Halogen panel, over spatie/larav… |
+| 2026-12-25 16:47:44 | [halogen/tags](https://www.nuget.org/packages/halogen%2Ftags) | v0.3.0 |  | Spatie's tags in a Halogen panel, over spatie/laravel-tags. |
+| 2026-12-25 16:47:52 | [halogen/operations](https://www.nuget.org/packages/halogen%2Foperations) | v0.3.0 |  | The application's queues, failed jobs, batches and scheduled tasks in a Halogen… |
+| 2026-12-25 16:48:38 | [halogen/permissions](https://www.nuget.org/packages/halogen%2Fpermissions) | v0.3.0 |  | Roles and permissions in a Halogen panel, over spatie/laravel-permission. |
+| 2026-12-25 16:50:03 | [halogen/media-library](https://www.nuget.org/packages/halogen%2Fmedia-library) | v0.3.0 |  | Spatie's media library in a Halogen panel, over spatie/laravel-medialibrary. |
+| 2026-12-25 17:19:31 | [adachsoft/dns-zone-mikrotik](https://www.nuget.org/packages/adachsoft%2Fdns-zone-mikrotik) | v0.1.0 | Arkadiusz Adach | MikroTik RouterOS static DNS adapter for the provider-independent AdachSoft DNS… |
 
 ## Data source
 

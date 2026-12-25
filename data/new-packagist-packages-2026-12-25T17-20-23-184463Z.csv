@@ -1,0 +1,15 @@
+created_at,package,version,author,description
+2026-12-25T16:31:04Z,xumaflux/recaptcha,0.1.0,Leonardo Yanes Batista,"Simple, fast, plug and play reCAPTCHA package for Laravel"
+2026-12-25T16:32:40Z,eugene-erg/uploads,v0.2.0,,"Resumable uploads for PSR-15 by tus 1.0: a file is kept in the same transaction as your data, or forgotten"
+2026-12-25T16:34:06Z,bcmath-decimal/bcmath-decimal,v0.1.0,,Decimal-style arbitrary-precision arithmetic backed by PHP BCMath
+2026-12-25T16:43:49Z,rhosono/cms-kit,1.1.0,Ryusei Hosono,"Modular Bootstrap 5 CMS element and block library for Shopware 6.7 with grid and slider layouts, responsive columns, spacing utilities, and automatic FAQPage JSON-LD."
+2026-12-25T16:44:17Z,0x15f/laravel-redis-id-queue,v0.2.0,Jake Casto,"Binary Redis queues for Laravel with token-checked leases, Zstd or LZ4 and optional compact Horizon dashboard storage."
+2026-12-25T16:44:28Z,halogen/translatable,v0.3.0,,The translation driver of a Halogen panel over spatie/laravel-translatable.
+2026-12-25T16:45:18Z,halogen/settings,v0.3.0,,"Settings pages for a Halogen panel, over spatie/laravel-settings."
+2026-12-25T16:45:24Z,halogen/backup,v0.3.0,,"The application's backups on a page of a Halogen panel, over spatie/laravel-backup."
+2026-12-25T16:46:59Z,halogen/health,v0.3.0,,"The application's health checks on a page of a Halogen panel, over spatie/laravel-health."
+2026-12-25T16:47:44Z,halogen/tags,v0.3.0,,"Spatie's tags in a Halogen panel, over spatie/laravel-tags."
+2026-12-25T16:47:52Z,halogen/operations,v0.3.0,,"The application's queues, failed jobs, batches and scheduled tasks in a Halogen panel."
+2026-12-25T16:48:38Z,halogen/permissions,v0.3.0,,"Roles and permissions in a Halogen panel, over spatie/laravel-permission."
+2026-12-25T16:50:03Z,halogen/media-library,v0.3.0,,"Spatie's media library in a Halogen panel, over spatie/laravel-medialibrary."
+2026-12-25T17:19:31Z,adachsoft/dns-zone-mikrotik,v0.1.0,Arkadiusz Adach,MikroTik RouterOS static DNS adapter for the provider-independent AdachSoft DNS zone contracts.
