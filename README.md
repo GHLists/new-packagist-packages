@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 15:19 UTC
+## Latest list — 2026-12-25 16:21 UTC
 
-New packages created between 2026-12-25 14:22 UTC and 2026-12-25 15:19 UTC.
+New packages created between 2026-12-25 15:19 UTC and 2026-12-25 16:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T15-19-05-165417Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T16-21-03-320294Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 14:30:15 | [eugene-erg/sync-centrifugo](https://www.nuget.org/packages/eugene-erg%2Fsync-centrifugo) | v0.1.0 |  | Sends the signals of eugene-erg/sync through Centrifugo: whoever looks at the d… |
-| 2026-12-25 14:30:28 | [sevoda/relay-laravel](https://www.nuget.org/packages/sevoda%2Frelay-laravel) | v0.1.0 |  | Send your Laravel mail with Sevoda Relay, and hear what happened to it. |
-| 2026-12-25 14:30:43 | [amjadiqbal/filament-document-signing](https://www.nuget.org/packages/amjadiqbal%2Ffilament-document-signing) | v1.0.0 | Amjad Iqbal | Document signing workflow for Filament 4/5: send a Record PDF or any PDF to sig… |
-| 2026-12-25 14:34:43 | [amjadiqbal/filament-timekeeper](https://www.nuget.org/packages/amjadiqbal%2Ffilament-timekeeper) | v1.0.0 | Amjad Iqbal | Time tracking and timesheets for Filament 4 and 5: a topbar timer linked to any… |
-| 2026-12-25 14:37:12 | [hertel/json-schema-to-php](https://www.nuget.org/packages/hertel%2Fjson-schema-to-php) | 0.2.0 | Christopher Hertel | Generate immutable PHP classes and enums from JSON Schema, a PHP port of json-s… |
+| 2026-12-25 15:24:40 | [uams-web/aether-faqs](https://www.nuget.org/packages/uams-web%2Faether-faqs) | v0.1.0 | UAMS Web Services; Josh Daugh… | A global FAQ library for Statamic, with page-level curation. |
+| 2026-12-25 15:47:23 | [amjadiqbal/filament-merge-duplicates](https://www.nuget.org/packages/amjadiqbal%2Ffilament-merge-duplicates) | v1.0.0 | Amjad Iqbal | Find and merge duplicate records in Filament 4 and 5: exact and fuzzy matching,… |
+| 2026-12-25 15:54:00 | [halogen/halogen](https://www.nuget.org/packages/halogen%2Fhalogen) | v0.7.0 |  | Open-source admin panels for Laravel. |
+| 2026-12-25 15:57:55 | [9hz-xyz/flarum-9hz-xyz](https://www.nuget.org/packages/9hz-xyz%2Fflarum-9hz-xyz) | v1.0.1 |  | 9号站内容流扩展，提供首页信息流、发帖增强和讨论体验优化。 |
 
 ## Data source
 

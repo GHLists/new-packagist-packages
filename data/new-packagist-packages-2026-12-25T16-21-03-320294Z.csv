@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-25T15:24:40Z,uams-web/aether-faqs,v0.1.0,UAMS Web Services; Josh Daugherty,"A global FAQ library for Statamic, with page-level curation."
+2026-12-25T15:47:23Z,amjadiqbal/filament-merge-duplicates,v1.0.0,Amjad Iqbal,"Find and merge duplicate records in Filament 4 and 5: exact and fuzzy matching, side-by-side compare, field-by-field winners, related records moved in one transaction, and a merge log with undo."
+2026-12-25T15:54:00Z,halogen/halogen,v0.7.0,,Open-source admin panels for Laravel.
+2026-12-25T15:57:55Z,9hz-xyz/flarum-9hz-xyz,v1.0.1,,9号站内容流扩展，提供首页信息流、发帖增强和讨论体验优化。
