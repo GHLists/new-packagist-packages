@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-25T10:28:07Z,letswebtech/relaysms,v0.1.0,Kashif Ahmed Siddiqui,Laravel client for the RelaySMS API. Send OTP and transactional SMS through your own paired Android phone.
+2026-12-25T10:30:26Z,voidagency/void_admin_2fa,1.0.0-beta1,,"Mandatory two-factor authentication (TOTP) for chosen roles, on top of the TFA module."
+2026-12-25T10:50:18Z,suprsonic/youtube-downloader,v0.1.0,Suprsonic,"Download YouTube videos in PHP and Laravel, also from servers that get ""Sign in to confirm you're not a bot"". The calls of athlon1600/youtube-downloader, with one MP4 of picture and sound up to 1080p, MP3 and M4A. TikTok, Instagram, Facebook, X and 1,000 more sites."
+2026-12-25T10:56:31Z,phpsoftbox/metrics,v1.0.0,Anton K.,"PHP metrics with counters, gauges, histograms and optional Prometheus and InfluxDB adapters"
+2026-12-25T11:04:55Z,w3code/w3c-pagebuilder,v14.0.1,Mehdi Guermazi,Page Builder - Palette of content elements for the page and preview modules: drag them into the page.
+2026-12-25T11:16:48Z,maduser/aldente-php,v0.4.0,,AlDente visual workflow runtime and Laravel integration
+2026-12-25T11:17:38Z,shreetechnology/laravel-admin-tables,v0.2.0,,"Filters, totals, exports and row actions for server-side admin tables (Yajra + DataTables 3 + Bootstrap 5)."
