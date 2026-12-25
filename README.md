@@ -15,15 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 07:20 UTC
+## Latest list — 2026-12-25 08:19 UTC
 
-New packages created between 2026-12-25 06:21 UTC and 2026-12-25 07:20 UTC.
+New packages created between 2026-12-25 07:20 UTC and 2026-12-25 08:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T07-20-10-101913Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T08-19-47-126688Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 07:14:42 | [bfsgradar/module-withdrawal-addon](https://www.nuget.org/packages/bfsgradar%2Fmodule-withdrawal-addon) | v1.0.0 | BFSG-Radar | Magento 2: Zusatzmodul für den Widerrufsbutton (§ 356a BGB) von Zwernemann. Foo… |
+| 2026-12-25 07:31:56 | [esanweb/sentinel-php](https://www.nuget.org/packages/esanweb%2Fsentinel-php) | v1.1.0 |  | Sentinel exception reporting for PHP, Laravel and Symfony |
+| 2026-12-25 08:05:10 | [rasuvaeff/webhooks-testing](https://www.nuget.org/packages/rasuvaeff%2Fwebhooks-testing) | v0.1.0 | Victor Razuvaev | Framework-agnostic contract checks for rasuvaeff/webhooks storages |
+| 2026-12-25 08:08:51 | [rasuvaeff/webhooks-pdo](https://www.nuget.org/packages/rasuvaeff%2Fwebhooks-pdo) | v0.1.0 | Victor Razuvaev | PDO storages for rasuvaeff/webhooks: deliveries and nonces on SQLite, MySQL, Ma… |
+| 2026-12-25 08:13:59 | [danielverse/disclosure-ledger](https://www.nuget.org/packages/danielverse%2Fdisclosure-ledger) | v1.0.0 | Chenghan Yang | Hash-chained AI-content disclosure records for PHP: record who disclosed what,… |
 
 ## Data source
 

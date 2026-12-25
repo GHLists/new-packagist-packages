@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-25T07:31:56Z,esanweb/sentinel-php,v1.1.0,,"Sentinel exception reporting for PHP, Laravel and Symfony"
+2026-12-25T08:05:10Z,rasuvaeff/webhooks-testing,v0.1.0,Victor Razuvaev,Framework-agnostic contract checks for rasuvaeff/webhooks storages
+2026-12-25T08:08:51Z,rasuvaeff/webhooks-pdo,v0.1.0,Victor Razuvaev,"PDO storages for rasuvaeff/webhooks: deliveries and nonces on SQLite, MySQL, MariaDB and PostgreSQL without a database abstraction layer"
+2026-12-25T08:13:59Z,danielverse/disclosure-ledger,v1.0.0,Chenghan Yang,"Hash-chained AI-content disclosure records for PHP: record who disclosed what, when, and verify the evidence chain offline."
