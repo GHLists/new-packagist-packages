@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-25T00:19:53Z,rabpack/livewire-page-builder,v1.0.0,Elearnac,"Registry-driven, drag-and-drop Livewire page builder for Laravel with Tailwind by default and swappable CSS frameworks."
+2026-12-25T00:35:41Z,lehudiya/severus,v0.1.2,lehudiya,Stricter defaults for your Laravel applications.
+2026-12-25T00:54:48Z,garchicms/garchi-sdk-php,v1.0.7,Aditya Kadam,A PHP SDK wrapper for the Garchi CMS API
+2026-12-25T01:00:10Z,uams-web/aether-carddav,v0.1.0,UAMS Web Services; Josh Daugherty,"Live-synced people-directory contacts over CardDAV, evaluated and built as a Statamic add-on."

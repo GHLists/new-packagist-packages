@@ -15,15 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 00:19 UTC
+## Latest list — 2026-12-25 01:21 UTC
 
-New packages created between 2026-12-24 23:20 UTC and 2026-12-25 00:19 UTC.
+New packages created between 2026-12-25 00:19 UTC and 2026-12-25 01:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T00-19-13-295409Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T01-21-48-587115Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-24 23:38:36 | [urgesta/craft-map-field](https://www.nuget.org/packages/urgesta%2Fcraft-map-field) | 1.0.0 | Urgesta AS | A map location field for Craft 5: click or drag a pin, or type latitude and lon… |
+| 2026-12-25 00:19:53 | [rabpack/livewire-page-builder](https://www.nuget.org/packages/rabpack%2Flivewire-page-builder) | v1.0.0 | Elearnac | Registry-driven, drag-and-drop Livewire page builder for Laravel with Tailwind… |
+| 2026-12-25 00:35:41 | [lehudiya/severus](https://www.nuget.org/packages/lehudiya%2Fseverus) | v0.1.2 | lehudiya | Stricter defaults for your Laravel applications. |
+| 2026-12-25 00:54:48 | [garchicms/garchi-sdk-php](https://www.nuget.org/packages/garchicms%2Fgarchi-sdk-php) | v1.0.7 | Aditya Kadam | A PHP SDK wrapper for the Garchi CMS API |
+| 2026-12-25 01:00:10 | [uams-web/aether-carddav](https://www.nuget.org/packages/uams-web%2Faether-carddav) | v0.1.0 | UAMS Web Services; Josh Daugh… | Live-synced people-directory contacts over CardDAV, evaluated and built as a St… |
 
 ## Data source
 
