@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-24T23:38:36Z,urgesta/craft-map-field,1.0.0,Urgesta AS,"A map location field for Craft 5: click or drag a pin, or type latitude and longitude. Stores the position, zoom and an optional address."
