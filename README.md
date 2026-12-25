@@ -15,18 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 02:22 UTC
+## Latest list — 2026-12-25 04:21 UTC
 
-New packages created between 2026-12-25 01:21 UTC and 2026-12-25 02:22 UTC.
+New packages created between 2026-12-25 03:20 UTC and 2026-12-25 04:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T02-22-37-810845Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T04-21-21-457503Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 01:32:21 | [webcoast/cross-site-hreflang](https://www.nuget.org/packages/webcoast%2Fcross-site-hreflang) | v1.0.0 | Thorben Nissen | hreflang links between pages of different TYPO3 sites, e.g. one site per langua… |
-| 2026-12-25 01:46:44 | [sunrice/tickets](https://www.nuget.org/packages/sunrice%2Ftickets) | v0.1.0 |  | Support tickets for apps on Sunrice SaaS: customers ask in their panel, staff a… |
-| 2026-12-25 01:48:15 | [embark-systems/qrencode](https://www.nuget.org/packages/embark-systems%2Fqrencode) | v1.0.0 |  | PHP extension for generating QR codes as PNG and SVG images using libqrencode |
-| 2026-12-25 02:06:20 | [gek/collections](https://www.nuget.org/packages/gek%2Fcollections) | v1.0.0 | Atakan Çalışkan | Lightweight, performance-focused PHP collections library with a lazy LINQ-like… |
+| 2026-12-25 03:32:31 | [kaizerenrique/venezuelageo](https://www.nuget.org/packages/kaizerenrique%2Fvenezuelageo) | v1.0.0 | kaizerenrique | Datos geográficos de Venezuela (estados, municipios, parroquias y ciudades) y b… |
 
 ## Data source
 
