@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-25T12:54:13Z,typefoundry/letterpress,v1.0.0,,"The core of Letterpress, HTML e-mails of components, independent of the template engine: CSS inlining, CSS frameworks (Tailwind), themes as CSS, Outlook-safe component props, the text version, checks of e-mails (lint, compatibility, accessibility, links, spam)"
+2026-12-25T12:54:16Z,typefoundry/letterpress-twig,v1.0.0,,"Letterpress for Twig, without a framework: e-mail templates of <Button> components, found among the templates by their syntax; EmailRendererBuilder renders them into e-mails ready to send"
+2026-12-25T12:54:18Z,typefoundry/letterpress-blade,v1.0.0,,"Letterpress for Blade, without a framework: e-mail templates of <Button> components, built by EmailRendererBuilder. Laravel: typefoundry/letterpress-laravel"
+2026-12-25T12:54:20Z,typefoundry/letterpress-preview,v1.0.0,,"The preview of the e-mails of Letterpress and their export, for the development packages of the frameworks: letterpress-dev-bundle (Symfony), letterpress-laravel-dev (Laravel)"
+2026-12-25T12:54:21Z,typefoundry/letterpress-bundle,v1.0.0,,"Letterpress for Symfony: the configuration, the e-mails found among the templates, the Mailer and the Notifier; the Twig of typefoundry/letterpress-twig. The preview and the commands: typefoundry/letterpress-dev-bundle"
+2026-12-25T12:54:23Z,typefoundry/letterpress-laravel,v1.0.0,,"Letterpress for Laravel: the Mailables and the notifications whose view is an e-mail of <Button> components are built by it, with a text version"
+2026-12-25T12:54:25Z,typefoundry/letterpress-dev-bundle,v1.0.0,,"The development tools of Letterpress for Symfony: a preview of the e-mails, a profiler panel, the commands to export, lint and describe them for the IDE"
+2026-12-25T12:54:28Z,typefoundry/letterpress-laravel-dev,v1.0.0,,"The development tools of Letterpress for Laravel: a preview of the e-mails at /_email, the commands to export and lint them"
