@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-25T22:31:04Z,gouveatech/media,v0.1.0,Angelo Gouvea,Safe image processing and accessible media selection for PHP applications.
+2026-12-25T22:37:11Z,seabass/cwrphp,v0.1.0,Sebastian Wolff,"Read, write, validate and convert CISAC Common Works Registration (CWR 2.1, 2.2) and Common Royalty Distribution (CRD 2.2, 3.0) EDI files"
+2026-12-25T22:37:50Z,payzucell/payzucell,0.1.0,PayzuCell,"SDK oficial PHP da API PayzuCell: planos, linhas, eSIM, portabilidade, cobranças, faturas, carteira e webhooks."
+2026-12-25T22:41:39Z,epicauth/sdk,v0.1.1,EpicAuth,"Official zero-dependency PHP SDK for EpicAuth — licensing, user authentication, HWID locking, remote variables, protected files, webhooks, and Ed25519-verified sessions."
+2026-12-25T23:05:49Z,yii2-extensions/rapira,0.1.0,Wilmer Arambula,Rapira application server runtime for Yii2 applications.
+2026-12-25T23:08:45Z,0x15b3f/laravel-crud-kit,v1.0.2,Ismail Mohamed,"One Artisan command that scaffolds a complete Laravel CRUD module: migration, model, resource controller, form request, Arabic RTL Blade views and routes."

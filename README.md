@@ -15,22 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 22:19 UTC
+## Latest list — 2026-12-25 23:20 UTC
 
-New packages created between 2026-12-25 21:21 UTC and 2026-12-25 22:19 UTC.
+New packages created between 2026-12-25 22:19 UTC and 2026-12-25 23:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T22-19-42-211577Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T23-20-04-330859Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 21:23:45 | [magna-cms/the-corporate](https://www.nuget.org/packages/magna-cms%2Fthe-corporate) | v1.0.0 | Magna Team | A multipurpose business theme for Magna Pages: a calm emerald-on-ink palette, f… |
-| 2026-12-25 21:27:05 | [payzu/exchange](https://www.nuget.org/packages/payzu%2Fexchange) | 0.1.0 | PayZu | SDK oficial PHP da API PayZu Câmbio: compra de USDT, carteiras, retiradas, sald… |
-| 2026-12-25 21:27:12 | [payzu/hub](https://www.nuget.org/packages/payzu%2Fhub) | 0.1.0 | PayZu | SDK oficial PHP da API PayZu Conta Hub: cobranças e saques Pix, chaves, transfe… |
-| 2026-12-25 21:27:19 | [payzu/gateway](https://www.nuget.org/packages/payzu%2Fgateway) | 0.1.0 | PayZu | SDK oficial PHP da API PayZu Gateway: faturas, assinaturas, planos, clientes, c… |
-| 2026-12-25 21:34:56 | [lagrichmohamed/morocco-business-kit](https://www.nuget.org/packages/lagrichmohamed%2Fmorocco-business-kit) | v0.1.0 | Mohamed Lagrich | Laravel validation and helpers for Moroccan businesses, built for Moroccan deve… |
-| 2026-12-25 21:44:27 | [bytes-commerce/orgamax-php](https://www.nuget.org/packages/bytes-commerce%2Forgamax-php) | v1.0.0 | Bytes Commerce (bytes-commerc… | Modern, framework-agnostic PHP 8.3+ client for the OrgaMax Cloud OpenAPI — issu… |
-| 2026-12-25 21:52:52 | [maniaba/codeigniter4-translatable](https://www.nuget.org/packages/maniaba%2Fcodeigniter4-translatable) | v1.0.0 |  | Stored content translations and deferred dataset localization for CodeIgniter 4 |
-| 2026-12-25 22:13:39 | [joelbutcher/ledger](https://www.nuget.org/packages/joelbutcher%2Fledger) | v0.1.0 | Joel Butcher | Framework-agnostic, event-sourced double-entry ledger. |
+| 2026-12-25 22:31:04 | [gouveatech/media](https://www.nuget.org/packages/gouveatech%2Fmedia) | v0.1.0 | Angelo Gouvea | Safe image processing and accessible media selection for PHP applications. |
+| 2026-12-25 22:37:11 | [seabass/cwrphp](https://www.nuget.org/packages/seabass%2Fcwrphp) | v0.1.0 | Sebastian Wolff | Read, write, validate and convert CISAC Common Works Registration (CWR 2.1, 2.2… |
+| 2026-12-25 22:37:50 | [payzucell/payzucell](https://www.nuget.org/packages/payzucell%2Fpayzucell) | 0.1.0 | PayzuCell | SDK oficial PHP da API PayzuCell: planos, linhas, eSIM, portabilidade, cobrança… |
+| 2026-12-25 22:41:39 | [epicauth/sdk](https://www.nuget.org/packages/epicauth%2Fsdk) | v0.1.1 | EpicAuth | Official zero-dependency PHP SDK for EpicAuth — licensing, user authentication,… |
+| 2026-12-25 23:05:49 | [yii2-extensions/rapira](https://www.nuget.org/packages/yii2-extensions%2Frapira) | 0.1.0 | Wilmer Arambula | Rapira application server runtime for Yii2 applications. |
+| 2026-12-25 23:08:45 | [0x15b3f/laravel-crud-kit](https://www.nuget.org/packages/0x15b3f%2Flaravel-crud-kit) | v1.0.2 | Ismail Mohamed | One Artisan command that scaffolds a complete Laravel CRUD module: migration, m… |
 
 ## Data source
 
