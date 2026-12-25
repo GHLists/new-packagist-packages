@@ -15,21 +15,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 09:18 UTC
+## Latest list — 2026-12-25 10:21 UTC
 
-New packages created between 2026-12-25 08:19 UTC and 2026-12-25 09:18 UTC.
+New packages created between 2026-12-25 09:18 UTC and 2026-12-25 10:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T09-18-59-219061Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T10-21-26-868593Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 08:36:50 | [cbfoundry/laravel-monitoring](https://www.nuget.org/packages/cbfoundry%2Flaravel-monitoring) | v0.1.1 |  | Error reports without personal data, and scheduler and queue heartbeats, for La… |
-| 2026-12-25 08:51:33 | [vanchisto/php-testing](https://www.nuget.org/packages/vanchisto%2Fphp-testing) | 1.0.0 | Ivan Chistyakov | Vanchisto PHP Testing |
-| 2026-12-25 09:09:15 | [skrynya/laravel-database-search](https://www.nuget.org/packages/skrynya%2Flaravel-database-search) | 2026.12.1 | Serhii Nekhaienko | Attribute-driven PostgreSQL database search and trigram indexes for Laravel Sco… |
-| 2026-12-25 09:16:21 | [kramkit/module-catalog-permissions](https://www.nuget.org/packages/kramkit%2Fmodule-catalog-permissions) | v2.0.3 |  | Company, role, customer and group catalog access, price visibility and purchase… |
-| 2026-12-25 09:16:21 | [kramkit/module-webhooks](https://www.nuget.org/packages/kramkit%2Fmodule-webhooks) | v2.4.0 |  | Signed Magento webhooks with synchronous cart and order validation, a transacti… |
-| 2026-12-25 09:16:22 | [kramkit/module-product-feed](https://www.nuget.org/packages/kramkit%2Fmodule-product-feed) | v2.6.0 |  | Store-scoped product feeds, catalog audits, publication safeguards and optional… |
-| 2026-12-25 09:16:22 | [kramkit/module-product-import](https://www.nuget.org/packages/kramkit%2Fmodule-product-import) | v4.0.0 |  | Magento supplier catalog imports, guarded price and multi-source inventory upda… |
+| 2026-12-25 09:28:49 | [easyswoole/process](https://www.nuget.org/packages/easyswoole%2Fprocess) | 1.0.1 | YF | EasySwoole 进程运行、心跳观测与统一管理组件 |
+| 2026-12-25 09:47:52 | [easypeppol/easypeppol](https://www.nuget.org/packages/easypeppol%2Feasypeppol) | v1.4.0 | Dashweb B.V. | Send invoices and credit notes through Peppol from PHP, with or without UBL, fo… |
+| 2026-12-25 10:04:22 | [ecommanager/ecom-manager](https://www.nuget.org/packages/ecommanager%2Fecom-manager) | v1.1.0 |  | Ecom Manager for PHP and Laravel: send COD orders and server-side Meta / TikTok… |
+| 2026-12-25 10:11:06 | [kramkit/module-checkout-insights](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-insights) | v0.1.0 |  | Optional server-side checkout layout experiments for Magento 2 |
+| 2026-12-25 10:12:32 | [kramkit/module-checkout-adobe-payments](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-adobe-payments) | v0.1.0-rc.1 |  | Adobe Payment Services PayPal approval for KramKit Checkout on Magento 2 |
+| 2026-12-25 10:12:49 | [kramkit/module-checkout-adyen](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-adyen) | v0.1.0-rc.1 |  | Adyen cards and bank redirects for KramKit Checkout |
+| 2026-12-25 10:13:06 | [kramkit/module-checkout-braintree](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-braintree) | v0.1.0-rc.1 |  | Braintree Hosted Fields support for KramKit Checkout on Magento 2 |
+| 2026-12-25 10:13:23 | [kramkit/module-checkout-mollie](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-mollie) | v0.1.0-rc.1 |  | Mollie hosted payment support for KramKit Checkout on Magento 2 |
+| 2026-12-25 10:13:39 | [kramkit/module-checkout-multisafepay](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-multisafepay) | v0.1.0-rc.1 |  | MultiSafepay hosted payments for KramKit Checkout on Magento 2 |
+| 2026-12-25 10:13:57 | [kramkit/module-checkout-paynl](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-paynl) | v0.1.0-rc.1 |  | PAY. hosted payment support for KramKit Checkout on Magento 2 |
+| 2026-12-25 10:14:18 | [kramkit/module-checkout-payplug](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-payplug) | v0.1.0-rc.1 |  | Payplug hosted payment support for KramKit Checkout on Magento 2 |
+| 2026-12-25 10:14:35 | [kramkit/module-checkout-paytrail](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-paytrail) | v0.1.0-rc.1 |  | Paytrail hosted payment support for KramKit Checkout on Magento 2 |
+| 2026-12-25 10:14:54 | [kramkit/module-checkout-quickpay](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-quickpay) | v0.1.0-rc.1 |  | QuickPay hosted payment support for KramKit Checkout on Magento 2 |
+| 2026-12-25 10:15:06 | [audunru/local-backdoor](https://www.nuget.org/packages/audunru%2Flocal-backdoor) | v1.0.0 | Audun Rundberg | Log in as any user in your local Laravel app, without a password |
+| 2026-12-25 10:15:42 | [kramkit/module-layer-navigation](https://www.nuget.org/packages/kramkit%2Fmodule-layer-navigation) | v1.0.0-rc.1 |  | KramKit Improved Layered Navigation for Magento 2, Hyvä and Luma |
+| 2026-12-25 10:15:59 | [kramkit/module-luma-csp](https://www.nuget.org/packages/kramkit%2Fmodule-luma-csp) | v1.0.0-rc.1 |  | KramKit.com strict CSP support for Magento Luma catalog listings |
+| 2026-12-25 10:16:22 | [kramkit/module-seo-suite](https://www.nuget.org/packages/kramkit%2Fmodule-seo-suite) | v1.0.0-rc.1 |  | KramKit SEO Suite for Magento 2 storefronts, Hyvä and Luma |
+| 2026-12-25 10:16:44 | [kramkit/module-checkout-stripe](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-stripe) | v0.1.0-rc.1 |  | Hosted Stripe Checkout support for KramKit Checkout on Magento 2 |
+| 2026-12-25 10:17:01 | [kramkit/module-checkout-worldline](https://www.nuget.org/packages/kramkit%2Fmodule-checkout-worldline) | v0.1.0-rc.1 |  | Worldline Direct hosted payments for KramKit Checkout on Magento 2 |
 
 ## Data source
 

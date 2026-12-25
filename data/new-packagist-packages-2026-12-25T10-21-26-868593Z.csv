@@ -1,0 +1,20 @@
+created_at,package,version,author,description
+2026-12-25T09:28:49Z,easyswoole/process,1.0.1,YF,EasySwoole 进程运行、心跳观测与统一管理组件
+2026-12-25T09:47:52Z,easypeppol/easypeppol,v1.4.0,Dashweb B.V.,"Send invoices and credit notes through Peppol from PHP, with or without UBL, follow them with a webhook, and receive invoices."
+2026-12-25T10:04:22Z,ecommanager/ecom-manager,v1.1.0,,Ecom Manager for PHP and Laravel: send COD orders and server-side Meta / TikTok / GA4 events from your own server.
+2026-12-25T10:11:06Z,kramkit/module-checkout-insights,v0.1.0,,Optional server-side checkout layout experiments for Magento 2
+2026-12-25T10:12:32Z,kramkit/module-checkout-adobe-payments,v0.1.0-rc.1,,Adobe Payment Services PayPal approval for KramKit Checkout on Magento 2
+2026-12-25T10:12:49Z,kramkit/module-checkout-adyen,v0.1.0-rc.1,,Adyen cards and bank redirects for KramKit Checkout
+2026-12-25T10:13:06Z,kramkit/module-checkout-braintree,v0.1.0-rc.1,,Braintree Hosted Fields support for KramKit Checkout on Magento 2
+2026-12-25T10:13:23Z,kramkit/module-checkout-mollie,v0.1.0-rc.1,,Mollie hosted payment support for KramKit Checkout on Magento 2
+2026-12-25T10:13:39Z,kramkit/module-checkout-multisafepay,v0.1.0-rc.1,,MultiSafepay hosted payments for KramKit Checkout on Magento 2
+2026-12-25T10:13:57Z,kramkit/module-checkout-paynl,v0.1.0-rc.1,,PAY. hosted payment support for KramKit Checkout on Magento 2
+2026-12-25T10:14:18Z,kramkit/module-checkout-payplug,v0.1.0-rc.1,,Payplug hosted payment support for KramKit Checkout on Magento 2
+2026-12-25T10:14:35Z,kramkit/module-checkout-paytrail,v0.1.0-rc.1,,Paytrail hosted payment support for KramKit Checkout on Magento 2
+2026-12-25T10:14:54Z,kramkit/module-checkout-quickpay,v0.1.0-rc.1,,QuickPay hosted payment support for KramKit Checkout on Magento 2
+2026-12-25T10:15:06Z,audunru/local-backdoor,v1.0.0,Audun Rundberg,"Log in as any user in your local Laravel app, without a password"
+2026-12-25T10:15:42Z,kramkit/module-layer-navigation,v1.0.0-rc.1,,"KramKit Improved Layered Navigation for Magento 2, Hyvä and Luma"
+2026-12-25T10:15:59Z,kramkit/module-luma-csp,v1.0.0-rc.1,,KramKit.com strict CSP support for Magento Luma catalog listings
+2026-12-25T10:16:22Z,kramkit/module-seo-suite,v1.0.0-rc.1,,"KramKit SEO Suite for Magento 2 storefronts, Hyvä and Luma"
+2026-12-25T10:16:44Z,kramkit/module-checkout-stripe,v0.1.0-rc.1,,Hosted Stripe Checkout support for KramKit Checkout on Magento 2
+2026-12-25T10:17:01Z,kramkit/module-checkout-worldline,v0.1.0-rc.1,,Worldline Direct hosted payments for KramKit Checkout on Magento 2
