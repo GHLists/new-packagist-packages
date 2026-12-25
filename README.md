@@ -15,28 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 17:20 UTC
+## Latest list — 2026-12-25 18:21 UTC
 
-New packages created between 2026-12-25 16:21 UTC and 2026-12-25 17:20 UTC.
+New packages created between 2026-12-25 17:20 UTC and 2026-12-25 18:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T17-20-23-184463Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T18-21-52-630356Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 16:31:04 | [xumaflux/recaptcha](https://www.nuget.org/packages/xumaflux%2Frecaptcha) | 0.1.0 | Leonardo Yanes Batista | Simple, fast, plug and play reCAPTCHA package for Laravel |
-| 2026-12-25 16:32:40 | [eugene-erg/uploads](https://www.nuget.org/packages/eugene-erg%2Fuploads) | v0.2.0 |  | Resumable uploads for PSR-15 by tus 1.0: a file is kept in the same transaction… |
-| 2026-12-25 16:34:06 | [bcmath-decimal/bcmath-decimal](https://www.nuget.org/packages/bcmath-decimal%2Fbcmath-decimal) | v0.1.0 |  | Decimal-style arbitrary-precision arithmetic backed by PHP BCMath |
-| 2026-12-25 16:43:49 | [rhosono/cms-kit](https://www.nuget.org/packages/rhosono%2Fcms-kit) | 1.1.0 | Ryusei Hosono | Modular Bootstrap 5 CMS element and block library for Shopware 6.7 with grid an… |
-| 2026-12-25 16:44:17 | [0x15f/laravel-redis-id-queue](https://www.nuget.org/packages/0x15f%2Flaravel-redis-id-queue) | v0.2.0 | Jake Casto | Binary Redis queues for Laravel with token-checked leases, Zstd or LZ4 and opti… |
-| 2026-12-25 16:44:28 | [halogen/translatable](https://www.nuget.org/packages/halogen%2Ftranslatable) | v0.3.0 |  | The translation driver of a Halogen panel over spatie/laravel-translatable. |
-| 2026-12-25 16:45:18 | [halogen/settings](https://www.nuget.org/packages/halogen%2Fsettings) | v0.3.0 |  | Settings pages for a Halogen panel, over spatie/laravel-settings. |
-| 2026-12-25 16:45:24 | [halogen/backup](https://www.nuget.org/packages/halogen%2Fbackup) | v0.3.0 |  | The application's backups on a page of a Halogen panel, over spatie/laravel-bac… |
-| 2026-12-25 16:46:59 | [halogen/health](https://www.nuget.org/packages/halogen%2Fhealth) | v0.3.0 |  | The application's health checks on a page of a Halogen panel, over spatie/larav… |
-| 2026-12-25 16:47:44 | [halogen/tags](https://www.nuget.org/packages/halogen%2Ftags) | v0.3.0 |  | Spatie's tags in a Halogen panel, over spatie/laravel-tags. |
-| 2026-12-25 16:47:52 | [halogen/operations](https://www.nuget.org/packages/halogen%2Foperations) | v0.3.0 |  | The application's queues, failed jobs, batches and scheduled tasks in a Halogen… |
-| 2026-12-25 16:48:38 | [halogen/permissions](https://www.nuget.org/packages/halogen%2Fpermissions) | v0.3.0 |  | Roles and permissions in a Halogen panel, over spatie/laravel-permission. |
-| 2026-12-25 16:50:03 | [halogen/media-library](https://www.nuget.org/packages/halogen%2Fmedia-library) | v0.3.0 |  | Spatie's media library in a Halogen panel, over spatie/laravel-medialibrary. |
-| 2026-12-25 17:19:31 | [adachsoft/dns-zone-mikrotik](https://www.nuget.org/packages/adachsoft%2Fdns-zone-mikrotik) | v0.1.0 | Arkadiusz Adach | MikroTik RouterOS static DNS adapter for the provider-independent AdachSoft DNS… |
+| 2026-12-25 17:22:02 | [uams-web/aether-multisite-identities](https://www.nuget.org/packages/uams-web%2Faether-multisite-identities) | v0.1.0 | UAMS Web Services; Josh Daugh… | Per-site identity globals, multisite tree helpers and logo tags for UAMS multis… |
+| 2026-12-25 17:36:07 | [phalcon/crest-skeleton-cli](https://www.nuget.org/packages/phalcon%2Fcrest-skeleton-cli) | v2.1.0 |  | A Phalcon CLI project, made by crest new. |
+| 2026-12-25 18:01:19 | [imamx95/creno-calendar](https://www.nuget.org/packages/imamx95%2Fcreno-calendar) | v0.1.0 | Imam MAASSOU | Month, week and day calendar for Symfony UX: drag and drop, no build step, no J… |
 
 ## Data source
 
