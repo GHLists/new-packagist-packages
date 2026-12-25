@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-25T21:23:45Z,magna-cms/the-corporate,v1.0.0,Magna Team,"A multipurpose business theme for Magna Pages: a calm emerald-on-ink palette, flat hairline cards, ruled dark bands, a magazine blog with a sliding lead strip, and light and dark schemes. Every band is real page-builder blocks — no raw HTML, no bespoke templates."
+2026-12-25T21:27:05Z,payzu/exchange,0.1.0,PayZu,"SDK oficial PHP da API PayZu Câmbio: compra de USDT, carteiras, retiradas, saldos e webhooks."
+2026-12-25T21:27:12Z,payzu/hub,0.1.0,PayZu,"SDK oficial PHP da API PayZu Conta Hub: cobranças e saques Pix, chaves, transferências, extrato, infrações e webhooks."
+2026-12-25T21:27:19Z,payzu/gateway,0.1.0,PayZu,"SDK oficial PHP da API PayZu Gateway: faturas, assinaturas, planos, clientes, cartões, links de pagamento, contestações e webhooks."
+2026-12-25T21:34:56Z,lagrichmohamed/morocco-business-kit,v0.1.0,Mohamed Lagrich,"Laravel validation and helpers for Moroccan businesses, built for Moroccan developers"
+2026-12-25T21:44:27Z,bytes-commerce/orgamax-php,v1.0.0,Bytes Commerce (bytes-commerce.de),"Modern, framework-agnostic PHP 8.3+ client for the OrgaMax Cloud OpenAPI — issue bearer tokens, manage articles, customers, invoices, orders, offers, expenses, files, suppliers, todos, tags, settings and bookkeeping charts of accounts."
+2026-12-25T21:52:52Z,maniaba/codeigniter4-translatable,v1.0.0,,Stored content translations and deferred dataset localization for CodeIgniter 4
+2026-12-25T22:13:39Z,joelbutcher/ledger,v0.1.0,Joel Butcher,"Framework-agnostic, event-sourced double-entry ledger."

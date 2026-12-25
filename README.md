@@ -15,22 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 21:21 UTC
+## Latest list — 2026-12-25 22:19 UTC
 
-New packages created between 2026-12-25 20:22 UTC and 2026-12-25 21:21 UTC.
+New packages created between 2026-12-25 21:21 UTC and 2026-12-25 22:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T21-21-50-38381Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T22-19-42-211577Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 20:28:08 | [blax-software/laravel-shop](https://www.nuget.org/packages/blax-software%2Flaravel-shop) | v1.0.0 | Blax Software | A comprehensive headless e-commerce package for Laravel |
-| 2026-12-25 20:40:31 | [wedevstudios/craft-quick-seo](https://www.nuget.org/packages/wedevstudios%2Fcraft-quick-seo) | 1.0.0 | WeDevStudios | Meta tags, structured data, sitemaps, redirects, content analysis, Search Conso… |
-| 2026-12-25 20:41:08 | [seebaermichi/panoro-php](https://www.nuget.org/packages/seebaermichi%2Fpanoro-php) | v0.1.0 | Michael Becker | Archives the daily Pan counters of a Laravel app and sends them to a Panoro ins… |
-| 2026-12-25 20:44:53 | [yacooti/sdk](https://www.nuget.org/packages/yacooti%2Fsdk) | v0.1.0 |  | Yacooti's API for PHP: customers, invoices signed by KRA, payments and webhooks |
-| 2026-12-25 20:49:42 | [armdevstack/nexus](https://www.nuget.org/packages/armdevstack%2Fnexus) | v0.1.0 |  | Impact analysis, test selection, contract checks and API contracts for Laravel… |
-| 2026-12-25 21:10:48 | [uams-web/aether-clinical-apis](https://www.nuget.org/packages/uams-web%2Faether-clinical-apis) | v0.1.0 | UAMS Web Services; Josh Daugh… | A versioned, read-only clinical API registry for UAMS Statamic sites, with the… |
-| 2026-12-25 21:15:22 | [77pay/openmage-payment](https://www.nuget.org/packages/77pay%2Fopenmage-payment) | 1.1.0 |  | 77 Pay hosted cryptocurrency checkout and payment reconciliation for OpenMage |
-| 2026-12-25 21:19:11 | [iqson/livewire](https://www.nuget.org/packages/iqson%2Flivewire) | v0.1.0 | IQ Son | Laravel Livewire chat component for the IQ Son API: drop an AI chat with stream… |
+| 2026-12-25 21:23:45 | [magna-cms/the-corporate](https://www.nuget.org/packages/magna-cms%2Fthe-corporate) | v1.0.0 | Magna Team | A multipurpose business theme for Magna Pages: a calm emerald-on-ink palette, f… |
+| 2026-12-25 21:27:05 | [payzu/exchange](https://www.nuget.org/packages/payzu%2Fexchange) | 0.1.0 | PayZu | SDK oficial PHP da API PayZu Câmbio: compra de USDT, carteiras, retiradas, sald… |
+| 2026-12-25 21:27:12 | [payzu/hub](https://www.nuget.org/packages/payzu%2Fhub) | 0.1.0 | PayZu | SDK oficial PHP da API PayZu Conta Hub: cobranças e saques Pix, chaves, transfe… |
+| 2026-12-25 21:27:19 | [payzu/gateway](https://www.nuget.org/packages/payzu%2Fgateway) | 0.1.0 | PayZu | SDK oficial PHP da API PayZu Gateway: faturas, assinaturas, planos, clientes, c… |
+| 2026-12-25 21:34:56 | [lagrichmohamed/morocco-business-kit](https://www.nuget.org/packages/lagrichmohamed%2Fmorocco-business-kit) | v0.1.0 | Mohamed Lagrich | Laravel validation and helpers for Moroccan businesses, built for Moroccan deve… |
+| 2026-12-25 21:44:27 | [bytes-commerce/orgamax-php](https://www.nuget.org/packages/bytes-commerce%2Forgamax-php) | v1.0.0 | Bytes Commerce (bytes-commerc… | Modern, framework-agnostic PHP 8.3+ client for the OrgaMax Cloud OpenAPI — issu… |
+| 2026-12-25 21:52:52 | [maniaba/codeigniter4-translatable](https://www.nuget.org/packages/maniaba%2Fcodeigniter4-translatable) | v1.0.0 |  | Stored content translations and deferred dataset localization for CodeIgniter 4 |
+| 2026-12-25 22:13:39 | [joelbutcher/ledger](https://www.nuget.org/packages/joelbutcher%2Fledger) | v0.1.0 | Joel Butcher | Framework-agnostic, event-sourced double-entry ledger. |
 
 ## Data source
 
