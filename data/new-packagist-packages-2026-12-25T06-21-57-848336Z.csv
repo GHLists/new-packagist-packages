@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-25T05:28:57Z,agashe/stringer,0.1.0,Mohamed Yousef,A PHP string manipulation library
+2026-12-25T05:41:08Z,eugene-erg/jobs,v0.1.0,,"Background jobs kept beside your data: written in the same transaction, repeated after a failure, done by a schedule"
+2026-12-25T05:46:34Z,rasuvaeff/idempotency-testing,v0.1.0,Victor Razuvaev,Framework-agnostic contract checks for rasuvaeff/idempotency storages
+2026-12-25T05:53:38Z,rasuvaeff/idempotency-pdo,v0.1.0,Victor Razuvaev,"PDO storage for rasuvaeff/idempotency: SQLite, MySQL, MariaDB and PostgreSQL without a database abstraction layer"

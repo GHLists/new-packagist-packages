@@ -15,16 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 05:21 UTC
+## Latest list — 2026-12-25 06:21 UTC
 
-New packages created between 2026-12-25 04:21 UTC and 2026-12-25 05:21 UTC.
+New packages created between 2026-12-25 05:21 UTC and 2026-12-25 06:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T05-21-30-817474Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T06-21-57-848336Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 04:54:32 | [dashl/php-mvc-core](https://www.nuget.org/packages/dashl%2Fphp-mvc-core) | v1.0.0 | Lakshyaraj Dash |  |
-| 2026-12-25 05:11:13 | [rasuvaeff/outbox-pdo](https://www.nuget.org/packages/rasuvaeff%2Foutbox-pdo) | v0.1.0 | Victor Razuvaev | PDO storage for rasuvaeff/outbox: SQLite, MySQL, MariaDB and PostgreSQL without… |
+| 2026-12-25 05:28:57 | [agashe/stringer](https://www.nuget.org/packages/agashe%2Fstringer) | 0.1.0 | Mohamed Yousef | A PHP string manipulation library |
+| 2026-12-25 05:41:08 | [eugene-erg/jobs](https://www.nuget.org/packages/eugene-erg%2Fjobs) | v0.1.0 |  | Background jobs kept beside your data: written in the same transaction, repeate… |
+| 2026-12-25 05:46:34 | [rasuvaeff/idempotency-testing](https://www.nuget.org/packages/rasuvaeff%2Fidempotency-testing) | v0.1.0 | Victor Razuvaev | Framework-agnostic contract checks for rasuvaeff/idempotency storages |
+| 2026-12-25 05:53:38 | [rasuvaeff/idempotency-pdo](https://www.nuget.org/packages/rasuvaeff%2Fidempotency-pdo) | v0.1.0 | Victor Razuvaev | PDO storage for rasuvaeff/idempotency: SQLite, MySQL, MariaDB and PostgreSQL wi… |
 
 ## Data source
 
