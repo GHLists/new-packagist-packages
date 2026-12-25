@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-25T13:36:22Z,yu-dev/module-nova-poshta-graph-ql,v1.0.0,Yuriy Akishin,"GraphQL for the Nova Poshta shipping module: city, street and point search, the customer's choice in the cart, and waybill status in orders."
+2026-12-25T14:03:49Z,omnipayment/php,0.1.0,OmniPayment,PHP SDK for accepting domestic and international payments
+2026-12-25T14:14:01Z,jevo/jreviews,1.0.0,,"Modern Eloquent reviews and Wilson-score ratings for Evolution CMS (SiteContent-native, no DocLister or FormLister required)"
+2026-12-25T14:17:10Z,tomvondracek/bolt-error-alerts,v1.0.0,Tomáš Vondráček,"Bolt CMS extension that emails you when production breaks: uncaught exceptions, PHP fatal errors and failed console commands, sent after the response, with secrets masked, and never as a flood."

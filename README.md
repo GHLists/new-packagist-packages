@@ -15,22 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 13:20 UTC
+## Latest list — 2026-12-25 14:22 UTC
 
-New packages created between 2026-12-25 12:23 UTC and 2026-12-25 13:20 UTC.
+New packages created between 2026-12-25 13:20 UTC and 2026-12-25 14:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T13-20-21-000777Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T14-22-20-277438Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 12:54:13 | [typefoundry/letterpress](https://www.nuget.org/packages/typefoundry%2Fletterpress) | v1.0.0 |  | The core of Letterpress, HTML e-mails of components, independent of the templat… |
-| 2026-12-25 12:54:16 | [typefoundry/letterpress-twig](https://www.nuget.org/packages/typefoundry%2Fletterpress-twig) | v1.0.0 |  | Letterpress for Twig, without a framework: e-mail templates of <Button> compone… |
-| 2026-12-25 12:54:18 | [typefoundry/letterpress-blade](https://www.nuget.org/packages/typefoundry%2Fletterpress-blade) | v1.0.0 |  | Letterpress for Blade, without a framework: e-mail templates of <Button> compon… |
-| 2026-12-25 12:54:20 | [typefoundry/letterpress-preview](https://www.nuget.org/packages/typefoundry%2Fletterpress-preview) | v1.0.0 |  | The preview of the e-mails of Letterpress and their export, for the development… |
-| 2026-12-25 12:54:21 | [typefoundry/letterpress-bundle](https://www.nuget.org/packages/typefoundry%2Fletterpress-bundle) | v1.0.0 |  | Letterpress for Symfony: the configuration, the e-mails found among the templat… |
-| 2026-12-25 12:54:23 | [typefoundry/letterpress-laravel](https://www.nuget.org/packages/typefoundry%2Fletterpress-laravel) | v1.0.0 |  | Letterpress for Laravel: the Mailables and the notifications whose view is an e… |
-| 2026-12-25 12:54:25 | [typefoundry/letterpress-dev-bundle](https://www.nuget.org/packages/typefoundry%2Fletterpress-dev-bundle) | v1.0.0 |  | The development tools of Letterpress for Symfony: a preview of the e-mails, a p… |
-| 2026-12-25 12:54:28 | [typefoundry/letterpress-laravel-dev](https://www.nuget.org/packages/typefoundry%2Fletterpress-laravel-dev) | v1.0.0 |  | The development tools of Letterpress for Laravel: a preview of the e-mails at /… |
+| 2026-12-25 13:36:22 | [yu-dev/module-nova-poshta-graph-ql](https://www.nuget.org/packages/yu-dev%2Fmodule-nova-poshta-graph-ql) | v1.0.0 | Yuriy Akishin | GraphQL for the Nova Poshta shipping module: city, street and point search, the… |
+| 2026-12-25 14:03:49 | [omnipayment/php](https://www.nuget.org/packages/omnipayment%2Fphp) | 0.1.0 | OmniPayment | PHP SDK for accepting domestic and international payments |
+| 2026-12-25 14:14:01 | [jevo/jreviews](https://www.nuget.org/packages/jevo%2Fjreviews) | 1.0.0 |  | Modern Eloquent reviews and Wilson-score ratings for Evolution CMS (SiteContent… |
+| 2026-12-25 14:17:10 | [tomvondracek/bolt-error-alerts](https://www.nuget.org/packages/tomvondracek%2Fbolt-error-alerts) | v1.0.0 | Tomáš Vondráček | Bolt CMS extension that emails you when production breaks: uncaught exceptions,… |
 
 ## Data source
 
