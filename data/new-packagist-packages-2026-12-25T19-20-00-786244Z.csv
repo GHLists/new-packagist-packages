@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-25T18:23:11Z,vanchisto/php-testing,1.0.0,Ivan Chistyakov,Vanchisto PHP Testing
+2026-12-25T18:46:24Z,uams-web/aether-scholarly,v0.1.0,UAMS Web Services; Josh Daugherty,A Statamic add-on that aggregates research publications and routes them to verified researcher profiles.
