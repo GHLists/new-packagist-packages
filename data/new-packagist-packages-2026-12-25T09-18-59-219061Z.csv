@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-25T08:36:50Z,cbfoundry/laravel-monitoring,v0.1.1,,"Error reports without personal data, and scheduler and queue heartbeats, for Laravel apps on a self-hosted Sentry-compatible server and Uptime Kuma."
+2026-12-25T08:51:33Z,vanchisto/php-testing,1.0.0,Ivan Chistyakov,Vanchisto PHP Testing
+2026-12-25T09:09:15Z,skrynya/laravel-database-search,2026.12.1,Serhii Nekhaienko,Attribute-driven PostgreSQL database search and trigram indexes for Laravel Scout.
+2026-12-25T09:16:21Z,kramkit/module-catalog-permissions,v2.0.3,,"Company, role, customer and group catalog access, price visibility and purchase permissions for Magento Open Source"
+2026-12-25T09:16:21Z,kramkit/module-webhooks,v2.4.0,,"Signed Magento webhooks with synchronous cart and order validation, a transactional outbox, visual mapping and recovery"
+2026-12-25T09:16:22Z,kramkit/module-product-feed,v2.6.0,,"Store-scoped product feeds, catalog audits, publication safeguards and optional channel delivery for Magento 2"
+2026-12-25T09:16:22Z,kramkit/module-product-import,v4.0.0,,"Magento supplier catalog imports, guarded price and multi-source inventory updates, sourcing policies and background processing"

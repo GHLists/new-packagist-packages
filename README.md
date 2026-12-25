@@ -15,18 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 08:19 UTC
+## Latest list — 2026-12-25 09:18 UTC
 
-New packages created between 2026-12-25 07:20 UTC and 2026-12-25 08:19 UTC.
+New packages created between 2026-12-25 08:19 UTC and 2026-12-25 09:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T08-19-47-126688Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T09-18-59-219061Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 07:31:56 | [esanweb/sentinel-php](https://www.nuget.org/packages/esanweb%2Fsentinel-php) | v1.1.0 |  | Sentinel exception reporting for PHP, Laravel and Symfony |
-| 2026-12-25 08:05:10 | [rasuvaeff/webhooks-testing](https://www.nuget.org/packages/rasuvaeff%2Fwebhooks-testing) | v0.1.0 | Victor Razuvaev | Framework-agnostic contract checks for rasuvaeff/webhooks storages |
-| 2026-12-25 08:08:51 | [rasuvaeff/webhooks-pdo](https://www.nuget.org/packages/rasuvaeff%2Fwebhooks-pdo) | v0.1.0 | Victor Razuvaev | PDO storages for rasuvaeff/webhooks: deliveries and nonces on SQLite, MySQL, Ma… |
-| 2026-12-25 08:13:59 | [danielverse/disclosure-ledger](https://www.nuget.org/packages/danielverse%2Fdisclosure-ledger) | v1.0.0 | Chenghan Yang | Hash-chained AI-content disclosure records for PHP: record who disclosed what,… |
+| 2026-12-25 08:36:50 | [cbfoundry/laravel-monitoring](https://www.nuget.org/packages/cbfoundry%2Flaravel-monitoring) | v0.1.1 |  | Error reports without personal data, and scheduler and queue heartbeats, for La… |
+| 2026-12-25 08:51:33 | [vanchisto/php-testing](https://www.nuget.org/packages/vanchisto%2Fphp-testing) | 1.0.0 | Ivan Chistyakov | Vanchisto PHP Testing |
+| 2026-12-25 09:09:15 | [skrynya/laravel-database-search](https://www.nuget.org/packages/skrynya%2Flaravel-database-search) | 2026.12.1 | Serhii Nekhaienko | Attribute-driven PostgreSQL database search and trigram indexes for Laravel Sco… |
+| 2026-12-25 09:16:21 | [kramkit/module-catalog-permissions](https://www.nuget.org/packages/kramkit%2Fmodule-catalog-permissions) | v2.0.3 |  | Company, role, customer and group catalog access, price visibility and purchase… |
+| 2026-12-25 09:16:21 | [kramkit/module-webhooks](https://www.nuget.org/packages/kramkit%2Fmodule-webhooks) | v2.4.0 |  | Signed Magento webhooks with synchronous cart and order validation, a transacti… |
+| 2026-12-25 09:16:22 | [kramkit/module-product-feed](https://www.nuget.org/packages/kramkit%2Fmodule-product-feed) | v2.6.0 |  | Store-scoped product feeds, catalog audits, publication safeguards and optional… |
+| 2026-12-25 09:16:22 | [kramkit/module-product-import](https://www.nuget.org/packages/kramkit%2Fmodule-product-import) | v4.0.0 |  | Magento supplier catalog imports, guarded price and multi-source inventory upda… |
 
 ## Data source
 
