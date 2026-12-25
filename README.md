@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 04:21 UTC
+## Latest list — 2026-12-25 05:21 UTC
 
-New packages created between 2026-12-25 03:20 UTC and 2026-12-25 04:21 UTC.
+New packages created between 2026-12-25 04:21 UTC and 2026-12-25 05:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T04-21-21-457503Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T05-21-30-817474Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 03:32:31 | [kaizerenrique/venezuelageo](https://www.nuget.org/packages/kaizerenrique%2Fvenezuelageo) | v1.0.0 | kaizerenrique | Datos geográficos de Venezuela (estados, municipios, parroquias y ciudades) y b… |
+| 2026-12-25 04:54:32 | [dashl/php-mvc-core](https://www.nuget.org/packages/dashl%2Fphp-mvc-core) | v1.0.0 | Lakshyaraj Dash |  |
+| 2026-12-25 05:11:13 | [rasuvaeff/outbox-pdo](https://www.nuget.org/packages/rasuvaeff%2Foutbox-pdo) | v0.1.0 | Victor Razuvaev | PDO storage for rasuvaeff/outbox: SQLite, MySQL, MariaDB and PostgreSQL without… |
 
 ## Data source
 

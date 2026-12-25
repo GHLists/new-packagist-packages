@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-25T04:54:32Z,dashl/php-mvc-core,v1.0.0,Lakshyaraj Dash,
+2026-12-25T05:11:13Z,rasuvaeff/outbox-pdo,v0.1.0,Victor Razuvaev,"PDO storage for rasuvaeff/outbox: SQLite, MySQL, MariaDB and PostgreSQL without a database abstraction layer"
