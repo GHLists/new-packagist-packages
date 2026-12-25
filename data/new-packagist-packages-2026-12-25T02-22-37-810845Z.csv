@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-25T01:32:21Z,webcoast/cross-site-hreflang,v1.0.0,Thorben Nissen,"hreflang links between pages of different TYPO3 sites, e.g. one site per language or country"
+2026-12-25T01:46:44Z,sunrice/tickets,v0.1.0,,"Support tickets for apps on Sunrice SaaS: customers ask in their panel, staff answer in theirs."
+2026-12-25T01:48:15Z,embark-systems/qrencode,v1.0.0,,PHP extension for generating QR codes as PNG and SVG images using libqrencode
+2026-12-25T02:06:20Z,gek/collections,v1.0.0,Atakan Çalışkan,"Lightweight, performance-focused PHP collections library with a lazy LINQ-like Enumerable engine. Turkish culture-aware sorting, structural equality, zero runtime dependencies."
