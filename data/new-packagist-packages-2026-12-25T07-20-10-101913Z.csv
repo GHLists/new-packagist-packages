@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-25T07:14:42Z,bfsgradar/module-withdrawal-addon,v1.0.0,BFSG-Radar,"Magento 2: Zusatzmodul für den Widerrufsbutton (§ 356a BGB) von Zwernemann. Footer-Link „Vertrag widerrufen“, Widerruf von Gastbestellungen trotz Anmeldung, Beschriftungen für Screenreader. Add-on for zwernemann/module-withdrawal: footer link, guest orders while logged in, accessible names."
