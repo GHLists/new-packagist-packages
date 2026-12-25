@@ -15,21 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 11:21 UTC
+## Latest list — 2026-12-25 12:23 UTC
 
-New packages created between 2026-12-25 10:21 UTC and 2026-12-25 11:21 UTC.
+New packages created between 2026-12-25 11:21 UTC and 2026-12-25 12:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T11-21-59-853632Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-25T12-23-25-154303Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 10:28:07 | [letswebtech/relaysms](https://www.nuget.org/packages/letswebtech%2Frelaysms) | v0.1.0 | Kashif Ahmed Siddiqui | Laravel client for the RelaySMS API. Send OTP and transactional SMS through you… |
-| 2026-12-25 10:30:26 | [voidagency/void_admin_2fa](https://www.nuget.org/packages/voidagency%2Fvoid_admin_2fa) | 1.0.0-beta1 |  | Mandatory two-factor authentication (TOTP) for chosen roles, on top of the TFA… |
-| 2026-12-25 10:50:18 | [suprsonic/youtube-downloader](https://www.nuget.org/packages/suprsonic%2Fyoutube-downloader) | v0.1.0 | Suprsonic | Download YouTube videos in PHP and Laravel, also from servers that get "Sign in… |
-| 2026-12-25 10:56:31 | [phpsoftbox/metrics](https://www.nuget.org/packages/phpsoftbox%2Fmetrics) | v1.0.0 | Anton K. | PHP metrics with counters, gauges, histograms and optional Prometheus and Influ… |
-| 2026-12-25 11:04:55 | [w3code/w3c-pagebuilder](https://www.nuget.org/packages/w3code%2Fw3c-pagebuilder) | v14.0.1 | Mehdi Guermazi | Page Builder - Palette of content elements for the page and preview modules: dr… |
-| 2026-12-25 11:16:48 | [maduser/aldente-php](https://www.nuget.org/packages/maduser%2Faldente-php) | v0.4.0 |  | AlDente visual workflow runtime and Laravel integration |
-| 2026-12-25 11:17:38 | [shreetechnology/laravel-admin-tables](https://www.nuget.org/packages/shreetechnology%2Flaravel-admin-tables) | v0.2.0 |  | Filters, totals, exports and row actions for server-side admin tables (Yajra +… |
+| 2026-12-25 11:26:15 | [creasitenet/metricoa-laravel](https://www.nuget.org/packages/creasitenet%2Fmetricoa-laravel) | v0.1.0 | Edouard Boissel | Laravel SDK for Metricoa — track product events with a small, non-blocking clie… |
+| 2026-12-25 12:12:28 | [bfsgradar/shopware-widerrufsprotokoll](https://www.nuget.org/packages/bfsgradar%2Fshopware-widerrufsprotokoll) | v1.1.0 | BFSG-Radar | Shopware 6: speichert jeden Widerruf aus dem eingebauten Formular (§ 356a BGB)… |
+| 2026-12-25 12:16:59 | [elgibor-solution/laravel-loki-logging](https://www.nuget.org/packages/elgibor-solution%2Flaravel-loki-logging) | 2.0.0 | Sven Mol; Rafael de Morais; J… | Logging to Loki for Laravel |
 
 ## Data source
 

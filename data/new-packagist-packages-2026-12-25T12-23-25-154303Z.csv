@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-25T11:26:15Z,creasitenet/metricoa-laravel,v0.1.0,Edouard Boissel,"Laravel SDK for Metricoa — track product events with a small, non-blocking client."
+2026-12-25T12:12:28Z,bfsgradar/shopware-widerrufsprotokoll,v1.1.0,BFSG-Radar,"Shopware 6: speichert jeden Widerruf aus dem eingebauten Formular (§ 356a BGB) und warnt in der Administration, wenn die Eingangsbestätigung nicht verschickt wurde. Stores every revocation request of the built-in form and alerts merchants when the acknowledgement mail fails."
+2026-12-25T12:16:59Z,elgibor-solution/laravel-loki-logging,2.0.0,Sven Mol; Rafael de Morais; Jan Bláha; E-Solution,Logging to Loki for Laravel
