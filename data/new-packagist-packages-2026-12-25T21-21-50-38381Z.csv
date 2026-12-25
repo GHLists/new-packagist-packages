@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-25T20:28:08Z,blax-software/laravel-shop,v1.0.0,Blax Software,A comprehensive headless e-commerce package for Laravel
+2026-12-25T20:40:31Z,wedevstudios/craft-quick-seo,1.0.0,WeDevStudios,"Meta tags, structured data, sitemaps, redirects, content analysis, Search Console, site audits and AI-search controls for Craft CMS."
+2026-12-25T20:41:08Z,seebaermichi/panoro-php,v0.1.0,Michael Becker,Archives the daily Pan counters of a Laravel app and sends them to a Panoro instance.
+2026-12-25T20:44:53Z,yacooti/sdk,v0.1.0,,"Yacooti's API for PHP: customers, invoices signed by KRA, payments and webhooks"
+2026-12-25T20:49:42Z,armdevstack/nexus,v0.1.0,,"Impact analysis, test selection, contract checks and API contracts for Laravel applications, read from their source."
+2026-12-25T21:10:48Z,uams-web/aether-clinical-apis,v0.1.0,UAMS Web Services; Josh Daugherty,"A versioned, read-only clinical API registry for UAMS Statamic sites, with the UAMS Health app provider endpoints first."
+2026-12-25T21:15:22Z,77pay/openmage-payment,1.1.0,,77 Pay hosted cryptocurrency checkout and payment reconciliation for OpenMage
+2026-12-25T21:19:11Z,iqson/livewire,v0.1.0,IQ Son,Laravel Livewire chat component for the IQ Son API: drop an AI chat with streaming answers into any Blade page.
