@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-25T23:30:25Z,lesname/event,0.1.0,,
+2026-12-25T23:48:45Z,bfsgradar/typo3-widerrufsbutton,v1.0.0,BFSG-Radar,"Widerrufsbutton nach § 356a BGB für TYPO3: barrierefreies Formular, Speicherung mit Zeitstempel, sofortige Eingangsbestätigung. EU withdrawal button (Art. 11a Directive 2011/83/EU) for TYPO3."
+2026-12-25T23:59:05Z,yii2-framework/starter-extensions,0.1.0,,Feature layers for applications built from yii2-framework/starter: Yii extensions installed and configured in one step.

@@ -15,20 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 23:20 UTC
+## Latest list — 2026-12-26 00:19 UTC
 
-New packages created between 2026-12-25 22:19 UTC and 2026-12-25 23:20 UTC.
+New packages created between 2026-12-25 23:20 UTC and 2026-12-26 00:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-25T23-20-04-330859Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T00-19-24-095721Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 22:31:04 | [gouveatech/media](https://www.nuget.org/packages/gouveatech%2Fmedia) | v0.1.0 | Angelo Gouvea | Safe image processing and accessible media selection for PHP applications. |
-| 2026-12-25 22:37:11 | [seabass/cwrphp](https://www.nuget.org/packages/seabass%2Fcwrphp) | v0.1.0 | Sebastian Wolff | Read, write, validate and convert CISAC Common Works Registration (CWR 2.1, 2.2… |
-| 2026-12-25 22:37:50 | [payzucell/payzucell](https://www.nuget.org/packages/payzucell%2Fpayzucell) | 0.1.0 | PayzuCell | SDK oficial PHP da API PayzuCell: planos, linhas, eSIM, portabilidade, cobrança… |
-| 2026-12-25 22:41:39 | [epicauth/sdk](https://www.nuget.org/packages/epicauth%2Fsdk) | v0.1.1 | EpicAuth | Official zero-dependency PHP SDK for EpicAuth — licensing, user authentication,… |
-| 2026-12-25 23:05:49 | [yii2-extensions/rapira](https://www.nuget.org/packages/yii2-extensions%2Frapira) | 0.1.0 | Wilmer Arambula | Rapira application server runtime for Yii2 applications. |
-| 2026-12-25 23:08:45 | [0x15b3f/laravel-crud-kit](https://www.nuget.org/packages/0x15b3f%2Flaravel-crud-kit) | v1.0.2 | Ismail Mohamed | One Artisan command that scaffolds a complete Laravel CRUD module: migration, m… |
+| 2026-12-25 23:30:25 | [lesname/event](https://www.nuget.org/packages/lesname%2Fevent) | 0.1.0 |  |  |
+| 2026-12-25 23:48:45 | [bfsgradar/typo3-widerrufsbutton](https://www.nuget.org/packages/bfsgradar%2Ftypo3-widerrufsbutton) | v1.0.0 | BFSG-Radar | Widerrufsbutton nach § 356a BGB für TYPO3: barrierefreies Formular, Speicherung… |
+| 2026-12-25 23:59:05 | [yii2-framework/starter-extensions](https://www.nuget.org/packages/yii2-framework%2Fstarter-extensions) | 0.1.0 |  | Feature layers for applications built from yii2-framework/starter: Yii extensio… |
 
 ## Data source
 
