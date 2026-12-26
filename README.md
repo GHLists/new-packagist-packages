@@ -15,20 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 04:20 UTC
+## Latest list — 2026-12-26 05:21 UTC
 
-New packages created between 2026-12-26 03:22 UTC and 2026-12-26 04:20 UTC.
+New packages created between 2026-12-26 04:20 UTC and 2026-12-26 05:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T04-20-13-72393Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T05-21-59-853096Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 03:28:22 | [ablihub/ablihub](https://www.nuget.org/packages/ablihub%2Fablihub) | v0.1.0 | AbliHub Engineering | Official PHP SDK for AbliHub (abli-1) — Anonymous Uncensored & Weight-Level Abl… |
-| 2026-12-26 03:32:44 | [tryhackx/flarum-cover-studio](https://www.nuget.org/packages/tryhackx%2Fflarum-cover-studio) | v2.4.0 | TryHackX | Profile covers with a position and zoom that anyone can set, kept in the FoF Up… |
-| 2026-12-26 03:49:28 | [lcoy/directory-bot](https://www.nuget.org/packages/lcoy%2Fdirectory-bot) | v1.0.0 | Lcoy | 目录机器人：读取指定标签下全部讨论标题，按首字母排序生成带链接的 Markdown 目录帖，并在内容或标签变化时自动更新。 |
-| 2026-12-26 04:01:31 | [php-io-extensions/box3d](https://www.nuget.org/packages/php-io-extensions%2Fbox3d) | v0.12.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the exte… |
-| 2026-12-26 04:02:44 | [lcoy/bot-platform](https://www.nuget.org/packages/lcoy%2Fbot-platform) | v1.0.0 | Lcoy | 通用机器人平台框架：以原生 Flarum 账号运行可插拔的自动化任务（cron 与事件驱动，队列执行）。 |
-| 2026-12-26 04:11:49 | [tryhackx/flarum-thumb-sliders](https://www.nuget.org/packages/tryhackx%2Fflarum-thumb-sliders) | v2.3.0 | TryHackX | Thumbnails of topics in the Flarum discussion list: a slider of the images from… |
+| 2026-12-26 04:46:20 | [tryhackx/flarum-topic-rating](https://www.nuget.org/packages/tryhackx%2Fflarum-topic-rating) | v2.7.0 | TryHackX | Star ratings for Flarum topics: half stars, a window with the spread of ratings… |
+| 2026-12-26 04:55:31 | [runresq/sensor-php](https://www.nuget.org/packages/runresq%2Fsensor-php) | 0.1.0 | RunRESQ | RunRESQ sensor for PHP apps without Laravel: scrubs personal data inside the ap… |
+| 2026-12-26 05:01:54 | [ngesend/ngesend-php](https://www.nuget.org/packages/ngesend%2Fngesend-php) | v0.1.0 | ngesend | Official zero-dependency PHP & Laravel SDK for the ngesend transactional email… |
+| 2026-12-26 05:03:54 | [sunrice/visual-editor](https://www.nuget.org/packages/sunrice%2Fvisual-editor) | v0.1.0 |  | Visual template editor for Sunrice CMS: edits the site's Blade files in the bro… |
 
 ## Data source
 

@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-26T04:46:20Z,tryhackx/flarum-topic-rating,v2.7.0,TryHackX,"Star ratings for Flarum topics: half stars, a window with the spread of ratings, short opinions, rules for tags and groups, and a review mode for authors."
+2026-12-26T04:55:31Z,runresq/sensor-php,0.1.0,RunRESQ,RunRESQ sensor for PHP apps without Laravel: scrubs personal data inside the app before anything is sent.
+2026-12-26T05:01:54Z,ngesend/ngesend-php,v0.1.0,ngesend,Official zero-dependency PHP & Laravel SDK for the ngesend transactional email API.
+2026-12-26T05:03:54Z,sunrice/visual-editor,v0.1.0,,Visual template editor for Sunrice CMS: edits the site's Blade files in the browser. A plugin for the Sunrice panel.
