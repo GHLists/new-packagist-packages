@@ -15,20 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 09:21 UTC
+## Latest list — 2026-12-26 10:19 UTC
 
-New packages created between 2026-12-26 08:19 UTC and 2026-12-26 09:21 UTC.
+New packages created between 2026-12-26 09:21 UTC and 2026-12-26 10:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T09-21-18-61711Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T10-19-37-689673Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 08:36:35 | [abdulmoueed6alvi/quill-delta](https://www.nuget.org/packages/abdulmoueed6alvi%2Fquill-delta) | v0.1.0 | Abdul Moueed Alvi | Quill's Delta format for PHP: compose, transform, diff and invert rich text cha… |
-| 2026-12-26 08:40:23 | [lyknjharod-oss/everygenai-studio](https://www.nuget.org/packages/lyknjharod-oss%2Feverygenai-studio) | v0.1.1 | Lyknj Harod | Capability registry, aspect-ratio normalizer, and backoff helpers for multi-mod… |
-| 2026-12-26 08:40:51 | [lyknjharod-oss/forgegfx-safezone](https://www.nuget.org/packages/lyknjharod-oss%2Fforgegfx-safezone) | v0.1.1 | Lyknj Harod | Safe-zone bounding validation and WCAG contrast helpers for 16:9 Roblox thumbna… |
-| 2026-12-26 08:41:02 | [lyknjharod-oss/forgegui-presets](https://www.nuget.org/packages/lyknjharod-oss%2Fforgegui-presets) | v0.1.1 | Lyknj Harod | Genre visual style tokens and multi-resolution typography scaling for 1920x1080… |
-| 2026-12-26 08:45:43 | [abdulmoueed6alvi/i18next](https://www.nuget.org/packages/abdulmoueed6alvi%2Fi18next) | v0.1.0 | Abdul Moueed Alvi | i18next for PHP: read the same i18next JSON translation files as your React, Vu… |
-| 2026-12-26 08:49:02 | [michalbiarda/module-who-cleared-my-cache](https://www.nuget.org/packages/michalbiarda%2Fmodule-who-cleared-my-cache) | 0.4.2 |  | Shows who clears the Magento 2 page cache and whether the product save behind i… |
+| 2026-12-26 09:28:08 | [instacks/filedb](https://www.nuget.org/packages/instacks%2Ffiledb) | 3.0.0 | Jannis Rondorf | Flat file DB based on JSON files |
+| 2026-12-26 09:41:37 | [biolabrun/sdk](https://www.nuget.org/packages/biolabrun%2Fsdk) | v0.1.0 | BioLab.run | Official PHP SDK for the BioLab.run API: workspaces, projects, samples, runs, e… |
+| 2026-12-26 09:46:38 | [instacks/useraccess](https://www.nuget.org/packages/instacks%2Fuseraccess) | 3.0.0 | Jannis Rondorf | UserAccess |
+| 2026-12-26 09:58:38 | [cmspaca/rt-simpleosm](https://www.nuget.org/packages/cmspaca%2Frt-simpleosm) | v5.0.0 | Regis TEDONE | Insert a simple OpenStreetMap. No API key required! |
+| 2026-12-26 09:58:38 | [syradev/rt_simpleosm](https://www.nuget.org/packages/syradev%2Frt_simpleosm) | v5.0.0 | Regis TEDONE | Insert a simple OpenStreetMap. No API key required! |
+| 2026-12-26 10:13:38 | [chkltlabs/laravel-decoy](https://www.nuget.org/packages/chkltlabs%2Flaravel-decoy) | v0.1.0 |  | Application-level deception and AI security for Laravel |
+| 2026-12-26 10:14:35 | [tryhackx/flarum-magnet-link](https://www.nuget.org/packages/tryhackx%2Fflarum-magnet-link) | 2.11.1 | TryHackX | Magnet links for Flarum: a card with the name, size, seeders and clicks, and th… |
 
 ## Data source
 
