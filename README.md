@@ -15,19 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 14:19 UTC
+## Latest list — 2026-12-26 15:20 UTC
 
-New packages created between 2026-12-26 13:23 UTC and 2026-12-26 14:19 UTC.
+New packages created between 2026-12-26 14:19 UTC and 2026-12-26 15:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T14-19-03-380913Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T15-20-30-567071Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 13:31:12 | [hiotech/face-detection](https://www.nuget.org/packages/hiotech%2Fface-detection) | v0.1.2 |  | On-device face detection for NativePHP Mobile (ML Kit on Android, Vision on iOS) |
-| 2026-12-26 13:38:35 | [divoto/lodestone](https://www.nuget.org/packages/divoto%2Flodestone) | v0.9.0 |  | Laravel's native vector query methods on SQLite, with a universal ingestion pip… |
-| 2026-12-26 13:48:07 | [dasta-gmbh/support-export-masker](https://www.nuget.org/packages/dasta-gmbh%2Fsupport-export-masker) | v0.1.0 | DASTA GmbH | Mask email and ticket fields in a three-column support CSV while preserving num… |
-| 2026-12-26 13:54:22 | [kramkit/module-delivery-date](https://www.nuget.org/packages/kramkit%2Fmodule-delivery-date) | v1.0.0 |  | Store-local delivery dates, time windows and capacity checks for Magento 2 |
-| 2026-12-26 14:03:26 | [wwwision/dcb-eventstore-http-server](https://www.nuget.org/packages/wwwision%2Fdcb-eventstore-http-server) | 0.1.0 | Bastian Waidelich | PSR-15 request handler that offers any wwwision/dcb-eventstore via the DCB HTTP… |
+| 2026-12-26 14:22:12 | [fwdpdev/bouncer](https://www.nuget.org/packages/fwdpdev%2Fbouncer) | v1.0.0 |  | Short-lived signed tokens between Laravel apps |
+| 2026-12-26 14:24:26 | [clauxel/mirofish-stance-flows](https://www.nuget.org/packages/clauxel%2Fmirofish-stance-flows) | v1.0.0 |  | Compare agent stances across simulation rounds and separate changes of opinion… |
+| 2026-12-26 14:35:57 | [modernerp/mtconnect](https://www.nuget.org/packages/modernerp%2Fmtconnect) | v0.3.0 |  | A framework-independent PHP client for MTConnect agents, supporting device disc… |
+| 2026-12-26 14:38:41 | [daryl-peterson/librenms-maint](https://www.nuget.org/packages/daryl-peterson%2Flibrenms-maint) | v0.0.3 | Daryl Peterson | LibreNMS plugin for processing and posting maintenance notices and tracking unf… |
+| 2026-12-26 14:40:01 | [clauxel/aiprediction-forecast-score](https://www.nuget.org/packages/clauxel%2Faiprediction-forecast-score) | v1.0.0 |  | Score resolved binary forecasts with Brier score, log loss and calibration bins… |
+| 2026-12-26 14:44:45 | [boreal-hub/sdk](https://www.nuget.org/packages/boreal-hub%2Fsdk) | v0.1.0 |  | SDK PHP das APIs da Boreal Sistemas: Hub, Dispara, Gostei e Vazei. |
 
 ## Data source
 

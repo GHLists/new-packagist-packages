@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-26T14:22:12Z,fwdpdev/bouncer,v1.0.0,,Short-lived signed tokens between Laravel apps
+2026-12-26T14:24:26Z,clauxel/mirofish-stance-flows,v1.0.0,,Compare agent stances across simulation rounds and separate changes of opinion from membership changes.
+2026-12-26T14:35:57Z,modernerp/mtconnect,v0.3.0,,"A framework-independent PHP client for MTConnect agents, supporting device discovery, observations, events and conditions."
+2026-12-26T14:38:41Z,daryl-peterson/librenms-maint,v0.0.3,Daryl Peterson,LibreNMS plugin for processing and posting maintenance notices and tracking unfinished tasks.
+2026-12-26T14:40:01Z,clauxel/aiprediction-forecast-score,v1.0.0,,"Score resolved binary forecasts with Brier score, log loss and calibration bins in one pass."
+2026-12-26T14:44:45Z,boreal-hub/sdk,v0.1.0,,"SDK PHP das APIs da Boreal Sistemas: Hub, Dispara, Gostei e Vazei."
