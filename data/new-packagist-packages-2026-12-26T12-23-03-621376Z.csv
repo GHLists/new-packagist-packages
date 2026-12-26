@@ -1,0 +1,15 @@
+created_at,package,version,author,description
+2026-12-26T11:29:34Z,gouveatech/profiler,v0.1.0,Angelo Gouvea,"Local-only PHP profiler for boot and request timing, routes, container, SQL queries, events and session, with secret redaction."
+2026-12-26T11:31:57Z,zuvosign/zuvosign-php,v0.1.0,ZuvoSign,"The official PHP client for the ZuvoSign e-signature API: send documents for signature, follow them, download signed files and verify signed PDFs."
+2026-12-26T11:35:41Z,hrabosh/a2ui-bundle,v0.1.0,,Render a constrained A2UI 1.0 surface with Symfony services and Twig.
+2026-12-26T11:39:08Z,joelpaginasweb/omephy,v0.2.0,,"Omephy — A Hypermedia-first UI framework for building SPAs with PHP, Datastar, and native Web Components."
+2026-12-26T11:42:54Z,hrabosh/a2ui-ux,v0.1.0,,"Reusable A2UI dashboard catalog, Twig Component and Stimulus controller for Symfony."
+2026-12-26T11:58:30Z,datahihi1/tiny-env,v1.0.0,datahihi1,A simple environment variable loader for PHP applications
+2026-12-26T12:11:40Z,levii22/yii2-phone-input,v1.0.1,Borales (Alexandr Bordun); Levi,"Yii2 International telephone numbers - Asset Bundle, Behavior, Validator, Widget"
+2026-12-26T12:12:02Z,tryhackx/flarum-thumb-sliders,v2.4.0,TryHackX,"Thumbnails of topics in the Flarum discussion list: a slider of the images from the first post, a poster view and small copies made on your own server."
+2026-12-26T12:12:12Z,webdoka/webdoka-modern,v2.0.1-beta,Webdoka,"Beta skin and plugin for Roundcube 1.6.22: colored labels, address search, contact cards, and sender blocking."
+2026-12-26T12:12:14Z,tryhackx/flarum-topic-rating,v2.7.1,TryHackX,"Star ratings for Flarum topics: half stars, a window with the spread of ratings, short opinions, rules for tags and groups, and a review mode for authors."
+2026-12-26T12:12:42Z,tryhackx/flarum-advanced-pages,2.7.0,TryHackX,"Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a tree, with one editor in the panel and on the forum."
+2026-12-26T12:12:51Z,tryhackx/flarum-homepage-blocks,2.15.0,TryHackX,"Tracker addresses and statistics above the topic list, and a filter bar that finds releases by quality, size, year, language and rating."
+2026-12-26T12:13:02Z,tryhackx/flarum-cover-studio,v2.4.1,TryHackX,"Profile covers with a position and zoom that anyone can set, kept in the FoF Upload media manager. Optionally the same for avatars."
+2026-12-26T12:19:39Z,adachsoft/file-browser,v0.1.0,Arkadiusz Adach,Read-only directory listing and file preview for any source implementing the adachsoft/filesystem read contract.
