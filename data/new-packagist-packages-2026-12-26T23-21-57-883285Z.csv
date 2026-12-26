@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-26T22:31:52Z,matheu46/moodle-local_h5pthemer,v0.6.2,Matheus Mathias,"Moodle local plugin for customizing visual themes, color palettes, density, and cumulative custom CSS for H5P content across site, category, and course levels."
+2026-12-26T22:33:32Z,bannercanner/bannercanner-php,v0.1.0,,Generate images from Banner Canner templates.
+2026-12-26T22:34:19Z,dynamikasolucoesweb/laravel-seguranca,v1.0.0,Dynamika Soluções Web,"Proteções comuns para sistemas Laravel: envio único de formulários, cabeçalhos de segurança com CSP e cuidados com a sessão."
+2026-12-26T22:47:26Z,mjkhajeh/layered-cache,v1.0.0,MohammadJafar Khajeh,"File-backed PHP cache with a PSR-16 adapter, optional Redis and Memcached stores, and WordPress database synchronization via WPORM."
+2026-12-26T22:54:30Z,schorsch3000/acmephp,0.1.0.74,Dirk Heilig,"PHP port of the ACME cross-assembler for 6502 and related CPUs, usable as a library"

@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 21:21 UTC
+## Latest list — 2026-12-26 23:21 UTC
 
-New packages created between 2026-12-26 20:19 UTC and 2026-12-26 21:21 UTC.
+New packages created between 2026-12-26 22:22 UTC and 2026-12-26 23:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T21-21-59-090156Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T23-21-57-883285Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 20:22:35 | [dynamikasolucoesweb/laravel-uploads](https://www.nuget.org/packages/dynamikasolucoesweb%2Flaravel-uploads) | v1.1.0 | Dynamika Soluções Web | Uploads para sistemas Laravel com Spatie MediaLibrary: imagens em WebP sem meta… |
-| 2026-12-26 20:26:45 | [andreybolonin/ext-highs](https://www.nuget.org/packages/andreybolonin%2Fext-highs) | v0.1.0 |  | Binary resource allocation for PHP using the HiGHS C API |
-| 2026-12-26 20:28:41 | [pushimo/pushimo-magento2](https://www.nuget.org/packages/pushimo%2Fpushimo-magento2) | v1.1.0 |  | Official Pushimo module for Magento 2 and Adobe Commerce: new orders, customers… |
-| 2026-12-26 20:35:31 | [pushimo/pushimo-laravel-dashboard](https://www.nuget.org/packages/pushimo%2Fpushimo-laravel-dashboard) | v1.1.0 |  | Laravel notification dashboard for Pushimo: get errors, failed jobs, logins and… |
+| 2026-12-26 22:31:52 | [matheu46/moodle-local_h5pthemer](https://www.nuget.org/packages/matheu46%2Fmoodle-local_h5pthemer) | v0.6.2 | Matheus Mathias | Moodle local plugin for customizing visual themes, color palettes, density, and… |
+| 2026-12-26 22:33:32 | [bannercanner/bannercanner-php](https://www.nuget.org/packages/bannercanner%2Fbannercanner-php) | v0.1.0 |  | Generate images from Banner Canner templates. |
+| 2026-12-26 22:34:19 | [dynamikasolucoesweb/laravel-seguranca](https://www.nuget.org/packages/dynamikasolucoesweb%2Flaravel-seguranca) | v1.0.0 | Dynamika Soluções Web | Proteções comuns para sistemas Laravel: envio único de formulários, cabeçalhos… |
+| 2026-12-26 22:47:26 | [mjkhajeh/layered-cache](https://www.nuget.org/packages/mjkhajeh%2Flayered-cache) | v1.0.0 | MohammadJafar Khajeh | File-backed PHP cache with a PSR-16 adapter, optional Redis and Memcached store… |
+| 2026-12-26 22:54:30 | [schorsch3000/acmephp](https://www.nuget.org/packages/schorsch3000%2Facmephp) | 0.1.0.74 | Dirk Heilig | PHP port of the ACME cross-assembler for 6502 and related CPUs, usable as a lib… |
 
 ## Data source
 
