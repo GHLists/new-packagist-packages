@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-26T12:41:33Z,g1fef/laravel-password-policy,v1.0.0,,"Configurable Laravel password rules, offline Blade strength meter and LANHIBP-first breach checks"
+2026-12-26T12:46:38Z,adachsoft/file-browser-bundle,v0.1.0,Arkadiusz Adach,Symfony bundle exposing the read-only adachsoft/file-browser over HTTP.
+2026-12-26T12:53:16Z,sagar1081/librenms-smart-map,v1.0.0,Sagar Penti,"Smart Map for LibreNMS: network topology map with live link status, traffic, capacity, LAG members, optical levels, faults panel and NOC wallboard"
+2026-12-26T12:53:53Z,tryhackx/flarum-magnet-link,2.12.0,TryHackX,"Magnet links for Flarum: a card with the name, size, seeders and clicks, and the link itself only for the people you allow."
