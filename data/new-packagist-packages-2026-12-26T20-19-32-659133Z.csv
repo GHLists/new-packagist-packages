@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-26T19:23:54Z,ochorocho/php-cli-detector,0.1.0,Jochen Roth,"Finds the PHP CLI binary matching the PHP version of the current web request, on shared hosting too"
+2026-12-26T19:24:41Z,cryptocket/cryptocket,v0.1.0,,"Take crypto payments with Cryptocket from PHP: invoices, payment links, subscriptions, customer addresses and signed webhooks."
+2026-12-26T19:37:16Z,psalm/tester,0.1.0,Alies Lapatsin,"Test what Psalm reports: fixtures for Psalm plugins, stubs and configs"
+2026-12-26T20:15:01Z,wh-f8-7fa4c9/wh-f8-proof,1.0.1,,Benign F-8 proof package: records the server hostname and writes one marker file.
