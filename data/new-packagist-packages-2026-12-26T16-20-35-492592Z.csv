@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-26T15:24:56Z,tryhackx/flarum-magnet-link,2.12.1,TryHackX,"Magnet links for Flarum: a card with the name, size, seeders and clicks, and the link itself only for the people you allow."
+2026-12-26T15:25:03Z,tryhackx/flarum-advanced-pages,2.7.1,TryHackX,"Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a tree, with one editor in the panel and on the forum."
+2026-12-26T15:25:08Z,tryhackx/flarum-cover-studio,v2.4.2,TryHackX,"Profile covers with a position and zoom that anyone can set, kept in the FoF Upload media manager. Optionally the same for avatars."
+2026-12-26T15:25:15Z,tryhackx/flarum-homepage-blocks,2.15.1,TryHackX,"Tracker addresses and statistics above the topic list, and a filter bar that finds releases by quality, size, year, language and rating."
+2026-12-26T15:25:22Z,tryhackx/flarum-topic-rating,v2.7.2,TryHackX,"Star ratings for Flarum topics: half stars, a window with the spread of ratings, short opinions, rules for tags and groups, and a review mode for authors."
+2026-12-26T15:25:29Z,tryhackx/flarum-thumb-sliders,v2.4.1,TryHackX,"Thumbnails of topics in the Flarum discussion list: a slider of the images from the first post, a poster view and small copies made on your own server."
+2026-12-26T15:26:57Z,malipo-one/php-sdk,v1.1.1,Malipo One,"Official PHP SDK for the Malipo One payments API — mobile money collection, payment links, refunds and balances for Tanzania."
+2026-12-26T15:40:50Z,yb/typesense,v0.1.0,Youssef Bibawy,A Typesense PHP client

@@ -15,20 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 15:20 UTC
+## Latest list — 2026-12-26 16:20 UTC
 
-New packages created between 2026-12-26 14:19 UTC and 2026-12-26 15:20 UTC.
+New packages created between 2026-12-26 15:20 UTC and 2026-12-26 16:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T15-20-30-567071Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T16-20-35-492592Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 14:22:12 | [fwdpdev/bouncer](https://www.nuget.org/packages/fwdpdev%2Fbouncer) | v1.0.0 |  | Short-lived signed tokens between Laravel apps |
-| 2026-12-26 14:24:26 | [clauxel/mirofish-stance-flows](https://www.nuget.org/packages/clauxel%2Fmirofish-stance-flows) | v1.0.0 |  | Compare agent stances across simulation rounds and separate changes of opinion… |
-| 2026-12-26 14:35:57 | [modernerp/mtconnect](https://www.nuget.org/packages/modernerp%2Fmtconnect) | v0.3.0 |  | A framework-independent PHP client for MTConnect agents, supporting device disc… |
-| 2026-12-26 14:38:41 | [daryl-peterson/librenms-maint](https://www.nuget.org/packages/daryl-peterson%2Flibrenms-maint) | v0.0.3 | Daryl Peterson | LibreNMS plugin for processing and posting maintenance notices and tracking unf… |
-| 2026-12-26 14:40:01 | [clauxel/aiprediction-forecast-score](https://www.nuget.org/packages/clauxel%2Faiprediction-forecast-score) | v1.0.0 |  | Score resolved binary forecasts with Brier score, log loss and calibration bins… |
-| 2026-12-26 14:44:45 | [boreal-hub/sdk](https://www.nuget.org/packages/boreal-hub%2Fsdk) | v0.1.0 |  | SDK PHP das APIs da Boreal Sistemas: Hub, Dispara, Gostei e Vazei. |
+| 2026-12-26 15:24:56 | [tryhackx/flarum-magnet-link](https://www.nuget.org/packages/tryhackx%2Fflarum-magnet-link) | 2.12.1 | TryHackX | Magnet links for Flarum: a card with the name, size, seeders and clicks, and th… |
+| 2026-12-26 15:25:03 | [tryhackx/flarum-advanced-pages](https://www.nuget.org/packages/tryhackx%2Fflarum-advanced-pages) | 2.7.1 | TryHackX | Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a… |
+| 2026-12-26 15:25:08 | [tryhackx/flarum-cover-studio](https://www.nuget.org/packages/tryhackx%2Fflarum-cover-studio) | v2.4.2 | TryHackX | Profile covers with a position and zoom that anyone can set, kept in the FoF Up… |
+| 2026-12-26 15:25:15 | [tryhackx/flarum-homepage-blocks](https://www.nuget.org/packages/tryhackx%2Fflarum-homepage-blocks) | 2.15.1 | TryHackX | Tracker addresses and statistics above the topic list, and a filter bar that fi… |
+| 2026-12-26 15:25:22 | [tryhackx/flarum-topic-rating](https://www.nuget.org/packages/tryhackx%2Fflarum-topic-rating) | v2.7.2 | TryHackX | Star ratings for Flarum topics: half stars, a window with the spread of ratings… |
+| 2026-12-26 15:25:29 | [tryhackx/flarum-thumb-sliders](https://www.nuget.org/packages/tryhackx%2Fflarum-thumb-sliders) | v2.4.1 | TryHackX | Thumbnails of topics in the Flarum discussion list: a slider of the images from… |
+| 2026-12-26 15:26:57 | [malipo-one/php-sdk](https://www.nuget.org/packages/malipo-one%2Fphp-sdk) | v1.1.1 | Malipo One | Official PHP SDK for the Malipo One payments API — mobile money collection, pay… |
+| 2026-12-26 15:40:50 | [yb/typesense](https://www.nuget.org/packages/yb%2Ftypesense) | v0.1.0 | Youssef Bibawy | A Typesense PHP client |
 
 ## Data source
 
