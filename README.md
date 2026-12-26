@@ -15,18 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 08:19 UTC
+## Latest list — 2026-12-26 09:21 UTC
 
-New packages created between 2026-12-26 07:21 UTC and 2026-12-26 08:19 UTC.
+New packages created between 2026-12-26 08:19 UTC and 2026-12-26 09:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T08-19-04-944267Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T09-21-18-61711Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 07:22:56 | [typefoundry/letterpress-filament](https://www.nuget.org/packages/typefoundry%2Fletterpress-filament) | v1.0.0 |  | The account emails of a Filament panel (password reset, email verification, sig… |
-| 2026-12-26 07:27:47 | [parinfinity/sdk](https://www.nuget.org/packages/parinfinity%2Fsdk) | v0.1.0 |  | PHP SDK for the PAR Infinity CPaaS API |
-| 2026-12-26 07:28:29 | [dotscalculator/strength-standards](https://www.nuget.org/packages/dotscalculator%2Fstrength-standards) | v1.0.1 | DOTS Calculator | Powerlifting strength standards lookup library for Squat, Bench Press, Deadlift… |
-| 2026-12-26 08:06:45 | [tryhackx/flarum-homepage-blocks](https://www.nuget.org/packages/tryhackx%2Fflarum-homepage-blocks) | 2.14.1 | TryHackX | Tracker addresses and statistics above the topic list, and a filter bar that fi… |
+| 2026-12-26 08:36:35 | [abdulmoueed6alvi/quill-delta](https://www.nuget.org/packages/abdulmoueed6alvi%2Fquill-delta) | v0.1.0 | Abdul Moueed Alvi | Quill's Delta format for PHP: compose, transform, diff and invert rich text cha… |
+| 2026-12-26 08:40:23 | [lyknjharod-oss/everygenai-studio](https://www.nuget.org/packages/lyknjharod-oss%2Feverygenai-studio) | v0.1.1 | Lyknj Harod | Capability registry, aspect-ratio normalizer, and backoff helpers for multi-mod… |
+| 2026-12-26 08:40:51 | [lyknjharod-oss/forgegfx-safezone](https://www.nuget.org/packages/lyknjharod-oss%2Fforgegfx-safezone) | v0.1.1 | Lyknj Harod | Safe-zone bounding validation and WCAG contrast helpers for 16:9 Roblox thumbna… |
+| 2026-12-26 08:41:02 | [lyknjharod-oss/forgegui-presets](https://www.nuget.org/packages/lyknjharod-oss%2Fforgegui-presets) | v0.1.1 | Lyknj Harod | Genre visual style tokens and multi-resolution typography scaling for 1920x1080… |
+| 2026-12-26 08:45:43 | [abdulmoueed6alvi/i18next](https://www.nuget.org/packages/abdulmoueed6alvi%2Fi18next) | v0.1.0 | Abdul Moueed Alvi | i18next for PHP: read the same i18next JSON translation files as your React, Vu… |
+| 2026-12-26 08:49:02 | [michalbiarda/module-who-cleared-my-cache](https://www.nuget.org/packages/michalbiarda%2Fmodule-who-cleared-my-cache) | 0.4.2 |  | Shows who clears the Magento 2 page cache and whether the product save behind i… |
 
 ## Data source
 

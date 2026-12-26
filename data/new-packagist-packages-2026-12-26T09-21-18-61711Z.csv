@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-26T08:36:35Z,abdulmoueed6alvi/quill-delta,v0.1.0,Abdul Moueed Alvi,"Quill's Delta format for PHP: compose, transform, diff and invert rich text changes from Quill editors with the same results as quill-delta 5.1.0, the library Quill uses in the browser."
+2026-12-26T08:40:23Z,lyknjharod-oss/everygenai-studio,v0.1.1,Lyknj Harod,"Capability registry, aspect-ratio normalizer, and backoff helpers for multi-model AI video and image workflows."
+2026-12-26T08:40:51Z,lyknjharod-oss/forgegfx-safezone,v0.1.1,Lyknj Harod,Safe-zone bounding validation and WCAG contrast helpers for 16:9 Roblox thumbnails and 1:1 game icons.
+2026-12-26T08:41:02Z,lyknjharod-oss/forgegui-presets,v0.1.1,Lyknj Harod,Genre visual style tokens and multi-resolution typography scaling for 1920x1080 thumbnails and 512x512 game icons.
+2026-12-26T08:45:43Z,abdulmoueed6alvi/i18next,v0.1.0,Abdul Moueed Alvi,"i18next for PHP: read the same i18next JSON translation files as your React, Vue or Svelte frontend and get the same answers. A port of i18next 27 with CLDR plurals (_one/_few/_many), context, interpolation, $t() nesting and fallback languages."
+2026-12-26T08:49:02Z,michalbiarda/module-who-cleared-my-cache,0.4.2,,Shows who clears the Magento 2 page cache and whether the product save behind it was needed
