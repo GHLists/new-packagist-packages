@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-26T03:28:22Z,ablihub/ablihub,v0.1.0,AbliHub Engineering,Official PHP SDK for AbliHub (abli-1) — Anonymous Uncensored & Weight-Level Abliterated OpenAI-Compatible LLM API
+2026-12-26T03:32:44Z,tryhackx/flarum-cover-studio,v2.4.0,TryHackX,"Profile covers with a position and zoom that anyone can set, kept in the FoF Upload media manager. Optionally the same for avatars."
+2026-12-26T03:49:28Z,lcoy/directory-bot,v1.0.0,Lcoy,目录机器人：读取指定标签下全部讨论标题，按首字母排序生成带链接的 Markdown 目录帖，并在内容或标签变化时自动更新。
+2026-12-26T04:01:31Z,php-io-extensions/box3d,v0.12.0,"Project Saturn Studios, LLC","1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the extension"
+2026-12-26T04:02:44Z,lcoy/bot-platform,v1.0.0,Lcoy,通用机器人平台框架：以原生 Flarum 账号运行可插拔的自动化任务（cron 与事件驱动，队列执行）。
+2026-12-26T04:11:49Z,tryhackx/flarum-thumb-sliders,v2.3.0,TryHackX,"Thumbnails of topics in the Flarum discussion list: a slider of the images from the first post, a poster view and small copies made on your own server."

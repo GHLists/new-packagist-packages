@@ -15,16 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 03:22 UTC
+## Latest list — 2026-12-26 04:20 UTC
 
-New packages created between 2026-12-26 02:23 UTC and 2026-12-26 03:22 UTC.
+New packages created between 2026-12-26 03:22 UTC and 2026-12-26 04:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T03-22-51-899268Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T04-20-13-72393Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 02:32:38 | [0builddotdev/u](https://www.nuget.org/packages/0builddotdev%2Fu) | v0.1.0 |  | 0build utility shorthand compiler and web component cls/stl formatter |
-| 2026-12-26 02:33:16 | [0builddotdev/ztml](https://www.nuget.org/packages/0builddotdev%2Fztml) | v0.4.0 |  | HTML templates that give the same output in every language |
+| 2026-12-26 03:28:22 | [ablihub/ablihub](https://www.nuget.org/packages/ablihub%2Fablihub) | v0.1.0 | AbliHub Engineering | Official PHP SDK for AbliHub (abli-1) — Anonymous Uncensored & Weight-Level Abl… |
+| 2026-12-26 03:32:44 | [tryhackx/flarum-cover-studio](https://www.nuget.org/packages/tryhackx%2Fflarum-cover-studio) | v2.4.0 | TryHackX | Profile covers with a position and zoom that anyone can set, kept in the FoF Up… |
+| 2026-12-26 03:49:28 | [lcoy/directory-bot](https://www.nuget.org/packages/lcoy%2Fdirectory-bot) | v1.0.0 | Lcoy | 目录机器人：读取指定标签下全部讨论标题，按首字母排序生成带链接的 Markdown 目录帖，并在内容或标签变化时自动更新。 |
+| 2026-12-26 04:01:31 | [php-io-extensions/box3d](https://www.nuget.org/packages/php-io-extensions%2Fbox3d) | v0.12.0 | Project Saturn Studios, LLC | 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the exte… |
+| 2026-12-26 04:02:44 | [lcoy/bot-platform](https://www.nuget.org/packages/lcoy%2Fbot-platform) | v1.0.0 | Lcoy | 通用机器人平台框架：以原生 Flarum 账号运行可插拔的自动化任务（cron 与事件驱动，队列执行）。 |
+| 2026-12-26 04:11:49 | [tryhackx/flarum-thumb-sliders](https://www.nuget.org/packages/tryhackx%2Fflarum-thumb-sliders) | v2.3.0 | TryHackX | Thumbnails of topics in the Flarum discussion list: a slider of the images from… |
 
 ## Data source
 
