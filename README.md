@@ -15,19 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 06:19 UTC
+## Latest list — 2026-12-26 07:21 UTC
 
-New packages created between 2026-12-26 05:21 UTC and 2026-12-26 06:19 UTC.
+New packages created between 2026-12-26 06:19 UTC and 2026-12-26 07:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T06-19-42-732903Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T07-21-28-042022Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 05:22:33 | [ngesend/ngesend-laravel](https://www.nuget.org/packages/ngesend%2Fngesend-laravel) | v0.1.0 | ngesend | Official Laravel Mailer integration and Facade for the ngesend transactional em… |
-| 2026-12-26 05:24:15 | [clarynaa/seat-hr-tools](https://www.nuget.org/packages/clarynaa%2Fseat-hr-tools) | v0.1.1 |  | Diplomacy, blacklist and recruitment workflows for SeAT 5 |
-| 2026-12-26 06:02:22 | [iquesters/social-engagement](https://www.nuget.org/packages/iquesters%2Fsocial-engagement) | v1.0.0 | Pritam Bag | Instagram galleries for organisations and their events: people post with the ev… |
-| 2026-12-26 06:05:35 | [tryhackx/flarum-advanced-pages](https://www.nuget.org/packages/tryhackx%2Fflarum-advanced-pages) | 2.6.0 | TryHackX | Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a… |
-| 2026-12-26 06:13:16 | [angeo/module-ai-model-check](https://www.nuget.org/packages/angeo%2Fmodule-ai-model-check) | 1.0.0 |  | Shows which AI models a Magento 2 store uses, when each one stops, and what to… |
+| 2026-12-26 06:22:46 | [al-falaq/locale](https://www.nuget.org/packages/al-falaq%2Flocale) | v0.1.0 | Al-Falaq maintainers | Optional localization package for al-falaq: deterministic label formatter and o… |
+| 2026-12-26 06:22:48 | [al-falaq/hijri-data-saudi](https://www.nuget.org/packages/al-falaq%2Fhijri-data-saudi) | v0.1.0 | Al-Falaq maintainers | Official KACST Umm al-Qura Hijri month starts (1446-1450 AH) for al-falaq. |
+| 2026-12-26 06:22:51 | [al-falaq/ics-export](https://www.nuget.org/packages/al-falaq%2Fics-export) | v0.1.0 | Al-Falaq maintainers | Deterministic ICS prayer-event export for al-falaq timetables. |
+| 2026-12-26 06:22:53 | [al-falaq/timetable-export](https://www.nuget.org/packages/al-falaq%2Ftimetable-export) | v0.1.0 | Al-Falaq maintainers | Deterministic CSV/JSON timetable export over al-falaq P1.6 schemas. |
+| 2026-12-26 06:22:55 | [al-falaq/cli](https://www.nuget.org/packages/al-falaq%2Fcli) | v0.1.0 | Al-Falaq maintainers | Deterministic al-falaq CLI with a reproducibility bundle. |
+| 2026-12-26 06:22:58 | [al-falaq/magnetic-declination](https://www.nuget.org/packages/al-falaq%2Fmagnetic-declination) | v0.1.0 | Al-Falaq maintainers | Optional caller-supplied magnetic declination adapter for al-falaq Qibla compas… |
+| 2026-12-26 06:33:39 | [sevensilikon/sdk](https://www.nuget.org/packages/sevensilikon%2Fsdk) | 1.0.0 | 7Silikon | Official REST & streaming API for 7Silikon **Kuhu TTS**, **Swarna STT**, **+91… |
+| 2026-12-26 06:34:57 | [arabybot/yii2-whatsapp](https://www.nuget.org/packages/arabybot%2Fyii2-whatsapp) | 1.0.0 | ArabyBot | WhatsApp for Yii 2: approved templates, one-time codes, a log target that repor… |
+| 2026-12-26 06:35:17 | [genie/laravel-event-stream](https://www.nuget.org/packages/genie%2Flaravel-event-stream) | 1.0.0 |  | Laravel package providing lightweight Server-Sent Events (SSE) delivery with a… |
+| 2026-12-26 06:47:25 | [arabybot/laravel-whatsapp](https://www.nuget.org/packages/arabybot%2Flaravel-whatsapp) | 1.0.1 | ArabyBot | WhatsApp notifications for Laravel with approved templates, a validation rule f… |
 
 ## Data source
 

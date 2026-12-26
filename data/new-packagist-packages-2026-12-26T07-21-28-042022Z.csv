@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-26T06:22:46Z,al-falaq/locale,v0.1.0,Al-Falaq maintainers,Optional localization package for al-falaq: deterministic label formatter and opt-in intl adapter.
+2026-12-26T06:22:48Z,al-falaq/hijri-data-saudi,v0.1.0,Al-Falaq maintainers,Official KACST Umm al-Qura Hijri month starts (1446-1450 AH) for al-falaq.
+2026-12-26T06:22:51Z,al-falaq/ics-export,v0.1.0,Al-Falaq maintainers,Deterministic ICS prayer-event export for al-falaq timetables.
+2026-12-26T06:22:53Z,al-falaq/timetable-export,v0.1.0,Al-Falaq maintainers,Deterministic CSV/JSON timetable export over al-falaq P1.6 schemas.
+2026-12-26T06:22:55Z,al-falaq/cli,v0.1.0,Al-Falaq maintainers,Deterministic al-falaq CLI with a reproducibility bundle.
+2026-12-26T06:22:58Z,al-falaq/magnetic-declination,v0.1.0,Al-Falaq maintainers,Optional caller-supplied magnetic declination adapter for al-falaq Qibla compass headings.
+2026-12-26T06:33:39Z,sevensilikon/sdk,1.0.0,7Silikon,"Official REST & streaming API for 7Silikon **Kuhu TTS**, **Swarna STT**, **+91 Autonomous AI Voice Agents**, **Developer API Keys**, and **SIP Gateway**. **Quick Start Auth Flow:** 1. Call `POST /v1/auth/register` or `POST /v1/auth/login` to receive a short-lived `accessToken` (1h JWT) and `refresh…"
+2026-12-26T06:34:57Z,arabybot/yii2-whatsapp,1.0.0,ArabyBot,"WhatsApp for Yii 2: approved templates, one-time codes, a log target that reports errors without flooding you, and a filter for signed webhooks."
+2026-12-26T06:35:17Z,genie/laravel-event-stream,1.0.0,,Laravel package providing lightweight Server-Sent Events (SSE) delivery with a standalone PHP endpoint
+2026-12-26T06:47:25Z,arabybot/laravel-whatsapp,1.0.1,ArabyBot,"WhatsApp notifications for Laravel with approved templates, a validation rule for Arab phone numbers, a route for signed webhooks, and a fake for your tests."
