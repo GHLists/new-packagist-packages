@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-26T17:22:35Z,rishah/rishah,v1.0.1,Rishah ApS,PHP-klient til Rishah: send og modtag e-fakturaer gennem NemHandel og Peppol fra jeres eget regnskabs- eller fakturasystem.
+2026-12-26T17:29:31Z,andreybolonin/ext-ortools,v0.5.0,,Native PHP bindings for Google OR-Tools CP-SAT scheduling
+2026-12-26T17:33:40Z,saucebase/changelog,v0.1.0,Saucebase,"Laravel changelog module for Saucebase: a public page that shows users what shipped, with GitHub releases imported as drafts you edit and publish from a Filament admin. Vue and React (Inertia)."
+2026-12-26T17:36:54Z,lyknjharod-oss/videogrid-ai,v0.1.0,Lyknj Harod,"Video target-bitrate calculator, container preset validator, and upfront multi-model AI video credit estimator."
+2026-12-26T17:38:18Z,lyknjharod-oss/vidogrid-studio,v0.1.0,Lyknj Harod,"Shot-duration clamping, 6-ratio viewport geometry, and upfront credit reservation with failed-run refund math for AI video pipelines."
+2026-12-26T18:09:59Z,nexterday/moodle-pluginproof,v0.1.0,,"Security scanner for Moodle plugins: access checks, XSS, SQL injection, groups, hidden grades, backup and GDPR"

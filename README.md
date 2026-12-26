@@ -15,17 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 17:20 UTC
+## Latest list — 2026-12-26 18:20 UTC
 
-New packages created between 2026-12-26 16:20 UTC and 2026-12-26 17:20 UTC.
+New packages created between 2026-12-26 17:20 UTC and 2026-12-26 18:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T17-20-47-691589Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T18-20-14-320395Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 16:29:11 | [wkvs/wkvs-essentials](https://www.nuget.org/packages/wkvs%2Fwkvs-essentials) | v1.0.2 |  | A library with essential functions for WKVS |
-| 2026-12-26 16:36:50 | [pocketalert/pocketalert-php](https://www.nuget.org/packages/pocketalert%2Fpocketalert-php) | v0.1.1 | Pocket Alert | Official PHP SDK for the Pocket Alert push-notification API |
-| 2026-12-26 17:11:19 | [fronx/laravel-translation-migrations](https://www.nuget.org/packages/fronx%2Flaravel-translation-migrations) | v1.0.0 | Fronx Team | Versioned, reversible translation migrations for Laravel: ship texts to the dat… |
+| 2026-12-26 17:22:35 | [rishah/rishah](https://www.nuget.org/packages/rishah%2Frishah) | v1.0.1 | Rishah ApS | PHP-klient til Rishah: send og modtag e-fakturaer gennem NemHandel og Peppol fr… |
+| 2026-12-26 17:29:31 | [andreybolonin/ext-ortools](https://www.nuget.org/packages/andreybolonin%2Fext-ortools) | v0.5.0 |  | Native PHP bindings for Google OR-Tools CP-SAT scheduling |
+| 2026-12-26 17:33:40 | [saucebase/changelog](https://www.nuget.org/packages/saucebase%2Fchangelog) | v0.1.0 | Saucebase | Laravel changelog module for Saucebase: a public page that shows users what shi… |
+| 2026-12-26 17:36:54 | [lyknjharod-oss/videogrid-ai](https://www.nuget.org/packages/lyknjharod-oss%2Fvideogrid-ai) | v0.1.0 | Lyknj Harod | Video target-bitrate calculator, container preset validator, and upfront multi-… |
+| 2026-12-26 17:38:18 | [lyknjharod-oss/vidogrid-studio](https://www.nuget.org/packages/lyknjharod-oss%2Fvidogrid-studio) | v0.1.0 | Lyknj Harod | Shot-duration clamping, 6-ratio viewport geometry, and upfront credit reservati… |
+| 2026-12-26 18:09:59 | [nexterday/moodle-pluginproof](https://www.nuget.org/packages/nexterday%2Fmoodle-pluginproof) | v0.1.0 |  | Security scanner for Moodle plugins: access checks, XSS, SQL injection, groups,… |
 
 ## Data source
 
