@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-26T10:23:26Z,bytes-commerce/easy-blog,v1.0.1,Maximilian Graf Schimmelmann,A drop-in blog bundle for Symfony with EasyAdmin support. Used for an easy kickstart for custom blogs in existing EasyAdmin projects.
+2026-12-26T10:41:56Z,archunit/archunit,v0.1.0-beta.1,,"Test PHP architecture with Composer-aware dependency rules, cycle detection, graphs and metrics."
+2026-12-26T10:53:08Z,digbly/core,v1.0.0,,"Core of Digbly CMS: module loader, registries, facades and shared models."
+2026-12-26T11:04:33Z,gouveatech/generators,v0.1.0,Angelo Gouvea,"Deterministic, safe code scaffolding commands for the GouveaTech Framework."
+2026-12-26T11:12:00Z,kaycue/kaycue,0.1.0,,Lets an application's users query its database in Kusto Query Language (KQL)

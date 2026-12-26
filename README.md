@@ -15,21 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 10:19 UTC
+## Latest list — 2026-12-26 11:20 UTC
 
-New packages created between 2026-12-26 09:21 UTC and 2026-12-26 10:19 UTC.
+New packages created between 2026-12-26 10:19 UTC and 2026-12-26 11:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T10-19-37-689673Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T11-20-03-003768Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 09:28:08 | [instacks/filedb](https://www.nuget.org/packages/instacks%2Ffiledb) | 3.0.0 | Jannis Rondorf | Flat file DB based on JSON files |
-| 2026-12-26 09:41:37 | [biolabrun/sdk](https://www.nuget.org/packages/biolabrun%2Fsdk) | v0.1.0 | BioLab.run | Official PHP SDK for the BioLab.run API: workspaces, projects, samples, runs, e… |
-| 2026-12-26 09:46:38 | [instacks/useraccess](https://www.nuget.org/packages/instacks%2Fuseraccess) | 3.0.0 | Jannis Rondorf | UserAccess |
-| 2026-12-26 09:58:38 | [cmspaca/rt-simpleosm](https://www.nuget.org/packages/cmspaca%2Frt-simpleosm) | v5.0.0 | Regis TEDONE | Insert a simple OpenStreetMap. No API key required! |
-| 2026-12-26 09:58:38 | [syradev/rt_simpleosm](https://www.nuget.org/packages/syradev%2Frt_simpleosm) | v5.0.0 | Regis TEDONE | Insert a simple OpenStreetMap. No API key required! |
-| 2026-12-26 10:13:38 | [chkltlabs/laravel-decoy](https://www.nuget.org/packages/chkltlabs%2Flaravel-decoy) | v0.1.0 |  | Application-level deception and AI security for Laravel |
-| 2026-12-26 10:14:35 | [tryhackx/flarum-magnet-link](https://www.nuget.org/packages/tryhackx%2Fflarum-magnet-link) | 2.11.1 | TryHackX | Magnet links for Flarum: a card with the name, size, seeders and clicks, and th… |
+| 2026-12-26 10:23:26 | [bytes-commerce/easy-blog](https://www.nuget.org/packages/bytes-commerce%2Feasy-blog) | v1.0.1 | Maximilian Graf Schimmelmann | A drop-in blog bundle for Symfony with EasyAdmin support. Used for an easy kick… |
+| 2026-12-26 10:41:56 | [archunit/archunit](https://www.nuget.org/packages/archunit%2Farchunit) | v0.1.0-beta.1 |  | Test PHP architecture with Composer-aware dependency rules, cycle detection, gr… |
+| 2026-12-26 10:53:08 | [digbly/core](https://www.nuget.org/packages/digbly%2Fcore) | v1.0.0 |  | Core of Digbly CMS: module loader, registries, facades and shared models. |
+| 2026-12-26 11:04:33 | [gouveatech/generators](https://www.nuget.org/packages/gouveatech%2Fgenerators) | v0.1.0 | Angelo Gouvea | Deterministic, safe code scaffolding commands for the GouveaTech Framework. |
+| 2026-12-26 11:12:00 | [kaycue/kaycue](https://www.nuget.org/packages/kaycue%2Fkaycue) | 0.1.0 |  | Lets an application's users query its database in Kusto Query Language (KQL) |
 
 ## Data source
 
