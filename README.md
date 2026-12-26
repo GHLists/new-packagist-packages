@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 02:23 UTC
+## Latest list — 2026-12-26 03:22 UTC
 
-New packages created between 2026-12-26 01:21 UTC and 2026-12-26 02:23 UTC.
+New packages created between 2026-12-26 02:23 UTC and 2026-12-26 03:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T02-23-22-355891Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T03-22-51-899268Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 01:21:25 | [baxpay/baxpay_php_sdk](https://www.nuget.org/packages/baxpay%2Fbaxpay_php_sdk) | 1.0.0 | BaxPay | BaxPay for PHP: take payments from your shop, refund them and receive events. |
-| 2026-12-26 01:41:59 | [frontmatter/astrophp](https://www.nuget.org/packages/frontmatter%2Fastrophp) | 0.1.0-rc2 |  | Standalone Astro syntax parser for PHP, generated from the official Astro Rust… |
+| 2026-12-26 02:32:38 | [0builddotdev/u](https://www.nuget.org/packages/0builddotdev%2Fu) | v0.1.0 |  | 0build utility shorthand compiler and web component cls/stl formatter |
+| 2026-12-26 02:33:16 | [0builddotdev/ztml](https://www.nuget.org/packages/0builddotdev%2Fztml) | v0.4.0 |  | HTML templates that give the same output in every language |
 
 ## Data source
 
