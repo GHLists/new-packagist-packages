@@ -15,17 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 00:19 UTC
+## Latest list — 2026-12-26 01:21 UTC
 
-New packages created between 2026-12-25 23:20 UTC and 2026-12-26 00:19 UTC.
+New packages created between 2026-12-26 00:19 UTC and 2026-12-26 01:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T00-19-24-095721Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T01-21-00-061822Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-25 23:30:25 | [lesname/event](https://www.nuget.org/packages/lesname%2Fevent) | 0.1.0 |  |  |
-| 2026-12-25 23:48:45 | [bfsgradar/typo3-widerrufsbutton](https://www.nuget.org/packages/bfsgradar%2Ftypo3-widerrufsbutton) | v1.0.0 | BFSG-Radar | Widerrufsbutton nach § 356a BGB für TYPO3: barrierefreies Formular, Speicherung… |
-| 2026-12-25 23:59:05 | [yii2-framework/starter-extensions](https://www.nuget.org/packages/yii2-framework%2Fstarter-extensions) | 0.1.0 |  | Feature layers for applications built from yii2-framework/starter: Yii extensio… |
+| 2026-12-26 00:37:48 | [p4scu41/route-throttler](https://www.nuget.org/packages/p4scu41%2Froute-throttler) | 0.0.1 | Pascual Perez | Route rate limiter |
 
 ## Data source
 
