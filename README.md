@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 01:21 UTC
+## Latest list — 2026-12-26 02:23 UTC
 
-New packages created between 2026-12-26 00:19 UTC and 2026-12-26 01:21 UTC.
+New packages created between 2026-12-26 01:21 UTC and 2026-12-26 02:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T01-21-00-061822Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T02-23-22-355891Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 00:37:48 | [p4scu41/route-throttler](https://www.nuget.org/packages/p4scu41%2Froute-throttler) | 0.0.1 | Pascual Perez | Route rate limiter |
+| 2026-12-26 01:21:25 | [baxpay/baxpay_php_sdk](https://www.nuget.org/packages/baxpay%2Fbaxpay_php_sdk) | 1.0.0 | BaxPay | BaxPay for PHP: take payments from your shop, refund them and receive events. |
+| 2026-12-26 01:41:59 | [frontmatter/astrophp](https://www.nuget.org/packages/frontmatter%2Fastrophp) | 0.1.0-rc2 |  | Standalone Astro syntax parser for PHP, generated from the official Astro Rust… |
 
 ## Data source
 
