@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 13:23 UTC
+## Latest list — 2026-12-26 14:19 UTC
 
-New packages created between 2026-12-26 12:23 UTC and 2026-12-26 13:23 UTC.
+New packages created between 2026-12-26 13:23 UTC and 2026-12-26 14:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T13-23-35-825302Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T14-19-03-380913Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 12:41:33 | [g1fef/laravel-password-policy](https://www.nuget.org/packages/g1fef%2Flaravel-password-policy) | v1.0.0 |  | Configurable Laravel password rules, offline Blade strength meter and LANHIBP-f… |
-| 2026-12-26 12:46:38 | [adachsoft/file-browser-bundle](https://www.nuget.org/packages/adachsoft%2Ffile-browser-bundle) | v0.1.0 | Arkadiusz Adach | Symfony bundle exposing the read-only adachsoft/file-browser over HTTP. |
-| 2026-12-26 12:53:16 | [sagar1081/librenms-smart-map](https://www.nuget.org/packages/sagar1081%2Flibrenms-smart-map) | v1.0.0 | Sagar Penti | Smart Map for LibreNMS: network topology map with live link status, traffic, ca… |
-| 2026-12-26 12:53:53 | [tryhackx/flarum-magnet-link](https://www.nuget.org/packages/tryhackx%2Fflarum-magnet-link) | 2.12.0 | TryHackX | Magnet links for Flarum: a card with the name, size, seeders and clicks, and th… |
+| 2026-12-26 13:31:12 | [hiotech/face-detection](https://www.nuget.org/packages/hiotech%2Fface-detection) | v0.1.2 |  | On-device face detection for NativePHP Mobile (ML Kit on Android, Vision on iOS) |
+| 2026-12-26 13:38:35 | [divoto/lodestone](https://www.nuget.org/packages/divoto%2Flodestone) | v0.9.0 |  | Laravel's native vector query methods on SQLite, with a universal ingestion pip… |
+| 2026-12-26 13:48:07 | [dasta-gmbh/support-export-masker](https://www.nuget.org/packages/dasta-gmbh%2Fsupport-export-masker) | v0.1.0 | DASTA GmbH | Mask email and ticket fields in a three-column support CSV while preserving num… |
+| 2026-12-26 13:54:22 | [kramkit/module-delivery-date](https://www.nuget.org/packages/kramkit%2Fmodule-delivery-date) | v1.0.0 |  | Store-local delivery dates, time windows and capacity checks for Magento 2 |
+| 2026-12-26 14:03:26 | [wwwision/dcb-eventstore-http-server](https://www.nuget.org/packages/wwwision%2Fdcb-eventstore-http-server) | 0.1.0 | Bastian Waidelich | PSR-15 request handler that offers any wwwision/dcb-eventstore via the DCB HTTP… |
 
 ## Data source
 

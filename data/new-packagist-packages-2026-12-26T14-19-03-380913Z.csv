@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-26T13:31:12Z,hiotech/face-detection,v0.1.2,,"On-device face detection for NativePHP Mobile (ML Kit on Android, Vision on iOS)"
+2026-12-26T13:38:35Z,divoto/lodestone,v0.9.0,,"Laravel's native vector query methods on SQLite, with a universal ingestion pipeline."
+2026-12-26T13:48:07Z,dasta-gmbh/support-export-masker,v0.1.0,DASTA GmbH,Mask email and ticket fields in a three-column support CSV while preserving numeric order references.
+2026-12-26T13:54:22Z,kramkit/module-delivery-date,v1.0.0,,"Store-local delivery dates, time windows and capacity checks for Magento 2"
+2026-12-26T14:03:26Z,wwwision/dcb-eventstore-http-server,0.1.0,Bastian Waidelich,PSR-15 request handler that offers any wwwision/dcb-eventstore via the DCB HTTP API
