@@ -15,22 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 16:20 UTC
+## Latest list — 2026-12-26 17:20 UTC
 
-New packages created between 2026-12-26 15:20 UTC and 2026-12-26 16:20 UTC.
+New packages created between 2026-12-26 16:20 UTC and 2026-12-26 17:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T16-20-35-492592Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T17-20-47-691589Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 15:24:56 | [tryhackx/flarum-magnet-link](https://www.nuget.org/packages/tryhackx%2Fflarum-magnet-link) | 2.12.1 | TryHackX | Magnet links for Flarum: a card with the name, size, seeders and clicks, and th… |
-| 2026-12-26 15:25:03 | [tryhackx/flarum-advanced-pages](https://www.nuget.org/packages/tryhackx%2Fflarum-advanced-pages) | 2.7.1 | TryHackX | Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a… |
-| 2026-12-26 15:25:08 | [tryhackx/flarum-cover-studio](https://www.nuget.org/packages/tryhackx%2Fflarum-cover-studio) | v2.4.2 | TryHackX | Profile covers with a position and zoom that anyone can set, kept in the FoF Up… |
-| 2026-12-26 15:25:15 | [tryhackx/flarum-homepage-blocks](https://www.nuget.org/packages/tryhackx%2Fflarum-homepage-blocks) | 2.15.1 | TryHackX | Tracker addresses and statistics above the topic list, and a filter bar that fi… |
-| 2026-12-26 15:25:22 | [tryhackx/flarum-topic-rating](https://www.nuget.org/packages/tryhackx%2Fflarum-topic-rating) | v2.7.2 | TryHackX | Star ratings for Flarum topics: half stars, a window with the spread of ratings… |
-| 2026-12-26 15:25:29 | [tryhackx/flarum-thumb-sliders](https://www.nuget.org/packages/tryhackx%2Fflarum-thumb-sliders) | v2.4.1 | TryHackX | Thumbnails of topics in the Flarum discussion list: a slider of the images from… |
-| 2026-12-26 15:26:57 | [malipo-one/php-sdk](https://www.nuget.org/packages/malipo-one%2Fphp-sdk) | v1.1.1 | Malipo One | Official PHP SDK for the Malipo One payments API — mobile money collection, pay… |
-| 2026-12-26 15:40:50 | [yb/typesense](https://www.nuget.org/packages/yb%2Ftypesense) | v0.1.0 | Youssef Bibawy | A Typesense PHP client |
+| 2026-12-26 16:29:11 | [wkvs/wkvs-essentials](https://www.nuget.org/packages/wkvs%2Fwkvs-essentials) | v1.0.2 |  | A library with essential functions for WKVS |
+| 2026-12-26 16:36:50 | [pocketalert/pocketalert-php](https://www.nuget.org/packages/pocketalert%2Fpocketalert-php) | v0.1.1 | Pocket Alert | Official PHP SDK for the Pocket Alert push-notification API |
+| 2026-12-26 17:11:19 | [fronx/laravel-translation-migrations](https://www.nuget.org/packages/fronx%2Flaravel-translation-migrations) | v1.0.0 | Fronx Team | Versioned, reversible translation migrations for Laravel: ship texts to the dat… |
 
 ## Data source
 
