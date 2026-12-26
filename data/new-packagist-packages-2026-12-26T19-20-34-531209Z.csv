@@ -1,0 +1,15 @@
+created_at,package,version,author,description
+2026-12-26T18:34:45Z,bitshost/upmvc-webhooks-pack,v0.1.0,Adrian D,"Universal inbound & outbound webhooks pack for upMVC: HMAC-SHA256 signing/verification, replay protection, strict A+AAAA SSRF guard with DNS pinning, delivery log & retry backoff (works standalone or with upmvc-saas-pack)."
+2026-12-26T18:35:37Z,gouveatech/admin,v0.1.0,Angelo Gouvea,Server-rendered administrative panels and declarative CRUD for the GouveaTech PHP Framework.
+2026-12-26T18:48:25Z,dskripchenko/laravel-debugbar,v1.0.1,Denis Skripchenko,"Role-aware debug panel for Laravel: queries, request metrics, cookies, session, environment, logs and a guarded tinker-like console. Works anywhere in the app; integrates with dskripchenko/laravel-admin."
+2026-12-26T18:51:43Z,pdfgigi/pdfgigi,v0.1.0,Konsepto d.o.o.,"Official client for the PDFGigi API: make PDFs from templates and JSON, HTML or a web address."
+2026-12-26T18:57:39Z,kramkit/module-company-accounts,v1.0.0-rc.1,,"Magento company accounts with delegated teams, cost centers, purchase approvals and budget controls"
+2026-12-26T18:57:39Z,kramkit/module-customer-specific-pricing,v1.0.0-rc.1,,"Customer agreements, reviewed shared price lists, buyer price books and bulk renewals for Magento Open Source"
+2026-12-26T18:57:40Z,kramkit/module-request-quote,v1.0.3-rc.1,,"Wholesale quote negotiation, margin approvals, proposal PDFs, ERP events and checkout for Magento Open Source"
+2026-12-26T18:57:54Z,kramkit/module-configurable-product-matrix,v1.0.0-rc.1,,Spreadsheet-friendly bulk ordering of configurable product variants for Magento 2
+2026-12-26T18:57:55Z,kramkit/module-customer-approval,v1.0.0-rc.1,,"Customer Registration & Approval for Magento Open Source with business profiles, reviewer decisions and sign-in controls"
+2026-12-26T18:57:55Z,kramkit/module-product-attachments,v1.0.0-rc.2,,"Versioned product manuals, specifications and certificates for Magento Open Source"
+2026-12-26T18:58:09Z,kramkit/module-hyva-compatibility-tools,v1.0.0-rc.1,,"Store-specific Hyvä compatibility evidence, staging checks and release reviews for Magento 2"
+2026-12-26T18:58:09Z,kramkit/module-order-grid,v1.1.0-rc.1,,"Magento Admin order previews, partial shipments, dispatch deadlines, tracking gaps, reference lists and team labels"
+2026-12-26T18:58:10Z,kramkit/module-msi-inventory-diagnostics,v1.0.0-rc.1,,"Magento MSI diagnostics for purchase quantities, reservations, fulfillment, warehouse feeds and inventory monitoring"
+2026-12-26T18:59:04Z,forumwright/calendar,0.1.0,Forumwright,"Events for your community, for everybody or for one group. Everyone sees them in their own time."
