@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-26T20:22:35Z,dynamikasolucoesweb/laravel-uploads,v1.1.0,Dynamika Soluções Web,"Uploads para sistemas Laravel com Spatie MediaLibrary: imagens em WebP sem metadados, limites por cliente, trava de extensões e limpeza do disco."
+2026-12-26T20:26:45Z,andreybolonin/ext-highs,v0.1.0,,Binary resource allocation for PHP using the HiGHS C API
+2026-12-26T20:28:41Z,pushimo/pushimo-magento2,v1.1.0,,"Official Pushimo module for Magento 2 and Adobe Commerce: new orders, customers and low stock as push notifications on your phone."
+2026-12-26T20:35:31Z,pushimo/pushimo-laravel-dashboard,v1.1.0,,"Laravel notification dashboard for Pushimo: get errors, failed jobs, logins and your own events as push notifications on your phone, with history, usage and settings."

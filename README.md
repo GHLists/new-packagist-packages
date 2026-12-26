@@ -15,18 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 20:19 UTC
+## Latest list — 2026-12-26 21:21 UTC
 
-New packages created between 2026-12-26 19:20 UTC and 2026-12-26 20:19 UTC.
+New packages created between 2026-12-26 20:19 UTC and 2026-12-26 21:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T20-19-32-659133Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T21-21-59-090156Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 19:23:54 | [ochorocho/php-cli-detector](https://www.nuget.org/packages/ochorocho%2Fphp-cli-detector) | 0.1.0 | Jochen Roth | Finds the PHP CLI binary matching the PHP version of the current web request, o… |
-| 2026-12-26 19:24:41 | [cryptocket/cryptocket](https://www.nuget.org/packages/cryptocket%2Fcryptocket) | v0.1.0 |  | Take crypto payments with Cryptocket from PHP: invoices, payment links, subscri… |
-| 2026-12-26 19:37:16 | [psalm/tester](https://www.nuget.org/packages/psalm%2Ftester) | 0.1.0 | Alies Lapatsin | Test what Psalm reports: fixtures for Psalm plugins, stubs and configs |
-| 2026-12-26 20:15:01 | [wh-f8-7fa4c9/wh-f8-proof](https://www.nuget.org/packages/wh-f8-7fa4c9%2Fwh-f8-proof) | 1.0.1 |  | Benign F-8 proof package: records the server hostname and writes one marker fil… |
+| 2026-12-26 20:22:35 | [dynamikasolucoesweb/laravel-uploads](https://www.nuget.org/packages/dynamikasolucoesweb%2Flaravel-uploads) | v1.1.0 | Dynamika Soluções Web | Uploads para sistemas Laravel com Spatie MediaLibrary: imagens em WebP sem meta… |
+| 2026-12-26 20:26:45 | [andreybolonin/ext-highs](https://www.nuget.org/packages/andreybolonin%2Fext-highs) | v0.1.0 |  | Binary resource allocation for PHP using the HiGHS C API |
+| 2026-12-26 20:28:41 | [pushimo/pushimo-magento2](https://www.nuget.org/packages/pushimo%2Fpushimo-magento2) | v1.1.0 |  | Official Pushimo module for Magento 2 and Adobe Commerce: new orders, customers… |
+| 2026-12-26 20:35:31 | [pushimo/pushimo-laravel-dashboard](https://www.nuget.org/packages/pushimo%2Fpushimo-laravel-dashboard) | v1.1.0 |  | Laravel notification dashboard for Pushimo: get errors, failed jobs, logins and… |
 
 ## Data source
 
