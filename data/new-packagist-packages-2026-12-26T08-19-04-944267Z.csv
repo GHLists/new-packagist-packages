@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-26T07:22:56Z,typefoundry/letterpress-filament,v1.0.0,,"The account emails of a Filament panel (password reset, email verification, sign-in code) in the brand and the colors of the panel, built by Letterpress"
+2026-12-26T07:27:47Z,parinfinity/sdk,v0.1.0,,PHP SDK for the PAR Infinity CPaaS API
+2026-12-26T07:28:29Z,dotscalculator/strength-standards,v1.0.1,DOTS Calculator,"Powerlifting strength standards lookup library for Squat, Bench Press, Deadlift, Overhead Press, and Total by bodyweight and sex."
+2026-12-26T08:06:45Z,tryhackx/flarum-homepage-blocks,2.14.1,TryHackX,"Tracker addresses and statistics above the topic list, and a filter bar that finds releases by quality, size, year, language and rating."
