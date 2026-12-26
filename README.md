@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 05:21 UTC
+## Latest list — 2026-12-26 06:19 UTC
 
-New packages created between 2026-12-26 04:20 UTC and 2026-12-26 05:21 UTC.
+New packages created between 2026-12-26 05:21 UTC and 2026-12-26 06:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-26T05-21-59-853096Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-26T06-19-42-732903Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-26 04:46:20 | [tryhackx/flarum-topic-rating](https://www.nuget.org/packages/tryhackx%2Fflarum-topic-rating) | v2.7.0 | TryHackX | Star ratings for Flarum topics: half stars, a window with the spread of ratings… |
-| 2026-12-26 04:55:31 | [runresq/sensor-php](https://www.nuget.org/packages/runresq%2Fsensor-php) | 0.1.0 | RunRESQ | RunRESQ sensor for PHP apps without Laravel: scrubs personal data inside the ap… |
-| 2026-12-26 05:01:54 | [ngesend/ngesend-php](https://www.nuget.org/packages/ngesend%2Fngesend-php) | v0.1.0 | ngesend | Official zero-dependency PHP & Laravel SDK for the ngesend transactional email… |
-| 2026-12-26 05:03:54 | [sunrice/visual-editor](https://www.nuget.org/packages/sunrice%2Fvisual-editor) | v0.1.0 |  | Visual template editor for Sunrice CMS: edits the site's Blade files in the bro… |
+| 2026-12-26 05:22:33 | [ngesend/ngesend-laravel](https://www.nuget.org/packages/ngesend%2Fngesend-laravel) | v0.1.0 | ngesend | Official Laravel Mailer integration and Facade for the ngesend transactional em… |
+| 2026-12-26 05:24:15 | [clarynaa/seat-hr-tools](https://www.nuget.org/packages/clarynaa%2Fseat-hr-tools) | v0.1.1 |  | Diplomacy, blacklist and recruitment workflows for SeAT 5 |
+| 2026-12-26 06:02:22 | [iquesters/social-engagement](https://www.nuget.org/packages/iquesters%2Fsocial-engagement) | v1.0.0 | Pritam Bag | Instagram galleries for organisations and their events: people post with the ev… |
+| 2026-12-26 06:05:35 | [tryhackx/flarum-advanced-pages](https://www.nuget.org/packages/tryhackx%2Fflarum-advanced-pages) | 2.6.0 | TryHackX | Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a… |
+| 2026-12-26 06:13:16 | [angeo/module-ai-model-check](https://www.nuget.org/packages/angeo%2Fmodule-ai-model-check) | 1.0.0 |  | Shows which AI models a Magento 2 store uses, when each one stops, and what to… |
 
 ## Data source
 

@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-26T05:22:33Z,ngesend/ngesend-laravel,v0.1.0,ngesend,Official Laravel Mailer integration and Facade for the ngesend transactional email API.
+2026-12-26T05:24:15Z,clarynaa/seat-hr-tools,v0.1.1,,"Diplomacy, blacklist and recruitment workflows for SeAT 5"
+2026-12-26T06:02:22Z,iquesters/social-engagement,v1.0.0,Pritam Bag,"Instagram galleries for organisations and their events: people post with the event's hashtag, and their posts show on the event's page."
+2026-12-26T06:05:35Z,tryhackx/flarum-advanced-pages,2.6.0,TryHackX,"Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a tree, with one editor in the panel and on the forum."
+2026-12-26T06:13:16Z,angeo/module-ai-model-check,1.0.0,,"Shows which AI models a Magento 2 store uses, when each one stops, and what to use now. Reads the settings of every module and store view, warns in the admin, and has a command for CI. Covers OpenAI, Anthropic Claude and Google Gemini. No requests to the outside."
