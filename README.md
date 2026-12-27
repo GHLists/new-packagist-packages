@@ -15,16 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 01:21 UTC
+## Latest list — 2026-12-27 02:20 UTC
 
-New packages created between 2026-12-27 00:22 UTC and 2026-12-27 01:21 UTC.
+New packages created between 2026-12-27 01:21 UTC and 2026-12-27 02:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-27T01-21-54-220231Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-27T02-20-21-677844Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-27 00:46:04 | [spirket/laravel-pardakht](https://www.nuget.org/packages/spirket%2Flaravel-pardakht) | v0.1.2 | Morteza Negahi | Iranian payment gateways and buy now, pay later for Laravel: one output, one se… |
-| 2026-12-27 00:49:32 | [jbxonline/anslet](https://www.nuget.org/packages/jbxonline%2Fanslet) | v0.1.0 |  | A modular support dashboard for Laravel applications. |
+| 2026-12-27 01:51:28 | [hush-sms/sdk](https://www.nuget.org/packages/hush-sms%2Fsdk) | v0.1.0 |  | Hush SMS API client for PHP |
+| 2026-12-27 01:56:36 | [dynamikasolucoesweb/laravel-utilitarios](https://www.nuget.org/packages/dynamikasolucoesweb%2Flaravel-utilitarios) | v1.0.0 | Dynamika Soluções Web | Utilitários brasileiros para sistemas Laravel: datas, limpeza de HTML, busca se… |
+| 2026-12-27 02:00:23 | [openmage/composer-config-reader](https://www.nuget.org/packages/openmage%2Fcomposer-config-reader) | v4.0.0 | Erin Millard | A light-weight component for reading Composer configuration files. |
 
 ## Data source
 

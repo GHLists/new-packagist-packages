@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-27T01:51:28Z,hush-sms/sdk,v0.1.0,,Hush SMS API client for PHP
+2026-12-27T01:56:36Z,dynamikasolucoesweb/laravel-utilitarios,v1.0.0,Dynamika Soluções Web,"Utilitários brasileiros para sistemas Laravel: datas, limpeza de HTML, busca sem acento, textos, municípios e feriados."
+2026-12-27T02:00:23Z,openmage/composer-config-reader,v4.0.0,Erin Millard,A light-weight component for reading Composer configuration files.
