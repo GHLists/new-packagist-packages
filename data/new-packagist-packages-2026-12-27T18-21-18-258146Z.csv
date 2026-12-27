@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-27T17:29:08Z,adems/dapur-panduan,1.0.0,Ade M Saragih,"Modul panduan untuk Dapur AdeMS: menampilkan folder berisi berkas Markdown sebagai halaman website (beranda, panduan, dokumentasi) dengan menu dan daftar isi"
+2026-12-27T17:35:11Z,skeeks/cms-site-blocks,1.0.1,Semenov Alexander,Live data in the text of site pages for SkeekS CMS: blocks <sx-block> with safe Liquid templates stored in the site database
+2026-12-27T18:05:21Z,ismailnakkar/laravel-sanctions,v1.0.0,Ismail Nakkar,"Tells whether a crypto wallet is on the US sanctions list (OFAC), from a copy in your database that updates itself."

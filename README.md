@@ -15,19 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 17:22 UTC
+## Latest list — 2026-12-27 18:21 UTC
 
-New packages created between 2026-12-27 16:22 UTC and 2026-12-27 17:22 UTC.
+New packages created between 2026-12-27 17:22 UTC and 2026-12-27 18:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-27T17-22-31-653658Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-27T18-21-18-258146Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-27 16:50:36 | [webmonks/filament-document-numbers](https://www.nuget.org/packages/webmonks%2Ffilament-document-numbers) | v1.0.0 | Darshan Baraiya | See and move forward the invoice and document number counters of your Laravel a… |
-| 2026-12-27 16:54:19 | [adachsoft/agent-knowledge-prompt-function](https://www.nuget.org/packages/adachsoft%2Fagent-knowledge-prompt-function) | v0.1.0 | Arkadiusz Adach | Prompt template function that inserts accepted knowledge base cards with a give… |
-| 2026-12-27 17:00:05 | [deliberatelygeneric/entityid](https://www.nuget.org/packages/deliberatelygeneric%2Fentityid) | v1.3.0 |  | Pragmatic, friendly and efficient unique identifiers: user_0JEZkG9znAe |
-| 2026-12-27 17:06:20 | [ampedradio/track-metadata](https://www.nuget.org/packages/ampedradio%2Ftrack-metadata) | v0.1.0 | Bill Condo | Builds clean track details, service links and artwork from audio files or text,… |
-| 2026-12-27 17:10:30 | [orbel/doctrine](https://www.nuget.org/packages/orbel%2Fdoctrine) | v1.0.0-rc.1 |  | Doctrine ORM in the database of an Orbel project: one connection, one transacti… |
+| 2026-12-27 17:29:08 | [adems/dapur-panduan](https://www.nuget.org/packages/adems%2Fdapur-panduan) | 1.0.0 | Ade M Saragih | Modul panduan untuk Dapur AdeMS: menampilkan folder berisi berkas Markdown seba… |
+| 2026-12-27 17:35:11 | [skeeks/cms-site-blocks](https://www.nuget.org/packages/skeeks%2Fcms-site-blocks) | 1.0.1 | Semenov Alexander | Live data in the text of site pages for SkeekS CMS: blocks <sx-block> with safe… |
+| 2026-12-27 18:05:21 | [ismailnakkar/laravel-sanctions](https://www.nuget.org/packages/ismailnakkar%2Flaravel-sanctions) | v1.0.0 | Ismail Nakkar | Tells whether a crypto wallet is on the US sanctions list (OFAC), from a copy i… |
 
 ## Data source
 
