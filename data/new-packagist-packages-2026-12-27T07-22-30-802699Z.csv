@@ -1,0 +1,54 @@
+created_at,package,version,author,description
+2026-12-27T06:33:56Z,ohdearapp/typo3-ohdear,1.0.0,Oh Dear,"Oh Dear for TYPO3: your Oh Dear checks in the TYPO3 backend, broken links fixed in the content elements that hold them, and a health endpoint for Oh Dear's Application Health."
+2026-12-27T06:36:48Z,hitechcloud/ai-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud AI Hub — AI Gateway
+2026-12-27T06:36:57Z,hitechcloud/ai-shield-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud AI Shield
+2026-12-27T06:37:06Z,hitechcloud/compute-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Compute
+2026-12-27T06:37:15Z,hitechcloud/datacenter-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Data Center
+2026-12-27T06:37:23Z,hitechcloud/domain-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Domains & DNS
+2026-12-27T06:37:32Z,hitechcloud/einvoice-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud eInvoice Connect
+2026-12-27T06:37:41Z,hitechcloud/ekyc-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud eKYC API
+2026-12-27T06:37:50Z,hitechcloud/gpu-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Cloud GPU
+2026-12-27T06:37:59Z,hitechcloud/hosting-email-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Hosting & Email
+2026-12-27T06:38:08Z,hitechcloud/id-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud ID (OAuth 2.0 / OpenID Connect)
+2026-12-27T06:38:17Z,hitechcloud/legaldocs-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Legal Docs
+2026-12-27T06:38:26Z,hitechcloud/licensing-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Licensing (ELMS)
+2026-12-27T06:38:35Z,hitechcloud/managed-dns-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Managed DNS
+2026-12-27T06:38:44Z,hitechcloud/managed-services-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Managed Services
+2026-12-27T06:38:53Z,hitechcloud/network-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Network
+2026-12-27T06:39:02Z,hitechcloud/payconnect-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Pay Connect
+2026-12-27T06:39:11Z,hitechcloud/pdp-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud PDP Suite — Consent API
+2026-12-27T06:39:21Z,hitechcloud/pki-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Private PKI — Public Repository
+2026-12-27T06:39:30Z,hitechcloud/rdap-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud RDAP
+2026-12-27T06:39:39Z,hitechcloud/registrar-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Registrar
+2026-12-27T06:39:49Z,hitechcloud/sender-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Sender
+2026-12-27T06:39:49Z,unirate/flarum-currency,v0.1.0,UniRate API,"Currency conversion BBCode for Flarum: [currency=EUR]100 USD[/currency] shows the amount with a live conversion, using cached exchange rates from UniRate API."
+2026-12-27T06:39:59Z,hitechcloud/software-licenses-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Software Licenses
+2026-12-27T06:40:08Z,hitechcloud/status-page-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Status Page
+2026-12-27T06:40:16Z,hitechcloud/storage-sdk,v0.1.0,HiTechCloud,Official PHP SDK for HiTechCloud Storage
+2026-12-27T06:43:29Z,coolapp/otp-php-sdk,v0.1.0,"CoolApp Co,.LTD.",Send and check OTPs through CoolApp Verify
+2026-12-27T06:43:34Z,hitechcloud/ai-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud AI Hub — AI Gateway SDK
+2026-12-27T06:43:44Z,hitechcloud/ai-shield-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud AI Shield SDK
+2026-12-27T06:43:53Z,hitechcloud/compute-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Compute SDK
+2026-12-27T06:44:02Z,hitechcloud/datacenter-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Data Center SDK
+2026-12-27T06:44:11Z,hitechcloud/domain-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Domains & DNS SDK
+2026-12-27T06:44:20Z,hitechcloud/einvoice-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud eInvoice Connect SDK
+2026-12-27T06:44:29Z,hitechcloud/ekyc-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud eKYC API SDK
+2026-12-27T06:44:38Z,hitechcloud/gpu-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Cloud GPU SDK
+2026-12-27T06:44:47Z,hitechcloud/hosting-email-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Hosting & Email SDK
+2026-12-27T06:44:56Z,hitechcloud/id-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud ID (OAuth 2.0 / OpenID Connect) SDK
+2026-12-27T06:45:04Z,hitechcloud/legaldocs-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Legal Docs SDK
+2026-12-27T06:45:15Z,hitechcloud/licensing-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Licensing (ELMS) SDK
+2026-12-27T06:45:24Z,hitechcloud/managed-dns-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Managed DNS SDK
+2026-12-27T06:45:34Z,hitechcloud/managed-services-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Managed Services SDK
+2026-12-27T06:45:44Z,hitechcloud/network-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Network SDK
+2026-12-27T06:45:53Z,hitechcloud/payconnect-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Pay Connect SDK
+2026-12-27T06:46:03Z,hitechcloud/pdp-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud PDP Suite — Consent API SDK
+2026-12-27T06:46:12Z,hitechcloud/pki-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Private PKI — Public Repository SDK
+2026-12-27T06:46:21Z,hitechcloud/rdap-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud RDAP SDK
+2026-12-27T06:46:30Z,hitechcloud/registrar-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Registrar SDK
+2026-12-27T06:46:40Z,hitechcloud/sender-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Sender SDK
+2026-12-27T06:46:50Z,hitechcloud/software-licenses-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Software Licenses SDK
+2026-12-27T06:46:59Z,hitechcloud/status-page-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Status Page SDK
+2026-12-27T06:47:09Z,hitechcloud/storage-laravel,v0.1.1,HiTechCloud,Laravel integration for the HiTechCloud Storage SDK
+2026-12-27T06:47:51Z,meetadmiral/statamic-google-ads-conversions,1.0.0,MeetAdmiral,"Tells Google Ads when a Statamic form is sent, a phone number or WhatsApp link is tapped, or a thank you page is reached."
+2026-12-27T07:14:10Z,suprsonic/suprsonic,v0.1.0,Suprsonic,"Zero-dependency PHP 8.1+ and Laravel SDK for Suprsonic: Google search, JS web scraping to Markdown, website screenshots, email verification, B2B company enrichment, tech stack intel, audio transcription, TTS, deep research, and cloud video downloads behind one API key."
