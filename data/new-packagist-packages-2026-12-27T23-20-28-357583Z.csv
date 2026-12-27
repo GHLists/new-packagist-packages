@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-27T23:13:14Z,silin/magento-impact-graph,v0.1.0,,"See what a Magento 2 / Mage-OS change affects: graphs of a change, a module or a whole project. CLI, HTML and MCP server for AI agents."
