@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 13:22 UTC
+## Latest list — 2026-12-27 14:21 UTC
 
-New packages created between 2026-12-27 12:19 UTC and 2026-12-27 13:22 UTC.
+New packages created between 2026-12-27 13:22 UTC and 2026-12-27 14:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-27T13-22-08-102936Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-27T14-21-53-879834Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-27 12:41:41 | [aodihis/craft-pipeline](https://www.nuget.org/packages/aodihis%2Fcraft-pipeline) | 1.0.0-beta.1 | aodihis | A lightweight workflow automation plugin for Craft CMS 6: a trigger, then an or… |
-| 2026-12-27 12:47:29 | [spirket/laravel-card-to-card](https://www.nuget.org/packages/spirket%2Flaravel-card-to-card) | v0.2.1 | Morteza Negahi | Card to card payments for Laravel that confirm themselves from the bank's depos… |
-| 2026-12-27 12:55:57 | [emargareten/nightwatch-database](https://www.nuget.org/packages/emargareten%2Fnightwatch-database) | v0.1.0 |  | Store Laravel Nightwatch data in your own database, without an agent process |
-| 2026-12-27 13:08:24 | [quansitech/qscmf-addon-guard](https://www.nuget.org/packages/quansitech%2Fqscmf-addon-guard) | v1.0.0 | tiderjian | Block qscmf addon controller execution for uninstalled or disabled addons |
-| 2026-12-27 13:11:08 | [wpdew/json-builder-class](https://www.nuget.org/packages/wpdew%2Fjson-builder-class) | 1.0.0 |  | JSON landing constructor with admin auth, template save and FTP upload |
+| 2026-12-27 13:23:30 | [dpi/clearurls-php](https://www.nuget.org/packages/dpi%2Fclearurls-php) | v20261227.1 |  | High-performance PHP library for removing tracking parameters from URLs using C… |
+| 2026-12-27 13:25:59 | [karabella/laravel-sms4b](https://www.nuget.org/packages/karabella%2Flaravel-sms4b) | v1.0.0 | Karabella | SMS4B client for Laravel: SMS sending and phone verification by incoming call (… |
+| 2026-12-27 13:53:44 | [dorothycpetersh194/wallet-diag](https://www.nuget.org/packages/dorothycpetersh194%2Fwallet-diag) | v1.0.0 | dorothycpetersh194 | Plain-language explanations and fix recipes for common wallet-state errors: non… |
+| 2026-12-27 14:06:39 | [ptkrisnaanggara/nirabal](https://www.nuget.org/packages/ptkrisnaanggara%2Fnirabal) | v0.2.0 |  | Skor data pendaftaran yang tampak dummy atau spam |
 
 ## Data source
 

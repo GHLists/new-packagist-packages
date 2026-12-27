@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-27T13:23:30Z,dpi/clearurls-php,v20261227.1,,High-performance PHP library for removing tracking parameters from URLs using ClearURLs ruleset
+2026-12-27T13:25:59Z,karabella/laravel-sms4b,v1.0.0,Karabella,SMS4B client for Laravel: SMS sending and phone verification by incoming call (WaitCall)
+2026-12-27T13:53:44Z,dorothycpetersh194/wallet-diag,v1.0.0,dorothycpetersh194,"Plain-language explanations and fix recipes for common wallet-state errors: nonce too high, balance stuck at zero, sync frozen, 0x80070005."
+2026-12-27T14:06:39Z,ptkrisnaanggara/nirabal,v0.2.0,,Skor data pendaftaran yang tampak dummy atau spam
