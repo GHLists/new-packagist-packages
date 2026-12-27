@@ -1,0 +1,13 @@
+created_at,package,version,author,description
+2026-12-27T21:35:23Z,hudhaifas/silverstripe-mcp,6.1,Hudhaifa Shatnawi,"An MCP server for SilverStripe: expose your site's tools to ChatGPT, Claude and other assistants."
+2026-12-27T21:44:05Z,druidvav/auth-bundle,v0.1.0,,Shared Symfony account authentication and transactional email
+2026-12-27T21:53:29Z,vardumper/ibexa-migration-bundle,4.0.0,Douglas Hammond; Gaetano Giunta; Peter Halasz; Marc Teinturier; Erik Pöhler,"Migration bundle for Ibexa 6 (renamed Cohesivo), intended for the open-source edition, which does not ship an ibexa/migration bundle"
+2026-12-27T22:03:47Z,websyspro/phptypes,v1.0.0,websyspro,"PHP with TypeScript-style types, compiled to plain PHP. Typed variables, typed arrays and short arrow functions, checked before your code runs."
+2026-12-27T22:04:06Z,birchseek/contao-birchseek,1.0.0,BirchSeek,"Saves articles from BirchSeek as Contao news, with images, SEO fields and structured data. Needs a paid BirchSeek plan."
+2026-12-27T22:04:36Z,birchseek/kirby-birchseek,1.0.0,BirchSeek,"Saves articles from BirchSeek as Kirby pages, with images, tags, SEO fields and structured data. Needs a paid BirchSeek plan."
+2026-12-27T22:08:03Z,tryhackx/flarum-topic-rating,v2.7.5,TryHackX,"Star ratings for Flarum topics: half stars, a window with the spread of ratings, short opinions, rules for tags and groups, and a review mode for authors."
+2026-12-27T22:08:05Z,tryhackx/flarum-advanced-pages,2.8.2,TryHackX,"Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a tree, with one editor in the panel and on the forum."
+2026-12-27T22:08:08Z,tryhackx/flarum-homepage-blocks,2.15.4,TryHackX,"Tracker addresses and statistics above the topic list, and a filter bar that finds releases by quality, size, year, language and rating."
+2026-12-27T22:12:50Z,acencyril/rewind-bundle,v0.1.0,Cyril Delage,"An undo button for AI agents in Symfony: records what each tool call changed in the database, and puts it back on demand, without overwriting anyone's later work."
+2026-12-27T22:14:18Z,cluys/ivy-dav,v0.0.1-alpha,Joep Dooper,Card- and CalDAV plugin for ivy CMS
+2026-12-27T22:21:21Z,eber110/social-kit,v0.1.0,Eber Sánchez Cornejo,"Librería PHP 8.1+ agnóstica de framework y compatible con estándares PSR para integrar feeds, perfiles, oEmbed, OAuth 2.0, publicación y planificación en redes sociales."
