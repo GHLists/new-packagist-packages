@@ -15,25 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 16:22 UTC
+## Latest list — 2026-12-27 17:22 UTC
 
-New packages created between 2026-12-27 15:20 UTC and 2026-12-27 16:22 UTC.
+New packages created between 2026-12-27 16:22 UTC and 2026-12-27 17:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-27T16-22-35-517971Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-27T17-22-31-653658Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-27 15:30:32 | [adachsoft/document-extraction](https://www.nuget.org/packages/adachsoft%2Fdocument-extraction) | v0.1.0 | Arkadiusz Adach | Reads document pages with an AI model into data defined by a JSON Schema and re… |
-| 2026-12-27 15:36:58 | [snapapp/filament-image-annotation](https://www.nuget.org/packages/snapapp%2Ffilament-image-annotation) | v1.0.0 | SnapApp | Image annotation field for Filament: people draw arrows, boxes, text and number… |
-| 2026-12-27 15:37:00 | [tryhackx/flarum-cover-studio](https://www.nuget.org/packages/tryhackx%2Fflarum-cover-studio) | v2.4.3 | TryHackX | Profile covers with a position and zoom that anyone can set, kept in the FoF Up… |
-| 2026-12-27 15:37:07 | [tryhackx/flarum-homepage-blocks](https://www.nuget.org/packages/tryhackx%2Fflarum-homepage-blocks) | 2.15.2 | TryHackX | Tracker addresses and statistics above the topic list, and a filter bar that fi… |
-| 2026-12-27 15:37:12 | [tryhackx/flarum-topic-rating](https://www.nuget.org/packages/tryhackx%2Fflarum-topic-rating) | v2.7.3 | TryHackX | Star ratings for Flarum topics: half stars, a window with the spread of ratings… |
-| 2026-12-27 15:39:30 | [validemail/client](https://www.nuget.org/packages/validemail%2Fclient) | v0.1.0 | ValidEmail | Official PHP client for the ValidEmail email verification API |
-| 2026-12-27 15:57:40 | [meetadmiral/kirby-google-ads-conversions](https://www.nuget.org/packages/meetadmiral%2Fkirby-google-ads-conversions) | 1.0.0 | MeetAdmiral | Remembers which Google ad brought a form lead, and gives Google Ads a file of t… |
-| 2026-12-27 16:02:24 | [adachsoft/project-validator-architecture](https://www.nuget.org/packages/adachsoft%2Fproject-validator-architecture) | v0.1.0 | Arkadiusz Adach | Project validator that checks the architecture of PHP libraries: directory layo… |
-| 2026-12-27 16:02:32 | [tryhackx/flarum-advanced-pages](https://www.nuget.org/packages/tryhackx%2Fflarum-advanced-pages) | 2.8.0 | TryHackX | Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a… |
-| 2026-12-27 16:09:16 | [genie/laravel-ui](https://www.nuget.org/packages/genie%2Flaravel-ui) | v1.0.0 |  | Reusable Blade UI components and frontend assets for Laravel applications. |
-| 2026-12-27 16:11:39 | [skriptdigital/module-mailskript](https://www.nuget.org/packages/skriptdigital%2Fmodule-mailskript) | v1.0.0 |  | MailSkript: REST endpoint that writes newsletter opt-outs (unsubscribe link, bo… |
+| 2026-12-27 16:50:36 | [webmonks/filament-document-numbers](https://www.nuget.org/packages/webmonks%2Ffilament-document-numbers) | v1.0.0 | Darshan Baraiya | See and move forward the invoice and document number counters of your Laravel a… |
+| 2026-12-27 16:54:19 | [adachsoft/agent-knowledge-prompt-function](https://www.nuget.org/packages/adachsoft%2Fagent-knowledge-prompt-function) | v0.1.0 | Arkadiusz Adach | Prompt template function that inserts accepted knowledge base cards with a give… |
+| 2026-12-27 17:00:05 | [deliberatelygeneric/entityid](https://www.nuget.org/packages/deliberatelygeneric%2Fentityid) | v1.3.0 |  | Pragmatic, friendly and efficient unique identifiers: user_0JEZkG9znAe |
+| 2026-12-27 17:06:20 | [ampedradio/track-metadata](https://www.nuget.org/packages/ampedradio%2Ftrack-metadata) | v0.1.0 | Bill Condo | Builds clean track details, service links and artwork from audio files or text,… |
+| 2026-12-27 17:10:30 | [orbel/doctrine](https://www.nuget.org/packages/orbel%2Fdoctrine) | v1.0.0-rc.1 |  | Doctrine ORM in the database of an Orbel project: one connection, one transacti… |
 
 ## Data source
 

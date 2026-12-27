@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-27T16:50:36Z,webmonks/filament-document-numbers,v1.0.0,Darshan Baraiya,See and move forward the invoice and document number counters of your Laravel app in a Filament panel.
+2026-12-27T16:54:19Z,adachsoft/agent-knowledge-prompt-function,v0.1.0,Arkadiusz Adach,Prompt template function that inserts accepted knowledge base cards with a given tag into an agent prompt
+2026-12-27T17:00:05Z,deliberatelygeneric/entityid,v1.3.0,,"Pragmatic, friendly and efficient unique identifiers: user_0JEZkG9znAe"
+2026-12-27T17:06:20Z,ampedradio/track-metadata,v0.1.0,Bill Condo,"Builds clean track details, service links and artwork from audio files or text, for radio, streaming and now playing displays."
+2026-12-27T17:10:30Z,orbel/doctrine,v1.0.0-rc.1,,"Doctrine ORM in the database of an Orbel project: one connection, one transaction."
