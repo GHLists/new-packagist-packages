@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 03:18 UTC
+## Latest list — 2026-12-27 04:19 UTC
 
-New packages created between 2026-12-27 02:20 UTC and 2026-12-27 03:18 UTC.
+New packages created between 2026-12-27 03:18 UTC and 2026-12-27 04:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-27T03-18-56-755645Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-27T04-19-48-593712Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-27 02:26:13 | [webmonks/laravel-activitylog](https://www.nuget.org/packages/webmonks%2Flaravel-activitylog) | v1.0.0 | Darshan Baraiya | Records who changed what in your Laravel models, with old and new values, reada… |
-| 2026-12-27 02:26:53 | [webmonks/laravel-encrypted-api-logs](https://www.nuget.org/packages/webmonks%2Flaravel-encrypted-api-logs) | v1.0.0 | Darshan Baraiya | Logs incoming and outgoing API calls in Laravel with encrypted bodies, masked s… |
+| 2026-12-27 03:33:53 | [ghostphp/aura](https://www.nuget.org/packages/ghostphp%2Faura) | v4.8.0 | Re:vue | The core of GhostPHP, a lightweight PHP framework. |
 
 ## Data source
 
