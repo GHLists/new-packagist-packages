@@ -15,18 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 09:18 UTC
+## Latest list — 2026-12-27 10:19 UTC
 
-New packages created between 2026-12-27 08:19 UTC and 2026-12-27 09:18 UTC.
+New packages created between 2026-12-27 09:18 UTC and 2026-12-27 10:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-27T09-18-57-947456Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-27T10-19-01-009002Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-27 08:25:45 | [astral-php/astral-mask](https://www.nuget.org/packages/astral-php%2Fastral-mask) | 0.1.0 |  | Clone local d'une base de projet Astral sans données personnelles reconnaissabl… |
-| 2026-12-27 08:57:00 | [gabrielcomputacao/course_list](https://www.nuget.org/packages/gabrielcomputacao%2Fcourse_list) | v1.1.0 | Gabriel Henrique |  |
-| 2026-12-27 09:01:14 | [webmonks/filament-encrypted-api-logs](https://www.nuget.org/packages/webmonks%2Ffilament-encrypted-api-logs) | v1.0.0 | Darshan Baraiya | Read the encrypted API logs of your Laravel app in a Filament panel: search, fi… |
-| 2026-12-27 09:01:20 | [webmonks/filament-india](https://www.nuget.org/packages/webmonks%2Ffilament-india) | v1.0.0 | Darshan Baraiya | Filament fields and columns for Indian business apps: GSTIN with checksum, stat… |
+| 2026-12-27 09:57:19 | [reicon/reicon-laravel](https://www.nuget.org/packages/reicon%2Freicon-laravel) | 1.0.0 | Dev Chauhan | Official Reicon Blade icon components for Laravel - 2,700+ handcrafted Outline… |
+| 2026-12-27 10:14:26 | [dynamikasolucoesweb/laravel-admin-base](https://www.nuget.org/packages/dynamikasolucoesweb%2Flaravel-admin-base) | v1.0.0 | Dynamika Soluções Web | Base do painel administrativo em AdminLTE para sistemas Laravel: listagens, lix… |
 
 ## Data source
 
