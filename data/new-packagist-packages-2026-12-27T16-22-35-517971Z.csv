@@ -1,0 +1,12 @@
+created_at,package,version,author,description
+2026-12-27T15:30:32Z,adachsoft/document-extraction,v0.1.0,Arkadiusz Adach,Reads document pages with an AI model into data defined by a JSON Schema and reports findings for human review.
+2026-12-27T15:36:58Z,snapapp/filament-image-annotation,v1.0.0,SnapApp,"Image annotation field for Filament: people draw arrows, boxes, text and numbered steps on a photo or screenshot, crop it and cover what is private, before or after the upload. Filament 3, 4 and 5."
+2026-12-27T15:37:00Z,tryhackx/flarum-cover-studio,v2.4.3,TryHackX,"Profile covers with a position and zoom that anyone can set, kept in the FoF Upload media manager. Optionally the same for avatars."
+2026-12-27T15:37:07Z,tryhackx/flarum-homepage-blocks,2.15.2,TryHackX,"Tracker addresses and statistics above the topic list, and a filter bar that finds releases by quality, size, year, language and rating."
+2026-12-27T15:37:12Z,tryhackx/flarum-topic-rating,v2.7.3,TryHackX,"Star ratings for Flarum topics: half stars, a window with the spread of ratings, short opinions, rules for tags and groups, and a review mode for authors."
+2026-12-27T15:39:30Z,validemail/client,v0.1.0,ValidEmail,Official PHP client for the ValidEmail email verification API
+2026-12-27T15:57:40Z,meetadmiral/kirby-google-ads-conversions,1.0.0,MeetAdmiral,"Remembers which Google ad brought a form lead, and gives Google Ads a file of the leads who became customers."
+2026-12-27T16:02:24Z,adachsoft/project-validator-architecture,v0.1.0,Arkadiusz Adach,"Project validator that checks the architecture of PHP libraries: directory layout, public and internal boundaries, and dependencies"
+2026-12-27T16:02:32Z,tryhackx/flarum-advanced-pages,2.8.0,TryHackX,"Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a tree, with one editor in the panel and on the forum."
+2026-12-27T16:09:16Z,genie/laravel-ui,v1.0.0,,Reusable Blade UI components and frontend assets for Laravel applications.
+2026-12-27T16:11:39Z,skriptdigital/module-mailskript,v1.0.0,,"MailSkript: REST endpoint that writes newsletter opt-outs (unsubscribe link, bounce, spam complaint) back into Magento"
