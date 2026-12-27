@@ -15,20 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 08:19 UTC
+## Latest list — 2026-12-27 09:18 UTC
 
-New packages created between 2026-12-27 07:22 UTC and 2026-12-27 08:19 UTC.
+New packages created between 2026-12-27 08:19 UTC and 2026-12-27 09:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-27T08-19-18-398536Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-27T09-18-57-947456Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-27 07:27:55 | [atelier/avatar](https://www.nuget.org/packages/atelier%2Favatar) | v0.7.0 | Simon André | Generate deterministic SVG avatars in PHP from names, email addresses or accoun… |
-| 2026-12-27 07:29:40 | [hitechcloud/paymenter-core](https://www.nuget.org/packages/hitechcloud%2Fpaymenter-core) | v0.1.1 |  | Shared Paymenter integration for HiTechCloud reseller extensions: server-extens… |
-| 2026-12-27 07:43:13 | [kiajahan/product-price-reader](https://www.nuget.org/packages/kiajahan%2Fproduct-price-reader) | v0.1.0 | Kiamars Jahangiry | Read the price, currency and stock status from the HTML of a product page. No d… |
-| 2026-12-27 07:43:31 | [hitechcloud/blesta-core](https://www.nuget.org/packages/hitechcloud%2Fblesta-core) | v0.1.1 |  | Shared Blesta integration for HiTechCloud reseller modules: service module and… |
-| 2026-12-27 07:50:40 | [hitechcloud/clientexec-core](https://www.nuget.org/packages/hitechcloud%2Fclientexec-core) | v0.1.1 |  | Shared ClientExec integration for HiTechCloud reseller plugins: server and regi… |
-| 2026-12-27 07:51:17 | [hitechcloud/sdk](https://www.nuget.org/packages/hitechcloud%2Fsdk) | v2.1.0 | HiTechCloud | Official PHP SDK for the HiTechCloud User API |
+| 2026-12-27 08:25:45 | [astral-php/astral-mask](https://www.nuget.org/packages/astral-php%2Fastral-mask) | 0.1.0 |  | Clone local d'une base de projet Astral sans données personnelles reconnaissabl… |
+| 2026-12-27 08:57:00 | [gabrielcomputacao/course_list](https://www.nuget.org/packages/gabrielcomputacao%2Fcourse_list) | v1.1.0 | Gabriel Henrique |  |
+| 2026-12-27 09:01:14 | [webmonks/filament-encrypted-api-logs](https://www.nuget.org/packages/webmonks%2Ffilament-encrypted-api-logs) | v1.0.0 | Darshan Baraiya | Read the encrypted API logs of your Laravel app in a Filament panel: search, fi… |
+| 2026-12-27 09:01:20 | [webmonks/filament-india](https://www.nuget.org/packages/webmonks%2Ffilament-india) | v1.0.0 | Darshan Baraiya | Filament fields and columns for Indian business apps: GSTIN with checksum, stat… |
 
 ## Data source
 

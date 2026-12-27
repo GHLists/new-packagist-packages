@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-27T08:25:45Z,astral-php/astral-mask,0.1.0,,Clone local d'une base de projet Astral sans données personnelles reconnaissables (usage interne)
+2026-12-27T08:57:00Z,gabrielcomputacao/course_list,v1.1.0,Gabriel Henrique,
+2026-12-27T09:01:14Z,webmonks/filament-encrypted-api-logs,v1.0.0,Darshan Baraiya,"Read the encrypted API logs of your Laravel app in a Filament panel: search, filter and open each call, for approved users only."
+2026-12-27T09:01:20Z,webmonks/filament-india,v1.0.0,Darshan Baraiya,"Filament fields and columns for Indian business apps: GSTIN with checksum, state list, and rupees with lakh and crore grouping."
