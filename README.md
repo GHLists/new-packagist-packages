@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 18:21 UTC
+## Latest list — 2026-12-27 19:20 UTC
 
-New packages created between 2026-12-27 17:22 UTC and 2026-12-27 18:21 UTC.
+New packages created between 2026-12-27 18:21 UTC and 2026-12-27 19:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-27T18-21-18-258146Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-27T19-20-37-742876Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-27 17:29:08 | [adems/dapur-panduan](https://www.nuget.org/packages/adems%2Fdapur-panduan) | 1.0.0 | Ade M Saragih | Modul panduan untuk Dapur AdeMS: menampilkan folder berisi berkas Markdown seba… |
-| 2026-12-27 17:35:11 | [skeeks/cms-site-blocks](https://www.nuget.org/packages/skeeks%2Fcms-site-blocks) | 1.0.1 | Semenov Alexander | Live data in the text of site pages for SkeekS CMS: blocks <sx-block> with safe… |
-| 2026-12-27 18:05:21 | [ismailnakkar/laravel-sanctions](https://www.nuget.org/packages/ismailnakkar%2Flaravel-sanctions) | v1.0.0 | Ismail Nakkar | Tells whether a crypto wallet is on the US sanctions list (OFAC), from a copy i… |
+| 2026-12-27 18:40:46 | [midnite81/anglian-water](https://www.nuget.org/packages/midnite81%2Fanglian-water) | v1.0.0 | Simon Rogers | Unofficial Anglian Water MyAccount client for PHP and Laravel, with hourly smar… |
+| 2026-12-27 18:59:55 | [zaber-dev/phpllm](https://www.nuget.org/packages/zaber-dev%2Fphpllm) | v0.6.0 | Mahedi Zaman Zaber | Run open AI models inside PHP: chat, streaming, tools, structured output and em… |
 
 ## Data source
 

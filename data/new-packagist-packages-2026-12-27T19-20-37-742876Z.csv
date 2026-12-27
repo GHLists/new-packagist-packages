@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-27T18:40:46Z,midnite81/anglian-water,v1.0.0,Simon Rogers,"Unofficial Anglian Water MyAccount client for PHP and Laravel, with hourly smart meter readings and usage costs."
+2026-12-27T18:59:55Z,zaber-dev/phpllm,v0.6.0,Mahedi Zaman Zaber,"Run open AI models inside PHP: chat, streaming, tools, structured output and embeddings, with an Ollama and OpenAI compatible API. No Python, no Docker, no API keys."
