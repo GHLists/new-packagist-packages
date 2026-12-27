@@ -15,16 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 10:19 UTC
+## Latest list — 2026-12-27 11:19 UTC
 
-New packages created between 2026-12-27 09:18 UTC and 2026-12-27 10:19 UTC.
+New packages created between 2026-12-27 10:19 UTC and 2026-12-27 11:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-27T10-19-01-009002Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-27T11-19-28-668247Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-27 09:57:19 | [reicon/reicon-laravel](https://www.nuget.org/packages/reicon%2Freicon-laravel) | 1.0.0 | Dev Chauhan | Official Reicon Blade icon components for Laravel - 2,700+ handcrafted Outline… |
-| 2026-12-27 10:14:26 | [dynamikasolucoesweb/laravel-admin-base](https://www.nuget.org/packages/dynamikasolucoesweb%2Flaravel-admin-base) | v1.0.0 | Dynamika Soluções Web | Base do painel administrativo em AdminLTE para sistemas Laravel: listagens, lix… |
+| 2026-12-27 10:21:09 | [thamey/cakephp-jmap](https://www.nuget.org/packages/thamey%2Fcakephp-jmap) | v0.1.0-beta |  | JMAP email transport implementation for CakePHP 5 |
+| 2026-12-27 10:57:25 | [spirket/laravel-card-to-card](https://www.nuget.org/packages/spirket%2Flaravel-card-to-card) | v0.1.0 | Morteza Negahi | Card to card payments for Laravel that confirm themselves from the bank's depos… |
+| 2026-12-27 10:59:58 | [skrynya/laravel-system-info](https://www.nuget.org/packages/skrynya%2Flaravel-system-info) | 2026.12.1 | Serhii Nekhaienko | Typed, read-only system diagnostics and extensible health probes for Laravel. |
 
 ## Data source
 
