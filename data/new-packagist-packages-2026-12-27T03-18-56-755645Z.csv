@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-27T02:26:13Z,webmonks/laravel-activitylog,v1.0.0,Darshan Baraiya,"Records who changed what in your Laravel models, with old and new values, readable names for foreign keys and changes to related records."
+2026-12-27T02:26:53Z,webmonks/laravel-encrypted-api-logs,v1.0.0,Darshan Baraiya,"Logs incoming and outgoing API calls in Laravel with encrypted bodies, masked secrets, a viewer for approved users and automatic clean-up."
