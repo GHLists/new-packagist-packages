@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-27T14:34:02Z,dpi/graph-core,0.1.0,,"Nodes, edges, paths, as a directed property graph."
+2026-12-27T14:34:02Z,dpi/graph-drupal,0.1.0,,"Drupal, including entities, as a graph for dpi/graph-core."
+2026-12-27T14:50:40Z,tales-from-a-dev/shadcn-bundle,v0.1.0,Romain Monteil,A Symfony form theme for shadcn/ui
+2026-12-27T15:06:29Z,martinpavlinovnikolov/laravel-access,v0.1.0,Martin Nikolov,"Standalone roles, permissions, and actions for Laravel with optional teams and a JSON management API."
+2026-12-27T15:12:36Z,controleonline/sped-gnre,v0.0.1,Matheus Marabesi; Leandro Pereira,API para a emissão de guias GNRE para a SEFAZ

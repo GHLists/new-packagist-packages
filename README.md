@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 14:21 UTC
+## Latest list — 2026-12-27 15:20 UTC
 
-New packages created between 2026-12-27 13:22 UTC and 2026-12-27 14:21 UTC.
+New packages created between 2026-12-27 14:21 UTC and 2026-12-27 15:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-27T14-21-53-879834Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-27T15-20-36-027647Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-27 13:23:30 | [dpi/clearurls-php](https://www.nuget.org/packages/dpi%2Fclearurls-php) | v20261227.1 |  | High-performance PHP library for removing tracking parameters from URLs using C… |
-| 2026-12-27 13:25:59 | [karabella/laravel-sms4b](https://www.nuget.org/packages/karabella%2Flaravel-sms4b) | v1.0.0 | Karabella | SMS4B client for Laravel: SMS sending and phone verification by incoming call (… |
-| 2026-12-27 13:53:44 | [dorothycpetersh194/wallet-diag](https://www.nuget.org/packages/dorothycpetersh194%2Fwallet-diag) | v1.0.0 | dorothycpetersh194 | Plain-language explanations and fix recipes for common wallet-state errors: non… |
-| 2026-12-27 14:06:39 | [ptkrisnaanggara/nirabal](https://www.nuget.org/packages/ptkrisnaanggara%2Fnirabal) | v0.2.0 |  | Skor data pendaftaran yang tampak dummy atau spam |
+| 2026-12-27 14:34:02 | [dpi/graph-core](https://www.nuget.org/packages/dpi%2Fgraph-core) | 0.1.0 |  | Nodes, edges, paths, as a directed property graph. |
+| 2026-12-27 14:34:02 | [dpi/graph-drupal](https://www.nuget.org/packages/dpi%2Fgraph-drupal) | 0.1.0 |  | Drupal, including entities, as a graph for dpi/graph-core. |
+| 2026-12-27 14:50:40 | [tales-from-a-dev/shadcn-bundle](https://www.nuget.org/packages/tales-from-a-dev%2Fshadcn-bundle) | v0.1.0 | Romain Monteil | A Symfony form theme for shadcn/ui |
+| 2026-12-27 15:06:29 | [martinpavlinovnikolov/laravel-access](https://www.nuget.org/packages/martinpavlinovnikolov%2Flaravel-access) | v0.1.0 | Martin Nikolov | Standalone roles, permissions, and actions for Laravel with optional teams and… |
+| 2026-12-27 15:12:36 | [controleonline/sped-gnre](https://www.nuget.org/packages/controleonline%2Fsped-gnre) | v0.0.1 | Matheus Marabesi; Leandro Per… | API para a emissão de guias GNRE para a SEFAZ |
 
 ## Data source
 
