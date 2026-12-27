@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-27T07:27:55Z,atelier/avatar,v0.7.0,Simon André,"Generate deterministic SVG avatars in PHP from names, email addresses or account IDs"
+2026-12-27T07:29:40Z,hitechcloud/paymenter-core,v0.1.1,,"Shared Paymenter integration for HiTechCloud reseller extensions: server-extension base class, renewal listener, product import command, extension builder"
+2026-12-27T07:43:13Z,kiajahan/product-price-reader,v0.1.0,Kiamars Jahangiry,"Read the price, currency and stock status from the HTML of a product page. No dependencies, no downloading. Knows Persian digits, toman and rial."
+2026-12-27T07:43:31Z,hitechcloud/blesta-core,v0.1.1,,"Shared Blesta integration for HiTechCloud reseller modules: service module and registrar base classes, package import, module generator"
+2026-12-27T07:50:40Z,hitechcloud/clientexec-core,v0.1.1,,"Shared ClientExec integration for HiTechCloud reseller plugins: server and registrar plugin base classes, plugin generator"
+2026-12-27T07:51:17Z,hitechcloud/sdk,v2.1.0,HiTechCloud,Official PHP SDK for the HiTechCloud User API
