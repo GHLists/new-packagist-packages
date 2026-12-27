@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-27T19:30:32Z,birchseek/craft-birchseek,1.0.0,BirchSeek,"Receives articles from BirchSeek and saves them as entries, with images, SEO fields and structured data."
+2026-12-27T19:32:45Z,ssaezba/app-template-cli,0.1.0,Sergio Sáez,Base template of a command line application built with ssaezba/app-support
+2026-12-27T19:32:45Z,ssaezba/app-template-model,0.1.0,Sergio Sáez,"Template of a command line application with a data model, built with ssaezba/app-support and ssaezba/datamodel-core"
+2026-12-27T19:33:17Z,genie/units,v1.0.0,,PHP customizable unit converter
+2026-12-27T19:47:34Z,dariodelogu/monti-package-mcp,1.0.0,,MCP server with OAuth login
+2026-12-27T19:47:35Z,dariodelogu/monti-package-mcp-monti-connector,1.0.0,,A module that turns a monti project into an MCP server with OAuth login
+2026-12-27T19:51:49Z,abdulmoueed6alvi/devalue,v0.1.0,Abdul Moueed Alvi,"devalue for PHP: read and write the data format SvelteKit uses (dates, Map, Set, bigint, undefined, NaN, typed arrays, repeated and circular references), byte for byte the same as devalue 6."
+2026-12-27T20:04:39Z,gouveatech/framework,v0.1.0,Angelo Gouvea,"Curated, modular application bootstrap for the GouveaTech PHP Framework."
+2026-12-27T20:07:13Z,qiick/laravel-ai-conversations,v1.0.0-rc.1,Qiick,Organisation-scoped conversation memory and privacy lifecycle for the Laravel AI SDK.
+2026-12-27T20:18:43Z,tryhackx/flarum-cover-studio,v2.4.4,TryHackX,"Profile covers with a position and zoom that anyone can set, kept in the FoF Upload media manager. Optionally the same for avatars."
