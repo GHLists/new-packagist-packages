@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 12:19 UTC
+## Latest list — 2026-12-27 13:22 UTC
 
-New packages created between 2026-12-27 11:19 UTC and 2026-12-27 12:19 UTC.
+New packages created between 2026-12-27 12:19 UTC and 2026-12-27 13:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-27T12-19-45-520876Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-27T13-22-08-102936Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-27 11:20:08 | [thamey/cakephp-openid](https://www.nuget.org/packages/thamey%2Fcakephp-openid) | v0.1.0-beta |  | OpenID Connect authenticator plugin for CakePHP 5 authentication framework |
-| 2026-12-27 11:32:22 | [ptkrisnaanggara/nirnama](https://www.nuget.org/packages/ptkrisnaanggara%2Fnirnama) | v0.1.0 |  | Detect and mask Indonesian personal identifiers (NIK, NPWP, NITKU, mobile numbe… |
-| 2026-12-27 11:45:43 | [adachsoft/text-to-audio-tool](https://www.nuget.org/packages/adachsoft%2Ftext-to-audio-tool) | v0.1.0 | Arkadiusz Adach | AI agent tool (adachsoft/ai-tool-call SPI adapter) that turns text or a text fi… |
-| 2026-12-27 12:01:57 | [mailzeno/mailzeno](https://www.nuget.org/packages/mailzeno%2Fmailzeno) | v0.1.0 |  | Official PHP SDK for the MailZeno email API |
+| 2026-12-27 12:41:41 | [aodihis/craft-pipeline](https://www.nuget.org/packages/aodihis%2Fcraft-pipeline) | 1.0.0-beta.1 | aodihis | A lightweight workflow automation plugin for Craft CMS 6: a trigger, then an or… |
+| 2026-12-27 12:47:29 | [spirket/laravel-card-to-card](https://www.nuget.org/packages/spirket%2Flaravel-card-to-card) | v0.2.1 | Morteza Negahi | Card to card payments for Laravel that confirm themselves from the bank's depos… |
+| 2026-12-27 12:55:57 | [emargareten/nightwatch-database](https://www.nuget.org/packages/emargareten%2Fnightwatch-database) | v0.1.0 |  | Store Laravel Nightwatch data in your own database, without an agent process |
+| 2026-12-27 13:08:24 | [quansitech/qscmf-addon-guard](https://www.nuget.org/packages/quansitech%2Fqscmf-addon-guard) | v1.0.0 | tiderjian | Block qscmf addon controller execution for uninstalled or disabled addons |
+| 2026-12-27 13:11:08 | [wpdew/json-builder-class](https://www.nuget.org/packages/wpdew%2Fjson-builder-class) | 1.0.0 |  | JSON landing constructor with admin auth, template save and FTP upload |
 
 ## Data source
 
