@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-27T11:20:08Z,thamey/cakephp-openid,v0.1.0-beta,,OpenID Connect authenticator plugin for CakePHP 5 authentication framework
+2026-12-27T11:32:22Z,ptkrisnaanggara/nirnama,v0.1.0,,"Detect and mask Indonesian personal identifiers (NIK, NPWP, NITKU, mobile numbers)."
+2026-12-27T11:45:43Z,adachsoft/text-to-audio-tool,v0.1.0,Arkadiusz Adach,AI agent tool (adachsoft/ai-tool-call SPI adapter) that turns text or a text file into an audio file through any text-to-audio-contract provider.
+2026-12-27T12:01:57Z,mailzeno/mailzeno,v0.1.0,,Official PHP SDK for the MailZeno email API
