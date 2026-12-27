@@ -15,15 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 04:19 UTC
+## Latest list — 2026-12-27 05:21 UTC
 
-New packages created between 2026-12-27 03:18 UTC and 2026-12-27 04:19 UTC.
+New packages created between 2026-12-27 04:19 UTC and 2026-12-27 05:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-27T04-19-48-593712Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-27T05-21-37-060858Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-27 03:33:53 | [ghostphp/aura](https://www.nuget.org/packages/ghostphp%2Faura) | v4.8.0 | Re:vue | The core of GhostPHP, a lightweight PHP framework. |
+| 2026-12-27 04:30:16 | [webmonks/laravel-log-viewer](https://www.nuget.org/packages/webmonks%2Flaravel-log-viewer) | v1.0.0 | Darshan Baraiya | Provides a Log Viewer for Laravel |
+| 2026-12-27 04:45:42 | [masterfermin02/php-data-grid](https://www.nuget.org/packages/masterfermin02%2Fphp-data-grid) | v0.1.0 | Fermin Perdomo | A modern, secure CRUD data grid for PHP: search, sort, paginate, edit and expor… |
 
 ## Data source
 
