@@ -15,25 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 19:22 UTC
+## Latest list — 2026-12-28 20:21 UTC
 
-New packages created between 2026-12-28 18:19 UTC and 2026-12-28 19:22 UTC.
+New packages created between 2026-12-28 19:22 UTC and 2026-12-28 20:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T19-22-45-197286Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T20-21-32-444718Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 18:19:18 | [voidhash/voidhash-php](https://www.nuget.org/packages/voidhash%2Fvoidhash-php) | v0.6.0 |  | Official PHP SDK for the Voidhash API. |
-| 2026-12-28 18:45:51 | [rewuu/contao-feedback-form](https://www.nuget.org/packages/rewuu%2Fcontao-feedback-form) | v1.0.0 | Rewuu | Rewuu Feedback Forms — Contao 5 content element that renders a link to a feedba… |
-| 2026-12-28 18:50:51 | [stinger-soft/twig-extensions](https://www.nuget.org/packages/stinger-soft%2Ftwig-extensions) | 1.0.0 | Florian Meyer | Common filters, functions and test to enhance Twig |
-| 2026-12-28 18:53:36 | [stinger-soft/twig-extensions-bundle](https://www.nuget.org/packages/stinger-soft%2Ftwig-extensions-bundle) | 1.0.0 | Florian Meyer | Symfony Bundle to include the StingerSoft Twig Extensions |
-| 2026-12-28 19:03:04 | [bulkseedsint/seedpacket-calc](https://www.nuget.org/packages/bulkseedsint%2Fseedpacket-calc) | v0.1.0 | BulkSeedsInternational | Seed packet fill and trade unit calculator for home-garden seed repacking, reta… |
-| 2026-12-28 19:20:16 | [shiplico/shiplico-sdk-php](https://www.nuget.org/packages/shiplico%2Fshiplico-sdk-php) | v0.1.0 | Shiplico | PHP library for the Shiplico API |
-| 2026-12-28 19:20:36 | [crosswind/wordpress](https://www.nuget.org/packages/crosswind%2Fwordpress) | v0.1.0 |  | WordPress adapter for Crosswind content-compiled CSS. Raw parse_blocks() is the… |
-| 2026-12-28 19:21:13 | [shiplico/shiplico-symfony](https://www.nuget.org/packages/shiplico%2Fshiplico-symfony) | v0.1.0 | Shiplico | Symfony bundle for the Shiplico API and its webhooks |
-| 2026-12-28 19:21:20 | [shiplico/shiplico-laravel](https://www.nuget.org/packages/shiplico%2Fshiplico-laravel) | v0.1.0 | Shiplico | Laravel package for the Shiplico API and its webhooks |
-| 2026-12-28 19:22:00 | [shiplico/shiplico-magento](https://www.nuget.org/packages/shiplico%2Fshiplico-magento) | v0.1.0 |  | Magento 2 module that shows the carriers of Shiplico at the checkout, sends the… |
-| 2026-12-28 19:22:27 | [shiplico/shiplico-sylius](https://www.nuget.org/packages/shiplico%2Fshiplico-sylius) | v0.1.0 |  | Sylius plugin that shows the carriers of Shiplico at the checkout, sends the or… |
+| 2026-12-28 19:23:00 | [shiplico/shiplico-shopware](https://www.nuget.org/packages/shiplico%2Fshiplico-shopware) | 0.1.0 | Shiplico | Shopware plugin that shows the carriers of Shiplico at the checkout, sends the… |
+| 2026-12-28 19:24:27 | [runguard/sdk](https://www.nuget.org/packages/runguard%2Fsdk) | v1.0.0 | Robion Systems BV | Send the errors of your PHP app to RunGuard, where your own AI can read and fix… |
+| 2026-12-28 19:29:42 | [tryhackx/flarum-topic-rating](https://www.nuget.org/packages/tryhackx%2Fflarum-topic-rating) | v2.7.8 | TryHackX | Star ratings for Flarum topics: half stars, a window with the spread of ratings… |
+| 2026-12-28 19:29:47 | [tryhackx/flarum-thumb-sliders](https://www.nuget.org/packages/tryhackx%2Fflarum-thumb-sliders) | v2.4.3 | TryHackX | Thumbnails of topics in the Flarum discussion list: a slider of the images from… |
+| 2026-12-28 19:44:41 | [darory/dov](https://www.nuget.org/packages/darory%2Fdov) | v1.0.0 | Darory | PHP and Laravel client for DOV by Darory: upload videos, embed the protected pl… |
+| 2026-12-28 20:07:16 | [yura1976/yii2-audit](https://www.nuget.org/packages/yura1976%2Fyii2-audit) | v1.0.1 | Yuriy Demchishin | Action log for Yii2 advanced apps: who did what and when, row changes "before →… |
+| 2026-12-28 20:07:17 | [yura1976/yii2-rbac-manager](https://www.nuget.org/packages/yura1976%2Fyii2-rbac-manager) | v1.1.1 | Yuriy Demchishin | Section-based RBAC for Yii2 advanced admin panels: sections × view/edit/delete/… |
 
 ## Data source
 

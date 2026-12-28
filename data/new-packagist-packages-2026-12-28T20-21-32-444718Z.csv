@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-28T19:23:00Z,shiplico/shiplico-shopware,0.1.0,Shiplico,"Shopware plugin that shows the carriers of Shiplico at the checkout, sends the orders and writes the tracking numbers in them"
+2026-12-28T19:24:27Z,runguard/sdk,v1.0.0,Robion Systems BV,"Send the errors of your PHP app to RunGuard, where your own AI can read and fix them."
+2026-12-28T19:29:42Z,tryhackx/flarum-topic-rating,v2.7.8,TryHackX,"Star ratings for Flarum topics: half stars, a window with the spread of ratings, short opinions, rules for tags and groups, and a review mode for authors."
+2026-12-28T19:29:47Z,tryhackx/flarum-thumb-sliders,v2.4.3,TryHackX,"Thumbnails of topics in the Flarum discussion list: a slider of the images from the first post, a poster view and small copies made on your own server."
+2026-12-28T19:44:41Z,darory/dov,v1.0.0,Darory,"PHP and Laravel client for DOV by Darory: upload videos, embed the protected player and receive webhooks."
+2026-12-28T20:07:16Z,yura1976/yii2-audit,v1.0.1,Yuriy Demchishin,"Action log for Yii2 advanced apps: who did what and when, row changes ""before → after"" for ActiveRecord, query builder and raw SQL, console commands, log screen"
+2026-12-28T20:07:17Z,yura1976/yii2-rbac-manager,v1.1.1,Yuriy Demchishin,"Section-based RBAC for Yii2 advanced admin panels: sections × view/edit/delete/export from config with overrides in the admin panel, superadmin, staff and role matrix screens, access filter, password reset by e-mail code, session guard, TOTP 2FA"
