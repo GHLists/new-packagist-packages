@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-28T11:30:28Z,cybehave/sbct,v1.0.0,Andy Wood,"Secure Behaviour Change Techniques (SBCT): a catalogue of techniques for changing security behaviour, with the Secure Behaviour Change Ontology (SBCO)."
+2026-12-28T11:36:47Z,linekit-dev/linekit-php,v0.1.0,,Official PHP 8.1+ SDK for the Linekit communications infrastructure API
+2026-12-28T11:58:55Z,vaersaagod/chimpmate,2.0.0,,
+2026-12-28T12:13:22Z,blax-software/laravel-mail,v0.1.0,Fabian Wagner; Blax Software,"Tracked outbound + IMAP-synced inbound mail for Laravel. Per-mailbox SMTP/IMAP credentials, threaded messages, open/click tracking, CQRS read side, scheduler-friendly poller."

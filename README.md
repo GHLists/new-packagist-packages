@@ -15,17 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 11:18 UTC
+## Latest list — 2026-12-28 12:22 UTC
 
-New packages created between 2026-12-28 10:19 UTC and 2026-12-28 11:18 UTC.
+New packages created between 2026-12-28 11:18 UTC and 2026-12-28 12:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T11-18-55-204663Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T12-22-07-471884Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 10:21:38 | [patrickpietens/laravel-resource-ts](https://www.nuget.org/packages/patrickpietens%2Flaravel-resource-ts) | v0.2.0 | Patrick Pietens | Transform Laravel API Resources into TypeScript type definitions |
-| 2026-12-28 10:31:27 | [a-sabagh/persian-national-id-validation](https://www.nuget.org/packages/a-sabagh%2Fpersian-national-id-validation) | v1.1.0 |  | Framework-agnostic PHP validation for Iranian natural and legal person national… |
-| 2026-12-28 10:55:33 | [concept24/fedex](https://www.nuget.org/packages/concept24%2Ffedex) | v1.0.0 | Concept24 | FedEx REST API client for Laravel: shipments with PDF labels, cancellation and… |
+| 2026-12-28 11:30:28 | [cybehave/sbct](https://www.nuget.org/packages/cybehave%2Fsbct) | v1.0.0 | Andy Wood | Secure Behaviour Change Techniques (SBCT): a catalogue of techniques for changi… |
+| 2026-12-28 11:36:47 | [linekit-dev/linekit-php](https://www.nuget.org/packages/linekit-dev%2Flinekit-php) | v0.1.0 |  | Official PHP 8.1+ SDK for the Linekit communications infrastructure API |
+| 2026-12-28 11:58:55 | [vaersaagod/chimpmate](https://www.nuget.org/packages/vaersaagod%2Fchimpmate) | 2.0.0 |  |  |
+| 2026-12-28 12:13:22 | [blax-software/laravel-mail](https://www.nuget.org/packages/blax-software%2Flaravel-mail) | v0.1.0 | Fabian Wagner; Blax Software | Tracked outbound + IMAP-synced inbound mail for Laravel. Per-mailbox SMTP/IMAP… |
 
 ## Data source
 
