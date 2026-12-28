@@ -15,18 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 12:22 UTC
+## Latest list — 2026-12-28 13:23 UTC
 
-New packages created between 2026-12-28 11:18 UTC and 2026-12-28 12:22 UTC.
+New packages created between 2026-12-28 12:22 UTC and 2026-12-28 13:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T12-22-07-471884Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T13-23-11-937247Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 11:30:28 | [cybehave/sbct](https://www.nuget.org/packages/cybehave%2Fsbct) | v1.0.0 | Andy Wood | Secure Behaviour Change Techniques (SBCT): a catalogue of techniques for changi… |
-| 2026-12-28 11:36:47 | [linekit-dev/linekit-php](https://www.nuget.org/packages/linekit-dev%2Flinekit-php) | v0.1.0 |  | Official PHP 8.1+ SDK for the Linekit communications infrastructure API |
-| 2026-12-28 11:58:55 | [vaersaagod/chimpmate](https://www.nuget.org/packages/vaersaagod%2Fchimpmate) | 2.0.0 |  |  |
-| 2026-12-28 12:13:22 | [blax-software/laravel-mail](https://www.nuget.org/packages/blax-software%2Flaravel-mail) | v0.1.0 | Fabian Wagner; Blax Software | Tracked outbound + IMAP-synced inbound mail for Laravel. Per-mailbox SMTP/IMAP… |
+| 2026-12-28 12:42:33 | [xoops/xcf](https://www.nuget.org/packages/xoops%2Fxcf) | v1.0.0-alpha1 | XOOPS Project | XOOPS Core Foundation: database access, HTTP, service container and access cont… |
+| 2026-12-28 12:53:56 | [adachsoft/project-metrics](https://www.nuget.org/packages/adachsoft%2Fproject-metrics) | v0.1.0 | Arkadiusz Adach | Extensible project metrics: runs pluggable metric providers and collects their… |
+| 2026-12-28 12:57:11 | [wardia/wardia-php](https://www.nuget.org/packages/wardia%2Fwardia-php) | v1.0.0 | Ardia Kreasi | SDK PHP resmi untuk Wardia Gateway: kirim pesan WhatsApp, kelola device, kontak… |
+| 2026-12-28 12:58:02 | [rinpush/rinpush-mail](https://www.nuget.org/packages/rinpush%2Frinpush-mail) | v0.1.0 |  | Official zero-dependency PHP SDK for the Rinpush transactional email API (Larav… |
 
 ## Data source
 

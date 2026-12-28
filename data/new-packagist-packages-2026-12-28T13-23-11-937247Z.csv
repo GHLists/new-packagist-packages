@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-28T12:42:33Z,xoops/xcf,v1.0.0-alpha1,XOOPS Project,"XOOPS Core Foundation: database access, HTTP, service container and access control for XOOPS 4.0"
+2026-12-28T12:53:56Z,adachsoft/project-metrics,v0.1.0,Arkadiusz Adach,Extensible project metrics: runs pluggable metric providers and collects their results.
+2026-12-28T12:57:11Z,wardia/wardia-php,v1.0.0,Ardia Kreasi,"SDK PHP resmi untuk Wardia Gateway: kirim pesan WhatsApp, kelola device, kontak, broadcast, dan terima webhook."
+2026-12-28T12:58:02Z,rinpush/rinpush-mail,v0.1.0,,"Official zero-dependency PHP SDK for the Rinpush transactional email API (Laravel, Symfony, WordPress, plain PHP)."
