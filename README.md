@@ -15,19 +15,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 16:21 UTC
+## Latest list — 2026-12-28 17:23 UTC
 
-New packages created between 2026-12-28 15:21 UTC and 2026-12-28 16:21 UTC.
+New packages created between 2026-12-28 16:21 UTC and 2026-12-28 17:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T16-21-15-234328Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T17-23-20-199262Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 15:22:49 | [growwithai/website-connector](https://www.nuget.org/packages/growwithai%2Fwebsite-connector) | v1.0.0 |  | Official GrowWithAI Custom Website Connector SDK for PHP and Laravel implementi… |
-| 2026-12-28 15:32:35 | [omid.sandi/laravel-media](https://www.nuget.org/packages/omid.sandi%2Flaravel-media) | v1.0.0 |  | Media library API for the Omid Vue picker |
-| 2026-12-28 15:39:34 | [mxsomu/fivelaverify-sdk](https://www.nuget.org/packages/mxsomu%2Ffivelaverify-sdk) | v1.0.0 | 5LA Cloud | Zero-dependency server-side SDK for 5laVerify captcha token validation. |
-| 2026-12-28 15:44:49 | [se7enxweb/email-validator](https://www.nuget.org/packages/se7enxweb%2Femail-validator) | 3.2.7 | Eduardo Gulias Davis; 7x | A library for validating emails against several RFCs (se7enxweb fork of egulias… |
-| 2026-12-28 15:46:15 | [sunrice/notifications](https://www.nuget.org/packages/sunrice%2Fnotifications) | v0.1.0 |  | Event-driven email templates for Laravel and Sunrice |
+| 2026-12-28 16:21:23 | [mangati/abacatepay-sdk](https://www.nuget.org/packages/mangati%2Fabacatepay-sdk) | v0.1.0 | Rogério Lino | SDK PHP da AbacatePay: cobranças Pix e webhooks |
+| 2026-12-28 16:21:23 | [mangati/bs2-sdk](https://www.nuget.org/packages/mangati%2Fbs2-sdk) | v0.1.0 | Rogério Lino | SDK PHP do BS2: boleto híbrido (boleto com Pix) |
+| 2026-12-28 16:21:23 | [mangati/inter-sdk](https://www.nuget.org/packages/mangati%2Finter-sdk) | v0.1.0 | Rogério Lino | SDK PHP do Banco Inter: cobrança por boleto com Pix |
+| 2026-12-28 16:21:23 | [mangati/woovi-sdk](https://www.nuget.org/packages/mangati%2Fwoovi-sdk) | v0.1.0 | Rogério Lino | SDK PHP da Woovi (OpenPix): cobranças Pix e webhooks |
+| 2026-12-28 16:36:18 | [mangati/financial-core](https://www.nuget.org/packages/mangati%2Ffinancial-core) | v0.1.0 | Rogério Lino | Base comum dos SDKs financeiros da Mangati |
+| 2026-12-28 16:39:37 | [sniperwolf/taggingjs](https://www.nuget.org/packages/sniperwolf%2Ftaggingjs) | v2.2.0 |  | A jQuery tag input with keyboard controls, validation and form fields. |
+| 2026-12-28 16:52:03 | [tryhackx/flarum-topic-rating](https://www.nuget.org/packages/tryhackx%2Fflarum-topic-rating) | v2.7.7 | TryHackX | Star ratings for Flarum topics: half stars, a window with the spread of ratings… |
+| 2026-12-28 16:52:07 | [tryhackx/flarum-magnet-link](https://www.nuget.org/packages/tryhackx%2Fflarum-magnet-link) | 2.12.2 | TryHackX | Magnet links for Flarum: a card with the name, size, seeders and clicks, and th… |
+| 2026-12-28 16:52:12 | [tryhackx/flarum-cover-studio](https://www.nuget.org/packages/tryhackx%2Fflarum-cover-studio) | v2.4.5 | TryHackX | Profile covers with a position and zoom that anyone can set, kept in the FoF Up… |
+| 2026-12-28 16:55:16 | [tryhackx/flarum-thumb-sliders](https://www.nuget.org/packages/tryhackx%2Fflarum-thumb-sliders) | v2.4.2 | TryHackX | Thumbnails of topics in the Flarum discussion list: a slider of the images from… |
+| 2026-12-28 16:57:34 | [mmerlijn/laravel-file-store](https://www.nuget.org/packages/mmerlijn%2Flaravel-file-store) | v0.2 |  | A filesystem-only file manager for Laravel applications. |
+| 2026-12-28 17:04:15 | [astral-php/astral-db-fake](https://www.nuget.org/packages/astral-php%2Fastral-db-fake) | 0.1.0 |  | Remplit la base vide d'une application Astral avec des données inventées |
 
 ## Data source
 

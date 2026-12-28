@@ -1,0 +1,13 @@
+created_at,package,version,author,description
+2026-12-28T16:21:23Z,mangati/abacatepay-sdk,v0.1.0,Rogério Lino,SDK PHP da AbacatePay: cobranças Pix e webhooks
+2026-12-28T16:21:23Z,mangati/bs2-sdk,v0.1.0,Rogério Lino,SDK PHP do BS2: boleto híbrido (boleto com Pix)
+2026-12-28T16:21:23Z,mangati/inter-sdk,v0.1.0,Rogério Lino,SDK PHP do Banco Inter: cobrança por boleto com Pix
+2026-12-28T16:21:23Z,mangati/woovi-sdk,v0.1.0,Rogério Lino,SDK PHP da Woovi (OpenPix): cobranças Pix e webhooks
+2026-12-28T16:36:18Z,mangati/financial-core,v0.1.0,Rogério Lino,Base comum dos SDKs financeiros da Mangati
+2026-12-28T16:39:37Z,sniperwolf/taggingjs,v2.2.0,,"A jQuery tag input with keyboard controls, validation and form fields."
+2026-12-28T16:52:03Z,tryhackx/flarum-topic-rating,v2.7.7,TryHackX,"Star ratings for Flarum topics: half stars, a window with the spread of ratings, short opinions, rules for tags and groups, and a review mode for authors."
+2026-12-28T16:52:07Z,tryhackx/flarum-magnet-link,2.12.2,TryHackX,"Magnet links for Flarum: a card with the name, size, seeders and clicks, and the link itself only for the people you allow."
+2026-12-28T16:52:12Z,tryhackx/flarum-cover-studio,v2.4.5,TryHackX,"Profile covers with a position and zoom that anyone can set, kept in the FoF Upload media manager. Optionally the same for avatars."
+2026-12-28T16:55:16Z,tryhackx/flarum-thumb-sliders,v2.4.2,TryHackX,"Thumbnails of topics in the Flarum discussion list: a slider of the images from the first post, a poster view and small copies made on your own server."
+2026-12-28T16:57:34Z,mmerlijn/laravel-file-store,v0.2,,A filesystem-only file manager for Laravel applications.
+2026-12-28T17:04:15Z,astral-php/astral-db-fake,0.1.0,,Remplit la base vide d'une application Astral avec des données inventées
