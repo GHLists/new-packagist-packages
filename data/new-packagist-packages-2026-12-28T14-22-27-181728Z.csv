@@ -1,0 +1,18 @@
+created_at,package,version,author,description
+2026-12-28T13:26:09Z,dps-software-srl/otter-agents,v0.2.0,,PHP SDK of otter-agents: define agents in the app's code and run them in the engine
+2026-12-28T13:27:26Z,karabella/laravel-sms4b,v2.0.1,Karabella,SMS4B client for Laravel: SMS sending and phone verification by incoming call (WaitCall)
+2026-12-28T13:32:48Z,jonathanfjankowski/fiscal-lib,v1.0.0,Jonathan Floriano Jankowski,"Biblioteca fiscal PHP: motor tributário, regras de NF-e/NFC-e/NFS-e Nacional e adaptador para a FiscalAPI. Núcleo agnóstico de transporte via EmissorInterface."
+2026-12-28T13:34:09Z,adachsoft/project-metrics-phpunit,v0.1.0,Arkadiusz Adach,"PHPUnit test count metrics for adachsoft/project-metrics, counted statically."
+2026-12-28T13:34:59Z,kinetis/mcp-tasks,v1.0.0,Alon Noy,"MCP tasks for Kinetis on kinetis/workflow: a #[McpTool(task: TaskSupport::Optional)] call from a client declaring the io.modelcontextprotocol/tasks extension returns a task handle at once, and a queue worker runs the tool as a durable workflow, asking the user through tasks/update, as the caller wh…"
+2026-12-28T13:38:54Z,ogmdev/infinite-listing-bundle,v0.1.0,Olivier Grandmougin,"Infinite scroll listings for Symfony: a portable NULL-safe keyset cursor, Turbo Streams batches, a Stimulus controller with optional virtualization, and a sylius/grid-bundle bridge."
+2026-12-28T13:51:19Z,adachsoft/project-metrics-clover,v0.1.0,Arkadiusz Adach,"Code coverage metrics for adachsoft/project-metrics, read from a Clover XML file."
+2026-12-28T13:51:19Z,adachsoft/project-metrics-php-size,v0.1.0,Arkadiusz Adach,"PHP code size metrics for adachsoft/project-metrics: files, lines, classes and the largest classes."
+2026-12-28T14:08:28Z,jonobuilds/stripe-fake,v0.1.0,Jonathan MacGregor,"Fakes Stripe inside your Pest and PHPUnit tests, through the official stripe-php library, with no network access."
+2026-12-28T14:11:42Z,genie/polyglot,v1.0.0,,"Localization package for Laravel applications, including localized routes and shared PHP/JavaScript dictionaries."
+2026-12-28T14:12:13Z,tchoblond59/laralight,v1.1.0,Julien Lamandin,Auto switch on light system for LaraHome
+2026-12-28T14:12:13Z,tchoblond59/sscompteur,v1.1.0,Julien Lamandin,Power counter plugin for LaraHome
+2026-12-28T14:12:13Z,tchoblond59/ssmotionsensor,v1.1.0,Julien Lamandin,Motion Sensor Widget for LaraHome
+2026-12-28T14:12:13Z,tchoblond59/ssrelay,v1.1.0,Julien Lamandin,Relay Plugin for LaraHome
+2026-12-28T14:12:13Z,tchoblond59/ssrollershutter,v1.1.0,Julien Lamandin,Plugins that control roller shutter for LaraHome
+2026-12-28T14:12:35Z,dawsonyweb/laravel-419-diagnostics,v1.0.0,Adam Dawson,"Diagnose Laravel 419 Page Expired errors with read-only Artisan checks, local CSRF request comparisons and redacted JSON reports."
+2026-12-28T14:19:28Z,pierotto/account-security-bundle,1.0.0,Petr Gala,"Passkeys and two-factor authentication for Symfony applications: sign-in, confirmation of sensitive actions, one-time setup links, codes of an authenticator app and backup codes."
