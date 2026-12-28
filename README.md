@@ -15,16 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 02:21 UTC
+## Latest list — 2026-12-28 03:21 UTC
 
-New packages created between 2026-12-28 01:20 UTC and 2026-12-28 02:21 UTC.
+New packages created between 2026-12-28 02:21 UTC and 2026-12-28 03:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T02-21-47-485873Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T03-21-51-946618Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 01:46:35 | [dept-of-scrapyard-robotics/freenove-case](https://www.nuget.org/packages/dept-of-scrapyard-robotics%2Ffreenove-case) | 0.12.0 | Angel Gonzalez | Drive a Freenove FNK0107 computer case for the Raspberry Pi 5 with the Scrapyar… |
-| 2026-12-28 02:02:33 | [ortamarco/laravel-mcp-guard](https://www.nuget.org/packages/ortamarco%2Flaravel-mcp-guard) | v0.1.1 | Marco Orta | Declarative per-token permissions for laravel/mcp servers: Sanctum abilities pe… |
+| 2026-12-28 02:36:29 | [pagekitjs/studio-php](https://www.nuget.org/packages/pagekitjs%2Fstudio-php) | v0.1.0 |  | Multi-tenant, multi-theme Laravel PHP integration for Pagekit Studio (documents… |
+| 2026-12-28 02:36:33 | [rootsmm/smm-api-v2](https://www.nuget.org/packages/rootsmm%2Fsmm-api-v2) | v0.1.1 | AZET LLC | PHP client for the SMM panel API v2: services, orders, status, balance, refill… |
+| 2026-12-28 02:40:08 | [dynamikasolucoesweb/laravel-dois-fatores](https://www.nuget.org/packages/dynamikasolucoesweb%2Flaravel-dois-fatores) | v1.0.0 | Dynamika Soluções Web | Verificação em duas etapas para sistemas Laravel: aplicativo autenticador, e-ma… |
+| 2026-12-28 02:53:09 | [mapo-89/laravel-sevdesk-api](https://www.nuget.org/packages/mapo-89%2Flaravel-sevdesk-api) | v2.0.0 | Martin Appelmann | A helpful Sevdesk API client for Laravel. |
+| 2026-12-28 03:14:31 | [brasil-interface/core](https://www.nuget.org/packages/brasil-interface%2Fcore) | v1.0.0 | Pietro Bondioli | Brazilian documents, municipalities, holidays, amounts in words, Pix codes and… |
+| 2026-12-28 03:14:49 | [brasil-interface/apis](https://www.nuget.org/packages/brasil-interface%2Fapis) | v1.0.0 | Pietro Bondioli | Clients for public Brazilian APIs: Banco Central time series (SGS), IBGE locali… |
 
 ## Data source
 

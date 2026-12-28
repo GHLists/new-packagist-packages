@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-28T02:36:29Z,pagekitjs/studio-php,v0.1.0,,"Multi-tenant, multi-theme Laravel PHP integration for Pagekit Studio (documents, patch engine, block registry, theme storage, Liquid rendering)."
+2026-12-28T02:36:33Z,rootsmm/smm-api-v2,v0.1.1,AZET LLC,"PHP client for the SMM panel API v2: services, orders, status, balance, refill and cancel. Never sends an order twice."
+2026-12-28T02:40:08Z,dynamikasolucoesweb/laravel-dois-fatores,v1.0.0,Dynamika Soluções Web,"Verificação em duas etapas para sistemas Laravel: aplicativo autenticador, e-mail, SMS, aprovação no celular e códigos de recuperação."
+2026-12-28T02:53:09Z,mapo-89/laravel-sevdesk-api,v2.0.0,Martin Appelmann,A helpful Sevdesk API client for Laravel.
+2026-12-28T03:14:31Z,brasil-interface/core,v1.0.0,Pietro Bondioli,"Brazilian documents, municipalities, holidays, amounts in words, Pix codes and boletos, from one cited spec. Generated values are test data only."
+2026-12-28T03:14:49Z,brasil-interface/apis,v1.0.0,Pietro Bondioli,"Clients for public Brazilian APIs: Banco Central time series (SGS), IBGE localities and CNAE, BrasilAPI, and ViaCEP and BrasilAPI CEP lookups."
