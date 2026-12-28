@@ -15,15 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 10:19 UTC
+## Latest list — 2026-12-28 11:18 UTC
 
-New packages created between 2026-12-28 09:22 UTC and 2026-12-28 10:19 UTC.
+New packages created between 2026-12-28 10:19 UTC and 2026-12-28 11:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T10-19-29-759103Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T11-18-55-204663Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 09:46:17 | [magentofullstackdev/module-hyperion-compat-klarna](https://www.nuget.org/packages/magentofullstackdev%2Fmodule-hyperion-compat-klarna) | v0.1.0 | Sergiu Ro | Makes Klarna's official Magento extension (klarna/m2-klarna) work in the Hyperi… |
+| 2026-12-28 10:21:38 | [patrickpietens/laravel-resource-ts](https://www.nuget.org/packages/patrickpietens%2Flaravel-resource-ts) | v0.2.0 | Patrick Pietens | Transform Laravel API Resources into TypeScript type definitions |
+| 2026-12-28 10:31:27 | [a-sabagh/persian-national-id-validation](https://www.nuget.org/packages/a-sabagh%2Fpersian-national-id-validation) | v1.1.0 |  | Framework-agnostic PHP validation for Iranian natural and legal person national… |
+| 2026-12-28 10:55:33 | [concept24/fedex](https://www.nuget.org/packages/concept24%2Ffedex) | v1.0.0 | Concept24 | FedEx REST API client for Laravel: shipments with PDF labels, cancellation and… |
 
 ## Data source
 

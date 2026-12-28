@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-28T10:21:38Z,patrickpietens/laravel-resource-ts,v0.2.0,Patrick Pietens,Transform Laravel API Resources into TypeScript type definitions
+2026-12-28T10:31:27Z,a-sabagh/persian-national-id-validation,v1.1.0,,Framework-agnostic PHP validation for Iranian natural and legal person national IDs
+2026-12-28T10:55:33Z,concept24/fedex,v1.0.0,Concept24,"FedEx REST API client for Laravel: shipments with PDF labels, cancellation and tracking"
