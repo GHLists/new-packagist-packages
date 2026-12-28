@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-28T00:27:31Z,biin2013/laravel-farm-base-api,1.0.0,biin2013,Farm base API module package built on biin2013/laravel-api.
+2026-12-28T00:49:52Z,supercorp-ai/supercov,v5.3.0,,"Test coverage, test by test: lines, branches and MC/DC of PHPUnit, Pest and ParaTest suites, without Xdebug or PCOV."
+2026-12-28T00:50:00Z,otaqq/chunked-import,v0.1.0,otaqq,"Long imports without a queue worker: the browser drives one short request per chunk, with progress, resume, and no chunk saved twice."
+2026-12-28T01:15:00Z,ampedradio/song-library,v0.1.0,Bill Condo,"Remembers the songs a radio station or stream plays, so that each one is only looked up once."
