@@ -15,31 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 14:22 UTC
+## Latest list — 2026-12-28 15:21 UTC
 
-New packages created between 2026-12-28 13:23 UTC and 2026-12-28 14:22 UTC.
+New packages created between 2026-12-28 14:22 UTC and 2026-12-28 15:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T14-22-27-181728Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T15-21-53-399443Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 13:26:09 | [dps-software-srl/otter-agents](https://www.nuget.org/packages/dps-software-srl%2Fotter-agents) | v0.2.0 |  | PHP SDK of otter-agents: define agents in the app's code and run them in the en… |
-| 2026-12-28 13:27:26 | [karabella/laravel-sms4b](https://www.nuget.org/packages/karabella%2Flaravel-sms4b) | v2.0.1 | Karabella | SMS4B client for Laravel: SMS sending and phone verification by incoming call (… |
-| 2026-12-28 13:32:48 | [jonathanfjankowski/fiscal-lib](https://www.nuget.org/packages/jonathanfjankowski%2Ffiscal-lib) | v1.0.0 | Jonathan Floriano Jankowski | Biblioteca fiscal PHP: motor tributário, regras de NF-e/NFC-e/NFS-e Nacional e… |
-| 2026-12-28 13:34:09 | [adachsoft/project-metrics-phpunit](https://www.nuget.org/packages/adachsoft%2Fproject-metrics-phpunit) | v0.1.0 | Arkadiusz Adach | PHPUnit test count metrics for adachsoft/project-metrics, counted statically. |
-| 2026-12-28 13:34:59 | [kinetis/mcp-tasks](https://www.nuget.org/packages/kinetis%2Fmcp-tasks) | v1.0.0 | Alon Noy | MCP tasks for Kinetis on kinetis/workflow: a #[McpTool(task: TaskSupport::Optio… |
-| 2026-12-28 13:38:54 | [ogmdev/infinite-listing-bundle](https://www.nuget.org/packages/ogmdev%2Finfinite-listing-bundle) | v0.1.0 | Olivier Grandmougin | Infinite scroll listings for Symfony: a portable NULL-safe keyset cursor, Turbo… |
-| 2026-12-28 13:51:19 | [adachsoft/project-metrics-clover](https://www.nuget.org/packages/adachsoft%2Fproject-metrics-clover) | v0.1.0 | Arkadiusz Adach | Code coverage metrics for adachsoft/project-metrics, read from a Clover XML fil… |
-| 2026-12-28 13:51:19 | [adachsoft/project-metrics-php-size](https://www.nuget.org/packages/adachsoft%2Fproject-metrics-php-size) | v0.1.0 | Arkadiusz Adach | PHP code size metrics for adachsoft/project-metrics: files, lines, classes and… |
-| 2026-12-28 14:08:28 | [jonobuilds/stripe-fake](https://www.nuget.org/packages/jonobuilds%2Fstripe-fake) | v0.1.0 | Jonathan MacGregor | Fakes Stripe inside your Pest and PHPUnit tests, through the official stripe-ph… |
-| 2026-12-28 14:11:42 | [genie/polyglot](https://www.nuget.org/packages/genie%2Fpolyglot) | v1.0.0 |  | Localization package for Laravel applications, including localized routes and s… |
-| 2026-12-28 14:12:13 | [tchoblond59/laralight](https://www.nuget.org/packages/tchoblond59%2Flaralight) | v1.1.0 | Julien Lamandin | Auto switch on light system for LaraHome |
-| 2026-12-28 14:12:13 | [tchoblond59/sscompteur](https://www.nuget.org/packages/tchoblond59%2Fsscompteur) | v1.1.0 | Julien Lamandin | Power counter plugin for LaraHome |
-| 2026-12-28 14:12:13 | [tchoblond59/ssmotionsensor](https://www.nuget.org/packages/tchoblond59%2Fssmotionsensor) | v1.1.0 | Julien Lamandin | Motion Sensor Widget for LaraHome |
-| 2026-12-28 14:12:13 | [tchoblond59/ssrelay](https://www.nuget.org/packages/tchoblond59%2Fssrelay) | v1.1.0 | Julien Lamandin | Relay Plugin for LaraHome |
-| 2026-12-28 14:12:13 | [tchoblond59/ssrollershutter](https://www.nuget.org/packages/tchoblond59%2Fssrollershutter) | v1.1.0 | Julien Lamandin | Plugins that control roller shutter for LaraHome |
-| 2026-12-28 14:12:35 | [dawsonyweb/laravel-419-diagnostics](https://www.nuget.org/packages/dawsonyweb%2Flaravel-419-diagnostics) | v1.0.0 | Adam Dawson | Diagnose Laravel 419 Page Expired errors with read-only Artisan checks, local C… |
-| 2026-12-28 14:19:28 | [pierotto/account-security-bundle](https://www.nuget.org/packages/pierotto%2Faccount-security-bundle) | 1.0.0 | Petr Gala | Passkeys and two-factor authentication for Symfony applications: sign-in, confi… |
+| 2026-12-28 14:25:02 | [quodlex/lexlegis](https://www.nuget.org/packages/quodlex%2Flexlegis) | v1.0.0 | Mystery Digital Limited | Search for call sequences that break the rules of your application. |
+| 2026-12-28 15:02:33 | [thefrosty/wp-disable-users](https://www.nuget.org/packages/thefrosty%2Fwp-disable-users) | 1.0.0 | Austin Passy | Disable WordPress accounts without deleting them: no logins, sessions, applicat… |
+| 2026-12-28 15:02:41 | [sec/co-create-element](https://www.nuget.org/packages/sec%2Fco-create-element) | 1.0.3 | Stefan Eik Christiansen | Minimal CMS markup and a Twig content element. |
+| 2026-12-28 15:10:06 | [gllhub/portfolio](https://www.nuget.org/packages/gllhub%2Fportfolio) | v1.0.0 |  | Content types for a personal portfolio on gllHub: project, idea, article, page,… |
+| 2026-12-28 15:10:09 | [gllhub/medium](https://www.nuget.org/packages/gllhub%2Fmedium) | v1.0.0 |  | Brings a Medium author's articles into gllHub, from their RSS feed. |
+| 2026-12-28 15:10:13 | [gllhub/json-resume](https://www.nuget.org/packages/gllhub%2Fjson-resume) | v1.0.0 |  | Brings a CV into gllHub from a JSON Resume file. |
+| 2026-12-28 15:11:23 | [tryhackx/flarum-advanced-pages](https://www.nuget.org/packages/tryhackx%2Fflarum-advanced-pages) | 2.8.4 | TryHackX | Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a… |
 
 ## Data source
 

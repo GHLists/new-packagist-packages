@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-28T14:25:02Z,quodlex/lexlegis,v1.0.0,Mystery Digital Limited,Search for call sequences that break the rules of your application.
+2026-12-28T15:02:33Z,thefrosty/wp-disable-users,1.0.0,Austin Passy,"Disable WordPress accounts without deleting them: no logins, sessions, application passwords or password resets."
+2026-12-28T15:02:41Z,sec/co-create-element,1.0.3,Stefan Eik Christiansen,Minimal CMS markup and a Twig content element.
+2026-12-28T15:10:06Z,gllhub/portfolio,v1.0.0,,"Content types for a personal portfolio on gllHub: project, idea, article, page, resume."
+2026-12-28T15:10:09Z,gllhub/medium,v1.0.0,,"Brings a Medium author's articles into gllHub, from their RSS feed."
+2026-12-28T15:10:13Z,gllhub/json-resume,v1.0.0,,Brings a CV into gllHub from a JSON Resume file.
+2026-12-28T15:11:23Z,tryhackx/flarum-advanced-pages,2.8.4,TryHackX,"Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a tree, with one editor in the panel and on the forum."
