@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-28T06:21:07Z,rootsmm/smm-panel-script,v0.1.0,,"Free SMM panel script in PHP and SQLite, MIT license. Prepaid balance, one API v2 provider, automatic partial refunds and an API for your own resellers."
+2026-12-28T06:31:22Z,ampedradio/playlist-history,v0.1.0,Bill Condo,"Records what a radio station or stream plays, and keeps a playlist history with what is playing now."
+2026-12-28T06:42:36Z,ialert/laravel,v1.0.0,iAlert,"Official Laravel SDK for iAlert push notifications: a notification channel, a fluent client, login approvals and signed webhooks as events."
+2026-12-28T06:48:41Z,oke15/laravel-vue-daisyui-starter-kit,v0.1.1,,The skeleton application for the Laravel framework.
+2026-12-28T06:58:59Z,mindthedragons/mindthedragons,v0.1.0,,The Mind the Dragons Hatchling for PHP: shows the owner of an MCP server how AI apps use its tools.
+2026-12-28T07:00:40Z,tincomply/tincomply,v0.1.2,TIN Comply,"IRS TIN matching and TIN verification, EIN lookup, OFAC sanctions screening and address validation. Official TIN Comply API client for PHP."
+2026-12-28T07:07:40Z,adachsoft/ai-team-sdk,v0.1.0,Arkadiusz Adach,"Typed PHP SDK (PSR-18) for the AI Agent API, generated from its OpenAPI specification"

@@ -15,19 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 06:19 UTC
+## Latest list — 2026-12-28 07:22 UTC
 
-New packages created between 2026-12-28 05:19 UTC and 2026-12-28 06:19 UTC.
+New packages created between 2026-12-28 06:19 UTC and 2026-12-28 07:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T06-19-49-029253Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T07-22-27-424801Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 05:36:24 | [straventa/latih-snap](https://www.nuget.org/packages/straventa%2Flatih-snap) | v0.1.1 |  | Verify and sign SNAP BI payment callbacks and requests. Unofficial. |
-| 2026-12-28 06:03:25 | [webrium/mcp](https://www.nuget.org/packages/webrium%2Fmcp) | 0.1.0 | benjamin-khalife | Model Context Protocol (MCP) server integration for the Webrium framework, buil… |
-| 2026-12-28 06:04:47 | [viames/pair-starter](https://www.nuget.org/packages/viames%2Fpair-starter) | 5.0.0-alpha.2 |  | Start a Pair 5 PHP app with a working health endpoint and a tested customers AP… |
-| 2026-12-28 06:10:08 | [viames/pair-api](https://www.nuget.org/packages/viames%2Fpair-api) | 5.0.0-alpha.2 | Viames Marino | Build blazing-fast PHP APIs with coding agents. Auth, ORM, OpenAPI and CLI incl… |
-| 2026-12-28 06:13:13 | [tronergy/laravel-tron-payout-guard](https://www.nuget.org/packages/tronergy%2Flaravel-tron-payout-guard) | v1.0.0 | Tronergy | Laravel job middleware that forecasts the TRX fee of a USDT payout on TRON and… |
+| 2026-12-28 06:21:07 | [rootsmm/smm-panel-script](https://www.nuget.org/packages/rootsmm%2Fsmm-panel-script) | v0.1.0 |  | Free SMM panel script in PHP and SQLite, MIT license. Prepaid balance, one API… |
+| 2026-12-28 06:31:22 | [ampedradio/playlist-history](https://www.nuget.org/packages/ampedradio%2Fplaylist-history) | v0.1.0 | Bill Condo | Records what a radio station or stream plays, and keeps a playlist history with… |
+| 2026-12-28 06:42:36 | [ialert/laravel](https://www.nuget.org/packages/ialert%2Flaravel) | v1.0.0 | iAlert | Official Laravel SDK for iAlert push notifications: a notification channel, a f… |
+| 2026-12-28 06:48:41 | [oke15/laravel-vue-daisyui-starter-kit](https://www.nuget.org/packages/oke15%2Flaravel-vue-daisyui-starter-kit) | v0.1.1 |  | The skeleton application for the Laravel framework. |
+| 2026-12-28 06:58:59 | [mindthedragons/mindthedragons](https://www.nuget.org/packages/mindthedragons%2Fmindthedragons) | v0.1.0 |  | The Mind the Dragons Hatchling for PHP: shows the owner of an MCP server how AI… |
+| 2026-12-28 07:00:40 | [tincomply/tincomply](https://www.nuget.org/packages/tincomply%2Ftincomply) | v0.1.2 | TIN Comply | IRS TIN matching and TIN verification, EIN lookup, OFAC sanctions screening and… |
+| 2026-12-28 07:07:40 | [adachsoft/ai-team-sdk](https://www.nuget.org/packages/adachsoft%2Fai-team-sdk) | v0.1.0 | Arkadiusz Adach | Typed PHP SDK (PSR-18) for the AI Agent API, generated from its OpenAPI specifi… |
 
 ## Data source
 
