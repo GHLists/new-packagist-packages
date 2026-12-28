@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-28T08:32:57Z,pbd-kn/contao-besslichschmuck-ki,1.0.0,,KI-gestützte Schmuckartikelsuche für Contao
+2026-12-28T08:41:06Z,xslain/xslainblaze,v1.0.0,Xslain Innovations Limited,"Blazing-fast database interface, multi-layer cache, batch loader, single-pass aggregator, and Livewire performance toolkit for Laravel."
+2026-12-28T08:51:00Z,brf-tech/cognate-laravel,v0.1.0-beta.1,BRF Tech,Cognate for Laravel: the PHP side of the bridge and converter from Laravel PHP to Laravel Rust and Laravel Go (beta)
+2026-12-28T08:52:19Z,magentofullstackdev/module-hyperion-compat-stripe,v0.1.0,Sergiu Ro,"Makes Stripe's official Magento module (stripe/stripe-payments) work in the Hyperion checkout: the Payment Element for cards with 3D Secure, Link and redirect payment methods, through the public extension API."
+2026-12-28T09:00:29Z,magentofullstackdev/module-hyperion-compat-mollie,v0.1.0,Sergiu Ro,"Makes Mollie's official Magento module (mollie/magento2) work in the Hyperion checkout: the hosted payment page for cards, iDEAL, Bancontact and the other redirect payment methods, through the public extension API."
