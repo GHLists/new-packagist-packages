@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-28T01:46:35Z,dept-of-scrapyard-robotics/freenove-case,0.12.0,Angel Gonzalez,"Drive a Freenove FNK0107 computer case for the Raspberry Pi 5 with the ScrapyardIO GPIO framework: its fans, lights, temperature and fan speeds on the expansion board, and its SSD1306 OLED, as one object."
+2026-12-28T02:02:33Z,ortamarco/laravel-mcp-guard,v0.1.1,Marco Orta,"Declarative per-token permissions for laravel/mcp servers: Sanctum abilities per tool/prompt/resource, hidden from the list, per-token rate limiting and an audit log of writes and denials."

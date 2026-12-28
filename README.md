@@ -15,18 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 01:20 UTC
+## Latest list — 2026-12-28 02:21 UTC
 
-New packages created between 2026-12-28 00:19 UTC and 2026-12-28 01:20 UTC.
+New packages created between 2026-12-28 01:20 UTC and 2026-12-28 02:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T01-20-05-356242Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T02-21-47-485873Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 00:27:31 | [biin2013/laravel-farm-base-api](https://www.nuget.org/packages/biin2013%2Flaravel-farm-base-api) | 1.0.0 | biin2013 | Farm base API module package built on biin2013/laravel-api. |
-| 2026-12-28 00:49:52 | [supercorp-ai/supercov](https://www.nuget.org/packages/supercorp-ai%2Fsupercov) | v5.3.0 |  | Test coverage, test by test: lines, branches and MC/DC of PHPUnit, Pest and Par… |
-| 2026-12-28 00:50:00 | [otaqq/chunked-import](https://www.nuget.org/packages/otaqq%2Fchunked-import) | v0.1.0 | otaqq | Long imports without a queue worker: the browser drives one short request per c… |
-| 2026-12-28 01:15:00 | [ampedradio/song-library](https://www.nuget.org/packages/ampedradio%2Fsong-library) | v0.1.0 | Bill Condo | Remembers the songs a radio station or stream plays, so that each one is only l… |
+| 2026-12-28 01:46:35 | [dept-of-scrapyard-robotics/freenove-case](https://www.nuget.org/packages/dept-of-scrapyard-robotics%2Ffreenove-case) | 0.12.0 | Angel Gonzalez | Drive a Freenove FNK0107 computer case for the Raspberry Pi 5 with the Scrapyar… |
+| 2026-12-28 02:02:33 | [ortamarco/laravel-mcp-guard](https://www.nuget.org/packages/ortamarco%2Flaravel-mcp-guard) | v0.1.1 | Marco Orta | Declarative per-token permissions for laravel/mcp servers: Sanctum abilities pe… |
 
 ## Data source
 
