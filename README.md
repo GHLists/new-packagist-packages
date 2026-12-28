@@ -15,15 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 05:19 UTC
+## Latest list — 2026-12-28 06:19 UTC
 
-New packages created between 2026-12-28 04:22 UTC and 2026-12-28 05:19 UTC.
+New packages created between 2026-12-28 05:19 UTC and 2026-12-28 06:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T05-19-09-824046Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T06-19-49-029253Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 04:41:18 | [fperdomo/laravel-agi](https://www.nuget.org/packages/fperdomo%2Flaravel-agi) | v0.1.0 | Fermin Perdomo | Laravel integration for php-agi: build Asterisk AGI, FastAGI and AMI applicatio… |
+| 2026-12-28 05:36:24 | [straventa/latih-snap](https://www.nuget.org/packages/straventa%2Flatih-snap) | v0.1.1 |  | Verify and sign SNAP BI payment callbacks and requests. Unofficial. |
+| 2026-12-28 06:03:25 | [webrium/mcp](https://www.nuget.org/packages/webrium%2Fmcp) | 0.1.0 | benjamin-khalife | Model Context Protocol (MCP) server integration for the Webrium framework, buil… |
+| 2026-12-28 06:04:47 | [viames/pair-starter](https://www.nuget.org/packages/viames%2Fpair-starter) | 5.0.0-alpha.2 |  | Start a Pair 5 PHP app with a working health endpoint and a tested customers AP… |
+| 2026-12-28 06:10:08 | [viames/pair-api](https://www.nuget.org/packages/viames%2Fpair-api) | 5.0.0-alpha.2 | Viames Marino | Build blazing-fast PHP APIs with coding agents. Auth, ORM, OpenAPI and CLI incl… |
+| 2026-12-28 06:13:13 | [tronergy/laravel-tron-payout-guard](https://www.nuget.org/packages/tronergy%2Flaravel-tron-payout-guard) | v1.0.0 | Tronergy | Laravel job middleware that forecasts the TRX fee of a USDT payout on TRON and… |
 
 ## Data source
 

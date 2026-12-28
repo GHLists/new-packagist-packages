@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-28T05:36:24Z,straventa/latih-snap,v0.1.1,,Verify and sign SNAP BI payment callbacks and requests. Unofficial.
+2026-12-28T06:03:25Z,webrium/mcp,0.1.0,benjamin-khalife,"Model Context Protocol (MCP) server integration for the Webrium framework, built on the official PHP MCP SDK."
+2026-12-28T06:04:47Z,viames/pair-starter,5.0.0-alpha.2,,Start a Pair 5 PHP app with a working health endpoint and a tested customers API. No database needed for the demo.
+2026-12-28T06:10:08Z,viames/pair-api,5.0.0-alpha.2,Viames Marino,"Build blazing-fast PHP APIs with coding agents. Auth, ORM, OpenAPI and CLI included."
+2026-12-28T06:13:13Z,tronergy/laravel-tron-payout-guard,v1.0.0,Tronergy,Laravel job middleware that forecasts the TRX fee of a USDT payout on TRON and holds the job while it is too high.
