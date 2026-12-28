@@ -15,26 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 17:23 UTC
+## Latest list — 2026-12-28 18:19 UTC
 
-New packages created between 2026-12-28 16:21 UTC and 2026-12-28 17:23 UTC.
+New packages created between 2026-12-28 17:23 UTC and 2026-12-28 18:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T17-23-20-199262Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T18-19-05-700022Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 16:21:23 | [mangati/abacatepay-sdk](https://www.nuget.org/packages/mangati%2Fabacatepay-sdk) | v0.1.0 | Rogério Lino | SDK PHP da AbacatePay: cobranças Pix e webhooks |
-| 2026-12-28 16:21:23 | [mangati/bs2-sdk](https://www.nuget.org/packages/mangati%2Fbs2-sdk) | v0.1.0 | Rogério Lino | SDK PHP do BS2: boleto híbrido (boleto com Pix) |
-| 2026-12-28 16:21:23 | [mangati/inter-sdk](https://www.nuget.org/packages/mangati%2Finter-sdk) | v0.1.0 | Rogério Lino | SDK PHP do Banco Inter: cobrança por boleto com Pix |
-| 2026-12-28 16:21:23 | [mangati/woovi-sdk](https://www.nuget.org/packages/mangati%2Fwoovi-sdk) | v0.1.0 | Rogério Lino | SDK PHP da Woovi (OpenPix): cobranças Pix e webhooks |
-| 2026-12-28 16:36:18 | [mangati/financial-core](https://www.nuget.org/packages/mangati%2Ffinancial-core) | v0.1.0 | Rogério Lino | Base comum dos SDKs financeiros da Mangati |
-| 2026-12-28 16:39:37 | [sniperwolf/taggingjs](https://www.nuget.org/packages/sniperwolf%2Ftaggingjs) | v2.2.0 |  | A jQuery tag input with keyboard controls, validation and form fields. |
-| 2026-12-28 16:52:03 | [tryhackx/flarum-topic-rating](https://www.nuget.org/packages/tryhackx%2Fflarum-topic-rating) | v2.7.7 | TryHackX | Star ratings for Flarum topics: half stars, a window with the spread of ratings… |
-| 2026-12-28 16:52:07 | [tryhackx/flarum-magnet-link](https://www.nuget.org/packages/tryhackx%2Fflarum-magnet-link) | 2.12.2 | TryHackX | Magnet links for Flarum: a card with the name, size, seeders and clicks, and th… |
-| 2026-12-28 16:52:12 | [tryhackx/flarum-cover-studio](https://www.nuget.org/packages/tryhackx%2Fflarum-cover-studio) | v2.4.5 | TryHackX | Profile covers with a position and zoom that anyone can set, kept in the FoF Up… |
-| 2026-12-28 16:55:16 | [tryhackx/flarum-thumb-sliders](https://www.nuget.org/packages/tryhackx%2Fflarum-thumb-sliders) | v2.4.2 | TryHackX | Thumbnails of topics in the Flarum discussion list: a slider of the images from… |
-| 2026-12-28 16:57:34 | [mmerlijn/laravel-file-store](https://www.nuget.org/packages/mmerlijn%2Flaravel-file-store) | v0.2 |  | A filesystem-only file manager for Laravel applications. |
-| 2026-12-28 17:04:15 | [astral-php/astral-db-fake](https://www.nuget.org/packages/astral-php%2Fastral-db-fake) | 0.1.0 |  | Remplit la base vide d'une application Astral avec des données inventées |
+| 2026-12-28 17:26:15 | [f4llenz/laravel-lazy-session](https://www.nuget.org/packages/f4llenz%2Flaravel-lazy-session) | v0.1.0 | F4llen | A database session driver for Laravel that does not write unchanged sessions |
+| 2026-12-28 17:40:51 | [lockinspector/scanner](https://www.nuget.org/packages/lockinspector%2Fscanner) | v0.1.0 |  | Checks composer.lock for risky packages before a Laravel app ships. |
+| 2026-12-28 17:45:56 | [testflake/phpunit](https://www.nuget.org/packages/testflake%2Fphpunit) | v0.1.0 | WeCodePixels | TestFlake client for PHPUnit: balances shards by recorded test duration. |
+| 2026-12-28 17:46:09 | [mangati/social-login](https://www.nuget.org/packages/mangati%2Fsocial-login) | v0.1.0 | Rogério Lino | Login com o Google para aplicações Symfony, com OpenID Connect e PKCE |
+| 2026-12-28 17:50:51 | [masterfermin02/laravel-vici-api](https://www.nuget.org/packages/masterfermin02%2Flaravel-vici-api) | 1.0.0 | Fermin Perdomo | Laravel package for the VICIdial Agent API and Non-Agent (admin) API: multiple… |
 
 ## Data source
 

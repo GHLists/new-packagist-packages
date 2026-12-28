@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-28T17:26:15Z,f4llenz/laravel-lazy-session,v0.1.0,F4llen,A database session driver for Laravel that does not write unchanged sessions
+2026-12-28T17:40:51Z,lockinspector/scanner,v0.1.0,,Checks composer.lock for risky packages before a Laravel app ships.
+2026-12-28T17:45:56Z,testflake/phpunit,v0.1.0,WeCodePixels,TestFlake client for PHPUnit: balances shards by recorded test duration.
+2026-12-28T17:46:09Z,mangati/social-login,v0.1.0,Rogério Lino,"Login com o Google para aplicações Symfony, com OpenID Connect e PKCE"
+2026-12-28T17:50:51Z,masterfermin02/laravel-vici-api,1.0.0,Fermin Perdomo,"Laravel package for the VICIdial Agent API and Non-Agent (admin) API: multiple servers, facade, events and test fakes"
