@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 04:22 UTC
+## Latest list — 2026-12-28 05:19 UTC
 
-New packages created between 2026-12-28 03:21 UTC and 2026-12-28 04:22 UTC.
+New packages created between 2026-12-28 04:22 UTC and 2026-12-28 05:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T04-22-29-759952Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T05-19-09-824046Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 03:45:34 | [daworks/laravel-hackle-message-api](https://www.nuget.org/packages/daworks%2Flaravel-hackle-message-api) | v0.2.0 | Deokhyoung Lee | 핵클 메시지 API로 문자(SMS/LMS/MMS)와 카카오 알림톡을 보내는 비공식 라라벨 알림 채널 (Unofficial Hackle Mess… |
-| 2026-12-28 04:07:06 | [tincomply/tincomply](https://www.nuget.org/packages/tincomply%2Ftincomply) | v0.1.1 | TIN Comply | IRS TIN matching and TIN verification, EIN lookup, OFAC sanctions screening and… |
+| 2026-12-28 04:41:18 | [fperdomo/laravel-agi](https://www.nuget.org/packages/fperdomo%2Flaravel-agi) | v0.1.0 | Fermin Perdomo | Laravel integration for php-agi: build Asterisk AGI, FastAGI and AMI applicatio… |
 
 ## Data source
 
