@@ -15,21 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 15:21 UTC
+## Latest list — 2026-12-28 16:21 UTC
 
-New packages created between 2026-12-28 14:22 UTC and 2026-12-28 15:21 UTC.
+New packages created between 2026-12-28 15:21 UTC and 2026-12-28 16:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T15-21-53-399443Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T16-21-15-234328Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 14:25:02 | [quodlex/lexlegis](https://www.nuget.org/packages/quodlex%2Flexlegis) | v1.0.0 | Mystery Digital Limited | Search for call sequences that break the rules of your application. |
-| 2026-12-28 15:02:33 | [thefrosty/wp-disable-users](https://www.nuget.org/packages/thefrosty%2Fwp-disable-users) | 1.0.0 | Austin Passy | Disable WordPress accounts without deleting them: no logins, sessions, applicat… |
-| 2026-12-28 15:02:41 | [sec/co-create-element](https://www.nuget.org/packages/sec%2Fco-create-element) | 1.0.3 | Stefan Eik Christiansen | Minimal CMS markup and a Twig content element. |
-| 2026-12-28 15:10:06 | [gllhub/portfolio](https://www.nuget.org/packages/gllhub%2Fportfolio) | v1.0.0 |  | Content types for a personal portfolio on gllHub: project, idea, article, page,… |
-| 2026-12-28 15:10:09 | [gllhub/medium](https://www.nuget.org/packages/gllhub%2Fmedium) | v1.0.0 |  | Brings a Medium author's articles into gllHub, from their RSS feed. |
-| 2026-12-28 15:10:13 | [gllhub/json-resume](https://www.nuget.org/packages/gllhub%2Fjson-resume) | v1.0.0 |  | Brings a CV into gllHub from a JSON Resume file. |
-| 2026-12-28 15:11:23 | [tryhackx/flarum-advanced-pages](https://www.nuget.org/packages/tryhackx%2Fflarum-advanced-pages) | 2.8.4 | TryHackX | Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a… |
+| 2026-12-28 15:22:49 | [growwithai/website-connector](https://www.nuget.org/packages/growwithai%2Fwebsite-connector) | v1.0.0 |  | Official GrowWithAI Custom Website Connector SDK for PHP and Laravel implementi… |
+| 2026-12-28 15:32:35 | [omid.sandi/laravel-media](https://www.nuget.org/packages/omid.sandi%2Flaravel-media) | v1.0.0 |  | Media library API for the Omid Vue picker |
+| 2026-12-28 15:39:34 | [mxsomu/fivelaverify-sdk](https://www.nuget.org/packages/mxsomu%2Ffivelaverify-sdk) | v1.0.0 | 5LA Cloud | Zero-dependency server-side SDK for 5laVerify captcha token validation. |
+| 2026-12-28 15:44:49 | [se7enxweb/email-validator](https://www.nuget.org/packages/se7enxweb%2Femail-validator) | 3.2.7 | Eduardo Gulias Davis; 7x | A library for validating emails against several RFCs (se7enxweb fork of egulias… |
+| 2026-12-28 15:46:15 | [sunrice/notifications](https://www.nuget.org/packages/sunrice%2Fnotifications) | v0.1.0 |  | Event-driven email templates for Laravel and Sunrice |
 
 ## Data source
 

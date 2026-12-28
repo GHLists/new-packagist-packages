@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-28T15:22:49Z,growwithai/website-connector,v1.0.0,,Official GrowWithAI Custom Website Connector SDK for PHP and Laravel implementing Protocol v1.
+2026-12-28T15:32:35Z,omid.sandi/laravel-media,v1.0.0,,Media library API for the Omid Vue picker
+2026-12-28T15:39:34Z,mxsomu/fivelaverify-sdk,v1.0.0,5LA Cloud,Zero-dependency server-side SDK for 5laVerify captcha token validation.
+2026-12-28T15:44:49Z,se7enxweb/email-validator,3.2.7,Eduardo Gulias Davis; 7x,"A library for validating emails against several RFCs (se7enxweb fork of egulias/email-validator 3.2 with security fixes backported, for PHP 7.2 to 8.6)"
+2026-12-28T15:46:15Z,sunrice/notifications,v0.1.0,,Event-driven email templates for Laravel and Sunrice
