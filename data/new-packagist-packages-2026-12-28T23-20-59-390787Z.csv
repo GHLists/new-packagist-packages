@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-28T22:36:58Z,ikidnapmyself/laravel-double-entry-ledger,v0.1.0,Burak,"Laravel double-entry ledger, tamper-evident and multi-currency, with a hash chain, optional period close and a verifier"
+2026-12-28T22:37:02Z,ikidnapmyself/laravel-ai-cost-tracker,v0.1.1,Burak,"Laravel AI cost tracker: records every OpenAI, Anthropic and Gemini call, prices token usage with prompt caching, caps daily usage and reconciles it with the provider usage report"
+2026-12-28T22:37:06Z,ikidnapmyself/laravel-ai-billing,v0.1.0,Burak,"Laravel AI billing: charge users credits for AI usage, with holds, settlement and provider costs posted to a double-entry ledger"
+2026-12-28T22:41:54Z,mohamedlaminetbal/laravel-handy,v1.0.0,,Handy little tools for Laravel developers.
+2026-12-28T22:57:02Z,allanzico/new-laravel-project,v1.0.0,allanzico,Portable Laravel Starter CLI and generator package
+2026-12-28T23:02:18Z,ericktucto/touch-data,v0.1.0,Erick Tucto,"Typed and validated objects (DTOs) from the body, query and path of the routes of Touch, with Valinor"
+2026-12-28T23:02:50Z,kipwise/mautic-kipwise-agent,1.0.0,Kipwise Inc.,"Kipwise Agent for Mautic: connect Kipwise Agent to this Mautic with one click, no keys to copy."
+2026-12-28T23:02:54Z,matheu46/moodle-local_quicknote,v0.15.2,Matheus Mathias,"Moodle local plugin that lets students highlight quotes, write notes in a native sidebar drawer, and jump back to the original passage using text-fragment navigation."
+2026-12-28T23:04:35Z,damienharper/adf-bundle,1.0.0,Damien Harper,"Symfony bundle for the Atlassian Document Format (ADF) of Jira and Confluence: Twig filters, Doctrine type, form type with a live preview."
+2026-12-28T23:20:27Z,adachsoft/trading-contracts,v0.1.0,Arkadiusz Adach,"Provider-independent PHP contracts for spot trading of currencies, cryptocurrencies and commodities: instruments, quotes, balances, orders, trades and fees."

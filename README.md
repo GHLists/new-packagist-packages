@@ -15,18 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 22:18 UTC
+## Latest list — 2026-12-28 23:20 UTC
 
-New packages created between 2026-12-28 21:21 UTC and 2026-12-28 22:18 UTC.
+New packages created between 2026-12-28 22:18 UTC and 2026-12-28 23:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T22-18-59-198376Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T23-20-59-390787Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 21:23:30 | [nivcoo/laravel-invoicing](https://www.nuget.org/packages/nivcoo%2Flaravel-invoicing) | v2.1.0 |  | Invoice and credit note issuance, PDF archives and sales journals for Laravel,… |
-| 2026-12-28 21:28:14 | [andreapollastri/checkin-client](https://www.nuget.org/packages/andreapollastri%2Fcheckin-client) | 1.0.0 | Andrea Pollastri | Single sign-on client for Laravel applications — log in with Checkin (OpenID Co… |
-| 2026-12-28 21:32:13 | [infrangible/m2-security-patches](https://www.nuget.org/packages/infrangible%2Fm2-security-patches) | 1.0.0 | Andreas Knollmann | Checks every hour whether the shop lacks security patches of Adobe or uses pack… |
-| 2026-12-28 21:42:07 | [forumwright/bookings](https://www.nuget.org/packages/forumwright%2Fbookings) | 0.1.0 | Forumwright | Members book a time with a coach, a consultant, or anybody else who offers one. |
+| 2026-12-28 22:36:58 | [ikidnapmyself/laravel-double-entry-ledger](https://www.nuget.org/packages/ikidnapmyself%2Flaravel-double-entry-ledger) | v0.1.0 | Burak | Laravel double-entry ledger, tamper-evident and multi-currency, with a hash cha… |
+| 2026-12-28 22:37:02 | [ikidnapmyself/laravel-ai-cost-tracker](https://www.nuget.org/packages/ikidnapmyself%2Flaravel-ai-cost-tracker) | v0.1.1 | Burak | Laravel AI cost tracker: records every OpenAI, Anthropic and Gemini call, price… |
+| 2026-12-28 22:37:06 | [ikidnapmyself/laravel-ai-billing](https://www.nuget.org/packages/ikidnapmyself%2Flaravel-ai-billing) | v0.1.0 | Burak | Laravel AI billing: charge users credits for AI usage, with holds, settlement a… |
+| 2026-12-28 22:41:54 | [mohamedlaminetbal/laravel-handy](https://www.nuget.org/packages/mohamedlaminetbal%2Flaravel-handy) | v1.0.0 |  | Handy little tools for Laravel developers. |
+| 2026-12-28 22:57:02 | [allanzico/new-laravel-project](https://www.nuget.org/packages/allanzico%2Fnew-laravel-project) | v1.0.0 | allanzico | Portable Laravel Starter CLI and generator package |
+| 2026-12-28 23:02:18 | [ericktucto/touch-data](https://www.nuget.org/packages/ericktucto%2Ftouch-data) | v0.1.0 | Erick Tucto | Typed and validated objects (DTOs) from the body, query and path of the routes… |
+| 2026-12-28 23:02:50 | [kipwise/mautic-kipwise-agent](https://www.nuget.org/packages/kipwise%2Fmautic-kipwise-agent) | 1.0.0 | Kipwise Inc. | Kipwise Agent for Mautic: connect Kipwise Agent to this Mautic with one click,… |
+| 2026-12-28 23:02:54 | [matheu46/moodle-local_quicknote](https://www.nuget.org/packages/matheu46%2Fmoodle-local_quicknote) | v0.15.2 | Matheus Mathias | Moodle local plugin that lets students highlight quotes, write notes in a nativ… |
+| 2026-12-28 23:04:35 | [damienharper/adf-bundle](https://www.nuget.org/packages/damienharper%2Fadf-bundle) | 1.0.0 | Damien Harper | Symfony bundle for the Atlassian Document Format (ADF) of Jira and Confluence:… |
+| 2026-12-28 23:20:27 | [adachsoft/trading-contracts](https://www.nuget.org/packages/adachsoft%2Ftrading-contracts) | v0.1.0 | Arkadiusz Adach | Provider-independent PHP contracts for spot trading of currencies, cryptocurren… |
 
 ## Data source
 
