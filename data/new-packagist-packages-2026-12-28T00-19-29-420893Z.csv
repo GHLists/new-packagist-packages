@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-27T23:29:00Z,magepulse/sso-client,v1.0.1,,Sign in to a Laravel app with MagePulse Accounts (OpenID Connect).
+2026-12-27T23:37:23Z,softavis/laravel-turnstile,1.0.0,,Laravel validation and Blade integration for Cloudflare Turnstile powered by softavis/turnstile
+2026-12-27T23:55:07Z,mathcelebrity/sdk,v1.2.0,,Official MathCelebrity PHP SDK: solve math problems with step-by-step solutions and generate quizzes
+2026-12-27T23:57:35Z,nera-static/laravel-content,v1.0.0,Michael Becker,"Markdown content for Laravel apps, edited in Nera Pro."
+2026-12-28T00:03:45Z,tryhackx/flarum-topic-rating,v2.7.6,TryHackX,"Star ratings for Flarum topics: half stars, a window with the spread of ratings, short opinions, rules for tags and groups, and a review mode for authors."
+2026-12-28T00:03:48Z,tryhackx/flarum-homepage-blocks,2.15.5,TryHackX,"Tracker addresses and statistics above the topic list, and a filter bar that finds releases by quality, size, year, language and rating."
+2026-12-28T00:03:51Z,tryhackx/flarum-advanced-pages,2.8.3,TryHackX,"Pages of your own: Markdown, BBCode, plain text, HTML, PHP and redirects, in a tree, with one editor in the panel and on the forum."
