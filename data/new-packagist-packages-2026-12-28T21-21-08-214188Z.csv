@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-28T20:32:39Z,forumwright/projects,0.1.0,Forumwright,"What members build, on their profile: a year of work, their projects, languages and newest versions, from GitHub, Forgejo, Gitea and Codeberg."
+2026-12-28T20:40:08Z,amyla/ip-lookup,v0.1.0,,Resolve IPv4 and IPv6 countries offline with your own MMDB or an explicit deployment command.
+2026-12-28T20:43:32Z,survos/citeproc,2.47.54,Tac Tacelosky,"Spec-first CSL 1.0.2 citation processor for PHP 8.4+, built on sabre/xml, with forward support for the CSL 1.1 draft"
+2026-12-28T20:45:40Z,dutify/module-landed-cost,1.0.0,Dutify,Dutify duties & import taxes at checkout for Magento Open Source and Adobe Commerce.
+2026-12-28T20:56:33Z,kramkit/module-ai-commerce-readiness,v1.0.0-rc.5,,"Guest offer diagnostics, product discovery checks, AI answer monitoring and consent-based referral sales reporting in Magento Admin"
+2026-12-28T20:56:51Z,kramkit/module-cookie-consent,v1.1.0-rc.2,,"Self-hosted Magento cookie consent, discovery, browser verification and consent records"
+2026-12-28T20:57:07Z,kramkit/module-product-labels,v1.0.0-rc.8,,"Review, schedule and explain product labels on Magento Open Source"
+2026-12-28T20:57:22Z,kramkit/module-product-labels-insights,v1.0.0-rc.8,,Consent-aware local measurement and holdouts for Magento Product Labels
+2026-12-28T20:57:42Z,kramkit/module-rma,v3.0.0-beta.5,,"Guest and account returns, approval rules, warehouse inspections and settlement tracking for Magento Open Source"
+2026-12-28T21:05:53Z,tryhackx/flarum-cover-studio,v2.4.6,TryHackX,"Profile covers with a position and zoom that anyone can set, kept in the FoF Upload media manager. Optionally the same for avatars."

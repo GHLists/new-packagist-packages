@@ -15,21 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 20:21 UTC
+## Latest list — 2026-12-28 21:21 UTC
 
-New packages created between 2026-12-28 19:22 UTC and 2026-12-28 20:21 UTC.
+New packages created between 2026-12-28 20:21 UTC and 2026-12-28 21:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T20-21-32-444718Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T21-21-08-214188Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 19:23:00 | [shiplico/shiplico-shopware](https://www.nuget.org/packages/shiplico%2Fshiplico-shopware) | 0.1.0 | Shiplico | Shopware plugin that shows the carriers of Shiplico at the checkout, sends the… |
-| 2026-12-28 19:24:27 | [runguard/sdk](https://www.nuget.org/packages/runguard%2Fsdk) | v1.0.0 | Robion Systems BV | Send the errors of your PHP app to RunGuard, where your own AI can read and fix… |
-| 2026-12-28 19:29:42 | [tryhackx/flarum-topic-rating](https://www.nuget.org/packages/tryhackx%2Fflarum-topic-rating) | v2.7.8 | TryHackX | Star ratings for Flarum topics: half stars, a window with the spread of ratings… |
-| 2026-12-28 19:29:47 | [tryhackx/flarum-thumb-sliders](https://www.nuget.org/packages/tryhackx%2Fflarum-thumb-sliders) | v2.4.3 | TryHackX | Thumbnails of topics in the Flarum discussion list: a slider of the images from… |
-| 2026-12-28 19:44:41 | [darory/dov](https://www.nuget.org/packages/darory%2Fdov) | v1.0.0 | Darory | PHP and Laravel client for DOV by Darory: upload videos, embed the protected pl… |
-| 2026-12-28 20:07:16 | [yura1976/yii2-audit](https://www.nuget.org/packages/yura1976%2Fyii2-audit) | v1.0.1 | Yuriy Demchishin | Action log for Yii2 advanced apps: who did what and when, row changes "before →… |
-| 2026-12-28 20:07:17 | [yura1976/yii2-rbac-manager](https://www.nuget.org/packages/yura1976%2Fyii2-rbac-manager) | v1.1.1 | Yuriy Demchishin | Section-based RBAC for Yii2 advanced admin panels: sections × view/edit/delete/… |
+| 2026-12-28 20:32:39 | [forumwright/projects](https://www.nuget.org/packages/forumwright%2Fprojects) | 0.1.0 | Forumwright | What members build, on their profile: a year of work, their projects, languages… |
+| 2026-12-28 20:40:08 | [amyla/ip-lookup](https://www.nuget.org/packages/amyla%2Fip-lookup) | v0.1.0 |  | Resolve IPv4 and IPv6 countries offline with your own MMDB or an explicit deplo… |
+| 2026-12-28 20:43:32 | [survos/citeproc](https://www.nuget.org/packages/survos%2Fciteproc) | 2.47.54 | Tac Tacelosky | Spec-first CSL 1.0.2 citation processor for PHP 8.4+, built on sabre/xml, with… |
+| 2026-12-28 20:45:40 | [dutify/module-landed-cost](https://www.nuget.org/packages/dutify%2Fmodule-landed-cost) | 1.0.0 | Dutify | Dutify duties & import taxes at checkout for Magento Open Source and Adobe Comm… |
+| 2026-12-28 20:56:33 | [kramkit/module-ai-commerce-readiness](https://www.nuget.org/packages/kramkit%2Fmodule-ai-commerce-readiness) | v1.0.0-rc.5 |  | Guest offer diagnostics, product discovery checks, AI answer monitoring and con… |
+| 2026-12-28 20:56:51 | [kramkit/module-cookie-consent](https://www.nuget.org/packages/kramkit%2Fmodule-cookie-consent) | v1.1.0-rc.2 |  | Self-hosted Magento cookie consent, discovery, browser verification and consent… |
+| 2026-12-28 20:57:07 | [kramkit/module-product-labels](https://www.nuget.org/packages/kramkit%2Fmodule-product-labels) | v1.0.0-rc.8 |  | Review, schedule and explain product labels on Magento Open Source |
+| 2026-12-28 20:57:22 | [kramkit/module-product-labels-insights](https://www.nuget.org/packages/kramkit%2Fmodule-product-labels-insights) | v1.0.0-rc.8 |  | Consent-aware local measurement and holdouts for Magento Product Labels |
+| 2026-12-28 20:57:42 | [kramkit/module-rma](https://www.nuget.org/packages/kramkit%2Fmodule-rma) | v3.0.0-beta.5 |  | Guest and account returns, approval rules, warehouse inspections and settlement… |
+| 2026-12-28 21:05:53 | [tryhackx/flarum-cover-studio](https://www.nuget.org/packages/tryhackx%2Fflarum-cover-studio) | v2.4.6 | TryHackX | Profile covers with a position and zoom that anyone can set, kept in the FoF Up… |
 
 ## Data source
 
