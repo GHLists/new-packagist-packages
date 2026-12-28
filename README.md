@@ -15,19 +15,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 18:19 UTC
+## Latest list — 2026-12-28 19:22 UTC
 
-New packages created between 2026-12-28 17:23 UTC and 2026-12-28 18:19 UTC.
+New packages created between 2026-12-28 18:19 UTC and 2026-12-28 19:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T18-19-05-700022Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T19-22-45-197286Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 17:26:15 | [f4llenz/laravel-lazy-session](https://www.nuget.org/packages/f4llenz%2Flaravel-lazy-session) | v0.1.0 | F4llen | A database session driver for Laravel that does not write unchanged sessions |
-| 2026-12-28 17:40:51 | [lockinspector/scanner](https://www.nuget.org/packages/lockinspector%2Fscanner) | v0.1.0 |  | Checks composer.lock for risky packages before a Laravel app ships. |
-| 2026-12-28 17:45:56 | [testflake/phpunit](https://www.nuget.org/packages/testflake%2Fphpunit) | v0.1.0 | WeCodePixels | TestFlake client for PHPUnit: balances shards by recorded test duration. |
-| 2026-12-28 17:46:09 | [mangati/social-login](https://www.nuget.org/packages/mangati%2Fsocial-login) | v0.1.0 | Rogério Lino | Login com o Google para aplicações Symfony, com OpenID Connect e PKCE |
-| 2026-12-28 17:50:51 | [masterfermin02/laravel-vici-api](https://www.nuget.org/packages/masterfermin02%2Flaravel-vici-api) | 1.0.0 | Fermin Perdomo | Laravel package for the VICIdial Agent API and Non-Agent (admin) API: multiple… |
+| 2026-12-28 18:19:18 | [voidhash/voidhash-php](https://www.nuget.org/packages/voidhash%2Fvoidhash-php) | v0.6.0 |  | Official PHP SDK for the Voidhash API. |
+| 2026-12-28 18:45:51 | [rewuu/contao-feedback-form](https://www.nuget.org/packages/rewuu%2Fcontao-feedback-form) | v1.0.0 | Rewuu | Rewuu Feedback Forms — Contao 5 content element that renders a link to a feedba… |
+| 2026-12-28 18:50:51 | [stinger-soft/twig-extensions](https://www.nuget.org/packages/stinger-soft%2Ftwig-extensions) | 1.0.0 | Florian Meyer | Common filters, functions and test to enhance Twig |
+| 2026-12-28 18:53:36 | [stinger-soft/twig-extensions-bundle](https://www.nuget.org/packages/stinger-soft%2Ftwig-extensions-bundle) | 1.0.0 | Florian Meyer | Symfony Bundle to include the StingerSoft Twig Extensions |
+| 2026-12-28 19:03:04 | [bulkseedsint/seedpacket-calc](https://www.nuget.org/packages/bulkseedsint%2Fseedpacket-calc) | v0.1.0 | BulkSeedsInternational | Seed packet fill and trade unit calculator for home-garden seed repacking, reta… |
+| 2026-12-28 19:20:16 | [shiplico/shiplico-sdk-php](https://www.nuget.org/packages/shiplico%2Fshiplico-sdk-php) | v0.1.0 | Shiplico | PHP library for the Shiplico API |
+| 2026-12-28 19:20:36 | [crosswind/wordpress](https://www.nuget.org/packages/crosswind%2Fwordpress) | v0.1.0 |  | WordPress adapter for Crosswind content-compiled CSS. Raw parse_blocks() is the… |
+| 2026-12-28 19:21:13 | [shiplico/shiplico-symfony](https://www.nuget.org/packages/shiplico%2Fshiplico-symfony) | v0.1.0 | Shiplico | Symfony bundle for the Shiplico API and its webhooks |
+| 2026-12-28 19:21:20 | [shiplico/shiplico-laravel](https://www.nuget.org/packages/shiplico%2Fshiplico-laravel) | v0.1.0 | Shiplico | Laravel package for the Shiplico API and its webhooks |
+| 2026-12-28 19:22:00 | [shiplico/shiplico-magento](https://www.nuget.org/packages/shiplico%2Fshiplico-magento) | v0.1.0 |  | Magento 2 module that shows the carriers of Shiplico at the checkout, sends the… |
+| 2026-12-28 19:22:27 | [shiplico/shiplico-sylius](https://www.nuget.org/packages/shiplico%2Fshiplico-sylius) | v0.1.0 |  | Sylius plugin that shows the carriers of Shiplico at the checkout, sends the or… |
 
 ## Data source
 

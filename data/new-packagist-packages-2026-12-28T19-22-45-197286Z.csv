@@ -1,0 +1,12 @@
+created_at,package,version,author,description
+2026-12-28T18:19:18Z,voidhash/voidhash-php,v0.6.0,,Official PHP SDK for the Voidhash API.
+2026-12-28T18:45:51Z,rewuu/contao-feedback-form,v1.0.0,Rewuu,Rewuu Feedback Forms — Contao 5 content element that renders a link to a feedback form URL.
+2026-12-28T18:50:51Z,stinger-soft/twig-extensions,1.0.0,Florian Meyer,"Common filters, functions and test to enhance Twig"
+2026-12-28T18:53:36Z,stinger-soft/twig-extensions-bundle,1.0.0,Florian Meyer,Symfony Bundle to include the StingerSoft Twig Extensions
+2026-12-28T19:03:04Z,bulkseedsint/seedpacket-calc,v0.1.0,BulkSeedsInternational,"Seed packet fill and trade unit calculator for home-garden seed repacking, retail packet planning and horticultural trade units."
+2026-12-28T19:20:16Z,shiplico/shiplico-sdk-php,v0.1.0,Shiplico,PHP library for the Shiplico API
+2026-12-28T19:20:36Z,crosswind/wordpress,v0.1.0,,WordPress adapter for Crosswind content-compiled CSS. Raw parse_blocks() is the default; pass a block parser for a richer inventory.
+2026-12-28T19:21:13Z,shiplico/shiplico-symfony,v0.1.0,Shiplico,Symfony bundle for the Shiplico API and its webhooks
+2026-12-28T19:21:20Z,shiplico/shiplico-laravel,v0.1.0,Shiplico,Laravel package for the Shiplico API and its webhooks
+2026-12-28T19:22:00Z,shiplico/shiplico-magento,v0.1.0,,"Magento 2 module that shows the carriers of Shiplico at the checkout, sends the orders and writes the tracking numbers in them"
+2026-12-28T19:22:27Z,shiplico/shiplico-sylius,v0.1.0,,"Sylius plugin that shows the carriers of Shiplico at the checkout, sends the orders and writes the tracking numbers in them"
