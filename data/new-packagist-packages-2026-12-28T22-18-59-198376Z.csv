@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-28T21:23:30Z,nivcoo/laravel-invoicing,v2.1.0,,"Invoice and credit note issuance, PDF archives and sales journals for Laravel, powered by @nivcoo/invoicing."
+2026-12-28T21:28:14Z,andreapollastri/checkin-client,1.0.0,Andrea Pollastri,"Single sign-on client for Laravel applications — log in with Checkin (OpenID Connect), with an optional Filament login button."
+2026-12-28T21:32:13Z,infrangible/m2-security-patches,1.0.0,Andreas Knollmann,"Checks every hour whether the shop lacks security patches of Adobe or uses packages with known security holes, and notifies the admin."
+2026-12-28T21:42:07Z,forumwright/bookings,0.1.0,Forumwright,"Members book a time with a coach, a consultant, or anybody else who offers one."

@@ -15,24 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 21:21 UTC
+## Latest list — 2026-12-28 22:18 UTC
 
-New packages created between 2026-12-28 20:21 UTC and 2026-12-28 21:21 UTC.
+New packages created between 2026-12-28 21:21 UTC and 2026-12-28 22:18 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-28T21-21-08-214188Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-28T22-18-59-198376Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 20:32:39 | [forumwright/projects](https://www.nuget.org/packages/forumwright%2Fprojects) | 0.1.0 | Forumwright | What members build, on their profile: a year of work, their projects, languages… |
-| 2026-12-28 20:40:08 | [amyla/ip-lookup](https://www.nuget.org/packages/amyla%2Fip-lookup) | v0.1.0 |  | Resolve IPv4 and IPv6 countries offline with your own MMDB or an explicit deplo… |
-| 2026-12-28 20:43:32 | [survos/citeproc](https://www.nuget.org/packages/survos%2Fciteproc) | 2.47.54 | Tac Tacelosky | Spec-first CSL 1.0.2 citation processor for PHP 8.4+, built on sabre/xml, with… |
-| 2026-12-28 20:45:40 | [dutify/module-landed-cost](https://www.nuget.org/packages/dutify%2Fmodule-landed-cost) | 1.0.0 | Dutify | Dutify duties & import taxes at checkout for Magento Open Source and Adobe Comm… |
-| 2026-12-28 20:56:33 | [kramkit/module-ai-commerce-readiness](https://www.nuget.org/packages/kramkit%2Fmodule-ai-commerce-readiness) | v1.0.0-rc.5 |  | Guest offer diagnostics, product discovery checks, AI answer monitoring and con… |
-| 2026-12-28 20:56:51 | [kramkit/module-cookie-consent](https://www.nuget.org/packages/kramkit%2Fmodule-cookie-consent) | v1.1.0-rc.2 |  | Self-hosted Magento cookie consent, discovery, browser verification and consent… |
-| 2026-12-28 20:57:07 | [kramkit/module-product-labels](https://www.nuget.org/packages/kramkit%2Fmodule-product-labels) | v1.0.0-rc.8 |  | Review, schedule and explain product labels on Magento Open Source |
-| 2026-12-28 20:57:22 | [kramkit/module-product-labels-insights](https://www.nuget.org/packages/kramkit%2Fmodule-product-labels-insights) | v1.0.0-rc.8 |  | Consent-aware local measurement and holdouts for Magento Product Labels |
-| 2026-12-28 20:57:42 | [kramkit/module-rma](https://www.nuget.org/packages/kramkit%2Fmodule-rma) | v3.0.0-beta.5 |  | Guest and account returns, approval rules, warehouse inspections and settlement… |
-| 2026-12-28 21:05:53 | [tryhackx/flarum-cover-studio](https://www.nuget.org/packages/tryhackx%2Fflarum-cover-studio) | v2.4.6 | TryHackX | Profile covers with a position and zoom that anyone can set, kept in the FoF Up… |
+| 2026-12-28 21:23:30 | [nivcoo/laravel-invoicing](https://www.nuget.org/packages/nivcoo%2Flaravel-invoicing) | v2.1.0 |  | Invoice and credit note issuance, PDF archives and sales journals for Laravel,… |
+| 2026-12-28 21:28:14 | [andreapollastri/checkin-client](https://www.nuget.org/packages/andreapollastri%2Fcheckin-client) | 1.0.0 | Andrea Pollastri | Single sign-on client for Laravel applications — log in with Checkin (OpenID Co… |
+| 2026-12-28 21:32:13 | [infrangible/m2-security-patches](https://www.nuget.org/packages/infrangible%2Fm2-security-patches) | 1.0.0 | Andreas Knollmann | Checks every hour whether the shop lacks security patches of Adobe or uses pack… |
+| 2026-12-28 21:42:07 | [forumwright/bookings](https://www.nuget.org/packages/forumwright%2Fbookings) | 0.1.0 | Forumwright | Members book a time with a coach, a consultant, or anybody else who offers one. |
 
 ## Data source
 
