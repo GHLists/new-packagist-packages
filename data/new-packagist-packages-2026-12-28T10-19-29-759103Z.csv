@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-28T09:46:17Z,magentofullstackdev/module-hyperion-compat-klarna,v0.1.0,Sergiu Ro,"Makes Klarna's official Magento extension (klarna/m2-klarna) work in the Hyperion checkout: Klarna Payments for guests and customers, through the public extension API."
