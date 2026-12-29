@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-29T16:20:04Z,crawlora/7now,v0.1.0,,"PHP client for Crawlora's hosted 7NOW API. Access store discovery, product catalogs, category and keyword search, deals, and availability."
+2026-12-29T16:20:04Z,crawlora/starbucks,v0.1.0,,"PHP client for Crawlora's hosted Starbucks API. Access store locations, national menus, product details, and nutrition."
+2026-12-29T16:20:05Z,crawlora/lazada,v0.1.0,,"PHP client for Crawlora's hosted Lazada API. Access regional storefronts, category trees, product discovery, flash sales, and item details."
+2026-12-29T16:20:05Z,crawlora/whatnot,v0.1.0,,"PHP client for Crawlora's hosted Whatnot API. Access marketplace categories, live show discovery and details, and public seller profiles."
+2026-12-29T16:20:06Z,crawlora/hackernews,v0.1.0,,"PHP client for Crawlora's hosted Hacker News API. Access story and comment search, item threads, public user profiles, and story lists."
+2026-12-29T16:20:06Z,crawlora/steamcharts,v0.1.0,,"PHP client for Crawlora's hosted SteamCharts API. Access game search, player counts and history, rankings, and trending games."
+2026-12-29T16:25:57Z,stijnhau/chat-bundle,v0.1.0,,"Chat rooms for Symfony apps: short plain-text lines with mute, length and rate limits, history, moderator removal, and live updates over Mercure."
+2026-12-29T16:49:57Z,abysto/dummy-pkg,1.0.0,,Placeholder package that reserves the abysto vendor name on Packagist to prevent dependency confusion

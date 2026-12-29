@@ -15,18 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 16:19 UTC
+## Latest list — 2026-12-29 17:23 UTC
 
-New packages created between 2026-12-29 15:21 UTC and 2026-12-29 16:19 UTC.
+New packages created between 2026-12-29 16:19 UTC and 2026-12-29 17:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T16-19-01-789066Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-29T17-23-15-729908Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 15:30:55 | [flatroy/laravel-apify](https://www.nuget.org/packages/flatroy%2Flaravel-apify) | v0.1.0 | George Daneke | A Laravel package that provides a convenient interface for integrating with the… |
-| 2026-12-29 15:45:33 | [crawlora/cotopaxi](https://www.nuget.org/packages/crawlora%2Fcotopaxi) | v0.1.0 |  | PHP client for Crawlora's hosted Cotopaxi API. Access product listings and deta… |
-| 2026-12-29 15:50:25 | [gouveatech/mcp-server](https://www.nuget.org/packages/gouveatech%2Fmcp-server) | v0.1.0 | Angelo Gouvêa Alves da Silva | Servidor MCP (Model Context Protocol) reutilizável em PHP puro, com contratos e… |
-| 2026-12-29 16:10:09 | [gouveatech/devtools-mcp](https://www.nuget.org/packages/gouveatech%2Fdevtools-mcp) | v0.1.0 | Angelo Gouvêa Alves da Silva | Servidor MCP (Model Context Protocol) somente leitura em PHP para inspeção de p… |
+| 2026-12-29 16:20:04 | [crawlora/7now](https://www.nuget.org/packages/crawlora%2F7now) | v0.1.0 |  | PHP client for Crawlora's hosted 7NOW API. Access store discovery, product cata… |
+| 2026-12-29 16:20:04 | [crawlora/starbucks](https://www.nuget.org/packages/crawlora%2Fstarbucks) | v0.1.0 |  | PHP client for Crawlora's hosted Starbucks API. Access store locations, nationa… |
+| 2026-12-29 16:20:05 | [crawlora/lazada](https://www.nuget.org/packages/crawlora%2Flazada) | v0.1.0 |  | PHP client for Crawlora's hosted Lazada API. Access regional storefronts, categ… |
+| 2026-12-29 16:20:05 | [crawlora/whatnot](https://www.nuget.org/packages/crawlora%2Fwhatnot) | v0.1.0 |  | PHP client for Crawlora's hosted Whatnot API. Access marketplace categories, li… |
+| 2026-12-29 16:20:06 | [crawlora/hackernews](https://www.nuget.org/packages/crawlora%2Fhackernews) | v0.1.0 |  | PHP client for Crawlora's hosted Hacker News API. Access story and comment sear… |
+| 2026-12-29 16:20:06 | [crawlora/steamcharts](https://www.nuget.org/packages/crawlora%2Fsteamcharts) | v0.1.0 |  | PHP client for Crawlora's hosted SteamCharts API. Access game search, player co… |
+| 2026-12-29 16:25:57 | [stijnhau/chat-bundle](https://www.nuget.org/packages/stijnhau%2Fchat-bundle) | v0.1.0 |  | Chat rooms for Symfony apps: short plain-text lines with mute, length and rate… |
+| 2026-12-29 16:49:57 | [abysto/dummy-pkg](https://www.nuget.org/packages/abysto%2Fdummy-pkg) | 1.0.0 |  | Placeholder package that reserves the abysto vendor name on Packagist to preven… |
 
 ## Data source
 
