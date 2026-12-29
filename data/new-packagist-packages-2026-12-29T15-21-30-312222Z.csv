@@ -1,0 +1,13 @@
+created_at,package,version,author,description
+2026-12-29T14:22:20Z,apex-cms/sdk,v1.0.0,,Official PHP client for Apex CMS (Modern Headless CMS)
+2026-12-29T14:23:22Z,middag-io/test-cases,v0.1.0,MIDDAG,"What a web framework has to do, as cases in JSON: a situation and the expected answer."
+2026-12-29T14:32:58Z,anooserve/better-context,v0.1.0,Andrew Downey,Tag-and-drop context reduction for Laravel AI SDK agents.
+2026-12-29T14:36:50Z,crawlora/therealreal,v0.1.0,,"PHP client for Crawlora's hosted The RealReal API. Access luxury consignment listings, designer and category catalogs, and filters."
+2026-12-29T14:36:51Z,crawlora/mcdonalds,v0.1.0,,"PHP client for Crawlora's hosted McDonald's API. Access restaurant locations, national and restaurant menus, menu categories, and nutrition details."
+2026-12-29T14:36:53Z,crawlora/doordash,v0.1.0,,"PHP client for Crawlora's hosted DoorDash API. Access local store discovery, restaurant and item search, menus, fulfillment, and reviews."
+2026-12-29T14:36:55Z,crawlora/ubereats,v0.1.0,,"PHP client for Crawlora's hosted Uber Eats API. Access local restaurant discovery, store details, menus, and public reviews."
+2026-12-29T14:36:57Z,crawlora/yahooauctions,v0.1.0,,"PHP client for Crawlora's hosted Yahoo! Auctions API. Access open and completed auctions, bid history, product catalogs, and category filters."
+2026-12-29T14:36:59Z,crawlora/yuyutei,v0.1.0,,"PHP client for Crawlora's hosted Yuyu-tei API. Access trading card games, sets, singles, buy and sell prices, and sealed products."
+2026-12-29T14:37:01Z,crawlora/cardtrader,v0.1.0,,"PHP client for Crawlora's hosted CardTrader API. Access trading card games and expansions, marketplace search, listings, and price history."
+2026-12-29T14:37:02Z,crawlora/hltb,v0.1.0,,"PHP client for Crawlora's hosted HowLongToBeat API. Access game completion times, popular titles, search filters, user profiles, and statistics."
+2026-12-29T14:52:05Z,gentecsys/normalized-fields,v1.0.0-rc.1,,"NF: ACF-compatible custom fields stored in typed, pivot and lookup tables."
