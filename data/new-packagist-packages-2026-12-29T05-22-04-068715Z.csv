@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-29T04:31:03Z,laveroadmin/analytics,v1.0.0,Aleksandr Kireev,"Full-featured Yandex Metrika and Google Analytics 4 (GA4/GTM) suite for LaveroAdmin with combined metrics, provider comparison, automated insights, and Eloquent content correlation."
+2026-12-29T04:48:45Z,magepow/onestepcheckout,2.0.0,Magepow,Magepow One Step Checkout for Magento 2
+2026-12-29T04:50:27Z,mh185/multichain-memo-address-validator,v1.0.0,,Deterministic pre-flight address format and mandatory destination tag/memo validator across 46 blockchains for PHP 8+ and AI agent pipelines.
+2026-12-29T05:07:26Z,mathsgod/puxt-config,1.0.0,,Nested configuration and recursive merging for PUXT
