@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-29T21:31:04Z,nevue/craft-nevue,1.0.0,Nevue,"Nevue web analytics for Craft CMS. See which post, ad, search or AI assistant brings visitors, sign-ups and sales. No cookies."
+2026-12-29T21:33:38Z,stage/plugin,v2.0.0,Salvador Baqués,Plugin management and loading utilities for Stage.
+2026-12-29T21:44:44Z,infrangible/m2-google-product-feed,1.0.0,Andreas Knollmann,"Writes the products of the shop as product feed for the Google Merchant Center, with variants, prices including tax, availability and images, kept up to date by the product feed export."

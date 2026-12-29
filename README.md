@@ -15,19 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 21:19 UTC
+## Latest list — 2026-12-29 22:20 UTC
 
-New packages created between 2026-12-29 20:20 UTC and 2026-12-29 21:19 UTC.
+New packages created between 2026-12-29 21:19 UTC and 2026-12-29 22:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T21-19-07-350872Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-29T22-20-38-458386Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 20:22:08 | [infrangible/m2-access-log](https://www.nuget.org/packages/infrangible%2Fm2-access-log) | 1.0.0 | Andreas Knollmann | Records which admin user viewed, changed, deleted or exported which customer or… |
-| 2026-12-29 20:30:17 | [qurangallery/prayer-times](https://www.nuget.org/packages/qurangallery%2Fprayer-times) | v0.1.4 | Quran Gallery | Islamic prayer times (salah, namaz, adhan) for PHP: offline, no API, 37 calcula… |
-| 2026-12-29 20:30:41 | [lakeview/filament](https://www.nuget.org/packages/lakeview%2Ffilament) | v0.1.2 |  | A video field and a table column for Filament, with uploads to Lakeview. |
-| 2026-12-29 20:36:08 | [appserver-io/annotations](https://www.nuget.org/packages/appserver-io%2Fannotations) | 1.1.0 | Kevin Herrera | A tokenizer for Doctrine annotations. Continuation of herrera-io/annotations fo… |
-| 2026-12-29 20:49:58 | [kenny1911/jsonc](https://www.nuget.org/packages/kenny1911%2Fjsonc) | 0.1.0 | Kenny1911 | Simple JSONC decoder and validator built on PHP's native JSON functions |
+| 2026-12-29 21:31:04 | [nevue/craft-nevue](https://www.nuget.org/packages/nevue%2Fcraft-nevue) | 1.0.0 | Nevue | Nevue web analytics for Craft CMS. See which post, ad, search or AI assistant b… |
+| 2026-12-29 21:33:38 | [stage/plugin](https://www.nuget.org/packages/stage%2Fplugin) | v2.0.0 | Salvador Baqués | Plugin management and loading utilities for Stage. |
+| 2026-12-29 21:44:44 | [infrangible/m2-google-product-feed](https://www.nuget.org/packages/infrangible%2Fm2-google-product-feed) | 1.0.0 | Andreas Knollmann | Writes the products of the shop as product feed for the Google Merchant Center,… |
 
 ## Data source
 
