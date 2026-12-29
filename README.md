@@ -15,16 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 01:19 UTC
+## Latest list — 2026-12-29 02:19 UTC
 
-New packages created between 2026-12-29 00:20 UTC and 2026-12-29 01:19 UTC.
+New packages created between 2026-12-29 01:19 UTC and 2026-12-29 02:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T01-19-16-583819Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-29T02-19-51-815261Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 00:29:14 | [transcriptyt/client](https://www.nuget.org/packages/transcriptyt%2Fclient) | v0.1.0 |  | YouTube transcripts from your own machine, with an opt-in fallback to the Trans… |
-| 2026-12-29 00:44:25 | [medox/laravel-sendit](https://www.nuget.org/packages/medox%2Flaravel-sendit) | v1.0.1 | Mohammed Elabidi | Laravel client for the Sendit.ma delivery API (Morocco): parcels, cities, label… |
+| 2026-12-29 01:39:36 | [forumwright/seasons](https://www.nuget.org/packages/forumwright%2Fseasons) | 0.1.0 | Forumwright | Snow drifts on your cards, a scene behind the title, leaves, flowers and lanter… |
+| 2026-12-29 01:40:40 | [gustavoulyssea/laravel-core](https://www.nuget.org/packages/gustavoulyssea%2Flaravel-core) | v0.0.2 |  | Reusable authentication and customer components for Laravel 10 |
+| 2026-12-29 02:18:08 | [nettoweb/laravel-cms](https://www.nuget.org/packages/nettoweb%2Flaravel-cms) | v2.9.1 | Alexander Sidorenkov | 🌟 nettoweb: content management system for Laravel-based project |
 
 ## Data source
 
