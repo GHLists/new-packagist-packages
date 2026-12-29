@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-29T11:25:15Z,therealedatta/laravel-rustrak,v0.1.0,,Forward browser error reports from Laravel to a private Rustrak receiver
+2026-12-29T11:41:17Z,mirror-and-mountain/aeris-foundations,v1.0.0-beta.1,,Extensible Laravel foundations for the Aeris site management portal.
+2026-12-29T12:04:42Z,bernskiold/laravel-access-review,1.0.0,Bernskiold; Erik Bernskiöld,"Send a periodic access review of a Laravel application. The review shows who has which role, and goes out by e-mail each quarter."
