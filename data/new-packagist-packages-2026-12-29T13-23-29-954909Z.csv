@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-29T12:21:41Z,catlyn/data-import-bundle,v1.0.1,Vezo Labs,"Data import for Catlyn: import Excel, CSV and JSON files into data objects through saved templates, with strict validation, a run log and Excel sheets with dropdowns"
+2026-12-29T12:21:47Z,catlyn/opensearch-client-bundle,v1.0.0,Vezo Labs,"OpenSearch clients for Catlyn: configure one or more clusters in YAML and use them as services, in your code and in the Catlyn Ecommerce Bundle"
+2026-12-29T12:22:51Z,tiny-blocks/id-number,1.0.1,Gustavo Freze de Araujo Santos,"Immutable value objects for PHP that validate, format, and mask the identification numbers of people and companies, organized by issuing country."
+2026-12-29T12:27:10Z,ui-awesome/html-purifier,0.1.0,Wilmer Arambula,Purify untrusted HTML5 with an allowlist policy that rebuilds markup from a standard HTML5 parser.
+2026-12-29T12:36:58Z,solvebeam/wp-coding-standards,v2.0.1,SolveBeam; Remco Tolsma,SolveBeam WordPress Coding Standards for PHP_CodeSniffer.
+2026-12-29T12:47:03Z,sritterkh/contao-oidcauthentication,v1.2.0,Steffen Ritter,"OpenID Connect login for Contao: members and backend users, secure by default, with pushed authorization requests, security profiles, several providers, provisioning and RP-initiated logout."
+2026-12-29T12:47:03Z,sritterkh/laravel-openid,v1.2.0,Steffen Ritter,"OpenID Connect login for Laravel: secure by default, with pushed authorization requests, security profiles, several providers, user provisioning and RP-initiated logout."
+2026-12-29T12:47:03Z,sritterkh/symfony-bundle,v1.2.0,Steffen Ritter,"OpenID Connect login for Symfony: a security authenticator, secure by default, with pushed authorization requests, security profiles, several providers and RP-initiated logout."
+2026-12-29T12:54:07Z,suprsonic/youtube-transcript,v0.1.0,Suprsonic,"YouTube transcripts in PHP and Laravel, also from servers YouTube refuses (""Sign in to confirm you're not a bot"", HTTP 429). The classes of mrmysql/youtube-transcript: free where YouTube answers, through Suprsonic where it does not."
+2026-12-29T13:20:41Z,dynamikasolucoesweb/yii2-suporte-tecnico,v1.0.0,Dynamika Soluções Web,"Suporte Técnico da Dynamika para painéis Yii2: chamados, avisos, manuais, vídeo-aulas e produtos pela API da Dynamika."
