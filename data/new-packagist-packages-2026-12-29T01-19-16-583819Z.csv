@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-29T00:29:14Z,transcriptyt/client,v0.1.0,,"YouTube transcripts from your own machine, with an opt-in fallback to the Transcriptyt API."
+2026-12-29T00:44:25Z,medox/laravel-sendit,v1.0.1,Mohammed Elabidi,"Laravel client for the Sendit.ma delivery API (Morocco): parcels, cities, labels, pickups, returns, stock, invoices and signed status webhooks."

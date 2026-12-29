@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 00:20 UTC
+## Latest list — 2026-12-29 01:19 UTC
 
-New packages created between 2026-12-28 23:20 UTC and 2026-12-29 00:20 UTC.
+New packages created between 2026-12-29 00:20 UTC and 2026-12-29 01:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T00-20-42-533512Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-29T01-19-16-583819Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-28 23:32:34 | [mage-os/module-netsuite-connector](https://www.nuget.org/packages/mage-os%2Fmodule-netsuite-connector) | 1.0.0 | Rocket Web Inc.; Mage-OS | NetSuite integration for Mage-OS and Magento 2 Open Source |
-| 2026-12-28 23:43:30 | [qema-it/egyptian-einvoice](https://www.nuget.org/packages/qema-it%2Fegyptian-einvoice) | v1.0.0 | Sameh Sabri; QEMA IT | Laravel package for the Egyptian Tax Authority (ETA) eInvoicing & eReceipt APIs… |
-| 2026-12-29 00:05:55 | [waxedphp/waxedphpdev](https://www.nuget.org/packages/waxedphp%2Fwaxedphpdev) | 0.3.23 | Waxed | Advanced views with mustache. |
+| 2026-12-29 00:29:14 | [transcriptyt/client](https://www.nuget.org/packages/transcriptyt%2Fclient) | v0.1.0 |  | YouTube transcripts from your own machine, with an opt-in fallback to the Trans… |
+| 2026-12-29 00:44:25 | [medox/laravel-sendit](https://www.nuget.org/packages/medox%2Flaravel-sendit) | v1.0.1 | Mohammed Elabidi | Laravel client for the Sendit.ma delivery API (Morocco): parcels, cities, label… |
 
 ## Data source
 
