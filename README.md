@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 18:19 UTC
+## Latest list — 2026-12-29 19:21 UTC
 
-New packages created between 2026-12-29 17:23 UTC and 2026-12-29 18:19 UTC.
+New packages created between 2026-12-29 18:19 UTC and 2026-12-29 19:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T18-19-46-101389Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-29T19-21-36-596826Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 17:28:34 | [lakamark/nomad-relay-skeleton](https://www.nuget.org/packages/lakamark%2Fnomad-relay-skeleton) | v0.1.0-alpha.1 |  | Starter application for NomadRelay. |
-| 2026-12-29 17:49:51 | [pierotto/monitoring](https://www.nuget.org/packages/pierotto%2Fmonitoring) | 1.1.0 | Petr Gala | Health checks for Symfony applications: HTTP, database, message queues and your… |
-| 2026-12-29 17:53:59 | [ericktucto/touch-console](https://www.nuget.org/packages/ericktucto%2Ftouch-console) | v0.1.0 | Erick Tucto | A console for Touch applications: list the routes and more, with symfony/console |
-| 2026-12-29 18:06:18 | [boxingapi/php-sdk](https://www.nuget.org/packages/boxingapi%2Fphp-sdk) | v1.0.0 | Boxing API | Official PHP client for the Boxing API: boxing results, fighter records, world… |
+| 2026-12-29 18:21:54 | [pdmfc/filament-ai-filters](https://www.nuget.org/packages/pdmfc%2Ffilament-ai-filters) | v1.0.0 | João Mendonça | Filter Filament tables by describing what you are looking for. AI fills in the… |
+| 2026-12-29 18:43:05 | [simple-scripts/minimalcommands](https://www.nuget.org/packages/simple-scripts%2Fminimalcommands) | v1.0.0 | Simple Scripts | Show, and optionally allow, only approved Artisan commands. |
+| 2026-12-29 18:47:17 | [ufriends/sdk](https://www.nuget.org/packages/ufriends%2Fsdk) | v1.0.0 | Ufriends IT | Official PHP & Laravel SDK for Ufriends Developer API v1 (Nigerian VTU, Cheap D… |
 
 ## Data source
 

@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-29T18:21:54Z,pdmfc/filament-ai-filters,v1.0.0,João Mendonça,"Filter Filament tables by describing what you are looking for. AI fills in the filters you already defined, and nothing else."
+2026-12-29T18:43:05Z,simple-scripts/minimalcommands,v1.0.0,Simple Scripts,"Show, and optionally allow, only approved Artisan commands."
+2026-12-29T18:47:17Z,ufriends/sdk,v1.0.0,Ufriends IT,"Official PHP & Laravel SDK for Ufriends Developer API v1 (Nigerian VTU, Cheap Data, Airtime, Bills, NIN/BVN Identity Verification & Webhooks)"
