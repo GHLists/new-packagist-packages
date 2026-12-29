@@ -1,0 +1,12 @@
+created_at,package,version,author,description
+2026-12-29T07:23:19Z,bfsgradar/typo3-kuendigungsbutton,v1.0.0,BFSG-Radar,"Kündigungsbutton nach § 312k BGB für TYPO3: Footer-Link „Verträge hier kündigen“, barrierefreies Formular, Speicherung mit Zeitstempel, sofortige Bestätigung per E-Mail. German cancellation button for subscriptions and other ongoing contracts."
+2026-12-29T07:27:06Z,bherila/hls-transcoder-laravel,v0.3.0,,"Read what s3-hls-transcoder is doing, wake it and retry failed videos from a Laravel application."
+2026-12-29T07:31:51Z,adachsoft/task-json-directory,v0.1.1,Arkadiusz Adach,Multi-file JSON directory implementation of the adachsoft/task-contracts task and comment repositories
+2026-12-29T07:37:47Z,genie/eav,v0.1.0,,Laravel Eloquent Entity-Attribute-Value models with localized Admin CRUD.
+2026-12-29T07:46:52Z,aksoyih/maybe,v0.1.0,Haluk Aksoy,"An if for conditions you cannot write in code, answered with a probability"
+2026-12-29T07:48:10Z,osamamq/nds-blade,v0.1.0,,"Unofficial Blade components for the Saudi National Design System (Platforms Code), built on NDS Vanilla."
+2026-12-29T07:53:56Z,kenny1911/doctrine-views-sync-bundle,0.1.0,Kenny1911,
+2026-12-29T07:56:47Z,freeframework/page-service-redirect,v1.0.0,Aleksey Anikeev,Page service for redirect from FreeFramework. Alpha version.
+2026-12-29T07:57:51Z,adachsoft/event-dispatcher,v0.1.0,Arkadiusz Adach,Framework-independent synchronous PSR-14 event dispatcher and listener provider for PHP.
+2026-12-29T08:15:38Z,mathsgod/vx-www-dist,1.0.0,,Compiled VX frontend assets for PUXT-VX
+2026-12-29T08:17:14Z,buildwithnam/filament-b2b-quotes,v0.1.0,Nam Hoang,"Model-agnostic B2B quotes (RFQ) for Laravel and Filament: draft, send, accept or decline, with a signed customer page."
