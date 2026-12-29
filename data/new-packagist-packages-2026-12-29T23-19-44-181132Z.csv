@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-29T22:20:50Z,diepxuan/laravel-catalog,4.2.5,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-29T22:26:31Z,mercator/wn-messaging-plugin,00.50.01,Helmut Kaufmann,"Send messages by Telegram, ntfy or Web Push from Winter CMS"
+2026-12-29T22:28:45Z,shrinkee/shrinkee-php,v1.0.0,Kodee s. r. o.,"Official PHP SDK for the Shrinkee image API. Compress, convert, and resize images."
+2026-12-29T22:40:34Z,infrangible/m2-catalog-product-price-discount,1.0.0,Andreas Knollmann,"Shows how much customers save next to reduced prices, as amount and in percent, on product pages and in product lists, following the selected variant and options."
+2026-12-29T22:44:41Z,atendwa/filament-theme-summit,v1.0.0,Anthony Tendwa,"A Filament theme: one night-blue panel of figures over calm white cards, in light and dark mode."
+2026-12-29T22:44:44Z,atendwa/filament-theme-harbour,v1.0.0,Anthony Tendwa,"A Filament theme: a deep frame around soft, rounded cards and pill buttons, in light and dark mode."
+2026-12-29T22:44:47Z,atendwa/filament-theme-abacus,v1.0.0,Anthony Tendwa,"A Filament theme: a calm page for reading figures, with quiet column names, clear totals and deep blue ink, in light and dark mode."
+2026-12-29T22:44:50Z,atendwa/filament-theme-codebook,v1.0.0,Anthony Tendwa,"A Filament theme: white sheets on squared paper with a highlighter, like a good textbook, in light and dark mode."
+2026-12-29T22:50:04Z,zupolgec/laravel-bloodpdf,v0.1.0,Mattia Trapani,"BloodPDF driver for Spatie Laravel PDF: fast PDFs from Blade, without Node.js or Chrome."
+2026-12-29T22:50:10Z,frgl/sdk,v1.0.0,,"PHP client for Frgl Accounts. Create sales invoices, record payments and download invoice PDFs."
