@@ -1,0 +1,18 @@
+created_at,package,version,author,description
+2026-12-29T10:35:30Z,slova/module-smsapi-integration,1.0.0,Slova (Carusel Multimedia SRL),"Free SMS notifications for Magento 2 through your SMSAPI account (smsapi.com, smsapi.pl, smsapi.ro, smsapi.bg): new order, shipment with tracking number and order status, with your own texts, phone numbers of every country, a low balance notice and a PHP service for your own modules."
+2026-12-29T10:37:45Z,luchkinds/telemetry-core,v0.1.0,Luchkin Dmitry,"Framework-agnostic IoT telemetry normalization, filtering, and stateful rule engine"
+2026-12-29T10:39:01Z,officialganpatyadav/laravel-razorpay-kit,v0.1.0,Ganpat Yadav,"Razorpay payments for Laravel: a ready Blade button, safe webhooks, refunds, reconciliation and a simulator that works without API keys."
+2026-12-29T10:47:59Z,phem/starter,v0.40.0,,"A Symfony app with Phem, Tailwind CSS and the Phem components, ready to run"
+2026-12-29T10:49:36Z,survos/forgejo-php,2.47.58,,"PHP client for the Forgejo (and Gitea) REST API: organizations, repositories, branches, files, branch protection, webhooks and LFS. Works with any PSR-18 HTTP client."
+2026-12-29T10:49:37Z,survos/forgejo-bundle,2.47.59,,"Symfony connections, HTTP caching and a status command for the Forgejo client"
+2026-12-29T10:57:57Z,mirror-and-mountain/meros,v1.0.0-beta.1,tmw-mm,A block-based starter theme for Wordpress using the Meros Framework
+2026-12-29T10:57:57Z,mirror-and-mountain/meros-blocks,v1.0.0-beta.1,tmw-mm,A collection of blocks and editor features for Meros powered WordPress themes.
+2026-12-29T10:57:57Z,mirror-and-mountain/meros-crm,v1.0.0-beta.1,tmw-mm,"CRM integrations package for Meros, currently Salesforce-focused."
+2026-12-29T10:57:57Z,mirror-and-mountain/meros-email-connectors,v1.0.0-beta.1,tmw-mm,A collection of email connectors for Meros powered WordPress themes.
+2026-12-29T10:57:57Z,mirror-and-mountain/meros-foundations,v1.0.0-beta.1,,A lean Laravel-in-WordPress integration layer for the Meros framework.
+2026-12-29T10:57:57Z,mirror-and-mountain/meros-framework,v1.0.0-beta.1,tmw-mm,A developer-friendly package for creating advanced Wordpress themes.
+2026-12-29T10:57:57Z,mirror-and-mountain/meros-portal,v1.0.0-beta.1,tmw-mm,Customer Portals for Meros-powered WordPress sites.
+2026-12-29T11:08:29Z,luchkinds/telemetry-bundle,v0.1.0,Luchkin Dmitry,Symfony integration bundle for telemetry-core
+2026-12-29T11:10:47Z,se7enxweb/exp_matrix,v1.0.0,Brookins Consulting; Think Creative; 7x,"Exponential Matrix File Manager: the S3 compatible file storage datatype and bucket file management for Exponential. Large files live in a bucket, download links follow the roles of the site, uploads go in parts with a queue, and a write lock protects existing files."
+2026-12-29T11:11:45Z,bernskiold/laravel-tarpit,1.0.0,Bernskiold; Erik Bernskiöld,"Trap AI agents that probe a Laravel application without permission, and get an alert when it occurs."
+2026-12-29T11:12:23Z,nlybe/menu_builder_extended,6.3,Nikos Lyberakis,Menu Builder Extended plugin
