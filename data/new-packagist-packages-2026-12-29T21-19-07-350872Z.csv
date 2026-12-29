@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-29T20:22:08Z,infrangible/m2-access-log,1.0.0,Andreas Knollmann,"Records which admin user viewed, changed, deleted or exported which customer or order, and every login to the admin."
+2026-12-29T20:30:17Z,qurangallery/prayer-times,v0.1.4,Quran Gallery,"Islamic prayer times (salah, namaz, adhan) for PHP: offline, no API, 37 calculation methods by country."
+2026-12-29T20:30:41Z,lakeview/filament,v0.1.2,,"A video field and a table column for Filament, with uploads to Lakeview."
+2026-12-29T20:36:08Z,appserver-io/annotations,1.1.0,Kevin Herrera,A tokenizer for Doctrine annotations. Continuation of herrera-io/annotations for PHP 8.
+2026-12-29T20:49:58Z,kenny1911/jsonc,0.1.0,Kenny1911,Simple JSONC decoder and validator built on PHP's native JSON functions

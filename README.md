@@ -15,23 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 20:20 UTC
+## Latest list — 2026-12-29 21:19 UTC
 
-New packages created between 2026-12-29 19:21 UTC and 2026-12-29 20:20 UTC.
+New packages created between 2026-12-29 20:20 UTC and 2026-12-29 21:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T20-20-21-774664Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-29T21-19-07-350872Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 19:22:25 | [versatecnologiaoficial/versa-bot-sdk](https://www.nuget.org/packages/versatecnologiaoficial%2Fversa-bot-sdk) | v1.0.0 |  | SDK do Versa Bot para Laravel: disparo de templates, início de conversas e cons… |
-| 2026-12-29 19:22:42 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.2.0 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-29 19:29:48 | [maatify/php-event-logging](https://www.nuget.org/packages/maatify%2Fphp-event-logging) | v1.0.0-rc.1 | Maatify | Records audit, access, security, behavior, diagnostics and delivery events in i… |
-| 2026-12-29 19:47:17 | [maatify/php-verification](https://www.nuget.org/packages/maatify%2Fphp-verification) | v1.0.0-rc.1 | Maatify | One-time verification flows (OTP and tokens) on a generic actor model, enforced… |
-| 2026-12-29 19:57:31 | [greenter/cpe](https://www.nuget.org/packages/greenter%2Fcpe) | v6.0.0-beta.1 | Giancarlos Salas | Genera, firma y envía comprobantes electrónicos a SUNAT con una sola clase |
-| 2026-12-29 19:57:32 | [greenter/totals](https://www.nuget.org/packages/greenter%2Ftotals) | v6.0.0-beta.1 | Giancarlos Salas | Calcula los importes e impuestos de facturas, boletas y notas electrónicas |
-| 2026-12-29 19:57:32 | [greenter/xml-utils](https://www.nuget.org/packages/greenter%2Fxml-utils) | v6.0.0-beta.1 | Giancarlos Salas | Utilidades XML (UBL) compartidas por los paquetes de Greenter - Facturación Ele… |
-| 2026-12-29 20:05:51 | [solophp/auth](https://www.nuget.org/packages/solophp%2Fauth) | v0.1.0 | Vitaliy Olos | The parts of a sign-in: password checks, attempt limits, server-side sessions a… |
-| 2026-12-29 20:09:03 | [atom-fm/yii1](https://www.nuget.org/packages/atom-fm%2Fyii1) | v0.1.0 |  | Atom Pages, View, Components and Client for Yii 1.1 |
+| 2026-12-29 20:22:08 | [infrangible/m2-access-log](https://www.nuget.org/packages/infrangible%2Fm2-access-log) | 1.0.0 | Andreas Knollmann | Records which admin user viewed, changed, deleted or exported which customer or… |
+| 2026-12-29 20:30:17 | [qurangallery/prayer-times](https://www.nuget.org/packages/qurangallery%2Fprayer-times) | v0.1.4 | Quran Gallery | Islamic prayer times (salah, namaz, adhan) for PHP: offline, no API, 37 calcula… |
+| 2026-12-29 20:30:41 | [lakeview/filament](https://www.nuget.org/packages/lakeview%2Ffilament) | v0.1.2 |  | A video field and a table column for Filament, with uploads to Lakeview. |
+| 2026-12-29 20:36:08 | [appserver-io/annotations](https://www.nuget.org/packages/appserver-io%2Fannotations) | 1.1.0 | Kevin Herrera | A tokenizer for Doctrine annotations. Continuation of herrera-io/annotations fo… |
+| 2026-12-29 20:49:58 | [kenny1911/jsonc](https://www.nuget.org/packages/kenny1911%2Fjsonc) | 0.1.0 | Kenny1911 | Simple JSONC decoder and validator built on PHP's native JSON functions |
 
 ## Data source
 
