@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-28T23:32:34Z,mage-os/module-netsuite-connector,1.0.0,Rocket Web Inc.; Mage-OS,NetSuite integration for Mage-OS and Magento 2 Open Source
+2026-12-28T23:43:30Z,qema-it/egyptian-einvoice,v1.0.0,Sameh Sabri; QEMA IT,Laravel package for the Egyptian Tax Authority (ETA) eInvoicing & eReceipt APIs - الفاتورة الإلكترونية والإيصال الإلكتروني
+2026-12-29T00:05:55Z,waxedphp/waxedphpdev,0.3.23,Waxed,Advanced views with mustache.
