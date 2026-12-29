@@ -15,25 +15,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 08:21 UTC
+## Latest list — 2026-12-29 09:20 UTC
 
-New packages created between 2026-12-29 07:21 UTC and 2026-12-29 08:21 UTC.
+New packages created between 2026-12-29 08:21 UTC and 2026-12-29 09:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T08-21-25-489408Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-29T09-20-55-658019Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 07:23:19 | [bfsgradar/typo3-kuendigungsbutton](https://www.nuget.org/packages/bfsgradar%2Ftypo3-kuendigungsbutton) | v1.0.0 | BFSG-Radar | Kündigungsbutton nach § 312k BGB für TYPO3: Footer-Link „Verträge hier kündigen… |
-| 2026-12-29 07:27:06 | [bherila/hls-transcoder-laravel](https://www.nuget.org/packages/bherila%2Fhls-transcoder-laravel) | v0.3.0 |  | Read what s3-hls-transcoder is doing, wake it and retry failed videos from a La… |
-| 2026-12-29 07:31:51 | [adachsoft/task-json-directory](https://www.nuget.org/packages/adachsoft%2Ftask-json-directory) | v0.1.1 | Arkadiusz Adach | Multi-file JSON directory implementation of the adachsoft/task-contracts task a… |
-| 2026-12-29 07:37:47 | [genie/eav](https://www.nuget.org/packages/genie%2Feav) | v0.1.0 |  | Laravel Eloquent Entity-Attribute-Value models with localized Admin CRUD. |
-| 2026-12-29 07:46:52 | [aksoyih/maybe](https://www.nuget.org/packages/aksoyih%2Fmaybe) | v0.1.0 | Haluk Aksoy | An if for conditions you cannot write in code, answered with a probability |
-| 2026-12-29 07:48:10 | [osamamq/nds-blade](https://www.nuget.org/packages/osamamq%2Fnds-blade) | v0.1.0 |  | Unofficial Blade components for the Saudi National Design System (Platforms Cod… |
-| 2026-12-29 07:53:56 | [kenny1911/doctrine-views-sync-bundle](https://www.nuget.org/packages/kenny1911%2Fdoctrine-views-sync-bundle) | 0.1.0 | Kenny1911 |  |
-| 2026-12-29 07:56:47 | [freeframework/page-service-redirect](https://www.nuget.org/packages/freeframework%2Fpage-service-redirect) | v1.0.0 | Aleksey Anikeev | Page service for redirect from FreeFramework. Alpha version. |
-| 2026-12-29 07:57:51 | [adachsoft/event-dispatcher](https://www.nuget.org/packages/adachsoft%2Fevent-dispatcher) | v0.1.0 | Arkadiusz Adach | Framework-independent synchronous PSR-14 event dispatcher and listener provider… |
-| 2026-12-29 08:15:38 | [mathsgod/vx-www-dist](https://www.nuget.org/packages/mathsgod%2Fvx-www-dist) | 1.0.0 |  | Compiled VX frontend assets for PUXT-VX |
-| 2026-12-29 08:17:14 | [buildwithnam/filament-b2b-quotes](https://www.nuget.org/packages/buildwithnam%2Ffilament-b2b-quotes) | v0.1.0 | Nam Hoang | Model-agnostic B2B quotes (RFQ) for Laravel and Filament: draft, send, accept o… |
+| 2026-12-29 08:22:13 | [simps/memobird](https://www.nuget.org/packages/simps%2Fmemobird) | v1.0.0 |  | PHP SDK for the Memobird (咕咕机) printing API |
+| 2026-12-29 08:26:45 | [lexq/lexq-php](https://www.nuget.org/packages/lexq%2Flexq-php) | v0.1.0 | LexQ, LLC | The PHP client for the LexQ execution API. |
+| 2026-12-29 08:28:32 | [homm/hommpagecache](https://www.nuget.org/packages/homm%2Fhommpagecache) | v3.0.0 | Benjamin Ammann | Static HTML page cache for Craft CMS |
+| 2026-12-29 08:37:09 | [zydbkqf/ext-onnxruntime-stubs](https://www.nuget.org/packages/zydbkqf%2Fext-onnxruntime-stubs) | 0.5.18 | Denis Cheung | IDE and static-analysis stubs for the onnxruntime PHP extension (OnnxRuntime\ n… |
+| 2026-12-29 08:37:25 | [ichinya/symfony-testo](https://www.nuget.org/packages/ichinya%2Fsymfony-testo) | v0.1.1 |  | Testo kernel and HTTP tests for Symfony applications |
+| 2026-12-29 08:40:32 | [zydbkqf/ext-ort-vision-stubs](https://www.nuget.org/packages/zydbkqf%2Fext-ort-vision-stubs) | 0.5.3 | Denis Cheung | IDE and static-analysis stubs for the ort_vision PHP extension (OnnxRuntime\Vis… |
+| 2026-12-29 08:40:57 | [zydbkqf/ext-ort-text-stubs](https://www.nuget.org/packages/zydbkqf%2Fext-ort-text-stubs) | 0.5.1 | Denis Cheung | IDE and static-analysis stubs for the ort_text PHP extension (OnnxRuntime\Text\… |
+| 2026-12-29 08:45:27 | [contributte/dead-code-detector](https://www.nuget.org/packages/contributte%2Fdead-code-detector) | v0.1.0 | Roman Ondráček | Contributte support for shipmonk/dead-code-detector PHPStan extension (Apitte,… |
+| 2026-12-29 08:45:31 | [tabletennisapi/php-sdk](https://www.nuget.org/packages/tabletennisapi%2Fphp-sdk) | v1.0.0 | Table Tennis API | Official PHP client for the Table Tennis API: table tennis results, game scores… |
+| 2026-12-29 08:56:58 | [quire/forms](https://www.nuget.org/packages/quire%2Fforms) | v0.7.0-rc.1 | YorvoLabs | Forms for Quire: contact and other forms on the site, their submissions kept as… |
+| 2026-12-29 08:56:58 | [quire/media](https://www.nuget.org/packages/quire%2Fmedia) | v0.7.0-rc.1 | YorvoLabs | Files in Quire content: images and PDFs uploaded in the editor, cleaned of thei… |
+| 2026-12-29 08:56:58 | [quire/newsletter](https://www.nuget.org/packages/quire%2Fnewsletter) | v0.7.0-rc.1 | YorvoLabs | A newsletter for Quire: a double opt-in list, with signups from the site and fr… |
+| 2026-12-29 08:56:58 | [quire/search](https://www.nuget.org/packages/quire%2Fsearch) | v0.7.0-rc.1 | YorvoLabs | Site search for Quire: a search page over everything visitors may see, with fil… |
+| 2026-12-29 08:56:58 | [quire/seo](https://www.nuget.org/packages/quire%2Fseo) | v0.7.0-rc.1 | YorvoLabs | Search and sharing for Quire: a live sitemap of the pages anyone may see, and r… |
+| 2026-12-29 08:56:58 | [quire/site](https://www.nuget.org/packages/quire%2Fsite) | v0.7.0-rc.1 | YorvoLabs | What a Quire site runs on: PHP, Symfony and the packages Quire is tested with,… |
+| 2026-12-29 08:59:02 | [craftix/swoole-metrics](https://www.nuget.org/packages/craftix%2Fswoole-metrics) | v1.0.1 | Craftix | Lightweight shared-memory metrics manager for long-running multi-worker Swoole… |
+| 2026-12-29 09:00:37 | [steffengrahl/mini-persistence](https://www.nuget.org/packages/steffengrahl%2Fmini-persistence) | v1.0.0 |  | A minimal persistence library. |
+| 2026-12-29 09:01:01 | [humanmade/hm-code-highlighting](https://www.nuget.org/packages/humanmade%2Fhm-code-highlighting) | 0.1.0 | Human Made Limited | Syntax highlighting for the core Code block, with language auto-detection and c… |
+| 2026-12-29 09:03:47 | [conciar/shopware](https://www.nuget.org/packages/conciar%2Fshopware) | v1.0.0 | Conciar | Products, stock, orders, shipping, coupons and gift cards between Shopware 6 an… |
+| 2026-12-29 09:05:15 | [freeframework/page-service-redirect](https://www.nuget.org/packages/freeframework%2Fpage-service-redirect) | v1.0.0 | Aleksey Anikeev | Page service for redirect from FreeFramework. Alpha version. |
+| 2026-12-29 09:11:08 | [conciar/prestashop-plugin](https://www.nuget.org/packages/conciar%2Fprestashop-plugin) | v1.0.0 | Conciar | Connects a PrestaShop shop to Conciar: products, stock, orders, customers, ship… |
 
 ## Data source
 

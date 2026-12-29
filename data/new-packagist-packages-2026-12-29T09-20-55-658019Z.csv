@@ -1,0 +1,22 @@
+created_at,package,version,author,description
+2026-12-29T08:22:13Z,simps/memobird,v1.0.0,,PHP SDK for the Memobird (咕咕机) printing API
+2026-12-29T08:26:45Z,lexq/lexq-php,v0.1.0,"LexQ, LLC",The PHP client for the LexQ execution API.
+2026-12-29T08:28:32Z,homm/hommpagecache,v3.0.0,Benjamin Ammann,Static HTML page cache for Craft CMS
+2026-12-29T08:37:09Z,zydbkqf/ext-onnxruntime-stubs,0.5.18,Denis Cheung,IDE and static-analysis stubs for the onnxruntime PHP extension (OnnxRuntime\ namespace).
+2026-12-29T08:37:25Z,ichinya/symfony-testo,v0.1.1,,Testo kernel and HTTP tests for Symfony applications
+2026-12-29T08:40:32Z,zydbkqf/ext-ort-vision-stubs,0.5.3,Denis Cheung,IDE and static-analysis stubs for the ort_vision PHP extension (OnnxRuntime\Vision\ namespace).
+2026-12-29T08:40:57Z,zydbkqf/ext-ort-text-stubs,0.5.1,Denis Cheung,IDE and static-analysis stubs for the ort_text PHP extension (OnnxRuntime\Text\ namespace).
+2026-12-29T08:45:27Z,contributte/dead-code-detector,v0.1.0,Roman Ondráček,"Contributte support for shipmonk/dead-code-detector PHPStan extension (Apitte, Contributte DI, Forms Wizard, Messenger)."
+2026-12-29T08:45:31Z,tabletennisapi/php-sdk,v1.0.0,Table Tennis API,"Official PHP client for the Table Tennis API: table tennis results, game scores, live scores, points, draws, league tables, world rankings, players and head to head."
+2026-12-29T08:56:58Z,quire/forms,v0.7.0-rc.1,YorvoLabs,"Forms for Quire: contact and other forms on the site, their submissions kept as long as the visitor was told, and mailed to the site."
+2026-12-29T08:56:58Z,quire/media,v0.7.0-rc.1,YorvoLabs,"Files in Quire content: images and PDFs uploaded in the editor, cleaned of their metadata, delivered by the content's rules."
+2026-12-29T08:56:58Z,quire/newsletter,v0.7.0-rc.1,YorvoLabs,"A newsletter for Quire: a double opt-in list, with signups from the site and from forms' opt-in boxes."
+2026-12-29T08:56:58Z,quire/search,v0.7.0-rc.1,YorvoLabs,"Site search for Quire: a search page over everything visitors may see, with filters by kind."
+2026-12-29T08:56:58Z,quire/seo,v0.7.0-rc.1,YorvoLabs,"Search and sharing for Quire: a live sitemap of the pages anyone may see, and robots.txt."
+2026-12-29T08:56:58Z,quire/site,v0.7.0-rc.1,YorvoLabs,"What a Quire site runs on: PHP, Symfony and the packages Quire is tested with, moved by updating Quire."
+2026-12-29T08:59:02Z,craftix/swoole-metrics,v1.0.1,Craftix,Lightweight shared-memory metrics manager for long-running multi-worker Swoole applications.
+2026-12-29T09:00:37Z,steffengrahl/mini-persistence,v1.0.0,,A minimal persistence library.
+2026-12-29T09:01:01Z,humanmade/hm-code-highlighting,0.1.0,Human Made Limited,"Syntax highlighting for the core Code block, with language auto-detection and colours that follow your theme."
+2026-12-29T09:03:47Z,conciar/shopware,v1.0.0,Conciar,"Products, stock, orders, shipping, coupons and gift cards between Shopware 6 and Conciar"
+2026-12-29T09:05:15Z,freeframework/page-service-redirect,v1.0.0,Aleksey Anikeev,Page service for redirect from FreeFramework. Alpha version.
+2026-12-29T09:11:08Z,conciar/prestashop-plugin,v1.0.0,Conciar,"Connects a PrestaShop shop to Conciar: products, stock, orders, customers, shipping, coupons and gift cards."
