@@ -1,0 +1,12 @@
+created_at,package,version,author,description
+2026-12-29T13:31:42Z,rugbyapi/php-sdk,v1.0.0,Rugby API,"Official PHP client for the Rugby API: rugby union results since 1871, sevens and rugby league, fixtures, live scores, league tables, lineups, players and analytics."
+2026-12-29T13:42:10Z,concrete5cojp/secret_preview_url,0.9.1,,Get the link for sharing unpublished pages.
+2026-12-29T13:48:42Z,brunoscode/laravel-blocks,v0.1.0,Bruno Magnani,"Typed, validated content blocks for Laravel: one laravel-data class per block type, stored as structured JSON."
+2026-12-29T13:59:55Z,crawlora/fanaticslive,v0.1.0,,"PHP client for Crawlora's hosted Fanatics Live API. Access league and shop discovery, live and replay shows, card breaks, and spot search."
+2026-12-29T13:59:56Z,crawlora/collectr,v0.1.0,,"PHP client for Crawlora's hosted Collectr API. Access trading card and sealed product discovery, set analytics, trending items, and public showcases."
+2026-12-29T13:59:57Z,crawlora/kream,v0.1.0,,"PHP client for Crawlora's hosted KREAM API. Access product search, brands and categories, product options, market snapshots, and price charts."
+2026-12-29T14:00:09Z,crawlora/arenaclub,v0.1.0,,"PHP client for Crawlora's hosted Arena Club API. Access marketplace listings and filters, auctions, graded item lookup, comparable sales, and population reports."
+2026-12-29T14:00:12Z,crawlora/tcdb,v0.1.0,,"PHP client for Crawlora's hosted TCDB API. Access trading card search, sets and checklists, card prices, players, teams, and card shows."
+2026-12-29T14:00:13Z,crawlora/bunjang,v0.1.0,,"PHP client for Crawlora's hosted Bunjang API. Access marketplace listings, categories, similar products, shop profiles and reviews, and trending keywords."
+2026-12-29T14:00:14Z,crawlora/yahooflea,v0.1.0,,"PHP client for Crawlora's hosted Yahoo! Flea Market API. Access marketplace listings, categories and brands, products, seller ratings, catalogs, and public barter listings."
+2026-12-29T14:10:51Z,mbnaj/php-datatable,v1.0.0,mbnaj,"A database table as a page: list, search, filters, forms, inline edit, linked tables, actions and XLSX/CSV export. For CodeIgniter 4, plain PHP and any MVC."

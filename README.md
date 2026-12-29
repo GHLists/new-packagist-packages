@@ -15,24 +15,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 13:23 UTC
+## Latest list — 2026-12-29 14:21 UTC
 
-New packages created between 2026-12-29 12:19 UTC and 2026-12-29 13:23 UTC.
+New packages created between 2026-12-29 13:23 UTC and 2026-12-29 14:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T13-23-29-954909Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-29T14-21-26-454316Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 12:21:41 | [catlyn/data-import-bundle](https://www.nuget.org/packages/catlyn%2Fdata-import-bundle) | v1.0.1 | Vezo Labs | Data import for Catlyn: import Excel, CSV and JSON files into data objects thro… |
-| 2026-12-29 12:21:47 | [catlyn/opensearch-client-bundle](https://www.nuget.org/packages/catlyn%2Fopensearch-client-bundle) | v1.0.0 | Vezo Labs | OpenSearch clients for Catlyn: configure one or more clusters in YAML and use t… |
-| 2026-12-29 12:22:51 | [tiny-blocks/id-number](https://www.nuget.org/packages/tiny-blocks%2Fid-number) | 1.0.1 | Gustavo Freze de Araujo Santos | Immutable value objects for PHP that validate, format, and mask the identificat… |
-| 2026-12-29 12:27:10 | [ui-awesome/html-purifier](https://www.nuget.org/packages/ui-awesome%2Fhtml-purifier) | 0.1.0 | Wilmer Arambula | Purify untrusted HTML5 with an allowlist policy that rebuilds markup from a sta… |
-| 2026-12-29 12:36:58 | [solvebeam/wp-coding-standards](https://www.nuget.org/packages/solvebeam%2Fwp-coding-standards) | v2.0.1 | SolveBeam; Remco Tolsma | SolveBeam WordPress Coding Standards for PHP_CodeSniffer. |
-| 2026-12-29 12:47:03 | [sritterkh/contao-oidcauthentication](https://www.nuget.org/packages/sritterkh%2Fcontao-oidcauthentication) | v1.2.0 | Steffen Ritter | OpenID Connect login for Contao: members and backend users, secure by default,… |
-| 2026-12-29 12:47:03 | [sritterkh/laravel-openid](https://www.nuget.org/packages/sritterkh%2Flaravel-openid) | v1.2.0 | Steffen Ritter | OpenID Connect login for Laravel: secure by default, with pushed authorization… |
-| 2026-12-29 12:47:03 | [sritterkh/symfony-bundle](https://www.nuget.org/packages/sritterkh%2Fsymfony-bundle) | v1.2.0 | Steffen Ritter | OpenID Connect login for Symfony: a security authenticator, secure by default,… |
-| 2026-12-29 12:54:07 | [suprsonic/youtube-transcript](https://www.nuget.org/packages/suprsonic%2Fyoutube-transcript) | v0.1.0 | Suprsonic | YouTube transcripts in PHP and Laravel, also from servers YouTube refuses ("Sig… |
-| 2026-12-29 13:20:41 | [dynamikasolucoesweb/yii2-suporte-tecnico](https://www.nuget.org/packages/dynamikasolucoesweb%2Fyii2-suporte-tecnico) | v1.0.0 | Dynamika Soluções Web | Suporte Técnico da Dynamika para painéis Yii2: chamados, avisos, manuais, vídeo… |
+| 2026-12-29 13:31:42 | [rugbyapi/php-sdk](https://www.nuget.org/packages/rugbyapi%2Fphp-sdk) | v1.0.0 | Rugby API | Official PHP client for the Rugby API: rugby union results since 1871, sevens a… |
+| 2026-12-29 13:42:10 | [concrete5cojp/secret_preview_url](https://www.nuget.org/packages/concrete5cojp%2Fsecret_preview_url) | 0.9.1 |  | Get the link for sharing unpublished pages. |
+| 2026-12-29 13:48:42 | [brunoscode/laravel-blocks](https://www.nuget.org/packages/brunoscode%2Flaravel-blocks) | v0.1.0 | Bruno Magnani | Typed, validated content blocks for Laravel: one laravel-data class per block t… |
+| 2026-12-29 13:59:55 | [crawlora/fanaticslive](https://www.nuget.org/packages/crawlora%2Ffanaticslive) | v0.1.0 |  | PHP client for Crawlora's hosted Fanatics Live API. Access league and shop disc… |
+| 2026-12-29 13:59:56 | [crawlora/collectr](https://www.nuget.org/packages/crawlora%2Fcollectr) | v0.1.0 |  | PHP client for Crawlora's hosted Collectr API. Access trading card and sealed p… |
+| 2026-12-29 13:59:57 | [crawlora/kream](https://www.nuget.org/packages/crawlora%2Fkream) | v0.1.0 |  | PHP client for Crawlora's hosted KREAM API. Access product search, brands and c… |
+| 2026-12-29 14:00:09 | [crawlora/arenaclub](https://www.nuget.org/packages/crawlora%2Farenaclub) | v0.1.0 |  | PHP client for Crawlora's hosted Arena Club API. Access marketplace listings an… |
+| 2026-12-29 14:00:12 | [crawlora/tcdb](https://www.nuget.org/packages/crawlora%2Ftcdb) | v0.1.0 |  | PHP client for Crawlora's hosted TCDB API. Access trading card search, sets and… |
+| 2026-12-29 14:00:13 | [crawlora/bunjang](https://www.nuget.org/packages/crawlora%2Fbunjang) | v0.1.0 |  | PHP client for Crawlora's hosted Bunjang API. Access marketplace listings, cate… |
+| 2026-12-29 14:00:14 | [crawlora/yahooflea](https://www.nuget.org/packages/crawlora%2Fyahooflea) | v0.1.0 |  | PHP client for Crawlora's hosted Yahoo! Flea Market API. Access marketplace lis… |
+| 2026-12-29 14:10:51 | [mbnaj/php-datatable](https://www.nuget.org/packages/mbnaj%2Fphp-datatable) | v1.0.0 | mbnaj | A database table as a page: list, search, filters, forms, inline edit, linked t… |
 
 ## Data source
 
