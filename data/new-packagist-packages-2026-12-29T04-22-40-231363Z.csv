@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2026-12-29T03:30:56Z,multiapi/arco-mail-laravel,v1.0.1,,Send and receive mail through the Arco Mail API from Laravel.

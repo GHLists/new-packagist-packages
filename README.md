@@ -15,15 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 03:22 UTC
+## Latest list — 2026-12-29 04:22 UTC
 
-New packages created between 2026-12-29 02:19 UTC and 2026-12-29 03:22 UTC.
+New packages created between 2026-12-29 03:22 UTC and 2026-12-29 04:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T03-22-31-436876Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-29T04-22-40-231363Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 02:51:43 | [sreichel/composer-test-framework](https://www.nuget.org/packages/sreichel%2Fcomposer-test-framework) | v4.0.0 | Flyingmana | a framework to easier build tests for composer installer and plugins |
+| 2026-12-29 03:30:56 | [multiapi/arco-mail-laravel](https://www.nuget.org/packages/multiapi%2Farco-mail-laravel) | v1.0.1 |  | Send and receive mail through the Arco Mail API from Laravel. |
 
 ## Data source
 
