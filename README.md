@@ -15,17 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 19:21 UTC
+## Latest list — 2026-12-29 20:20 UTC
 
-New packages created between 2026-12-29 18:19 UTC and 2026-12-29 19:21 UTC.
+New packages created between 2026-12-29 19:21 UTC and 2026-12-29 20:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T19-21-36-596826Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-29T20-20-21-774664Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 18:21:54 | [pdmfc/filament-ai-filters](https://www.nuget.org/packages/pdmfc%2Ffilament-ai-filters) | v1.0.0 | João Mendonça | Filter Filament tables by describing what you are looking for. AI fills in the… |
-| 2026-12-29 18:43:05 | [simple-scripts/minimalcommands](https://www.nuget.org/packages/simple-scripts%2Fminimalcommands) | v1.0.0 | Simple Scripts | Show, and optionally allow, only approved Artisan commands. |
-| 2026-12-29 18:47:17 | [ufriends/sdk](https://www.nuget.org/packages/ufriends%2Fsdk) | v1.0.0 | Ufriends IT | Official PHP & Laravel SDK for Ufriends Developer API v1 (Nigerian VTU, Cheap D… |
+| 2026-12-29 19:22:25 | [versatecnologiaoficial/versa-bot-sdk](https://www.nuget.org/packages/versatecnologiaoficial%2Fversa-bot-sdk) | v1.0.0 |  | SDK do Versa Bot para Laravel: disparo de templates, início de conversas e cons… |
+| 2026-12-29 19:22:42 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.2.0 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-29 19:29:48 | [maatify/php-event-logging](https://www.nuget.org/packages/maatify%2Fphp-event-logging) | v1.0.0-rc.1 | Maatify | Records audit, access, security, behavior, diagnostics and delivery events in i… |
+| 2026-12-29 19:47:17 | [maatify/php-verification](https://www.nuget.org/packages/maatify%2Fphp-verification) | v1.0.0-rc.1 | Maatify | One-time verification flows (OTP and tokens) on a generic actor model, enforced… |
+| 2026-12-29 19:57:31 | [greenter/cpe](https://www.nuget.org/packages/greenter%2Fcpe) | v6.0.0-beta.1 | Giancarlos Salas | Genera, firma y envía comprobantes electrónicos a SUNAT con una sola clase |
+| 2026-12-29 19:57:32 | [greenter/totals](https://www.nuget.org/packages/greenter%2Ftotals) | v6.0.0-beta.1 | Giancarlos Salas | Calcula los importes e impuestos de facturas, boletas y notas electrónicas |
+| 2026-12-29 19:57:32 | [greenter/xml-utils](https://www.nuget.org/packages/greenter%2Fxml-utils) | v6.0.0-beta.1 | Giancarlos Salas | Utilidades XML (UBL) compartidas por los paquetes de Greenter - Facturación Ele… |
+| 2026-12-29 20:05:51 | [solophp/auth](https://www.nuget.org/packages/solophp%2Fauth) | v0.1.0 | Vitaliy Olos | The parts of a sign-in: password checks, attempt limits, server-side sessions a… |
+| 2026-12-29 20:09:03 | [atom-fm/yii1](https://www.nuget.org/packages/atom-fm%2Fyii1) | v0.1.0 |  | Atom Pages, View, Components and Client for Yii 1.1 |
 
 ## Data source
 

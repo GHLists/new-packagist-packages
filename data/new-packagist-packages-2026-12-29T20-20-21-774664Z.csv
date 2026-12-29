@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-29T19:22:25Z,versatecnologiaoficial/versa-bot-sdk,v1.0.0,,"SDK do Versa Bot para Laravel: disparo de templates, início de conversas e consultas pela API."
+2026-12-29T19:22:42Z,diepxuan/laravel-catalog,4.2.0,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-29T19:29:48Z,maatify/php-event-logging,v1.0.0-rc.1,Maatify,"Records audit, access, security, behavior, diagnostics and delivery events in isolated MySQL or MariaDB logging domains"
+2026-12-29T19:47:17Z,maatify/php-verification,v1.0.0-rc.1,Maatify,"One-time verification flows (OTP and tokens) on a generic actor model, enforced against MariaDB, with an optional Redis read cache and issuance throttle."
+2026-12-29T19:57:31Z,greenter/cpe,v6.0.0-beta.1,Giancarlos Salas,"Genera, firma y envía comprobantes electrónicos a SUNAT con una sola clase"
+2026-12-29T19:57:32Z,greenter/totals,v6.0.0-beta.1,Giancarlos Salas,"Calcula los importes e impuestos de facturas, boletas y notas electrónicas"
+2026-12-29T19:57:32Z,greenter/xml-utils,v6.0.0-beta.1,Giancarlos Salas,Utilidades XML (UBL) compartidas por los paquetes de Greenter - Facturación Electrónica SUNAT - Perú
+2026-12-29T20:05:51Z,solophp/auth,v0.1.0,Vitaliy Olos,"The parts of a sign-in: password checks, attempt limits, server-side sessions and PSR-15 middleware."
+2026-12-29T20:09:03Z,atom-fm/yii1,v0.1.0,,"Atom Pages, View, Components and Client for Yii 1.1"
