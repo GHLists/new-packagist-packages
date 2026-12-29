@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-29T05:22:20Z,halogen/feature-flags,v0.9.0,,"The application's feature flags in a Halogen panel, over Laravel Pennant."
+2026-12-29T05:22:30Z,halogen/maps,v0.9.0,,"A place on a map in a Halogen panel: in a form, on a record's page, in a list and in a filter."
+2026-12-29T05:34:04Z,jodeveloper/laravel-bloodpdf,v1.0.1,,"Render Blade and HTML as PDFs with BloodPDF, Chromium or a lossless browser snapshot."

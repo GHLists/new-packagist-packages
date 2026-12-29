@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 05:22 UTC
+## Latest list — 2026-12-29 06:21 UTC
 
-New packages created between 2026-12-29 04:22 UTC and 2026-12-29 05:22 UTC.
+New packages created between 2026-12-29 05:22 UTC and 2026-12-29 06:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T05-22-04-068715Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-29T06-21-52-803781Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 04:31:03 | [laveroadmin/analytics](https://www.nuget.org/packages/laveroadmin%2Fanalytics) | v1.0.0 | Aleksandr Kireev | Full-featured Yandex Metrika and Google Analytics 4 (GA4/GTM) suite for LaveroA… |
-| 2026-12-29 04:48:45 | [magepow/onestepcheckout](https://www.nuget.org/packages/magepow%2Fonestepcheckout) | 2.0.0 | Magepow | Magepow One Step Checkout for Magento 2 |
-| 2026-12-29 04:50:27 | [mh185/multichain-memo-address-validator](https://www.nuget.org/packages/mh185%2Fmultichain-memo-address-validator) | v1.0.0 |  | Deterministic pre-flight address format and mandatory destination tag/memo vali… |
-| 2026-12-29 05:07:26 | [mathsgod/puxt-config](https://www.nuget.org/packages/mathsgod%2Fpuxt-config) | 1.0.0 |  | Nested configuration and recursive merging for PUXT |
+| 2026-12-29 05:22:20 | [halogen/feature-flags](https://www.nuget.org/packages/halogen%2Ffeature-flags) | v0.9.0 |  | The application's feature flags in a Halogen panel, over Laravel Pennant. |
+| 2026-12-29 05:22:30 | [halogen/maps](https://www.nuget.org/packages/halogen%2Fmaps) | v0.9.0 |  | A place on a map in a Halogen panel: in a form, on a record's page, in a list a… |
+| 2026-12-29 05:34:04 | [jodeveloper/laravel-bloodpdf](https://www.nuget.org/packages/jodeveloper%2Flaravel-bloodpdf) | v1.0.1 |  | Render Blade and HTML as PDFs with BloodPDF, Chromium or a lossless browser sna… |
 
 ## Data source
 
