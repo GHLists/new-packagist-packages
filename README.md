@@ -15,17 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 02:19 UTC
+## Latest list — 2026-12-29 03:22 UTC
 
-New packages created between 2026-12-29 01:19 UTC and 2026-12-29 02:19 UTC.
+New packages created between 2026-12-29 02:19 UTC and 2026-12-29 03:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T02-19-51-815261Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-29T03-22-31-436876Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 01:39:36 | [forumwright/seasons](https://www.nuget.org/packages/forumwright%2Fseasons) | 0.1.0 | Forumwright | Snow drifts on your cards, a scene behind the title, leaves, flowers and lanter… |
-| 2026-12-29 01:40:40 | [gustavoulyssea/laravel-core](https://www.nuget.org/packages/gustavoulyssea%2Flaravel-core) | v0.0.2 |  | Reusable authentication and customer components for Laravel 10 |
-| 2026-12-29 02:18:08 | [nettoweb/laravel-cms](https://www.nuget.org/packages/nettoweb%2Flaravel-cms) | v2.9.1 | Alexander Sidorenkov | 🌟 nettoweb: content management system for Laravel-based project |
+| 2026-12-29 02:51:43 | [sreichel/composer-test-framework](https://www.nuget.org/packages/sreichel%2Fcomposer-test-framework) | v4.0.0 | Flyingmana | a framework to easier build tests for composer installer and plugins |
 
 ## Data source
 
