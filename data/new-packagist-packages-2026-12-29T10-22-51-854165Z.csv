@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-29T09:21:07Z,conciar/wordpress-plugin,v1.0.3,Conciar,"Connects WordPress and WooCommerce to Conciar: booking pages, lead forms, products, stock, orders and payments."
+2026-12-29T09:21:11Z,diepxuan/laravel-catalog,4.0.0,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-29T09:25:17Z,clicalmani/i18n,v1.0.0,clicalmani,A simple PHP library for internationalization (i18n) and localization (l10n) support.
+2026-12-29T09:39:46Z,genie/credential,v1.0.0,,Authentication and access control package for Laravel applications
+2026-12-29T09:39:52Z,sritterkh/integration-kit,v1.1.0,Steffen Ritter,"Building blocks for OpenID Connect integrations of frameworks and applications: access conditions on claims, mapping rules, encrypted transaction and state cookies."
+2026-12-29T09:39:52Z,sritterkh/wordpress-oidcauthentication,v1.1.0,Steffen Ritter,"OpenID Connect login for WordPress: secure by default, pushed authorization requests, security profiles, several providers, user provisioning and single logout."
+2026-12-29T09:45:26Z,phacoshare/laravel,v0.1.0,PhacoShare,"Add a Share button, an Invite button and guest access (no account needed) to an existing Laravel app."
