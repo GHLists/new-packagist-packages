@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-29T17:28:34Z,lakamark/nomad-relay-skeleton,v0.1.0-alpha.1,,Starter application for NomadRelay.
+2026-12-29T17:49:51Z,pierotto/monitoring,1.1.0,Petr Gala,"Health checks for Symfony applications: HTTP, database, message queues and your own, reported to Sentry."
+2026-12-29T17:53:59Z,ericktucto/touch-console,v0.1.0,Erick Tucto,"A console for Touch applications: list the routes and more, with symfony/console"
+2026-12-29T18:06:18Z,boxingapi/php-sdk,v1.0.0,Boxing API,"Official PHP client for the Boxing API: boxing results, fighter records, world rankings, title fights, fight cards, judges' scorecards and referees."
