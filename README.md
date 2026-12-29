@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 06:21 UTC
+## Latest list — 2026-12-29 07:21 UTC
 
-New packages created between 2026-12-29 05:22 UTC and 2026-12-29 06:21 UTC.
+New packages created between 2026-12-29 06:21 UTC and 2026-12-29 07:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T06-21-52-803781Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-29T07-21-51-865115Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 05:22:20 | [halogen/feature-flags](https://www.nuget.org/packages/halogen%2Ffeature-flags) | v0.9.0 |  | The application's feature flags in a Halogen panel, over Laravel Pennant. |
-| 2026-12-29 05:22:30 | [halogen/maps](https://www.nuget.org/packages/halogen%2Fmaps) | v0.9.0 |  | A place on a map in a Halogen panel: in a form, on a record's page, in a list a… |
-| 2026-12-29 05:34:04 | [jodeveloper/laravel-bloodpdf](https://www.nuget.org/packages/jodeveloper%2Flaravel-bloodpdf) | v1.0.1 |  | Render Blade and HTML as PDFs with BloodPDF, Chromium or a lossless browser sna… |
+| 2026-12-29 06:40:36 | [alibabacloud/health-20261215](https://www.nuget.org/packages/alibabacloud%2Fhealth-20261215) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud Health (20261215) SDK Library for PHP |
+| 2026-12-29 07:09:51 | [kariz/sdk](https://www.nuget.org/packages/kariz%2Fsdk) | v0.1.0 | KARIZ Labs | Official PHP SDK for KARIZ Queue |
 
 ## Data source
 
