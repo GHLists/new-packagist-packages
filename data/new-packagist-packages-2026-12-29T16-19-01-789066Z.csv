@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-29T15:30:55Z,flatroy/laravel-apify,v0.1.0,George Daneke,A Laravel package that provides a convenient interface for integrating with the Apify web scraping and automation platform
+2026-12-29T15:45:33Z,crawlora/cotopaxi,v0.1.0,,"PHP client for Crawlora's hosted Cotopaxi API. Access product listings and details, collections, search, recommendations, store pages, and reviews."
+2026-12-29T15:50:25Z,gouveatech/mcp-server,v0.1.0,Angelo Gouvêa Alves da Silva,"Servidor MCP (Model Context Protocol) reutilizável em PHP puro, com contratos estáveis de protocolo, transporte stdio, registro e validação de ferramentas."
+2026-12-29T16:10:09Z,gouveatech/devtools-mcp,v0.1.0,Angelo Gouvêa Alves da Silva,Servidor MCP (Model Context Protocol) somente leitura em PHP para inspeção de projetos do ecossistema GouveaTech.
