@@ -15,19 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 19:19 UTC
+## Latest list — 2026-12-30 20:21 UTC
 
-New packages created between 2026-12-30 18:21 UTC and 2026-12-30 19:19 UTC.
+New packages created between 2026-12-30 19:19 UTC and 2026-12-30 20:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-30T19-19-30-32289Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-30T20-21-28-242853Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-30 18:37:57 | [quemailer/quemailer-laravel](https://www.nuget.org/packages/quemailer%2Fquemailer-laravel) | v0.1.0 | QueMailer | Official Laravel SDK for QueMailer, a transactional email API. Ships a mail dri… |
-| 2026-12-30 18:40:34 | [adachsoft/dashboard-layout](https://www.nuget.org/packages/adachsoft%2Fdashboard-layout) | v0.1.1 | Arkadiusz Adach | Shared and personal dashboard layouts with validation and a storage port. |
-| 2026-12-30 18:40:35 | [quemailer/quemailer-php](https://www.nuget.org/packages/quemailer%2Fquemailer-php) | v0.1.0 | QueMailer | Official PHP SDK for QueMailer, a transactional email API. |
-| 2026-12-30 18:53:26 | [stijnhau/request-guard-bundle](https://www.nuget.org/packages/stijnhau%2Frequest-guard-bundle) | v0.1.0 |  | Rate limits every write in a Symfony app in one place: an allowance per user, a… |
-| 2026-12-30 19:03:28 | [blackpig-creatif/truchement](https://www.nuget.org/packages/blackpig-creatif%2Ftruchement) | v1.0.0 | Stuart Hallewell | Translatable fields for Filament v5, at any depth |
+| 2026-12-30 19:25:26 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.8.2 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-30 19:25:26 | [diepxuan/laravel-simba](https://www.nuget.org/packages/diepxuan%2Flaravel-simba) | 1.6.8 | Tran Ngoc Duc | Laravel Integration With Simba |
+| 2026-12-30 19:34:46 | [birchseek/laravel](https://www.nuget.org/packages/birchseek%2Flaravel) | v1.0.0 | BirchSeek | Receives SEO articles from BirchSeek in a Laravel app: signature check, typed a… |
+| 2026-12-30 19:40:38 | [elephpant/laravel-esignature](https://www.nuget.org/packages/elephpant%2Flaravel-esignature) | v0.1.0 | Wilder Amorim | A unified electronic signature API for Laravel. |
+| 2026-12-30 19:49:41 | [anvildev/craft-multiplayer](https://www.nuget.org/packages/anvildev%2Fcraft-multiplayer) | 1.0.0-beta.1 | Anvil Dev | Real-time co-editing of entries, shared drafts, assets and user accounts in Cra… |
+| 2026-12-30 19:54:38 | [jdoder260/scraper-check](https://www.nuget.org/packages/jdoder260%2Fscraper-check) | v0.1.2 |  | An "Are you human?" page for the visitors of your PHP site who look like scrape… |
+| 2026-12-30 19:59:01 | [adachsoft/dashboard-layout-json](https://www.nuget.org/packages/adachsoft%2Fdashboard-layout-json) | v0.1.1 | Arkadiusz Adach | JSON file storage adapter for dashboard layouts. |
+| 2026-12-30 20:00:38 | [cimple-tsio/filament-live-theme](https://www.nuget.org/packages/cimple-tsio%2Ffilament-live-theme) | v0.1.0 |  | Click any part of your Filament panel and restyle it live, straight from the br… |
+| 2026-12-30 20:00:47 | [jdoder260/laravel-scraper-check](https://www.nuget.org/packages/jdoder260%2Flaravel-scraper-check) | v0.1.1 |  | An "Are you human?" page for the visitors of your Laravel site who look like sc… |
+| 2026-12-30 20:01:02 | [jdoder260/symfony-scraper-check](https://www.nuget.org/packages/jdoder260%2Fsymfony-scraper-check) | v0.1.1 |  | An "Are you human?" page for the visitors of your Symfony site who look like sc… |
 
 ## Data source
 

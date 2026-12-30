@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2026-12-30T19:25:26Z,diepxuan/laravel-catalog,4.8.2,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-30T19:25:26Z,diepxuan/laravel-simba,1.6.8,Tran Ngoc Duc,Laravel Integration With Simba
+2026-12-30T19:34:46Z,birchseek/laravel,v1.0.0,BirchSeek,"Receives SEO articles from BirchSeek in a Laravel app: signature check, typed article, image copies and repeated deliveries. Needs a paid BirchSeek plan."
+2026-12-30T19:40:38Z,elephpant/laravel-esignature,v0.1.0,Wilder Amorim,A unified electronic signature API for Laravel.
+2026-12-30T19:49:41Z,anvildev/craft-multiplayer,1.0.0-beta.1,Anvil Dev,"Real-time co-editing of entries, shared drafts, assets and user accounts in Craft CMS 6."
+2026-12-30T19:54:38Z,jdoder260/scraper-check,v0.1.2,,"An ""Are you human?"" page for the visitors of your PHP site who look like scrapers and AI crawlers, and only for them."
+2026-12-30T19:59:01Z,adachsoft/dashboard-layout-json,v0.1.1,Arkadiusz Adach,JSON file storage adapter for dashboard layouts.
+2026-12-30T20:00:38Z,cimple-tsio/filament-live-theme,v0.1.0,,"Click any part of your Filament panel and restyle it live, straight from the browser."
+2026-12-30T20:00:47Z,jdoder260/laravel-scraper-check,v0.1.1,,"An ""Are you human?"" page for the visitors of your Laravel site who look like scrapers and AI crawlers, and only for them."
+2026-12-30T20:01:02Z,jdoder260/symfony-scraper-check,v0.1.1,,"An ""Are you human?"" page for the visitors of your Symfony site who look like scrapers and AI crawlers, and only for them."
