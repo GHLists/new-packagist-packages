@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-30T07:25:36Z,automatio/silverstripe-automatio,1.0.0,Automatio,"Research a question, write a draft page with sources, check a text or read a page in the Silverstripe CMS, with the Automatio agent"
+2026-12-30T07:27:46Z,automatio/contao-automatio-bundle,1.0.0,Automatio,"Research a question, write a news draft with sources, check a text or read a page in the Contao back end, with the Automatio agent"
+2026-12-30T07:29:10Z,diepxuan/laravel-catalog,4.5.4,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-30T07:33:00Z,automatio/flarum-automatio,v1.0.0,Automatio,"Research a question, write a post with sources, check a text or read a page from the composer, with the Automatio agent"
+2026-12-30T07:45:35Z,automatio/statamic-automatio,v1.0.0,Automatio,"Research a question, write a draft entry with sources, check a text or read a page in the Statamic Control Panel, with the Automatio agent"
+2026-12-30T07:50:30Z,automatio/craft-automatio,1.0.0,Automatio,"Research a question, write a draft entry with sources, check a text or read a page in the Craft control panel, with the Automatio agent"
+2026-12-30T07:57:57Z,infrangible/m2-contact-reason,1.0.0,Andreas Knollmann,"Lets customers select a reason in the contact form, each with its own recipients and email template."
+2026-12-30T08:14:06Z,ugeek/dcat-admin-vditor,v1.0.0,ugeek,"Vditor 4.x Markdown editor extension for Dcat Admin 2.x with hardened upload security, PJAX/Modal/hasMany/DarkMode support."

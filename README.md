@@ -15,19 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 07:20 UTC
+## Latest list — 2026-12-30 08:21 UTC
 
-New packages created between 2026-12-30 06:20 UTC and 2026-12-30 07:20 UTC.
+New packages created between 2026-12-30 07:20 UTC and 2026-12-30 08:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-30T07-20-35-860755Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-30T08-21-33-604066Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-30 06:42:33 | [waland/laravel](https://www.nuget.org/packages/waland%2Flaravel) | v0.1.0 | Waland | Send WhatsApp notifications from Laravel and receive replies, with Waland |
-| 2026-12-30 06:47:11 | [launchyay/laravel-launch-check](https://www.nuget.org/packages/launchyay%2Flaravel-launch-check) | v1.0.0 | LaunchYay | php artisan launch:check names what is easy to forget before a Laravel app goes… |
-| 2026-12-30 06:57:48 | [infrangible/m2-customer-group-home-page](https://www.nuget.org/packages/infrangible%2Fm2-customer-group-home-page) | 1.0.0 | Andreas Knollmann | Shows a different home page to each customer group, for example to wholesale cu… |
-| 2026-12-30 07:12:08 | [bfsgradar/typo3-barrierefreiheitserklaerung](https://www.nuget.org/packages/bfsgradar%2Ftypo3-barrierefreiheitserklaerung) | v1.0.0 | BFSG-Radar | Barrierefreiheitserklärung nach § 14 BFSG für TYPO3: Inhaltselement mit den Ang… |
-| 2026-12-30 07:12:49 | [asika/prompt-builder](https://www.nuget.org/packages/asika%2Fprompt-builder) | 0.1.0 | Simon Asika | PHP Prompt Builder - Build AI prompts in PHP with safe handling of untrusted in… |
+| 2026-12-30 07:25:36 | [automatio/silverstripe-automatio](https://www.nuget.org/packages/automatio%2Fsilverstripe-automatio) | 1.0.0 | Automatio | Research a question, write a draft page with sources, check a text or read a pa… |
+| 2026-12-30 07:27:46 | [automatio/contao-automatio-bundle](https://www.nuget.org/packages/automatio%2Fcontao-automatio-bundle) | 1.0.0 | Automatio | Research a question, write a news draft with sources, check a text or read a pa… |
+| 2026-12-30 07:29:10 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.5.4 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-30 07:33:00 | [automatio/flarum-automatio](https://www.nuget.org/packages/automatio%2Fflarum-automatio) | v1.0.0 | Automatio | Research a question, write a post with sources, check a text or read a page fro… |
+| 2026-12-30 07:45:35 | [automatio/statamic-automatio](https://www.nuget.org/packages/automatio%2Fstatamic-automatio) | v1.0.0 | Automatio | Research a question, write a draft entry with sources, check a text or read a p… |
+| 2026-12-30 07:50:30 | [automatio/craft-automatio](https://www.nuget.org/packages/automatio%2Fcraft-automatio) | 1.0.0 | Automatio | Research a question, write a draft entry with sources, check a text or read a p… |
+| 2026-12-30 07:57:57 | [infrangible/m2-contact-reason](https://www.nuget.org/packages/infrangible%2Fm2-contact-reason) | 1.0.0 | Andreas Knollmann | Lets customers select a reason in the contact form, each with its own recipient… |
+| 2026-12-30 08:14:06 | [ugeek/dcat-admin-vditor](https://www.nuget.org/packages/ugeek%2Fdcat-admin-vditor) | v1.0.0 | ugeek | Vditor 4.x Markdown editor extension for Dcat Admin 2.x with hardened upload se… |
 
 ## Data source
 
