@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 01:23 UTC
+## Latest list — 2026-12-30 02:23 UTC
 
-New packages created between 2026-12-30 00:20 UTC and 2026-12-30 01:23 UTC.
+New packages created between 2026-12-30 01:23 UTC and 2026-12-30 02:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-30T01-23-25-316168Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-30T02-23-51-201205Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-30 00:21:39 | [infrangible/m2-order-cleanup](https://www.nuget.org/packages/infrangible%2Fm2-order-cleanup) | 1.0.0 | Andreas Knollmann | Anonymizes or deletes old orders after a set time, for data protection. |
-| 2026-12-30 00:27:45 | [jaggx/docx-processor](https://www.nuget.org/packages/jaggx%2Fdocx-processor) | v0.1.0 |  | Create Word documents from templates in PHP by filling in placeholders. |
-| 2026-12-30 00:36:11 | [sunnysideup/composer-audit-alert](https://www.nuget.org/packages/sunnysideup%2Fcomposer-audit-alert) | 1.1.0 | Nicolaas Thiemen Francken | Checks installed Composer packages for known vulnerabilities and alerts you on… |
-| 2026-12-30 00:40:11 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.3.7 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-30 00:44:51 | [monkeyscloud/monkeyslegion-rector](https://www.nuget.org/packages/monkeyscloud%2Fmonkeyslegion-rector) | 1.0.0 |  | Opt-in Rector migrations for MonkeysLegion 2.x applications |
+| 2026-12-30 02:02:45 | [everygenai/everygen](https://www.nuget.org/packages/everygenai%2Feverygen) | v0.1.0 | EveryGen AI | Official PHP SDK for EveryGen AI (everygen-ai.com) — AI video, image, and autom… |
+| 2026-12-30 02:02:49 | [everygenai/everygen-ai](https://www.nuget.org/packages/everygenai%2Feverygen-ai) | v0.1.0 | EveryGen AI | Official EveryGen AI MCP connector generator and OAuth 2.1 discovery toolkit fo… |
+| 2026-12-30 02:07:34 | [ngatngay/php-firewall](https://www.nuget.org/packages/ngatngay%2Fphp-firewall) | v0.0.0 | ngatngay | Simple Antiflood |
+| 2026-12-30 02:16:54 | [infrangible/m2-customer-login-redirect](https://www.nuget.org/packages/infrangible%2Fm2-customer-login-redirect) | 1.0.0 | Andreas Knollmann | Opens a configurable page after customers sign in, create an account or sign ou… |
 
 ## Data source
 

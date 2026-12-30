@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-30T02:02:45Z,everygenai/everygen,v0.1.0,EveryGen AI,"Official PHP SDK for EveryGen AI (everygen-ai.com) — AI video, image, and automation workflows."
+2026-12-30T02:02:49Z,everygenai/everygen-ai,v0.1.0,EveryGen AI,Official EveryGen AI MCP connector generator and OAuth 2.1 discovery toolkit for everygen-ai.com.
+2026-12-30T02:07:34Z,ngatngay/php-firewall,v0.0.0,ngatngay,Simple Antiflood
+2026-12-30T02:16:54Z,infrangible/m2-customer-login-redirect,1.0.0,Andreas Knollmann,"Opens a configurable page after customers sign in, create an account or sign out, per store view."
