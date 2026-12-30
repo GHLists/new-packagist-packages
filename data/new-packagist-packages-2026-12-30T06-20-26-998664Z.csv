@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-30T05:37:04Z,cryptonly/sdk,v1.7.2,,"Official PHP SDK for the Cryptonly merchant API: invoices, deposits, withdrawals, retries, idempotency and webhook verification."
+2026-12-30T05:52:03Z,infrangible/m2-customer-age-check,1.0.0,Andreas Knollmann,"Checks the age of customers by their date of birth, at the registration and in the checkout."
+2026-12-30T06:01:56Z,h4kuna/cnb-api,v1.0.0,Milan Matějček,"Client for the JSON API of the Czech National Bank (ČNB): exchange rates, PRIBOR, CZEONIA and more."
