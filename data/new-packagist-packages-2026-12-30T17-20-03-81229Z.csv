@@ -1,0 +1,15 @@
+created_at,package,version,author,description
+2026-12-30T16:26:06Z,fallahalireza/laravel-php-jalali,v0.1.0,Alireza Fallah,"A modern, immutable, spec-driven Jalali (Solar Hijri) date library for Laravel PHP."
+2026-12-30T16:27:15Z,aansh/bikram-sambat-laravel,v1.0.0,,"Bikram Sambat (Nepali) date toolkit for Laravel: immutable AD/BS date objects, fast table-driven conversion, localized formatting, validation rules, Eloquent casts and scopes, fiscal-year helpers, calendar grids, Blade directives, helpers and Artisan commands."
+2026-12-30T16:27:49Z,diepxuan/laravel-catalog,4.7.5,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-30T16:33:57Z,dartsapi/php-sdk,v1.0.0,Darts API,"Official PHP client for the Darts API: darts results since 1994, three-dart averages, 180s, checkouts, player statistics, head to head, ratings, the Order of Merit, fixtures and live scores."
+2026-12-30T16:36:47Z,silin/shopware-impact-graph,v0.1.0,,"See what a Shopware 6 change affects and which tests to run: callers, decorators, event listeners, routes and message handlers. CLI and HTML."
+2026-12-30T16:48:32Z,rasuvaeff/ab-testing,v0.1.0,Victor Razuvaev,"Deterministic A/B testing: assignment, targeting, sticky variants, exposure, conversion and refund events"
+2026-12-30T16:48:33Z,rasuvaeff/ab-testing-stats,v0.1.0,Victor Razuvaev,"Verdict of an A/B test from aggregated numbers: sample ratio check, sequential confidence intervals, conversion and revenue metrics"
+2026-12-30T16:53:10Z,rasuvaeff/ab-testing-web,v0.1.0,Victor Razuvaev,"PSR-15 side of the A/B testing family: subject cookie, sticky variants, signed receipts, targeting context"
+2026-12-30T16:53:12Z,rasuvaeff/ab-testing-outbox,v0.1.0,Victor Razuvaev,"Events of the A/B testing family through a transactional outbox: exposures, conversions and refunds are saved with the business data"
+2026-12-30T16:53:20Z,rasuvaeff/ab-testing-clickhouse,v0.1.0,Victor Razuvaev,"ClickHouse side of the A/B testing family: tables for exposures, conversions and refunds, and the numbers of a test"
+2026-12-30T16:54:27Z,arup/sbi-nextgen-eis,v1.0.0,,SBI NextGen EIS Laravel Package
+2026-12-30T16:55:29Z,flintglade/background-removal-client,v1.0.0,Mark Townsend; Flintglade,"Keeps code written for mtownsend/remove-bg working after December 1, 2026. Same classes, your choice of service: API4AI, Cutmatte, Photoroom, ShortPixel or rembg on your own machine."
+2026-12-30T17:03:00Z,calebdw/mago-laravel,v0.1.1,Caleb White,A Mago extension for analysis of Laravel applications and packages.
+2026-12-30T17:05:58Z,socket-manager/webtransport-project,v1.0.0,lib.tech.engineer,WebTransport（QUIC / HTTP/3）サーバー開発環境
