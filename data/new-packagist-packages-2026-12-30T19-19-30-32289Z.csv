@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-30T18:37:57Z,quemailer/quemailer-laravel,v0.1.0,QueMailer,"Official Laravel SDK for QueMailer, a transactional email API. Ships a mail driver, a facade and a client."
+2026-12-30T18:40:34Z,adachsoft/dashboard-layout,v0.1.1,Arkadiusz Adach,Shared and personal dashboard layouts with validation and a storage port.
+2026-12-30T18:40:35Z,quemailer/quemailer-php,v0.1.0,QueMailer,"Official PHP SDK for QueMailer, a transactional email API."
+2026-12-30T18:53:26Z,stijnhau/request-guard-bundle,v0.1.0,,"Rate limits every write in a Symfony app in one place: an allowance per user, and stricter limits per route."
+2026-12-30T19:03:28Z,blackpig-creatif/truchement,v1.0.0,Stuart Hallewell,"Translatable fields for Filament v5, at any depth"
