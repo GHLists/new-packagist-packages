@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-30T12:22:06Z,raulfraile/idatha,v0.1.1,Raul Fraile,"Data structures for PHP: sets, maps, stacks, queues, sorted collections, tries and more"
+2026-12-30T12:23:48Z,code20/laravel-cart,v1.0.0,Johannes Ramothale,"Headless api-first Payment-agnostic shopping cart for Laravel with session, cookie, and database drivers"
+2026-12-30T12:36:24Z,alex-patterson-webdev/viofo-client,0.3.0,Alex Patterson,Unofficial PHP client for VIOFO dash cams
+2026-12-30T12:37:18Z,jcodigital/jcore-portti,v0.3.4,J&Co Digital Oy,A portal block for use in campaigns and other temporary or changing content.
+2026-12-30T12:39:43Z,ellnix/phema,v0.1.0,ellnix,"Dump the current database structure into one PHP file written with Laravel's schema builder, and load it back"
+2026-12-30T12:41:41Z,storykode/krubot,0.9.3-RC.9,DoKtor K.,"The Ultimate Laravel DX for building Quantum-Scale bot architectures, Async-Core. One elegant codebase for Telegram, Rubika, Bale, WebApps, and beyond."
+2026-12-30T12:45:34Z,infrangible/m2-order-auto-invoice,1.0.0,Andreas Knollmann,"Creates invoices and shipments of orders automatically, with rules for every payment method and order status."
+2026-12-30T12:50:50Z,mel/modular-installer,v0.2.0,Rommel Ramos,A Laravel package for building modular monolith applications with Artisan commands.
+2026-12-30T12:56:10Z,h2bit/s3-sync,v0.1.0,,Synchronize Laravel media storage to an external S3-compatible object store.
