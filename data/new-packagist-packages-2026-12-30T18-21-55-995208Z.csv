@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-30T17:47:53Z,ui-awesome/theme,0.1.0,Wilmer Arambula,"Theme components, templates and widgets with one immutable object that answers with HTML attributes for the parts of a page."
+2026-12-30T17:57:54Z,jiordiviera/filament-soft-theme,v0.1.0,Jiordi Kengne,"A soft, compact and fully customisable theme for Filament panels. No build step."
+2026-12-30T18:07:51Z,continuous-product/server,v0.1.0,,"Sends server errors, slow requests, slow queries and traffic totals to Continuous Product."
+2026-12-30T18:16:46Z,adachsoft/subscription-limits,v0.1.0,Arkadiusz Adach,Reads the remaining usage limits of AI provider subscriptions through interchangeable strategies.
