@@ -15,22 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 08:21 UTC
+## Latest list — 2026-12-30 09:22 UTC
 
-New packages created between 2026-12-30 07:20 UTC and 2026-12-30 08:21 UTC.
+New packages created between 2026-12-30 08:21 UTC and 2026-12-30 09:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-30T08-21-33-604066Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-30T09-22-22-950938Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-30 07:25:36 | [automatio/silverstripe-automatio](https://www.nuget.org/packages/automatio%2Fsilverstripe-automatio) | 1.0.0 | Automatio | Research a question, write a draft page with sources, check a text or read a pa… |
-| 2026-12-30 07:27:46 | [automatio/contao-automatio-bundle](https://www.nuget.org/packages/automatio%2Fcontao-automatio-bundle) | 1.0.0 | Automatio | Research a question, write a news draft with sources, check a text or read a pa… |
-| 2026-12-30 07:29:10 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.5.4 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-30 07:33:00 | [automatio/flarum-automatio](https://www.nuget.org/packages/automatio%2Fflarum-automatio) | v1.0.0 | Automatio | Research a question, write a post with sources, check a text or read a page fro… |
-| 2026-12-30 07:45:35 | [automatio/statamic-automatio](https://www.nuget.org/packages/automatio%2Fstatamic-automatio) | v1.0.0 | Automatio | Research a question, write a draft entry with sources, check a text or read a p… |
-| 2026-12-30 07:50:30 | [automatio/craft-automatio](https://www.nuget.org/packages/automatio%2Fcraft-automatio) | 1.0.0 | Automatio | Research a question, write a draft entry with sources, check a text or read a p… |
-| 2026-12-30 07:57:57 | [infrangible/m2-contact-reason](https://www.nuget.org/packages/infrangible%2Fm2-contact-reason) | 1.0.0 | Andreas Knollmann | Lets customers select a reason in the contact form, each with its own recipient… |
-| 2026-12-30 08:14:06 | [ugeek/dcat-admin-vditor](https://www.nuget.org/packages/ugeek%2Fdcat-admin-vditor) | v1.0.0 | ugeek | Vditor 4.x Markdown editor extension for Dcat Admin 2.x with hardened upload se… |
+| 2026-12-30 08:39:57 | [dskripchenko/laravel-admin-mascot](https://www.nuget.org/packages/dskripchenko%2Flaravel-admin-mascot) | v1.0.0 | Denis Skripchenko | An animated, replaceable mascot for dskripchenko/laravel-admin: reacts to what… |
+| 2026-12-30 08:40:44 | [automatio/mautic-automatio-research](https://www.nuget.org/packages/automatio%2Fmautic-automatio-research) | 1.0.0 | Automatio | Ask an AI agent to look something up on the web, next to a Mautic contact, and… |
+| 2026-12-30 08:43:52 | [monkeyscloud/monkeyslegion-poly-syntax](https://www.nuget.org/packages/monkeyscloud%2Fmonkeyslegion-poly-syntax) | v0.1.0 |  | Lightweight, zero-dependency PHP 8.4+ package for high-performance bidirectiona… |
+| 2026-12-30 08:48:10 | [nowo-tech/provider-contracts](https://www.nuget.org/packages/nowo-tech%2Fprovider-contracts) | v0.1.0 | Héctor Franco Aceituno; Nowo.… | Framework-free ports between a bundle and its host application: who is acting,… |
+| 2026-12-30 08:56:18 | [automatio/filament-automatio](https://www.nuget.org/packages/automatio%2Ffilament-automatio) | v1.0.0 | Automatio | Research on the web inside a Filament panel: ask the Automatio agent, read the… |
+| 2026-12-30 08:59:28 | [automatio/yii2-automatio](https://www.nuget.org/packages/automatio%2Fyii2-automatio) | v1.0.0 | Automatio | Automatio for Yii 2: an application component for the agent API and a research… |
+| 2026-12-30 09:06:51 | [infrangible/m2-sales-rule-price-list](https://www.nuget.org/packages/infrangible%2Fm2-sales-rule-price-list) | 1.0.0 | Andreas Knollmann | Adds a cart price rule action that sells products at fixed prices from a list o… |
 
 ## Data source
 

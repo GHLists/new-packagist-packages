@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-30T08:39:57Z,dskripchenko/laravel-admin-mascot,v1.0.0,Denis Skripchenko,"An animated, replaceable mascot for dskripchenko/laravel-admin: reacts to what people do in the panel, helps with documentation and stays out of the way."
+2026-12-30T08:40:44Z,automatio/mautic-automatio-research,1.0.0,Automatio,"Ask an AI agent to look something up on the web, next to a Mautic contact, and keep the answer as a note"
+2026-12-30T08:43:52Z,monkeyscloud/monkeyslegion-poly-syntax,v0.1.0,,"Lightweight, zero-dependency PHP 8.4+ package for high-performance bidirectional transformations between modern data representation formats (JSON, XML, CSV, YAML, TOML, and custom structures). Optimized for LLM prompt and RAG context token optimization."
+2026-12-30T08:48:10Z,nowo-tech/provider-contracts,v0.1.0,Héctor Franco Aceituno; Nowo.tech,"Framework-free ports between a bundle and its host application: who is acting, which scope and tenant, access decisions, features, people and configuration values, with safe defaults and chains. One host class can serve many bundles. No dependencies beyond PHP: no Symfony, no Doctrine."
+2026-12-30T08:56:18Z,automatio/filament-automatio,v1.0.0,Automatio,"Research on the web inside a Filament panel: ask the Automatio agent, read the answer with its sources, save it as a draft or into a record"
+2026-12-30T08:59:28Z,automatio/yii2-automatio,v1.0.0,Automatio,Automatio for Yii 2: an application component for the agent API and a research panel for your backend
+2026-12-30T09:06:51Z,infrangible/m2-sales-rule-price-list,1.0.0,Andreas Knollmann,Adds a cart price rule action that sells products at fixed prices from a list of SKUs.
