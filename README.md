@@ -15,24 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 23:19 UTC
+## Latest list — 2026-12-30 00:20 UTC
 
-New packages created between 2026-12-29 22:20 UTC and 2026-12-29 23:19 UTC.
+New packages created between 2026-12-29 23:19 UTC and 2026-12-30 00:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-29T23-19-44-181132Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-30T00-20-38-58252Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 22:20:50 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.2.5 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-29 22:26:31 | [mercator/wn-messaging-plugin](https://www.nuget.org/packages/mercator%2Fwn-messaging-plugin) | 00.50.01 | Helmut Kaufmann | Send messages by Telegram, ntfy or Web Push from Winter CMS |
-| 2026-12-29 22:28:45 | [shrinkee/shrinkee-php](https://www.nuget.org/packages/shrinkee%2Fshrinkee-php) | v1.0.0 | Kodee s. r. o. | Official PHP SDK for the Shrinkee image API. Compress, convert, and resize imag… |
-| 2026-12-29 22:40:34 | [infrangible/m2-catalog-product-price-discount](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-price-discount) | 1.0.0 | Andreas Knollmann | Shows how much customers save next to reduced prices, as amount and in percent,… |
-| 2026-12-29 22:44:41 | [atendwa/filament-theme-summit](https://www.nuget.org/packages/atendwa%2Ffilament-theme-summit) | v1.0.0 | Anthony Tendwa | A Filament theme: one night-blue panel of figures over calm white cards, in lig… |
-| 2026-12-29 22:44:44 | [atendwa/filament-theme-harbour](https://www.nuget.org/packages/atendwa%2Ffilament-theme-harbour) | v1.0.0 | Anthony Tendwa | A Filament theme: a deep frame around soft, rounded cards and pill buttons, in… |
-| 2026-12-29 22:44:47 | [atendwa/filament-theme-abacus](https://www.nuget.org/packages/atendwa%2Ffilament-theme-abacus) | v1.0.0 | Anthony Tendwa | A Filament theme: a calm page for reading figures, with quiet column names, cle… |
-| 2026-12-29 22:44:50 | [atendwa/filament-theme-codebook](https://www.nuget.org/packages/atendwa%2Ffilament-theme-codebook) | v1.0.0 | Anthony Tendwa | A Filament theme: white sheets on squared paper with a highlighter, like a good… |
-| 2026-12-29 22:50:04 | [zupolgec/laravel-bloodpdf](https://www.nuget.org/packages/zupolgec%2Flaravel-bloodpdf) | v0.1.0 | Mattia Trapani | BloodPDF driver for Spatie Laravel PDF: fast PDFs from Blade, without Node.js o… |
-| 2026-12-29 22:50:10 | [frgl/sdk](https://www.nuget.org/packages/frgl%2Fsdk) | v1.0.0 |  | PHP client for Frgl Accounts. Create sales invoices, record payments and downlo… |
+| 2026-12-29 23:23:05 | [paeire/laravel-deploy-watch](https://www.nuget.org/packages/paeire%2Flaravel-deploy-watch) | v0.1.0 | Sergio Avalos | Know which version every Laravel queue worker is really running after a deploy. |
+| 2026-12-29 23:24:32 | [infrangible/m2-order-payment-reminder](https://www.nuget.org/packages/infrangible%2Fm2-order-payment-reminder) | 1.0.0 | Andreas Knollmann | Reminds customers of unpaid orders by mail in up to four steps, from a friendly… |
+| 2026-12-29 23:25:57 | [larapix/larapix](https://www.nuget.org/packages/larapix%2Flarapix) | v1.0.0 |  | Laravel-inspired. API-optimized. Lightweight modular API-first backend applicat… |
+| 2026-12-29 23:30:24 | [pinkcrab/perique-build](https://www.nuget.org/packages/pinkcrab%2Fperique-build) | 1.0.1 | Glynn Quelch | Builds, checks and tests a WordPress plugin with its own copy of its Composer p… |
+| 2026-12-29 23:38:17 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.3.4 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-29 23:58:14 | [smarfle/concrete-booking](https://www.nuget.org/packages/smarfle%2Fconcrete-booking) | v0.9.0 | Smarfle | Adds your Smarfle online booking form and a Book now button to a Concrete CMS s… |
+| 2026-12-30 00:12:42 | [citomni/testing](https://www.nuget.org/packages/citomni%2Ftesting) | v1.0.0.0 | Lars Grove Mortensen | Shared development-only testing toolkit for CitOmni. Pragmatic, reusable tools… |
+| 2026-12-30 00:14:56 | [xylis/senscritique-client](https://www.nuget.org/packages/xylis%2Fsenscritique-client) | v0.1.0 |  | Unofficial PHP SDK for the SensCritique GraphQL API |
 
 ## Data source
 

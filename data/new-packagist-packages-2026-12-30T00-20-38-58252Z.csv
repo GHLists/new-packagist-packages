@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-29T23:23:05Z,paeire/laravel-deploy-watch,v0.1.0,Sergio Avalos,Know which version every Laravel queue worker is really running after a deploy.
+2026-12-29T23:24:32Z,infrangible/m2-order-payment-reminder,1.0.0,Andreas Knollmann,"Reminds customers of unpaid orders by mail in up to four steps, from a friendly payment reminder to the final notice before debt collection."
+2026-12-29T23:25:57Z,larapix/larapix,v1.0.0,,Laravel-inspired. API-optimized. Lightweight modular API-first backend application starter powered by selected Illuminate components.
+2026-12-29T23:30:24Z,pinkcrab/perique-build,1.0.1,Glynn Quelch,"Builds, checks and tests a WordPress plugin with its own copy of its Composer packages."
+2026-12-29T23:38:17Z,diepxuan/laravel-catalog,4.3.4,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-29T23:58:14Z,smarfle/concrete-booking,v0.9.0,Smarfle,Adds your Smarfle online booking form and a Book now button to a Concrete CMS site.
+2026-12-30T00:12:42Z,citomni/testing,v1.0.0.0,Lars Grove Mortensen,"Shared development-only testing toolkit for CitOmni. Pragmatic, reusable tools for reliable and reproducible tests without production overhead."
+2026-12-30T00:14:56Z,xylis/senscritique-client,v0.1.0,,Unofficial PHP SDK for the SensCritique GraphQL API
