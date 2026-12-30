@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2026-12-30T10:20:06Z,yc-sdk/yc-sdk,v0.1.0,,"Evergreen Yandex Cloud SDK for PHP, generated from yandex-cloud/cloudapi"
+2026-12-30T10:31:36Z,xfudox/laravel-static-data-object,1.0.0,,Static data object package for Laravel.
+2026-12-30T10:35:15Z,m4dev/shamcash-laravel,1.0.2,,Laravel integration for ShamCash E-Payment API v1.0.0
+2026-12-30T10:35:40Z,vanchisto/php-data-validation,1.0.0,Ivan Chistyakov,Vanchisto PHP Data Validation
+2026-12-30T10:41:58Z,generoi/gds-product-feeds,v0.1.1,Genero,"Google Merchant Center and Meta catalog feeds for WooCommerce, extendable per site with feed and item classes"
+2026-12-30T10:44:27Z,automatio/backpack-automatio,v1.0.0,Automatio,"A research operation for Backpack for Laravel: ask the Automatio agent about an entry, read the answer with its sources, save it into the entry"
+2026-12-30T10:46:32Z,metrion/metrion-php,v0.1.0,,"Metrion server SDK for PHP: orders, identity, hashing and the same-origin relay for shops with a custom setup."
+2026-12-30T11:03:36Z,infrangible/m2-order-cancel-unpaid,1.0.0,Andreas Knollmann,"Cancels unpaid orders after a waiting time that can be set for every payment method, so that their stock can be sold again."

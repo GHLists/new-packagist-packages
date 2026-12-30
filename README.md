@@ -15,21 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 10:18 UTC
+## Latest list — 2026-12-30 11:21 UTC
 
-New packages created between 2026-12-30 09:22 UTC and 2026-12-30 10:18 UTC.
+New packages created between 2026-12-30 10:18 UTC and 2026-12-30 11:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-30T10-18-53-869883Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-30T11-21-51-515303Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-30 09:26:13 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.5.9 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-30 09:33:41 | [automatio/automatio_research](https://www.nuget.org/packages/automatio%2Fautomatio_research) | v1.0.0 | Automatio | Research the company behind a sender, look something up while you write, and pu… |
-| 2026-12-30 09:48:07 | [trecenode/filament-drilldown-menu](https://www.nuget.org/packages/trecenode%2Ffilament-drilldown-menu) | 1.0.0 | 13Node | Drill-down sidebar navigation for Filament: open a section and see only its ite… |
-| 2026-12-30 09:57:29 | [automatio/neos-automatio](https://www.nuget.org/packages/automatio%2Fneos-automatio) | v1.0.0 | Automatio | A research module for the Neos backend: ask a question, draft or check a text,… |
-| 2026-12-30 10:00:43 | [omniphp/query-builder](https://www.nuget.org/packages/omniphp%2Fquery-builder) | v1.0.0 |  | Standalone PDO query builder for SQLite, MySQL and PostgreSQL |
-| 2026-12-30 10:10:44 | [kiltau/history](https://www.nuget.org/packages/kiltau%2Fhistory) | v1.0.0 | Dmitrij Kiltau | Backend module that shows who changed what on the live site |
-| 2026-12-30 10:16:00 | [mirror-and-mountain/meros-shop](https://www.nuget.org/packages/mirror-and-mountain%2Fmeros-shop) | v1.0.0-beta.1 | tmw-mm | Commerce for Meros-powered WordPress sites. |
+| 2026-12-30 10:20:06 | [yc-sdk/yc-sdk](https://www.nuget.org/packages/yc-sdk%2Fyc-sdk) | v0.1.0 |  | Evergreen Yandex Cloud SDK for PHP, generated from yandex-cloud/cloudapi |
+| 2026-12-30 10:31:36 | [xfudox/laravel-static-data-object](https://www.nuget.org/packages/xfudox%2Flaravel-static-data-object) | 1.0.0 |  | Static data object package for Laravel. |
+| 2026-12-30 10:35:15 | [m4dev/shamcash-laravel](https://www.nuget.org/packages/m4dev%2Fshamcash-laravel) | 1.0.2 |  | Laravel integration for ShamCash E-Payment API v1.0.0 |
+| 2026-12-30 10:35:40 | [vanchisto/php-data-validation](https://www.nuget.org/packages/vanchisto%2Fphp-data-validation) | 1.0.0 | Ivan Chistyakov | Vanchisto PHP Data Validation |
+| 2026-12-30 10:41:58 | [generoi/gds-product-feeds](https://www.nuget.org/packages/generoi%2Fgds-product-feeds) | v0.1.1 | Genero | Google Merchant Center and Meta catalog feeds for WooCommerce, extendable per s… |
+| 2026-12-30 10:44:27 | [automatio/backpack-automatio](https://www.nuget.org/packages/automatio%2Fbackpack-automatio) | v1.0.0 | Automatio | A research operation for Backpack for Laravel: ask the Automatio agent about an… |
+| 2026-12-30 10:46:32 | [metrion/metrion-php](https://www.nuget.org/packages/metrion%2Fmetrion-php) | v0.1.0 |  | Metrion server SDK for PHP: orders, identity, hashing and the same-origin relay… |
+| 2026-12-30 11:03:36 | [infrangible/m2-order-cancel-unpaid](https://www.nuget.org/packages/infrangible%2Fm2-order-cancel-unpaid) | 1.0.0 | Andreas Knollmann | Cancels unpaid orders after a waiting time that can be set for every payment me… |
 
 ## Data source
 
