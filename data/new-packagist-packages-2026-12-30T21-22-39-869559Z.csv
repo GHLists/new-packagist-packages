@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-30T20:44:08Z,paymegate/paymegate-php,v1.0.0,,Accept card and crypto payments with Paymegate: create orders and verify signed webhooks.
+2026-12-30T20:58:55Z,pedrohrigolin/img-converter,v1.0.0,Pedro Rigolin,Image and PDF converter for PHP using Imagick or GD.
+2026-12-30T21:01:21Z,jan-wieland/pim-flex,v1.0.0,,Pimcore Area Bricks Bundle
+2026-12-30T21:11:45Z,forumwright/readme,0.1.0,Forumwright,"Paste the address of a code project while you write, and bring in its README as text you can edit. From GitHub, Codeberg, GitLab, and your own Forgejo or Gitea."
+2026-12-30T21:12:09Z,firstlightui/local-speech,1.0.0-beta2,,On-device speech recognition for NativePHP Mobile on iOS and Android.
