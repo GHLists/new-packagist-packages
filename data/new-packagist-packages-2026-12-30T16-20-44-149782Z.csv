@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-30T15:25:11Z,loki/magento2-admin-customer,0.1.0,,Customers grid and form in the Magento Admin Panel built with Loki Admin Components
+2026-12-30T15:28:34Z,amptech/laravel-solid-structure,v1.1.1,Oscar Amperez,"Generador de arquitectura SOLID para Laravel (Repository Pattern, Services, DTOs)"
+2026-12-30T15:44:36Z,silin/impact-graph-engine,v0.1.0,,"The common part of silin/magento-impact-graph and silin/shopware-impact-graph. Install one of these tools, it brings the engine with it."
+2026-12-30T15:46:14Z,keasy9/laravel-modules,0.1.0,keasy9,"Modular structure for Laravel applications: automatic module discovery, convention-based module providers and module-aware make commands."
+2026-12-30T16:10:49Z,adt/api-logger,v1.0.0,Apps Dev Team,"Logs calls to third-party APIs (request, response, status, duration, connection error) into an api_log table, sanitized and outside the application's transaction. Includes a Guzzle middleware."
+2026-12-30T16:18:02Z,jauhar/jtech,v1.0.0,jauharimtikhan,
+2026-12-30T16:20:39Z,raulfraile/ladybug-laravel,v0.1.0,Raul Fraile,"Laravel package for Ladybug, a simple PHP variable dumper"
