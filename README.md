@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 02:23 UTC
+## Latest list — 2026-12-30 03:21 UTC
 
-New packages created between 2026-12-30 01:23 UTC and 2026-12-30 02:23 UTC.
+New packages created between 2026-12-30 02:23 UTC and 2026-12-30 03:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-30T02-23-51-201205Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-30T03-21-35-079543Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-30 02:02:45 | [everygenai/everygen](https://www.nuget.org/packages/everygenai%2Feverygen) | v0.1.0 | EveryGen AI | Official PHP SDK for EveryGen AI (everygen-ai.com) — AI video, image, and autom… |
-| 2026-12-30 02:02:49 | [everygenai/everygen-ai](https://www.nuget.org/packages/everygenai%2Feverygen-ai) | v0.1.0 | EveryGen AI | Official EveryGen AI MCP connector generator and OAuth 2.1 discovery toolkit fo… |
-| 2026-12-30 02:07:34 | [ngatngay/php-firewall](https://www.nuget.org/packages/ngatngay%2Fphp-firewall) | v0.0.0 | ngatngay | Simple Antiflood |
-| 2026-12-30 02:16:54 | [infrangible/m2-customer-login-redirect](https://www.nuget.org/packages/infrangible%2Fm2-customer-login-redirect) | 1.0.0 | Andreas Knollmann | Opens a configurable page after customers sign in, create an account or sign ou… |
+| 2026-12-30 02:26:50 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.4.2 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-30 02:38:19 | [alibabacloud/promotion-20161220](https://www.nuget.org/packages/alibabacloud%2Fpromotion-20161220) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud Promotion (20161220) SDK Library for PHP |
+| 2026-12-30 03:07:34 | [infrangible/m2-customer-history](https://www.nuget.org/packages/infrangible%2Fm2-customer-history) | 1.0.0 | Andreas Knollmann | Records changes to customer accounts and addresses with old value, new value an… |
 
 ## Data source
 
