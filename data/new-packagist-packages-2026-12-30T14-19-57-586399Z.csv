@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-30T13:27:54Z,diepxuan/laravel-catalog,4.6.9,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-30T13:30:44Z,mel/modular-installer,v1.2.0,Rommel Ramos,A Laravel package for building modular monolith applications with Artisan commands.
+2026-12-30T13:38:23Z,stijnhau/legal-bundle,v0.1.1,,"Legal pages for Symfony apps: terms, privacy, cookie and refund policies with default texts, admin-edited versions in the database, a cookie notice and a record of who accepted which version."
+2026-12-30T13:39:58Z,abdu1hanan/relay,v1.0.0,,"Standalone, portable Slack-style internal messaging package for Laravel applications."
+2026-12-30T14:16:48Z,infrangible/m2-checkout-agreement,1.0.0,Andreas Knollmann,"Optional agreements in the checkout, for example for review requests, with the choice of the customer stored with the order."

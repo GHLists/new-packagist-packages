@@ -15,23 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 13:20 UTC
+## Latest list — 2026-12-30 14:19 UTC
 
-New packages created between 2026-12-30 12:19 UTC and 2026-12-30 13:20 UTC.
+New packages created between 2026-12-30 13:20 UTC and 2026-12-30 14:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-30T13-20-21-418898Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-30T14-19-57-586399Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-30 12:22:06 | [raulfraile/idatha](https://www.nuget.org/packages/raulfraile%2Fidatha) | v0.1.1 | Raul Fraile | Data structures for PHP: sets, maps, stacks, queues, sorted collections, tries… |
-| 2026-12-30 12:23:48 | [code20/laravel-cart](https://www.nuget.org/packages/code20%2Flaravel-cart) | v1.0.0 | Johannes Ramothale | Headless api-first Payment-agnostic shopping cart for Laravel with session, coo… |
-| 2026-12-30 12:36:24 | [alex-patterson-webdev/viofo-client](https://www.nuget.org/packages/alex-patterson-webdev%2Fviofo-client) | 0.3.0 | Alex Patterson | Unofficial PHP client for VIOFO dash cams |
-| 2026-12-30 12:37:18 | [jcodigital/jcore-portti](https://www.nuget.org/packages/jcodigital%2Fjcore-portti) | v0.3.4 | J&Co Digital Oy | A portal block for use in campaigns and other temporary or changing content. |
-| 2026-12-30 12:39:43 | [ellnix/phema](https://www.nuget.org/packages/ellnix%2Fphema) | v0.1.0 | ellnix | Dump the current database structure into one PHP file written with Laravel's sc… |
-| 2026-12-30 12:41:41 | [storykode/krubot](https://www.nuget.org/packages/storykode%2Fkrubot) | 0.9.3-RC.9 | DoKtor K. | The Ultimate Laravel DX for building Quantum-Scale bot architectures, Async-Cor… |
-| 2026-12-30 12:45:34 | [infrangible/m2-order-auto-invoice](https://www.nuget.org/packages/infrangible%2Fm2-order-auto-invoice) | 1.0.0 | Andreas Knollmann | Creates invoices and shipments of orders automatically, with rules for every pa… |
-| 2026-12-30 12:50:50 | [mel/modular-installer](https://www.nuget.org/packages/mel%2Fmodular-installer) | v0.2.0 | Rommel Ramos | A Laravel package for building modular monolith applications with Artisan comma… |
-| 2026-12-30 12:56:10 | [h2bit/s3-sync](https://www.nuget.org/packages/h2bit%2Fs3-sync) | v0.1.0 |  | Synchronize Laravel media storage to an external S3-compatible object store. |
+| 2026-12-30 13:27:54 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.6.9 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-30 13:30:44 | [mel/modular-installer](https://www.nuget.org/packages/mel%2Fmodular-installer) | v1.2.0 | Rommel Ramos | A Laravel package for building modular monolith applications with Artisan comma… |
+| 2026-12-30 13:38:23 | [stijnhau/legal-bundle](https://www.nuget.org/packages/stijnhau%2Flegal-bundle) | v0.1.1 |  | Legal pages for Symfony apps: terms, privacy, cookie and refund policies with d… |
+| 2026-12-30 13:39:58 | [abdu1hanan/relay](https://www.nuget.org/packages/abdu1hanan%2Frelay) | v1.0.0 |  | Standalone, portable Slack-style internal messaging package for Laravel applica… |
+| 2026-12-30 14:16:48 | [infrangible/m2-checkout-agreement](https://www.nuget.org/packages/infrangible%2Fm2-checkout-agreement) | 1.0.0 | Andreas Knollmann | Optional agreements in the checkout, for example for review requests, with the… |
 
 ## Data source
 
