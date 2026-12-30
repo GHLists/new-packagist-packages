@@ -15,17 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 03:21 UTC
+## Latest list — 2026-12-30 04:19 UTC
 
-New packages created between 2026-12-30 02:23 UTC and 2026-12-30 03:21 UTC.
+New packages created between 2026-12-30 03:21 UTC and 2026-12-30 04:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-30T03-21-35-079543Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-30T04-19-23-094227Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-30 02:26:50 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.4.2 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-30 02:38:19 | [alibabacloud/promotion-20161220](https://www.nuget.org/packages/alibabacloud%2Fpromotion-20161220) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud Promotion (20161220) SDK Library for PHP |
-| 2026-12-30 03:07:34 | [infrangible/m2-customer-history](https://www.nuget.org/packages/infrangible%2Fm2-customer-history) | 1.0.0 | Andreas Knollmann | Records changes to customer accounts and addresses with old value, new value an… |
+| 2026-12-30 03:29:31 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.4.5 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-30 03:56:37 | [infrangible/m2-pre-select-shipping](https://www.nuget.org/packages/infrangible%2Fm2-pre-select-shipping) | 1.0.0 | Andreas Knollmann | Selects the cheapest or a certain shipping method in the cart and the checkout,… |
 
 ## Data source
 
