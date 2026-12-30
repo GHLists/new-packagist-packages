@@ -1,0 +1,19 @@
+created_at,package,version,author,description
+2026-12-30T04:19:52Z,kramkit/module-automatic-related-products,v0.7.0-beta.8,,Store-scoped related product rules and explainable catalog recommendations for Magento
+2026-12-30T04:20:03Z,kramkit/module-cron-queue-manager,v1.1.0-rc.1,,"Inspect cron and queue delays, trace consumer configuration and recover selected missed Magento jobs"
+2026-12-30T04:20:29Z,kramkit/module-shipping-table-rates,v1.0.0-rc.1,,"Versioned Magento 2 shipping rates, destination zones, scenario testing and product shipping estimates"
+2026-12-30T04:26:02Z,ningmeng8517-spec/gikyapi-php,v1.0.0,Giky API,"Official zero-dependency PHP 8.1+ SDK for Giky API (gikyapi.com) — 54 live AI image, video, and music models."
+2026-12-30T04:26:19Z,ningmeng8517-spec/socialmediascraper-php,v1.0.0,Social Media Scraper,Official zero-dependency PHP 8.1+ SDK for Social Media Scraper (socialmediascraper.org) — 197 social media data APIs across 25 platforms.
+2026-12-30T04:27:44Z,kramkit/module-ajax-cart,v1.3.0-rc.1,,"Product previews and an editable AJAX cart for Magento listings, CMS product widgets and recommendations"
+2026-12-30T04:28:50Z,kramkit/module-smtp,v1.0.0-rc.1,,"Protected Magento SMTP routes, OAuth, store-level delivery history and controlled sales email recovery"
+2026-12-30T04:31:44Z,kramkit/module-product-grid,v1.0.0-rc.2,,"Preview, apply and undo reviewed edits from the Magento Admin product grid"
+2026-12-30T04:31:46Z,kramkit/module-url-rewrite-repair,v1.1.0-rc.1,,"Audit URL rewrites and restore missing product, category and CMS routes in reviewed batches by store view"
+2026-12-30T04:45:28Z,kramkit/module-abandoned-cart-recovery,v1.1.0-rc.3,,"Magento cart recovery with verified guest returns, permissioned campaigns and holdout measurement"
+2026-12-30T04:45:28Z,kramkit/module-category-merchandising,v1.0.0-rc.1,,"Rank Magento categories by sales, review campaigns and audit bulk position changes"
+2026-12-30T04:45:28Z,kramkit/module-eu-product-safety,v1.3.0-rc.1,,"Review and publish store-specific safety data, audit offers and manage product safety cases"
+2026-12-30T04:45:39Z,kramkit/module-eu-product-safety-feed,v1.3.0-rc.1,,"Direct Allegro safety updates, eBay regulatory checks and offline offer comparisons for KramKit EU Product Safety"
+2026-12-30T04:45:40Z,kramkit/module-product-alerts,v1.0.1-rc.1,,"Back in Stock & Price Alerts for Magento with confirmed, selection-specific subscriptions"
+2026-12-30T04:45:40Z,kramkit/module-product-reviews,v1.3.0-rc.1,,Search native Magento reviews and moderated product questions in one store-scoped view
+2026-12-30T04:55:05Z,dynamikasolucoesweb/laravel-ocr,v0.1.0,Dynamika Soluções Web,"Texto de PDF para sistemas Laravel: lê o que já é texto e passa o Tesseract só nas páginas que são imagem, no próprio servidor."
+2026-12-30T04:57:31Z,infrangible/m2-customer-account-navigation,1.0.0,Andreas Knollmann,"Hides entries of the navigation in the customer account that a shop does not need, and closes their pages."
+2026-12-30T04:59:05Z,dynamikasolucoesweb/laravel-ia,v0.1.0,Dynamika Soluções Web,"IA para sistemas Laravel com sigilo, retirada de dados pessoais, teto de gasto e registro de uso, sobre o laravel/ai."
