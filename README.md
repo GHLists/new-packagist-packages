@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 21:22 UTC
+## Latest list — 2026-12-30 22:19 UTC
 
-New packages created between 2026-12-30 20:21 UTC and 2026-12-30 21:22 UTC.
+New packages created between 2026-12-30 21:22 UTC and 2026-12-30 22:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-30T21-22-39-869559Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-30T22-19-00-759028Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-30 20:44:08 | [paymegate/paymegate-php](https://www.nuget.org/packages/paymegate%2Fpaymegate-php) | v1.0.0 |  | Accept card and crypto payments with Paymegate: create orders and verify signed… |
-| 2026-12-30 20:58:55 | [pedrohrigolin/img-converter](https://www.nuget.org/packages/pedrohrigolin%2Fimg-converter) | v1.0.0 | Pedro Rigolin | Image and PDF converter for PHP using Imagick or GD. |
-| 2026-12-30 21:01:21 | [jan-wieland/pim-flex](https://www.nuget.org/packages/jan-wieland%2Fpim-flex) | v1.0.0 |  | Pimcore Area Bricks Bundle |
-| 2026-12-30 21:11:45 | [forumwright/readme](https://www.nuget.org/packages/forumwright%2Freadme) | 0.1.0 | Forumwright | Paste the address of a code project while you write, and bring in its README as… |
-| 2026-12-30 21:12:09 | [firstlightui/local-speech](https://www.nuget.org/packages/firstlightui%2Flocal-speech) | 1.0.0-beta2 |  | On-device speech recognition for NativePHP Mobile on iOS and Android. |
+| 2026-12-30 21:29:57 | [quiet-guard/filament-monitor](https://www.nuget.org/packages/quiet-guard%2Ffilament-monitor) | v0.1.0 | Alexandre Ribes | A Filament page that shows the state of a site monitored by Quiet Guard: uptime… |
+| 2026-12-30 21:35:30 | [easy-life-agents/error-message-scanner](https://www.nuget.org/packages/easy-life-agents%2Ferror-message-scanner) | 0.2.0 |  | Finds hidden errors and vague error messages in PHP, Twig, JavaScript, Python a… |
+| 2026-12-30 21:38:20 | [ericktucto/touch-phpunit-testing](https://www.nuget.org/packages/ericktucto%2Ftouch-phpunit-testing) | v0.1.0 | Erick Tucto | Test a Touch application with PHPUnit: send requests without a server and asser… |
+| 2026-12-30 21:51:49 | [ericktucto/touch-pest-testing](https://www.nuget.org/packages/ericktucto%2Ftouch-pest-testing) | v0.1.0 | Erick Tucto | Test a Touch application with Pest: functions like postJson() to send requests… |
 
 ## Data source
 

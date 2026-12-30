@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-30T21:29:57Z,quiet-guard/filament-monitor,v0.1.0,Alexandre Ribes,"A Filament page that shows the state of a site monitored by Quiet Guard: uptime, open issues, known vulnerabilities, backups."
+2026-12-30T21:35:30Z,easy-life-agents/error-message-scanner,0.2.0,,"Finds hidden errors and vague error messages in PHP, Twig, JavaScript, Python and Java code."
+2026-12-30T21:38:20Z,ericktucto/touch-phpunit-testing,v0.1.0,Erick Tucto,Test a Touch application with PHPUnit: send requests without a server and assert the responses
+2026-12-30T21:51:49Z,ericktucto/touch-pest-testing,v0.1.0,Erick Tucto,Test a Touch application with Pest: functions like postJson() to send requests without a server
