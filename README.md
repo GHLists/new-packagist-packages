@@ -15,19 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 14:19 UTC
+## Latest list — 2026-12-30 15:23 UTC
 
-New packages created between 2026-12-30 13:20 UTC and 2026-12-30 14:19 UTC.
+New packages created between 2026-12-30 14:19 UTC and 2026-12-30 15:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-30T14-19-57-586399Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-30T15-23-51-241014Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-30 13:27:54 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.6.9 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-30 13:30:44 | [mel/modular-installer](https://www.nuget.org/packages/mel%2Fmodular-installer) | v1.2.0 | Rommel Ramos | A Laravel package for building modular monolith applications with Artisan comma… |
-| 2026-12-30 13:38:23 | [stijnhau/legal-bundle](https://www.nuget.org/packages/stijnhau%2Flegal-bundle) | v0.1.1 |  | Legal pages for Symfony apps: terms, privacy, cookie and refund policies with d… |
-| 2026-12-30 13:39:58 | [abdu1hanan/relay](https://www.nuget.org/packages/abdu1hanan%2Frelay) | v1.0.0 |  | Standalone, portable Slack-style internal messaging package for Laravel applica… |
-| 2026-12-30 14:16:48 | [infrangible/m2-checkout-agreement](https://www.nuget.org/packages/infrangible%2Fm2-checkout-agreement) | 1.0.0 | Andreas Knollmann | Optional agreements in the checkout, for example for review requests, with the… |
+| 2026-12-30 14:29:53 | [p5ych0/email-validator](https://www.nuget.org/packages/p5ych0%2Femail-validator) | v0.1.2 | Kostiantyn Karnasevych | Laravel email validator for PHP with disposable email detection, Unicode spoof… |
+| 2026-12-30 14:31:31 | [tiny-blocks/money](https://www.nuget.org/packages/tiny-blocks%2Fmoney) | 1.0.0 | Gustavo Freze de Araujo Santos | Immutable money for PHP, with exact arithmetic, explicit rounding, and amounts… |
+| 2026-12-30 14:32:29 | [mel/modular-installer](https://www.nuget.org/packages/mel%2Fmodular-installer) | v1.0.4 | Rommel Ramos | A Laravel package for building modular monolith applications with Artisan comma… |
+| 2026-12-30 14:36:10 | [crudkit/file-bundle](https://www.nuget.org/packages/crudkit%2Ffile-bundle) | v1.0.0 |  | Files for CrudKit: an image library for the back-office, and files encrypted in… |
+| 2026-12-30 14:37:11 | [loki/magento2-admin-customer-group](https://www.nuget.org/packages/loki%2Fmagento2-admin-customer-group) | 0.1.0 |  | Customer Groups grid in the Magento Admin Panel built with Loki Admin Components |
+| 2026-12-30 14:40:53 | [stijnhau/achievement-bundle](https://www.nuget.org/packages/stijnhau%2Fachievement-bundle) | v0.1.0 |  | Achievements for Symfony games: unlocked once, by hand or when progress reaches… |
+| 2026-12-30 14:50:22 | [blax-software/laravel-files](https://www.nuget.org/packages/blax-software%2Flaravel-files) | v0.1.0 | Fabian Wagner; Blax Software | Universal Laravel file management system — upload, optimize, serve, and attach… |
+| 2026-12-30 14:58:31 | [blax-software/laravel-addresses](https://www.nuget.org/packages/blax-software%2Flaravel-addresses) | v0.1.0 | Fabian Wagner; Blax Software | Universal Laravel address management system — from rural coordinates to skyscra… |
+| 2026-12-30 15:00:18 | [blax-software/laravel-roles](https://www.nuget.org/packages/blax-software%2Flaravel-roles) | v0.1.0 | Fabian Wagner; Blax Software | Laravel roles and permission system |
 
 ## Data source
 

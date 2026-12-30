@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-30T14:29:53Z,p5ych0/email-validator,v0.1.2,Kostiantyn Karnasevych,"Laravel email validator for PHP with disposable email detection, Unicode spoof checks, DNS/MX validation, optional SMTP checks and Gmail and Proton Mail alias normalization."
+2026-12-30T14:31:31Z,tiny-blocks/money,1.0.0,Gustavo Freze de Araujo Santos,"Immutable money for PHP, with exact arithmetic, explicit rounding, and amounts that always fit the currency."
+2026-12-30T14:32:29Z,mel/modular-installer,v1.0.4,Rommel Ramos,A Laravel package for building modular monolith applications with Artisan commands.
+2026-12-30T14:36:10Z,crudkit/file-bundle,v1.0.0,,"Files for CrudKit: an image library for the back-office, and files encrypted in the browser."
+2026-12-30T14:37:11Z,loki/magento2-admin-customer-group,0.1.0,,Customer Groups grid in the Magento Admin Panel built with Loki Admin Components
+2026-12-30T14:40:53Z,stijnhau/achievement-bundle,v0.1.0,,"Achievements for Symfony games: unlocked once, by hand or when progress reaches a target, with a progress board and a ""new"" badge."
+2026-12-30T14:50:22Z,blax-software/laravel-files,v0.1.0,Fabian Wagner; Blax Software,"Universal Laravel file management system — upload, optimize, serve, and attach files to any model."
+2026-12-30T14:58:31Z,blax-software/laravel-addresses,v0.1.0,Fabian Wagner; Blax Software,"Universal Laravel address management system — from rural coordinates to skyscraper rooms, worldwide."
+2026-12-30T15:00:18Z,blax-software/laravel-roles,v0.1.0,Fabian Wagner; Blax Software,Laravel roles and permission system
