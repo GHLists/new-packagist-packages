@@ -1,0 +1,12 @@
+created_at,package,version,author,description
+2026-12-30T11:22:02Z,socialmediascraper-org/socialmediascraper-php,v1.0.1,Social Media Scraper,Official zero-dependency PHP 8.1+ SDK for Social Media Scraper (socialmediascraper.org) — 197 social media data APIs across 25 platforms.
+2026-12-30T11:26:35Z,diepxuan/laravel-catalog,4.6.4,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-30T11:32:00Z,tempmailcheck/tempmailcheck,v1.0.1,Ganesh Bagaria,"Official PHP client for the TempMailCheck API. Detect disposable, temporary and undeliverable email addresses at signup. Includes a Laravel validation rule."
+2026-12-30T11:38:29Z,automatio/krayin,v1.0.0,Automatio,Automatio for Krayin CRM: ask an AI agent beside a lead or a person and keep the answer as a note
+2026-12-30T11:41:12Z,generoi/gds-datalayer,v0.1.0,Genero,"Page data, WooCommerce events and sent forms for Google Tag Manager's dataLayer"
+2026-12-30T11:45:20Z,therealedatta/laravel-rustrak,v1.0.0,,Filter PHP and browser error reports and forward browser events to a private Rustrak receiver
+2026-12-30T11:48:29Z,infrangible/m2-payment-invoice,1.0.0,Andreas Knollmann,"Payment method ""Invoice"" for selected customers, with a payment period and automatic invoices that stay open until the payment arrives."
+2026-12-30T11:57:16Z,launchyay/statamic-before-launch,v1.0.0,LaunchYay,"Before You Launch: reads the content, menus, forms and settings of a Statamic site and names what visitors would trip over."
+2026-12-30T11:59:53Z,automatio/bagisto,v1.0.0,Automatio,"Automatio for Bagisto: an AI agent above a product answers questions, writes a description from confirmed facts and checks a text"
+2026-12-30T12:10:30Z,bfsgradar/contao-barrierefreiheitserklaerung,v1.0.0,BFSG-Radar,"Barrierefreiheitserklärung nach § 14 BFSG für Contao: Inhaltselement mit den Angaben nach Anlage 3 BFSG (auch BaFG, Österreich). German accessibility statement for businesses (European Accessibility Act)."
+2026-12-30T12:13:29Z,automatio/unopim,v1.0.0,Automatio,"Automatio for UnoPim: an AI agent above a product answers questions, writes a description from confirmed facts and checks a text"
