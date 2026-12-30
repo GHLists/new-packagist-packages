@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-30T06:42:33Z,waland/laravel,v0.1.0,Waland,"Send WhatsApp notifications from Laravel and receive replies, with Waland"
+2026-12-30T06:47:11Z,launchyay/laravel-launch-check,v1.0.0,LaunchYay,"php artisan launch:check names what is easy to forget before a Laravel app goes live: debug on, mail that goes to the log, a readable .env, waiting migrations, no share picture."
+2026-12-30T06:57:48Z,infrangible/m2-customer-group-home-page,1.0.0,Andreas Knollmann,"Shows a different home page to each customer group, for example to wholesale customers."
+2026-12-30T07:12:08Z,bfsgradar/typo3-barrierefreiheitserklaerung,v1.0.0,BFSG-Radar,"Barrierefreiheitserklärung nach § 14 BFSG für TYPO3: Inhaltselement mit den Angaben nach Anlage 3 BFSG (auch BaFG, Österreich) und Footer-Link. German accessibility statement for businesses (European Accessibility Act)."
+2026-12-30T07:12:49Z,asika/prompt-builder,0.1.0,Simon Asika,PHP Prompt Builder - Build AI prompts in PHP with safe handling of untrusted input.

@@ -15,17 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 06:20 UTC
+## Latest list — 2026-12-30 07:20 UTC
 
-New packages created between 2026-12-30 05:19 UTC and 2026-12-30 06:20 UTC.
+New packages created between 2026-12-30 06:20 UTC and 2026-12-30 07:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-30T06-20-26-998664Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-30T07-20-35-860755Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-30 05:37:04 | [cryptonly/sdk](https://www.nuget.org/packages/cryptonly%2Fsdk) | v1.7.2 |  | Official PHP SDK for the Cryptonly merchant API: invoices, deposits, withdrawal… |
-| 2026-12-30 05:52:03 | [infrangible/m2-customer-age-check](https://www.nuget.org/packages/infrangible%2Fm2-customer-age-check) | 1.0.0 | Andreas Knollmann | Checks the age of customers by their date of birth, at the registration and in… |
-| 2026-12-30 06:01:56 | [h4kuna/cnb-api](https://www.nuget.org/packages/h4kuna%2Fcnb-api) | v1.0.0 | Milan Matějček | Client for the JSON API of the Czech National Bank (ČNB): exchange rates, PRIBO… |
+| 2026-12-30 06:42:33 | [waland/laravel](https://www.nuget.org/packages/waland%2Flaravel) | v0.1.0 | Waland | Send WhatsApp notifications from Laravel and receive replies, with Waland |
+| 2026-12-30 06:47:11 | [launchyay/laravel-launch-check](https://www.nuget.org/packages/launchyay%2Flaravel-launch-check) | v1.0.0 | LaunchYay | php artisan launch:check names what is easy to forget before a Laravel app goes… |
+| 2026-12-30 06:57:48 | [infrangible/m2-customer-group-home-page](https://www.nuget.org/packages/infrangible%2Fm2-customer-group-home-page) | 1.0.0 | Andreas Knollmann | Shows a different home page to each customer group, for example to wholesale cu… |
+| 2026-12-30 07:12:08 | [bfsgradar/typo3-barrierefreiheitserklaerung](https://www.nuget.org/packages/bfsgradar%2Ftypo3-barrierefreiheitserklaerung) | v1.0.0 | BFSG-Radar | Barrierefreiheitserklärung nach § 14 BFSG für TYPO3: Inhaltselement mit den Ang… |
+| 2026-12-30 07:12:49 | [asika/prompt-builder](https://www.nuget.org/packages/asika%2Fprompt-builder) | 0.1.0 | Simon Asika | PHP Prompt Builder - Build AI prompts in PHP with safe handling of untrusted in… |
 
 ## Data source
 
