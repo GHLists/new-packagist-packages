@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-30T09:26:13Z,diepxuan/laravel-catalog,4.5.9,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-30T09:33:41Z,automatio/automatio_research,v1.0.0,Automatio,"Research the company behind a sender, look something up while you write, and put the answer with its sources into your mail. With the Automatio agent."
+2026-12-30T09:48:07Z,trecenode/filament-drilldown-menu,1.0.0,13Node,"Drill-down sidebar navigation for Filament: open a section and see only its items, with a back button."
+2026-12-30T09:57:29Z,automatio/neos-automatio,v1.0.0,Automatio,"A research module for the Neos backend: ask a question, draft or check a text, read a page, with the sources. With the Automatio agent."
+2026-12-30T10:00:43Z,omniphp/query-builder,v1.0.0,,"Standalone PDO query builder for SQLite, MySQL and PostgreSQL"
+2026-12-30T10:10:44Z,kiltau/history,v1.0.0,Dmitrij Kiltau,Backend module that shows who changed what on the live site
+2026-12-30T10:16:00Z,mirror-and-mountain/meros-shop,v1.0.0-beta.1,tmw-mm,Commerce for Meros-powered WordPress sites.
