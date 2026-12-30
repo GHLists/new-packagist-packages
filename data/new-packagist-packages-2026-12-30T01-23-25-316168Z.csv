@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-30T00:21:39Z,infrangible/m2-order-cleanup,1.0.0,Andreas Knollmann,"Anonymizes or deletes old orders after a set time, for data protection."
+2026-12-30T00:27:45Z,jaggx/docx-processor,v0.1.0,,Create Word documents from templates in PHP by filling in placeholders.
+2026-12-30T00:36:11Z,sunnysideup/composer-audit-alert,1.1.0,Nicolaas Thiemen Francken,"Checks installed Composer packages for known vulnerabilities and alerts you on Slack. Works with Craft CMS, Silverstripe and any other PHP project."
+2026-12-30T00:40:11Z,diepxuan/laravel-catalog,4.3.7,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-30T00:44:51Z,monkeyscloud/monkeyslegion-rector,1.0.0,,Opt-in Rector migrations for MonkeysLegion 2.x applications

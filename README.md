@@ -15,22 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 00:20 UTC
+## Latest list — 2026-12-30 01:23 UTC
 
-New packages created between 2026-12-29 23:19 UTC and 2026-12-30 00:20 UTC.
+New packages created between 2026-12-30 00:20 UTC and 2026-12-30 01:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-30T00-20-38-58252Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-30T01-23-25-316168Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-29 23:23:05 | [paeire/laravel-deploy-watch](https://www.nuget.org/packages/paeire%2Flaravel-deploy-watch) | v0.1.0 | Sergio Avalos | Know which version every Laravel queue worker is really running after a deploy. |
-| 2026-12-29 23:24:32 | [infrangible/m2-order-payment-reminder](https://www.nuget.org/packages/infrangible%2Fm2-order-payment-reminder) | 1.0.0 | Andreas Knollmann | Reminds customers of unpaid orders by mail in up to four steps, from a friendly… |
-| 2026-12-29 23:25:57 | [larapix/larapix](https://www.nuget.org/packages/larapix%2Flarapix) | v1.0.0 |  | Laravel-inspired. API-optimized. Lightweight modular API-first backend applicat… |
-| 2026-12-29 23:30:24 | [pinkcrab/perique-build](https://www.nuget.org/packages/pinkcrab%2Fperique-build) | 1.0.1 | Glynn Quelch | Builds, checks and tests a WordPress plugin with its own copy of its Composer p… |
-| 2026-12-29 23:38:17 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.3.4 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-29 23:58:14 | [smarfle/concrete-booking](https://www.nuget.org/packages/smarfle%2Fconcrete-booking) | v0.9.0 | Smarfle | Adds your Smarfle online booking form and a Book now button to a Concrete CMS s… |
-| 2026-12-30 00:12:42 | [citomni/testing](https://www.nuget.org/packages/citomni%2Ftesting) | v1.0.0.0 | Lars Grove Mortensen | Shared development-only testing toolkit for CitOmni. Pragmatic, reusable tools… |
-| 2026-12-30 00:14:56 | [xylis/senscritique-client](https://www.nuget.org/packages/xylis%2Fsenscritique-client) | v0.1.0 |  | Unofficial PHP SDK for the SensCritique GraphQL API |
+| 2026-12-30 00:21:39 | [infrangible/m2-order-cleanup](https://www.nuget.org/packages/infrangible%2Fm2-order-cleanup) | 1.0.0 | Andreas Knollmann | Anonymizes or deletes old orders after a set time, for data protection. |
+| 2026-12-30 00:27:45 | [jaggx/docx-processor](https://www.nuget.org/packages/jaggx%2Fdocx-processor) | v0.1.0 |  | Create Word documents from templates in PHP by filling in placeholders. |
+| 2026-12-30 00:36:11 | [sunnysideup/composer-audit-alert](https://www.nuget.org/packages/sunnysideup%2Fcomposer-audit-alert) | 1.1.0 | Nicolaas Thiemen Francken | Checks installed Composer packages for known vulnerabilities and alerts you on… |
+| 2026-12-30 00:40:11 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.3.7 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-30 00:44:51 | [monkeyscloud/monkeyslegion-rector](https://www.nuget.org/packages/monkeyscloud%2Fmonkeyslegion-rector) | 1.0.0 |  | Opt-in Rector migrations for MonkeysLegion 2.x applications |
 
 ## Data source
 
