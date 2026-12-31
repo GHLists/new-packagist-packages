@@ -15,19 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 08:20 UTC
+## Latest list — 2026-12-31 09:19 UTC
 
-New packages created between 2026-12-31 07:20 UTC and 2026-12-31 08:20 UTC.
+New packages created between 2026-12-31 08:20 UTC and 2026-12-31 09:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-31T08-20-20-107755Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-31T09-19-15-983787Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-31 07:26:42 | [jc-it/jortt-api-php](https://www.nuget.org/packages/jc-it%2Fjortt-api-php) | v2.0.0 | Joey Claessen | PHP client for the Jortt bookkeeping and invoicing API (v5) |
-| 2026-12-31 07:55:26 | [loki/magento2-admin-sales](https://www.nuget.org/packages/loki%2Fmagento2-admin-sales) | 0.1.0 |  | Sales grids (orders, invoices, shipments, credit memos) in the Magento Admin Pa… |
-| 2026-12-31 08:00:22 | [urgesta/craft-data-mask](https://www.nuget.org/packages/urgesta%2Fcraft-data-mask) | 1.0.0 | Urgesta AS | One console command that replaces user names, emails, addresses and the text fi… |
-| 2026-12-31 08:00:22 | [urgesta/craft-publish-later](https://www.nuget.org/packages/urgesta%2Fcraft-publish-later) | 1.0.0 | Urgesta AS | Schedule a draft of a live entry to be applied at a date and time you choose. C… |
-| 2026-12-31 08:00:22 | [urgesta/craft-recently-opened](https://www.nuget.org/packages/urgesta%2Fcraft-recently-opened) | 1.0.0 | Urgesta AS | A dashboard widget and menu page that bring each person back to the entries, as… |
+| 2026-12-31 08:42:12 | [mimmi20/ua-form-factor](https://www.nuget.org/packages/mimmi20%2Fua-form-factor) | 1.0.0 | Thomas Müller; Contributors | a class collection for different bits values |
+| 2026-12-31 08:48:03 | [alibabacloud/push-20261118](https://www.nuget.org/packages/alibabacloud%2Fpush-20261118) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud Push (20261118) SDK Library for PHP |
+| 2026-12-31 08:48:56 | [ngocnguyen1203/text-helper](https://www.nuget.org/packages/ngocnguyen1203%2Ftext-helper) | v1.0.0 | ngocnguyen1203 | A simple PHP helper library for UTF-8 and Vietnamese text manipulation (slug, t… |
+| 2026-12-31 09:04:25 | [chencongbao/tianai-captcha-php](https://www.nuget.org/packages/chencongbao%2Ftianai-captcha-php) | v1.0.0 |  | PHP captcha backend for TAC Web 1.5.6 and Laravel |
 
 ## Data source
 

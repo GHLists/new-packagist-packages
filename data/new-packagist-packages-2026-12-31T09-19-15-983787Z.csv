@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-31T08:42:12Z,mimmi20/ua-form-factor,1.0.0,Thomas Müller; Contributors,a class collection for different bits values
+2026-12-31T08:48:03Z,alibabacloud/push-20261118,1.0.0,Alibaba Cloud SDK,Alibaba Cloud Push (20261118) SDK Library for PHP
+2026-12-31T08:48:56Z,ngocnguyen1203/text-helper,v1.0.0,ngocnguyen1203,"A simple PHP helper library for UTF-8 and Vietnamese text manipulation (slug, truncate, wordCount)."
+2026-12-31T09:04:25Z,chencongbao/tianai-captcha-php,v1.0.0,,PHP captcha backend for TAC Web 1.5.6 and Laravel
