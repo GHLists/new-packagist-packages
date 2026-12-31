@@ -15,18 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 15:22 UTC
+## Latest list — 2026-12-31 16:21 UTC
 
-New packages created between 2026-12-31 14:24 UTC and 2026-12-31 15:22 UTC.
+New packages created between 2026-12-31 15:22 UTC and 2026-12-31 16:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-31T15-22-19-762651Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-31T16-21-53-498667Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-31 14:41:00 | [john-hasher/jh-cms](https://www.nuget.org/packages/john-hasher%2Fjh-cms) | v1.0.0 | John-Hasher | Self-hosted PHP 8.5+ Community CMS with optional BitTorrent P2P file distributi… |
-| 2026-12-31 14:43:46 | [adachsoft/project-metrics-php-complexity](https://www.nuget.org/packages/adachsoft%2Fproject-metrics-php-complexity) | v0.1.0 | Arkadiusz Adach | PHP method complexity metrics for adachsoft/project-metrics: cyclomatic complex… |
-| 2026-12-31 14:58:50 | [adachsoft/project-metrics-typing](https://www.nuget.org/packages/adachsoft%2Fproject-metrics-typing) | v0.1.0 | Arkadiusz Adach | PHP typing quality metrics for adachsoft/project-metrics: missing types, mixed,… |
-| 2026-12-31 15:15:40 | [beromir/kirby-mcp](https://www.nuget.org/packages/beromir%2Fkirby-mcp) | v0.1.0 |  | OAuth 2.1 Model Context Protocol (MCP) server plugin for Kirby 6 |
+| 2026-12-31 15:24:05 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.1.9 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-31 15:28:19 | [appsocom/guard](https://www.nuget.org/packages/appsocom%2Fguard) | v0.1.0 |  | Sends what a PHP or Laravel app sees to Appsocom Guard, which looks for attacks. |
+| 2026-12-31 15:38:54 | [baylox/workflow-history-bundle](https://www.nuget.org/packages/baylox%2Fworkflow-history-bundle) | v0.1.0 | Joris (Baylox) | Records every symfony/workflow transition in an append-only, hash-chained histo… |
+| 2026-12-31 15:42:42 | [forumwright/planner](https://www.nuget.org/packages/forumwright%2Fplanner) | 0.1.0 | Forumwright | Members say what they’d like to see, others say “I want this, too”, and you say… |
+| 2026-12-31 15:53:23 | [ehsanneslami/jalali-calendar](https://www.nuget.org/packages/ehsanneslami%2Fjalali-calendar) | v0.1.0 |  | Official PHP client for the PNLdev Jalali Calendar API |
+| 2026-12-31 15:56:31 | [adachsoft/project-metrics-dependencies](https://www.nuget.org/packages/adachsoft%2Fproject-metrics-dependencies) | v0.1.0 | Arkadiusz Adach | PHP dependency metrics for adachsoft/project-metrics: class and module cycles,… |
 
 ## Data source
 

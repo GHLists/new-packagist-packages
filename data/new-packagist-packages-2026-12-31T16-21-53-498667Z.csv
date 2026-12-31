@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-31T15:24:05Z,diepxuan/laravel-catalog,5.1.9,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-31T15:28:19Z,appsocom/guard,v0.1.0,,"Sends what a PHP or Laravel app sees to Appsocom Guard, which looks for attacks."
+2026-12-31T15:38:54Z,baylox/workflow-history-bundle,v0.1.0,Joris (Baylox),"Records every symfony/workflow transition in an append-only, hash-chained history table."
+2026-12-31T15:42:42Z,forumwright/planner,0.1.0,Forumwright,"Members say what they’d like to see, others say “I want this, too”, and you say what becomes of it."
+2026-12-31T15:53:23Z,ehsanneslami/jalali-calendar,v0.1.0,,Official PHP client for the PNLdev Jalali Calendar API
+2026-12-31T15:56:31Z,adachsoft/project-metrics-dependencies,v0.1.0,Arkadiusz Adach,"PHP dependency metrics for adachsoft/project-metrics: class and module cycles, coupling, fan-in and fan-out."
