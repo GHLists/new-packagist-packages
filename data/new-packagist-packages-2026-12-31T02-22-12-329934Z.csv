@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-31T01:48:36Z,taknone/asyncio,v1.0.2,Tak None,"A high-performance async framework for PHP supporting Swoole and Revolt loops with native sockets , DNS , HTTP , processes , databases and messaging"
+2026-12-31T02:08:04Z,onstage2426/fuzor-scout,v1.0.0,Onstage2426,"Laravel Scout engine for Fuzor: full-text search with typo tolerance, filters, facets and sorting in a single SQLite file."
+2026-12-31T02:13:14Z,semitexa/os-apps,2026.12.31.0130,Semitexa,"Semitexa OS app that says who opens which app: turn an app on, off or restricted on a site, grant it to people and groups, and keep those groups"
