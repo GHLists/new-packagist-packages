@@ -15,20 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 17:20 UTC
+## Latest list — 2026-12-31 18:21 UTC
 
-New packages created between 2026-12-31 16:21 UTC and 2026-12-31 17:20 UTC.
+New packages created between 2026-12-31 17:20 UTC and 2026-12-31 18:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-31T17-20-05-679098Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-31T18-21-31-039039Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-31 16:27:27 | [doppar/desk](https://www.nuget.org/packages/doppar%2Fdesk) | v4.0.0 | Mahedi Hasan | An admin panel for Doppar with a data grid you filter by typing. |
-| 2026-12-31 16:57:18 | [mr-dlef/phpstan-baseline-triage](https://www.nuget.org/packages/mr-dlef%2Fphpstan-baseline-triage) | v0.1.0 | Denis Favreau | Tells you what to fix first in a PHPStan baseline: groups errors by root cause,… |
-| 2026-12-31 17:04:56 | [zloizaya/yii2-aigateway](https://www.nuget.org/packages/zloizaya%2Fyii2-aigateway) | v1.0.0 | Sergey Demin | Provider-agnostic AI gateway module for Yii2: OpenAI-compatible chat, embedding… |
-| 2026-12-31 17:08:40 | [adachsoft/code-operations-nodejs](https://www.nuget.org/packages/adachsoft%2Fcode-operations-nodejs) | v0.1.0 | Arkadiusz Adach | JavaScript and Node.js project validation, testing and execution for the AdachS… |
-| 2026-12-31 17:12:39 | [adachsoft/code-operations-python](https://www.nuget.org/packages/adachsoft%2Fcode-operations-python) | v0.1.0 | Arkadiusz Adach | Python 3 project validation, testing and execution for the AdachSoft code opera… |
-| 2026-12-31 17:17:15 | [tecnofalls/writefalls](https://www.nuget.org/packages/tecnofalls%2Fwritefalls) | v0.1.0 | Alberto Sanchez | Publish and query filesystem-based Markdown content with multilingual support a… |
+| 2026-12-31 17:22:24 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.2.5 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-31 17:53:08 | [adachsoft/composer-dependency-analyser-lib](https://www.nuget.org/packages/adachsoft%2Fcomposer-dependency-analyser-lib) | v0.1.0 | Arkadiusz Adach | Framework-independent PHP wrapper for shipmonk/composer-dependency-analyser: pr… |
+| 2026-12-31 18:02:17 | [assinafy/filament-plugin](https://www.nuget.org/packages/assinafy%2Ffilament-plugin) | v1.0.0 | Assinafy SDK Contributors | Filament plugin for Assinafy electronic signatures: send documents, manage sign… |
+| 2026-12-31 18:12:16 | [sergeytsalkov/brooce2-php-api](https://www.nuget.org/packages/sergeytsalkov%2Fbrooce2-php-api) | v0.1.0 |  | Adds jobs to brooce2, and manages its jobs and crons |
 
 ## Data source
 

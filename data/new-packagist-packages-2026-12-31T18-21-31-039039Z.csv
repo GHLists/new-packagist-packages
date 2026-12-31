@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-31T17:22:24Z,diepxuan/laravel-catalog,5.2.5,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-31T17:53:08Z,adachsoft/composer-dependency-analyser-lib,v0.1.0,Arkadiusz Adach,Framework-independent PHP wrapper for shipmonk/composer-dependency-analyser: project analysis and package usage lookup
+2026-12-31T18:02:17Z,assinafy/filament-plugin,v1.0.0,Assinafy SDK Contributors,"Filament plugin for Assinafy electronic signatures: send documents, manage signers and templates, track signing status and download signed PDFs from your panel"
+2026-12-31T18:12:16Z,sergeytsalkov/brooce2-php-api,v0.1.0,,"Adds jobs to brooce2, and manages its jobs and crons"
