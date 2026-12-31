@@ -15,20 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 12:19 UTC
+## Latest list — 2026-12-31 13:24 UTC
 
-New packages created between 2026-12-31 11:21 UTC and 2026-12-31 12:19 UTC.
+New packages created between 2026-12-31 12:19 UTC and 2026-12-31 13:24 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-31T12-19-20-074629Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-31T13-24-38-066954Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-31 11:30:59 | [forumwright/job-board](https://www.nuget.org/packages/forumwright%2Fjob-board) | 0.1.0 | Forumwright | Employers post jobs, members find them, and you decide what goes up. |
-| 2026-12-31 11:35:48 | [andrey-tech/pdepend-cognitive-complexity-php](https://www.nuget.org/packages/andrey-tech%2Fpdepend-cognitive-complexity-php) | 1.0.0 |  | Cognitive Complexity for the standard PHP Depend XML summary |
-| 2026-12-31 11:51:01 | [codehq-dk/my-dashboard-intervals-icu-widget](https://www.nuget.org/packages/codehq-dk%2Fmy-dashboard-intervals-icu-widget) | 1.0.0 | Jesper Østergaard Jensen | CodeHq-dk - Mydashboard widget module for Intervals.icu integration |
-| 2026-12-31 12:00:42 | [fisharebest/diff](https://www.nuget.org/packages/fisharebest%2Fdiff) | 1.0.0 | Greg Roach | Compare sequences using the Myers diff algorithm. |
-| 2026-12-31 12:09:58 | [controleonline/health](https://www.nuget.org/packages/controleonline%2Fhealth) | v1.0.0-rc.1 | Controle Online | ControleOnline health module: wearable/scale devices and body metrics per person |
-| 2026-12-31 12:15:05 | [fisharebest/graph](https://www.nuget.org/packages/fisharebest%2Fgraph) | 1.0.0 | Greg Roach | Shortest paths and connected components in graphs. |
+| 2026-12-31 12:27:58 | [bfsgradar/typo3-alternativtexte](https://www.nuget.org/packages/bfsgradar%2Ftypo3-alternativtexte) | v1.0.0 | BFSG-Radar | Dashboard-Widget für TYPO3: zeigt Bilder ohne Alternativtext in sichtbaren Inha… |
+| 2026-12-31 12:28:44 | [laradarapp/laradar-beacon](https://www.nuget.org/packages/laradarapp%2Flaradar-beacon) | v0.1.0 |  | Records what a Laravel application does and writes it to a local spool for Lara… |
+| 2026-12-31 12:39:36 | [tollwerk/html-shrink](https://www.nuget.org/packages/tollwerk%2Fhtml-shrink) | v2.0.0 | tollwerk GmbH; Joschi Kuphal | Shrinks HTML, from whitespace onwards, without dependencies |
+| 2026-12-31 12:45:14 | [nextras/coding-standard-plugin](https://www.nuget.org/packages/nextras%2Fcoding-standard-plugin) | v0.1 | Nextras Project | Shared Nextras coding standard for DressCode |
+| 2026-12-31 12:48:33 | [mozzar/codeigniter4-elasticsearch](https://www.nuget.org/packages/mozzar%2Fcodeigniter4-elasticsearch) | v0.0.2 | moZZar | Unofficial Elasticsearch integration for CodeIgniter 4 |
+| 2026-12-31 13:00:22 | [baimard/roundcube-navigation](https://www.nuget.org/packages/baimard%2Froundcube-navigation) | v1.0.0 | Benjamin Aimard; OpenAI Codex | Improve the Roundcube user experience by prioritizing folder clicks during auto… |
+| 2026-12-31 13:03:17 | [kiltau/search-replace](https://www.nuget.org/packages/kiltau%2Fsearch-replace) | v1.0.0 | Dmitrij Kiltau | Backend module that finds text across all pages and replaces it in the personal… |
 
 ## Data source
 

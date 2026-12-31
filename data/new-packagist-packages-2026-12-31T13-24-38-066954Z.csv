@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-31T12:27:58Z,bfsgradar/typo3-alternativtexte,v1.0.0,BFSG-Radar,"Dashboard-Widget für TYPO3: zeigt Bilder ohne Alternativtext in sichtbaren Inhaltselementen, mit Link zum Bearbeiten. Berücksichtigt Metadaten, dekorative Bilder und Rechte. Dashboard widget listing images without alt text (accessibility, WCAG 1.1.1)."
+2026-12-31T12:28:44Z,laradarapp/laradar-beacon,v0.1.0,,Records what a Laravel application does and writes it to a local spool for Laradar.
+2026-12-31T12:39:36Z,tollwerk/html-shrink,v2.0.0,tollwerk GmbH; Joschi Kuphal,"Shrinks HTML, from whitespace onwards, without dependencies"
+2026-12-31T12:45:14Z,nextras/coding-standard-plugin,v0.1,Nextras Project,Shared Nextras coding standard for DressCode
+2026-12-31T12:48:33Z,mozzar/codeigniter4-elasticsearch,v0.0.2,moZZar,Unofficial Elasticsearch integration for CodeIgniter 4
+2026-12-31T13:00:22Z,baimard/roundcube-navigation,v1.0.0,Benjamin Aimard; OpenAI Codex,Improve the Roundcube user experience by prioritizing folder clicks during automatic refresh and showing temporary message list previews.
+2026-12-31T13:03:17Z,kiltau/search-replace,v1.0.0,Dmitrij Kiltau,Backend module that finds text across all pages and replaces it in the personal workspace
