@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-31T16:27:27Z,doppar/desk,v4.0.0,Mahedi Hasan,An admin panel for Doppar with a data grid you filter by typing.
+2026-12-31T16:57:18Z,mr-dlef/phpstan-baseline-triage,v0.1.0,Denis Favreau,"Tells you what to fix first in a PHPStan baseline: groups errors by root cause, then ranks them by severity, occurrences and estimated effort."
+2026-12-31T17:04:56Z,zloizaya/yii2-aigateway,v1.0.0,Sergey Demin,"Provider-agnostic AI gateway module for Yii2: OpenAI-compatible chat, embeddings, model catalog, balance and request log."
+2026-12-31T17:08:40Z,adachsoft/code-operations-nodejs,v0.1.0,Arkadiusz Adach,"JavaScript and Node.js project validation, testing and execution for the AdachSoft code operations API."
+2026-12-31T17:12:39Z,adachsoft/code-operations-python,v0.1.0,Arkadiusz Adach,"Python 3 project validation, testing and execution for the AdachSoft code operations API."
+2026-12-31T17:17:15Z,tecnofalls/writefalls,v0.1.0,Alberto Sanchez,Publish and query filesystem-based Markdown content with multilingual support and no database.

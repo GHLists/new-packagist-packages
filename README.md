@@ -15,20 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 16:21 UTC
+## Latest list — 2026-12-31 17:20 UTC
 
-New packages created between 2026-12-31 15:22 UTC and 2026-12-31 16:21 UTC.
+New packages created between 2026-12-31 16:21 UTC and 2026-12-31 17:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-31T16-21-53-498667Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-31T17-20-05-679098Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-31 15:24:05 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.1.9 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-31 15:28:19 | [appsocom/guard](https://www.nuget.org/packages/appsocom%2Fguard) | v0.1.0 |  | Sends what a PHP or Laravel app sees to Appsocom Guard, which looks for attacks. |
-| 2026-12-31 15:38:54 | [baylox/workflow-history-bundle](https://www.nuget.org/packages/baylox%2Fworkflow-history-bundle) | v0.1.0 | Joris (Baylox) | Records every symfony/workflow transition in an append-only, hash-chained histo… |
-| 2026-12-31 15:42:42 | [forumwright/planner](https://www.nuget.org/packages/forumwright%2Fplanner) | 0.1.0 | Forumwright | Members say what they’d like to see, others say “I want this, too”, and you say… |
-| 2026-12-31 15:53:23 | [ehsanneslami/jalali-calendar](https://www.nuget.org/packages/ehsanneslami%2Fjalali-calendar) | v0.1.0 |  | Official PHP client for the PNLdev Jalali Calendar API |
-| 2026-12-31 15:56:31 | [adachsoft/project-metrics-dependencies](https://www.nuget.org/packages/adachsoft%2Fproject-metrics-dependencies) | v0.1.0 | Arkadiusz Adach | PHP dependency metrics for adachsoft/project-metrics: class and module cycles,… |
+| 2026-12-31 16:27:27 | [doppar/desk](https://www.nuget.org/packages/doppar%2Fdesk) | v4.0.0 | Mahedi Hasan | An admin panel for Doppar with a data grid you filter by typing. |
+| 2026-12-31 16:57:18 | [mr-dlef/phpstan-baseline-triage](https://www.nuget.org/packages/mr-dlef%2Fphpstan-baseline-triage) | v0.1.0 | Denis Favreau | Tells you what to fix first in a PHPStan baseline: groups errors by root cause,… |
+| 2026-12-31 17:04:56 | [zloizaya/yii2-aigateway](https://www.nuget.org/packages/zloizaya%2Fyii2-aigateway) | v1.0.0 | Sergey Demin | Provider-agnostic AI gateway module for Yii2: OpenAI-compatible chat, embedding… |
+| 2026-12-31 17:08:40 | [adachsoft/code-operations-nodejs](https://www.nuget.org/packages/adachsoft%2Fcode-operations-nodejs) | v0.1.0 | Arkadiusz Adach | JavaScript and Node.js project validation, testing and execution for the AdachS… |
+| 2026-12-31 17:12:39 | [adachsoft/code-operations-python](https://www.nuget.org/packages/adachsoft%2Fcode-operations-python) | v0.1.0 | Arkadiusz Adach | Python 3 project validation, testing and execution for the AdachSoft code opera… |
+| 2026-12-31 17:17:15 | [tecnofalls/writefalls](https://www.nuget.org/packages/tecnofalls%2Fwritefalls) | v0.1.0 | Alberto Sanchez | Publish and query filesystem-based Markdown content with multilingual support a… |
 
 ## Data source
 
