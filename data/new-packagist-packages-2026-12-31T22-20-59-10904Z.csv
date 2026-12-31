@@ -1,0 +1,20 @@
+created_at,package,version,author,description
+2026-12-31T21:21:54Z,infrangible/m2-catalog-product-attribute-relation,1.0.0,Andreas Knollmann,"Shows matching products on the product page by rules with attributes, for example products of the same series."
+2026-12-31T21:22:26Z,infrangible/m2-catalog-assignment,1.0.0,Andreas Knollmann,"Assigns products to categories automatically by rules with product attributes, for example a sale category with all current special prices."
+2026-12-31T21:30:31Z,infrangible/m2-catalog-attribute-generator,1.0.0,Andreas Knollmann,"Fills text attributes of products from templates with other attributes, for example names, search keywords or short descriptions."
+2026-12-31T21:32:26Z,infrangible/m2-newsletter-checkout,1.0.0,Andreas Knollmann,Lets customers subscribe to the newsletter with a checkbox in the checkout and stores their consent.
+2026-12-31T21:37:53Z,infrangible/m2-eav-attribute-option-image,1.0.0,Andreas Knollmann,"Shows images for the options of product attributes, for example logos of brands or care symbols, on the product page."
+2026-12-31T21:40:55Z,infrangible/m2-catalog-product-name,1.0.0,Andreas Knollmann,"Shows the brand or other attributes before and after the name of products, in lists, on the product page, in the cart and in orders."
+2026-12-31T21:45:13Z,infrangible/m2-shop-transfer,1.0.0,Andreas Knollmann,"Transfers CMS pages, CMS blocks, widgets, email and newsletter templates to another shop, in the admin area or on the console."
+2026-12-31T21:45:14Z,kiltau/module-ui,v1.0.0,Dmitrij Kiltau,"Fusion components, styles and scripts shared by Neos backend modules"
+2026-12-31T21:45:49Z,infrangible/m2-cms-storage-download,1.0.0,Andreas Knollmann,"Widget that offers the files of a media gallery folder for download, one by one, selected or all as ZIP file."
+2026-12-31T21:50:27Z,infrangible/m2-customer-events,1.0.0,Andreas Knollmann,"Dispatches one event per request when a customer was created, changed or deleted, for connections to other systems."
+2026-12-31T21:52:03Z,blackwall/blackwall-laravel,v0.1.0,Kyle Milloy,"Detects, blocks and records AI-driven attackers such as ARTEX in Laravel applications"
+2026-12-31T21:53:43Z,infrangible/m2-sales-rule-discount-rounding,1.0.0,Andreas Knollmann,Rounds the discounts of cart price rules so that every single piece has the same discount in whole cents.
+2026-12-31T21:54:51Z,infrangible/m2-store-host-alias,1.0.0,Andreas Knollmann,Serves a store under further host names without redirecting to its base URL.
+2026-12-31T21:57:16Z,infrangible/m2-sales-return,1.0.0,Andreas Knollmann,Lets customers and guests request the return of shipped items themselves and lists the requests in the admin.
+2026-12-31T22:01:04Z,infrangible/m2-order-pickup-reminder,1.0.0,Andreas Knollmann,Reminds customers of orders that wait for pickup in a store and reports the ones that were not picked up in time.
+2026-12-31T22:08:29Z,blackwall/blackwall,v0.1.0,Kyle Milloy,Detects and blocks AI-driven attackers such as ARTEX in any PHP application
+2026-12-31T22:09:57Z,infrangible/m2-order-review-reminder,1.0.0,Andreas Knollmann,"Asks customers by mail for reviews of their ordered products, some days after the shipment and only with their consent."
+2026-12-31T22:11:06Z,infrangible/m2-checkout-cart-popup,1.0.0,Andreas Knollmann,"Shows a popup after a product was added to the cart, with the ways to the cart and back to the shop."
+2026-12-31T22:14:22Z,infrangible/m2-checkout-cart-pack-upsell,1.0.0,Andreas Knollmann,"Shows in the cart how many pieces are missing to complete a pack, with a link that adds them."
