@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2026-12-31T14:41:00Z,john-hasher/jh-cms,v1.0.0,John-Hasher,Self-hosted PHP 8.5+ Community CMS with optional BitTorrent P2P file distribution and Manticore Search.
+2026-12-31T14:43:46Z,adachsoft/project-metrics-php-complexity,v0.1.0,Arkadiusz Adach,PHP method complexity metrics for adachsoft/project-metrics: cyclomatic complexity and nesting depth.
+2026-12-31T14:58:50Z,adachsoft/project-metrics-typing,v0.1.0,Arkadiusz Adach,"PHP typing quality metrics for adachsoft/project-metrics: missing types, mixed, untyped arrays and strict_types."
+2026-12-31T15:15:40Z,beromir/kirby-mcp,v0.1.0,,OAuth 2.1 Model Context Protocol (MCP) server plugin for Kirby 6
