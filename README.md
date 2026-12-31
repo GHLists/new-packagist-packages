@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 04:21 UTC
+## Latest list — 2026-12-31 05:22 UTC
 
-New packages created between 2026-12-31 03:19 UTC and 2026-12-31 04:21 UTC.
+New packages created between 2026-12-31 04:21 UTC and 2026-12-31 05:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-31T04-21-48-876377Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-31T05-22-51-010654Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-31 03:26:48 | [pprk/pdowrapper](https://www.nuget.org/packages/pprk%2Fpdowrapper) | v1.0.0 | paprik | A lightweight PDO wrapper for PHP |
-| 2026-12-31 03:35:33 | [infrangible/m2-catalog-filter-off-canvas-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-filter-off-canvas-hyva) | 1.0.0 | Andreas Knollmann | Makes Catalog Filter Off Canvas work in stores with the Hyvä theme: the filters… |
+| 2026-12-31 04:34:40 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.0.2 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-31 04:55:51 | [cloudfort/top](https://www.nuget.org/packages/cloudfort%2Ftop) | v0.1.0 |  | PHP client for the Top leaderboard, ranking and matchmaking service |
 
 ## Data source
 
