@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-31T18:22:47Z,proand/bitrix-files,v0.1.0,Prokofuev Andrew,Prepare trusted local files for Bitrix iblocks or save them through CFile
+2026-12-31T18:25:50Z,diepxuan/laravel-catalog,5.2.8,Tran Ngoc Duc,Catalog package for DXPanel

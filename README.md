@@ -15,18 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 18:21 UTC
+## Latest list — 2026-12-31 19:22 UTC
 
-New packages created between 2026-12-31 17:20 UTC and 2026-12-31 18:21 UTC.
+New packages created between 2026-12-31 18:21 UTC and 2026-12-31 19:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-31T18-21-31-039039Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-31T19-22-59-79479Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-31 17:22:24 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.2.5 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-31 17:53:08 | [adachsoft/composer-dependency-analyser-lib](https://www.nuget.org/packages/adachsoft%2Fcomposer-dependency-analyser-lib) | v0.1.0 | Arkadiusz Adach | Framework-independent PHP wrapper for shipmonk/composer-dependency-analyser: pr… |
-| 2026-12-31 18:02:17 | [assinafy/filament-plugin](https://www.nuget.org/packages/assinafy%2Ffilament-plugin) | v1.0.0 | Assinafy SDK Contributors | Filament plugin for Assinafy electronic signatures: send documents, manage sign… |
-| 2026-12-31 18:12:16 | [sergeytsalkov/brooce2-php-api](https://www.nuget.org/packages/sergeytsalkov%2Fbrooce2-php-api) | v0.1.0 |  | Adds jobs to brooce2, and manages its jobs and crons |
+| 2026-12-31 18:22:47 | [proand/bitrix-files](https://www.nuget.org/packages/proand%2Fbitrix-files) | v0.1.0 | Prokofuev Andrew | Prepare trusted local files for Bitrix iblocks or save them through CFile |
+| 2026-12-31 18:25:50 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.2.8 | Tran Ngoc Duc | Catalog package for DXPanel |
 
 ## Data source
 
