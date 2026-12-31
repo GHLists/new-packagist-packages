@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2026-12-31T19:34:12Z,forumwright/ai-connect,0.1.0,Forumwright,Members ask their own AI app about your community. It sees what they see.
+2026-12-31T19:35:52Z,diepxuan/laravel-catalog,5.3.4,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-31T19:50:58Z,rojson/extension,v0.5.0,Renato Oliva,PHP extension that reads and writes .rojson files in native code
+2026-12-31T19:50:58Z,rojson/rojson,v0.5.0,Renato Oliva,"Stores and transports data in .rojson files. Each field name is written once, and you can open only the fields you need"
+2026-12-31T19:59:13Z,ulinzilogs/ulinzilogs,v0.3.0,PashyGeek,Security logging for Laravel and plain PHP. Blocks attacks and explains errors.
+2026-12-31T20:11:15Z,infrangible/m2-customer-group-purchase,1.0.0,Andreas Knollmann,"Moves customers into another customer group when they buy and pay certain products, for example a membership."
