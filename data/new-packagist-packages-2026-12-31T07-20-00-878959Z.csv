@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-31T06:23:21Z,errortracker/php,v1.0.0,CyberKrux,Send PHP errors to errortracker. Free error tracking with plain-English explanations.
+2026-12-31T06:31:04Z,priyank57/laravel-worth-it,v0.1.0,Priyank,"Find out, route by route, whether Rust, Go or Octane would really make your Laravel app faster."
+2026-12-31T06:39:23Z,linjuchen/ip2region,1.1.0,linjuchen,PHP C extension for zoujingli/ip2region XDB v3 IPv4/IPv6 geolocation lookup
+2026-12-31T06:44:17Z,contentufo/contentufo-laravel,v1.0.0,ContentUFO,"Standardized, secure endpoint for Laravel sites to receive blog articles from ContentUFO — with zero knowledge of any site's blog schema."
+2026-12-31T07:10:08Z,linjuchen/biyuanbo,1.4.0,linjuchen,"PHP C extension for Chinese ID card and vehicle plate validation, lunar calendar conversion, Chinese pinyin and ISBN"

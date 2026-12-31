@@ -15,19 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 06:21 UTC
+## Latest list — 2026-12-31 07:20 UTC
 
-New packages created between 2026-12-31 05:22 UTC and 2026-12-31 06:21 UTC.
+New packages created between 2026-12-31 06:21 UTC and 2026-12-31 07:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-31T06-21-37-515451Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-31T07-20-00-878959Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-31 05:30:45 | [blockberg/media](https://www.nuget.org/packages/blockberg%2Fmedia) | v1.0.0 | Yang | A free file manager and media library for any PHP app. Works with any editor, o… |
-| 2026-12-31 05:30:47 | [blockberg/media-laravel](https://www.nuget.org/packages/blockberg%2Fmedia-laravel) | v1.0.0 | Yang | Blockberg Media for Laravel: the file manager behind your own sign-in, gates, s… |
-| 2026-12-31 05:30:48 | [blockberg/media-symfony](https://www.nuget.org/packages/blockberg%2Fmedia-symfony) | v1.0.0 | Yang | Blockberg Media for Symfony: the file manager behind your own firewall, voters,… |
-| 2026-12-31 05:30:49 | [blockberg/media-yii3](https://www.nuget.org/packages/blockberg%2Fmedia-yii3) | v1.0.0 | Yang | Blockberg Media for Yii3: the file manager behind your own user, permissions, s… |
-| 2026-12-31 05:55:10 | [abdullahrather/dbsnag](https://www.nuget.org/packages/abdullahrather%2Fdbsnag) | v0.4.0 | Abdullah Rather | Makes a test copy of a MySQL database with made-up people: finds the personal d… |
+| 2026-12-31 06:23:21 | [errortracker/php](https://www.nuget.org/packages/errortracker%2Fphp) | v1.0.0 | CyberKrux | Send PHP errors to errortracker. Free error tracking with plain-English explana… |
+| 2026-12-31 06:31:04 | [priyank57/laravel-worth-it](https://www.nuget.org/packages/priyank57%2Flaravel-worth-it) | v0.1.0 | Priyank | Find out, route by route, whether Rust, Go or Octane would really make your Lar… |
+| 2026-12-31 06:39:23 | [linjuchen/ip2region](https://www.nuget.org/packages/linjuchen%2Fip2region) | 1.1.0 | linjuchen | PHP C extension for zoujingli/ip2region XDB v3 IPv4/IPv6 geolocation lookup |
+| 2026-12-31 06:44:17 | [contentufo/contentufo-laravel](https://www.nuget.org/packages/contentufo%2Fcontentufo-laravel) | v1.0.0 | ContentUFO | Standardized, secure endpoint for Laravel sites to receive blog articles from C… |
+| 2026-12-31 07:10:08 | [linjuchen/biyuanbo](https://www.nuget.org/packages/linjuchen%2Fbiyuanbo) | 1.4.0 | linjuchen | PHP C extension for Chinese ID card and vehicle plate validation, lunar calenda… |
 
 ## Data source
 
