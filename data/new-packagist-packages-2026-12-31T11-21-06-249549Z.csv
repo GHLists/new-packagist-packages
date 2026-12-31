@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2026-12-31T10:23:23Z,codehq-dk/my-dashboard-widget-generator,1.0.3,Jesper Østergaard Jensen,CodeHq-dk - Mydashboard module for generating a new widget
+2026-12-31T10:23:36Z,diepxuan/laravel-catalog,5.1.4,Tran Ngoc Duc,Catalog package for DXPanel
+2026-12-31T10:24:47Z,kiltau/translation-status,v1.0.0,Dmitrij Kiltau,"Backend module that shows which translations are missing, outdated or untranslated"
+2026-12-31T10:34:43Z,kiltau/content-audit,v1.0.0,Dmitrij Kiltau,Backend module that lists pages due for a review and content without meta descriptions or alternative texts
+2026-12-31T10:36:44Z,dskripchenko/laravel-admin-wiki,v0.1.0,Denis Skripchenko,"A Confluence-like wiki for dskripchenko/laravel-admin: spaces, page trees, Markdown and OpenAPI pages, immutable versions, diffs, three-way merge and macros."
+2026-12-31T10:47:06Z,loki/magento2-admin-product,0.1.0,,Products grid and product form in the Magento Admin Panel built with Loki Admin Components
+2026-12-31T10:57:55Z,loki/magento2-admin-search-synonyms,0.1.0,,Search Synonyms grid and form in the Magento Admin Panel built with Loki Admin Components
+2026-12-31T11:04:01Z,maarheeze/pdf-laravel,1.0.0,,"make pdfs from blade views in laravel, and show, download or save them"
+2026-12-31T11:16:23Z,survos/blend,2.47.64,,"Read Blender .blend files in PHP without Blender: the file's own struct catalog, every data block, linked libraries, images, collections, objects and scenes, as a survos/baku-contracts Inventory."
