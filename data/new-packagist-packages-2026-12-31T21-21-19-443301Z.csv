@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-31T20:32:14Z,psalm/plugin-drupal,0.1.0,,"A Psalm plugin for Drupal: types, taint analysis and unused code"
+2026-12-31T20:32:22Z,infrangible/m2-customer-group-price-preview,1.1.0,Andreas Knollmann,"Shows on the product page which price a customer would get in another customer group, and which product to buy for it."
+2026-12-31T20:34:13Z,kiltau/not-found-monitor,v1.0.0,Dmitrij Kiltau,Backend module that lists requested addresses that don't exist and creates redirects for them
+2026-12-31T20:59:28Z,jiglink/jiglink,0.4.0,Eventee s.r.o.,"The Jiglink API from PHP: deep links that survive the install. One class, no dependency beyond curl and json."
+2026-12-31T21:15:31Z,infrangible/m2-catalog-product-list-block,1.0.0,Andreas Knollmann,"Base for modules that show a list of products on a page, such as recommendations."
