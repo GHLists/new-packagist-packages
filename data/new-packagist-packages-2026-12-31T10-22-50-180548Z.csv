@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2026-12-31T09:26:41Z,blockberg/media-s3,v1.1.0,Yang,A Blockberg Floe: keeps the files of Blockberg Media on Amazon S3 or Cloudflare R2.
+2026-12-31T09:33:24Z,raulfraile/centinela,v0.1.1,Raul Fraile,"PHPStan extension that finds security problems in PHP and Symfony code, with taint analysis"
+2026-12-31T09:48:19Z,futbol11es/analizador-estadisticas-futbol,v1.0.0,Futbol 11 Tools,"Analizador de estadísticas de fútbol por 90 minutos en español (goles/90, asistencias/90, eficacia y nota de contribución)."

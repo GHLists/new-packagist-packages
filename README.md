@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 09:19 UTC
+## Latest list — 2026-12-31 10:22 UTC
 
-New packages created between 2026-12-31 08:20 UTC and 2026-12-31 09:19 UTC.
+New packages created between 2026-12-31 09:19 UTC and 2026-12-31 10:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-31T09-19-15-983787Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-31T10-22-50-180548Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-31 08:42:12 | [mimmi20/ua-form-factor](https://www.nuget.org/packages/mimmi20%2Fua-form-factor) | 1.0.0 | Thomas Müller; Contributors | a class collection for different bits values |
-| 2026-12-31 08:48:03 | [alibabacloud/push-20261118](https://www.nuget.org/packages/alibabacloud%2Fpush-20261118) | 1.0.0 | Alibaba Cloud SDK | Alibaba Cloud Push (20261118) SDK Library for PHP |
-| 2026-12-31 08:48:56 | [ngocnguyen1203/text-helper](https://www.nuget.org/packages/ngocnguyen1203%2Ftext-helper) | v1.0.0 | ngocnguyen1203 | A simple PHP helper library for UTF-8 and Vietnamese text manipulation (slug, t… |
-| 2026-12-31 09:04:25 | [chencongbao/tianai-captcha-php](https://www.nuget.org/packages/chencongbao%2Ftianai-captcha-php) | v1.0.0 |  | PHP captcha backend for TAC Web 1.5.6 and Laravel |
+| 2026-12-31 09:26:41 | [blockberg/media-s3](https://www.nuget.org/packages/blockberg%2Fmedia-s3) | v1.1.0 | Yang | A Blockberg Floe: keeps the files of Blockberg Media on Amazon S3 or Cloudflare… |
+| 2026-12-31 09:33:24 | [raulfraile/centinela](https://www.nuget.org/packages/raulfraile%2Fcentinela) | v0.1.1 | Raul Fraile | PHPStan extension that finds security problems in PHP and Symfony code, with ta… |
+| 2026-12-31 09:48:19 | [futbol11es/analizador-estadisticas-futbol](https://www.nuget.org/packages/futbol11es%2Fanalizador-estadisticas-futbol) | v1.0.0 | Futbol 11 Tools | Analizador de estadísticas de fútbol por 90 minutos en español (goles/90, asist… |
 
 ## Data source
 
