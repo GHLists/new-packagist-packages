@@ -15,19 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 00:19 UTC
+## Latest list — 2026-12-31 01:23 UTC
 
-New packages created between 2026-12-30 23:20 UTC and 2026-12-31 00:19 UTC.
+New packages created between 2026-12-31 00:19 UTC and 2026-12-31 01:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-31T00-19-14-504291Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-31T01-23-56-06497Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-30 23:28:00 | [jdias95/laravel-asana](https://www.nuget.org/packages/jdias95%2Flaravel-asana) | v0.1.0 | Joshua Dias | A typed Laravel SDK for the Asana API, with webhooks, event feeds, file uploads… |
-| 2026-12-30 23:33:02 | [polar/wp-hardening](https://www.nuget.org/packages/polar%2Fwp-hardening) | v0.1.0 | Victor Guerrero | A WordPress must-use plugin that closes the usual ways of listing users and gue… |
-| 2026-12-31 00:03:54 | [survos/baku-bundle](https://www.nuget.org/packages/survos%2Fbaku-bundle) | 2.47.62 |  | Symfony integration for Baku, the warm headless Blender: survos_baku.yaml, outp… |
-| 2026-12-31 00:03:55 | [survos/baku-contracts](https://www.nuget.org/packages/survos%2Fbaku-contracts) | 2.47.62 |  | Framework-free DTOs for Baku's session protocol: scene deltas, objects, cameras… |
-| 2026-12-31 00:03:57 | [survos/baku](https://www.nuget.org/packages/survos%2Fbaku) | 2.47.62 |  | PHP client for Baku, the warm headless Blender: commands, live scene watching,… |
+| 2026-12-31 00:21:04 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 4.9.2 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-31 00:32:01 | [patientassistance/oe-module-patientassistance](https://www.nuget.org/packages/patientassistance%2Foe-module-patientassistance) | v1.0.0 | PatientAssistance.com | PatientAssistance.com Medication Help — checks each medicine on a patient's med… |
+| 2026-12-31 00:38:40 | [make-dev/livewire-security](https://www.nuget.org/packages/make-dev%2Flivewire-security) | v0.1.0 | Michael Craig | Ban the IPs that probe your Livewire app. Hard-bans requests carrying PHP objec… |
+| 2026-12-31 00:38:52 | [anonsession/anonsession](https://www.nuget.org/packages/anonsession%2Fanonsession) | v0.3.2 | Bytewave | Official AnonSession PHP SDK for anonymous sessions, zero-hop local JWKS verifi… |
+| 2026-12-31 01:03:23 | [se7enxweb/client-common](https://www.nuget.org/packages/se7enxweb%2Fclient-common) | 2.7.5.1 | Márk Sági-Kazár; 7x | Common HTTP Client implementations and tools for HTTPlug (se7enxweb copy of php… |
+| 2026-12-31 01:16:14 | [mortise/framework](https://www.nuget.org/packages/mortise%2Fframework) | v0.1.0 |  | Mortise: a PHP frontend framework your coding agent can check |
 
 ## Data source
 
