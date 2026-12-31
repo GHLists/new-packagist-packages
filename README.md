@@ -15,18 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 22:19 UTC
+## Latest list — 2026-12-31 00:19 UTC
 
-New packages created between 2026-12-30 21:22 UTC and 2026-12-30 22:19 UTC.
+New packages created between 2026-12-30 23:20 UTC and 2026-12-31 00:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-30T22-19-00-759028Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-31T00-19-14-504291Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-30 21:29:57 | [quiet-guard/filament-monitor](https://www.nuget.org/packages/quiet-guard%2Ffilament-monitor) | v0.1.0 | Alexandre Ribes | A Filament page that shows the state of a site monitored by Quiet Guard: uptime… |
-| 2026-12-30 21:35:30 | [easy-life-agents/error-message-scanner](https://www.nuget.org/packages/easy-life-agents%2Ferror-message-scanner) | 0.2.0 |  | Finds hidden errors and vague error messages in PHP, Twig, JavaScript, Python a… |
-| 2026-12-30 21:38:20 | [ericktucto/touch-phpunit-testing](https://www.nuget.org/packages/ericktucto%2Ftouch-phpunit-testing) | v0.1.0 | Erick Tucto | Test a Touch application with PHPUnit: send requests without a server and asser… |
-| 2026-12-30 21:51:49 | [ericktucto/touch-pest-testing](https://www.nuget.org/packages/ericktucto%2Ftouch-pest-testing) | v0.1.0 | Erick Tucto | Test a Touch application with Pest: functions like postJson() to send requests… |
+| 2026-12-30 23:28:00 | [jdias95/laravel-asana](https://www.nuget.org/packages/jdias95%2Flaravel-asana) | v0.1.0 | Joshua Dias | A typed Laravel SDK for the Asana API, with webhooks, event feeds, file uploads… |
+| 2026-12-30 23:33:02 | [polar/wp-hardening](https://www.nuget.org/packages/polar%2Fwp-hardening) | v0.1.0 | Victor Guerrero | A WordPress must-use plugin that closes the usual ways of listing users and gue… |
+| 2026-12-31 00:03:54 | [survos/baku-bundle](https://www.nuget.org/packages/survos%2Fbaku-bundle) | 2.47.62 |  | Symfony integration for Baku, the warm headless Blender: survos_baku.yaml, outp… |
+| 2026-12-31 00:03:55 | [survos/baku-contracts](https://www.nuget.org/packages/survos%2Fbaku-contracts) | 2.47.62 |  | Framework-free DTOs for Baku's session protocol: scene deltas, objects, cameras… |
+| 2026-12-31 00:03:57 | [survos/baku](https://www.nuget.org/packages/survos%2Fbaku) | 2.47.62 |  | PHP client for Baku, the warm headless Blender: commands, live scene watching,… |
 
 ## Data source
 
