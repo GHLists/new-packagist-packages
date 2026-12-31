@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2026-12-31T03:26:48Z,pprk/pdowrapper,v1.0.0,paprik,A lightweight PDO wrapper for PHP
+2026-12-31T03:35:33Z,infrangible/m2-catalog-filter-off-canvas-hyva,1.0.0,Andreas Knollmann,Makes Catalog Filter Off Canvas work in stores with the Hyvä theme: the filters of product lists open in a panel at the side of the screen.
