@@ -15,16 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 05:22 UTC
+## Latest list — 2026-12-31 06:21 UTC
 
-New packages created between 2026-12-31 04:21 UTC and 2026-12-31 05:22 UTC.
+New packages created between 2026-12-31 05:22 UTC and 2026-12-31 06:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-31T05-22-51-010654Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-31T06-21-37-515451Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-31 04:34:40 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.0.2 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2026-12-31 04:55:51 | [cloudfort/top](https://www.nuget.org/packages/cloudfort%2Ftop) | v0.1.0 |  | PHP client for the Top leaderboard, ranking and matchmaking service |
+| 2026-12-31 05:30:45 | [blockberg/media](https://www.nuget.org/packages/blockberg%2Fmedia) | v1.0.0 | Yang | A free file manager and media library for any PHP app. Works with any editor, o… |
+| 2026-12-31 05:30:47 | [blockberg/media-laravel](https://www.nuget.org/packages/blockberg%2Fmedia-laravel) | v1.0.0 | Yang | Blockberg Media for Laravel: the file manager behind your own sign-in, gates, s… |
+| 2026-12-31 05:30:48 | [blockberg/media-symfony](https://www.nuget.org/packages/blockberg%2Fmedia-symfony) | v1.0.0 | Yang | Blockberg Media for Symfony: the file manager behind your own firewall, voters,… |
+| 2026-12-31 05:30:49 | [blockberg/media-yii3](https://www.nuget.org/packages/blockberg%2Fmedia-yii3) | v1.0.0 | Yang | Blockberg Media for Yii3: the file manager behind your own user, permissions, s… |
+| 2026-12-31 05:55:10 | [abdullahrather/dbsnag](https://www.nuget.org/packages/abdullahrather%2Fdbsnag) | v0.4.0 | Abdullah Rather | Makes a test copy of a MySQL database with made-up people: finds the personal d… |
 
 ## Data source
 

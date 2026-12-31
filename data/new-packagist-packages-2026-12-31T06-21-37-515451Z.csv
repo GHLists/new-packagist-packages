@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-31T05:30:45Z,blockberg/media,v1.0.0,Yang,"A free file manager and media library for any PHP app. Works with any editor, or none."
+2026-12-31T05:30:47Z,blockberg/media-laravel,v1.0.0,Yang,"Blockberg Media for Laravel: the file manager behind your own sign-in, gates, session and events."
+2026-12-31T05:30:48Z,blockberg/media-symfony,v1.0.0,Yang,"Blockberg Media for Symfony: the file manager behind your own firewall, voters, session and events."
+2026-12-31T05:30:49Z,blockberg/media-yii3,v1.0.0,Yang,"Blockberg Media for Yii3: the file manager behind your own user, permissions, session and events."
+2026-12-31T05:55:10Z,abdullahrather/dbsnag,v0.4.0,Abdullah Rather,"Makes a test copy of a MySQL database with made-up people: finds the personal data, asks about the rest, replaces it, and checks the copy"
