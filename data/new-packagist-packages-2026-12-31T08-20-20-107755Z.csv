@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2026-12-31T07:26:42Z,jc-it/jortt-api-php,v2.0.0,Joey Claessen,PHP client for the Jortt bookkeeping and invoicing API (v5)
+2026-12-31T07:55:26Z,loki/magento2-admin-sales,0.1.0,,"Sales grids (orders, invoices, shipments, credit memos) in the Magento Admin Panel built with Loki Admin Components"
+2026-12-31T08:00:22Z,urgesta/craft-data-mask,1.0.0,Urgesta AS,"One console command that replaces user names, emails, addresses and the text fields you list with made-up values in a local or staging copy of your database."
+2026-12-31T08:00:22Z,urgesta/craft-publish-later,1.0.0,Urgesta AS,"Schedule a draft of a live entry to be applied at a date and time you choose. Checks the scheduler may still apply it, then clears the entry's caches."
+2026-12-31T08:00:22Z,urgesta/craft-recently-opened,1.0.0,Urgesta AS,"A dashboard widget and menu page that bring each person back to the entries, assets, categories and users they opened last. The list stays in their own browser."

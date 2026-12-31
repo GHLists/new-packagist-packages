@@ -15,19 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 07:20 UTC
+## Latest list — 2026-12-31 08:20 UTC
 
-New packages created between 2026-12-31 06:21 UTC and 2026-12-31 07:20 UTC.
+New packages created between 2026-12-31 07:20 UTC and 2026-12-31 08:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-31T07-20-00-878959Z.csv)
+[Full CSV](data/new-packagist-packages-2026-12-31T08-20-20-107755Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-31 06:23:21 | [errortracker/php](https://www.nuget.org/packages/errortracker%2Fphp) | v1.0.0 | CyberKrux | Send PHP errors to errortracker. Free error tracking with plain-English explana… |
-| 2026-12-31 06:31:04 | [priyank57/laravel-worth-it](https://www.nuget.org/packages/priyank57%2Flaravel-worth-it) | v0.1.0 | Priyank | Find out, route by route, whether Rust, Go or Octane would really make your Lar… |
-| 2026-12-31 06:39:23 | [linjuchen/ip2region](https://www.nuget.org/packages/linjuchen%2Fip2region) | 1.1.0 | linjuchen | PHP C extension for zoujingli/ip2region XDB v3 IPv4/IPv6 geolocation lookup |
-| 2026-12-31 06:44:17 | [contentufo/contentufo-laravel](https://www.nuget.org/packages/contentufo%2Fcontentufo-laravel) | v1.0.0 | ContentUFO | Standardized, secure endpoint for Laravel sites to receive blog articles from C… |
-| 2026-12-31 07:10:08 | [linjuchen/biyuanbo](https://www.nuget.org/packages/linjuchen%2Fbiyuanbo) | 1.4.0 | linjuchen | PHP C extension for Chinese ID card and vehicle plate validation, lunar calenda… |
+| 2026-12-31 07:26:42 | [jc-it/jortt-api-php](https://www.nuget.org/packages/jc-it%2Fjortt-api-php) | v2.0.0 | Joey Claessen | PHP client for the Jortt bookkeeping and invoicing API (v5) |
+| 2026-12-31 07:55:26 | [loki/magento2-admin-sales](https://www.nuget.org/packages/loki%2Fmagento2-admin-sales) | 0.1.0 |  | Sales grids (orders, invoices, shipments, credit memos) in the Magento Admin Pa… |
+| 2026-12-31 08:00:22 | [urgesta/craft-data-mask](https://www.nuget.org/packages/urgesta%2Fcraft-data-mask) | 1.0.0 | Urgesta AS | One console command that replaces user names, emails, addresses and the text fi… |
+| 2026-12-31 08:00:22 | [urgesta/craft-publish-later](https://www.nuget.org/packages/urgesta%2Fcraft-publish-later) | 1.0.0 | Urgesta AS | Schedule a draft of a live entry to be applied at a date and time you choose. C… |
+| 2026-12-31 08:00:22 | [urgesta/craft-recently-opened](https://www.nuget.org/packages/urgesta%2Fcraft-recently-opened) | 1.0.0 | Urgesta AS | A dashboard widget and menu page that bring each person back to the entries, as… |
 
 ## Data source
 
