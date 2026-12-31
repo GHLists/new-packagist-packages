@@ -1,0 +1,16 @@
+created_at,package,version,author,description
+2026-12-31T22:22:03Z,diepxuan/laravel-simba,1.8.7,Tran Ngoc Duc,Laravel Integration With Simba
+2026-12-31T22:22:40Z,infrangible/m2-url-rewrite,1.0.0,Andreas Knollmann,"Redirects old addresses with parameters, shows when redirects were last used and deletes unused ones."
+2026-12-31T22:23:05Z,infrangible/m2-store-sort-order,1.0.0,Andreas Knollmann,"Sorts websites, stores and store views in the admin by their sort order."
+2026-12-31T22:25:16Z,infrangible/m2-webapi-order-item-attributes,1.0.0,Andreas Knollmann,"Returns selected product attributes with every order item in the REST and SOAP API, for example for ERP systems."
+2026-12-31T22:25:45Z,infrangible/m2-catalog-block,1.0.0,Andreas Knollmann,"Shows CMS blocks above and below products and below the product list of categories, selected per product and category."
+2026-12-31T22:28:40Z,tagcode/sdk-connect,v1.0.0,TAG CODE DE MÉXICO,Timbra y cancela CFDI 4.0 y Retenciones 2.0 desde PHP con la API de tag code.
+2026-12-31T22:28:45Z,tagcode/sdk-addendas,v1.0.0,TAG CODE DE MÉXICO,"Agrega a tus CFDI 4.0 la addenda de OXXO, FEMSA, Walmart, Soriana, Coppel y más, desde PHP con la API de tag code."
+2026-12-31T22:28:53Z,tagcode/sdk-selfinvoice,v1.0.0,TAG CODE DE MÉXICO,Autofacturación desde PHP con la API de tag code: envía tus ventas y tus clientes generan su CFDI 4.0 en tu portal.
+2026-12-31T22:29:00Z,tagcode/sdk-readcfdi,v1.0.0,TAG CODE DE MÉXICO,"Lee los XML del SAT como propiedades desde PHP: CFDI 4.0 y Retenciones 2.0 con sus complementos, el timbre y la addenda."
+2026-12-31T22:29:06Z,tagcode/sdk-buildcfdi,v1.0.0,TAG CODE DE MÉXICO,"Crea y sella los XML del SAT desde PHP, sin que el certificado salga de tu servidor: CFDI 4.0 con sus complementos, Retenciones 2.0, cancelación y descarga masiva."
+2026-12-31T22:30:54Z,infrangible/m2-catalog-housekeeping,1.0.0,Andreas Knollmann,"Finds unused product images, attribute values, attributes and products, and deletes unused images and values if wanted."
+2026-12-31T22:30:55Z,infrangible/m2-catalog-attribute-shipping,1.0.0,Andreas Knollmann,"Shipping method with prices by product attributes, for example a surcharge for bulky goods, per piece, product or cart."
+2026-12-31T22:39:12Z,infrangible/m2-import-shipment-csv,1.0.0,Andreas Knollmann,"Imports shipments with tracking numbers from CSV files, for example of an ERP or a logistics company."
+2026-12-31T22:42:40Z,freepeace13/flatdown,v0.1.0,,"Turn flat, positionless text into structured Markdown by inferring headings, lists, and tables from line shape."
+2026-12-31T22:43:35Z,diepxuan/laravel-catalog,5.4.6,Tran Ngoc Duc,Catalog package for DXPanel
