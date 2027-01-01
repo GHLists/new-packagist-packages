@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2027-01-01T18:25:03Z,steadyprint/steadyprint,v0.1.1,Bredholt Steadyprint,"Client for Steadyprint, the HTML to PDF API: PDF/A, PDF/UA, Factur-X, ZUGFeRD and XRechnung"
+2027-01-01T18:25:08Z,ravenriptide/default-user-bio,v1.0.0,,Tiny private extension for the Second Chance Pub RP forum that populates user bios with the default Quick Character Reference template.
+2027-01-01T18:31:53Z,shipmantis/mantis,v0.5.0,,"Mantis for PHP and Laravel: the branch database as plain Postgres, files, queries, branches, rewind and schema changes."
+2027-01-01T18:43:37Z,autum/chatbot-tool-gemini,v0.1.0,,"Google Gemini LLM, Embeddings, and Toolkit package for Autum Chatbot (Google AI Studio BYOK onboarding, credential check, and NeuronAI integration)."
+2027-01-01T18:59:13Z,autum/chatbot-tool-google-places,v0.1.0,,"Google Places API (New) tool package for Autum Chatbot (place search, details, guided onboarding, and credential check)."
+2027-01-01T19:12:01Z,autum/chatbot-tool-google-natural-language,v0.1.0,,"Google Cloud Natural Language API tool package for Autum Chatbot (sentiment, entities, moderation, classification, syntax, guided onboarding, and credential check)."
