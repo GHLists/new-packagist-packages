@@ -15,27 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 09:21 UTC
+## Latest list — 2027-01-01 10:21 UTC
 
-New packages created between 2027-01-01 08:22 UTC and 2027-01-01 09:21 UTC.
+New packages created between 2027-01-01 09:21 UTC and 2027-01-01 10:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T09-21-37-396569Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T10-21-40-363431Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 08:29:49 | [phineup/mail](https://www.nuget.org/packages/phineup%2Fmail) | v0.1.0 |  | Send and receive email with Phine UP Mail. |
-| 2027-01-01 08:32:13 | [sendlib/sendlib-sdk](https://www.nuget.org/packages/sendlib%2Fsendlib-sdk) | v0.1.0 |  | Send email and manage contacts, campaigns and journeys with SendLib |
-| 2027-01-01 08:32:40 | [suyar/php-xid](https://www.nuget.org/packages/suyar%2Fphp-xid) | v0.4.2 |  | Native 64-bit PHP extension for generating and parsing IDs compatible with rs/x… |
-| 2027-01-01 08:42:52 | [serpbase/serpbase](https://www.nuget.org/packages/serpbase%2Fserpbase) | v0.1.0 | SerpBase | Official PHP SDK for SerpBase — Real-Time Google Search, AI Mode, Amazon, YouTu… |
-| 2027-01-01 09:02:13 | [urgesta/craft-page-keeper](https://www.nuget.org/packages/urgesta%2Fcraft-page-keeper) | 1.0.0 | Urgesta AS | Saves the finished HTML of front-end pages for visitors who are not logged in a… |
-| 2027-01-01 09:02:13 | [urgesta/craft-phrasebook](https://www.nuget.org/packages/urgesta%2Fcraft-phrasebook) | 1.0.0 | Urgesta AS | Edit your Craft site's static translations in the control panel, in a table wit… |
-| 2027-01-01 09:02:13 | [urgesta/craft-pocket-links](https://www.nuget.org/packages/urgesta%2Fcraft-pocket-links) | 1.0.0 | Urgesta AS | Short links on your own site, such as /go/spring, that send visitors to an entr… |
-| 2027-01-01 09:07:47 | [urgesta/craft-entry-type-limits](https://www.nuget.org/packages/urgesta%2Fcraft-entry-type-limits) | 1.0.0 | Urgesta AS | Set how many entries of each entry type a section may hold, and which user grou… |
-| 2027-01-01 09:07:47 | [urgesta/craft-term-tips](https://www.nuget.org/packages/urgesta%2Fcraft-term-tips) | 1.0.0 | Urgesta AS | A glossary for Craft CMS. A Twig filter marks the first use of each term in you… |
-| 2027-01-01 09:08:06 | [dgateway/laravel](https://www.nuget.org/packages/dgateway%2Flaravel) | v0.1.0 |  | DGateway for Laravel — collect and disburse mobile money and card payments acro… |
-| 2027-01-01 09:11:59 | [par/types](https://www.nuget.org/packages/par%2Ftypes) | v0.1.0 |  | Generic value types for PHP, starting with Optional. |
-| 2027-01-01 09:12:14 | [juliaaan1/array-median](https://www.nuget.org/packages/juliaaan1%2Farray-median) | 1.0.0 | Ivan Abashin | Provides the array_median() function |
-| 2027-01-01 09:17:01 | [zajelo/zajelo](https://www.nuget.org/packages/zajelo%2Fzajelo) | v0.1.0 |  | Send email with Zajelo: single emails, templates, contacts, events and webhooks. |
+| 2027-01-01 09:38:56 | [readwhatyouneed/server](https://www.nuget.org/packages/readwhatyouneed%2Fserver) | v0.1.1 |  | Server SDK for the Read What You Need publisher API (contract 0.18.0). |
+| 2027-01-01 10:07:58 | [krrish-halder/laravel-monday](https://www.nuget.org/packages/krrish-halder%2Flaravel-monday) | v0.1.0 | Krrish Halder | A Laravel package for the monday.com API: boards, items, column values, updates… |
+| 2027-01-01 10:13:06 | [infrangible/m2-catalog-product-list-block-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-list-block-hyva) | 1.0.0 | Andreas Knollmann | Shows the product lists of Infrangible modules, such as bestsellers and product… |
+| 2027-01-01 10:13:07 | [infrangible/m2-catalog-product-price-discount-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-price-discount-hyva) | 1.0.0 | Andreas Knollmann | Shows the savings of Catalog Product Price Discount in stores with the Hyvä the… |
+| 2027-01-01 10:13:07 | [infrangible/m2-checkout-cart-pack-upsell-hyva](https://www.nuget.org/packages/infrangible%2Fm2-checkout-cart-pack-upsell-hyva) | 1.0.0 | Andreas Knollmann | Makes Checkout Cart Pack Upsell work in stores with the Hyvä theme: the cart sh… |
+| 2027-01-01 10:13:07 | [infrangible/m2-checkout-cart-popup-hyva](https://www.nuget.org/packages/infrangible%2Fm2-checkout-cart-popup-hyva) | 1.0.0 | Andreas Knollmann | Makes Checkout Cart Popup work in stores with the Hyvä theme: a popup after a p… |
+| 2027-01-01 10:13:07 | [infrangible/m2-customer-group-price-preview-hyva](https://www.nuget.org/packages/infrangible%2Fm2-customer-group-price-preview-hyva) | 1.0.0 | Andreas Knollmann | Shows the price preview of Customer Group Price Preview next to the price in st… |
+| 2027-01-01 10:14:15 | [unwahas/tool-commands](https://www.nuget.org/packages/unwahas%2Ftool-commands) | v1.0.0 | Brian.69 | A modern PHP library with Laravel Artisan code quality and architecture scanner… |
+| 2027-01-01 10:16:48 | [infrangible/m2-bundle-option-mix-hyva](https://www.nuget.org/packages/infrangible%2Fm2-bundle-option-mix-hyva) | 1.0.0 | Andreas Knollmann | Makes Bundle Option Mix work in stores with the Hyvä theme: customers fill a bu… |
+| 2027-01-01 10:17:08 | [parallelogram/craft-type](https://www.nuget.org/packages/parallelogram%2Fcraft-type) | v0.1.0 | Parallelogram | Typography filters for Craft CMS templates: shorten HTML to a number of words,… |
 
 ## Data source
 

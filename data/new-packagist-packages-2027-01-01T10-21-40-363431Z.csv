@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2027-01-01T09:38:56Z,readwhatyouneed/server,v0.1.1,,Server SDK for the Read What You Need publisher API (contract 0.18.0).
+2027-01-01T10:07:58Z,krrish-halder/laravel-monday,v0.1.0,Krrish Halder,"A Laravel package for the monday.com API: boards, items, column values, updates, files and signed webhooks, with typed responses and fakes for testing."
+2027-01-01T10:13:06Z,infrangible/m2-catalog-product-list-block-hyva,1.0.0,Andreas Knollmann,"Shows the product lists of Infrangible modules, such as bestsellers and products bought together, with the product cards of the Hyvä theme."
+2027-01-01T10:13:07Z,infrangible/m2-catalog-product-price-discount-hyva,1.0.0,Andreas Knollmann,"Shows the savings of Catalog Product Price Discount in stores with the Hyvä theme, also after selecting variants, options and quantities."
+2027-01-01T10:13:07Z,infrangible/m2-checkout-cart-pack-upsell-hyva,1.0.0,Andreas Knollmann,Makes Checkout Cart Pack Upsell work in stores with the Hyvä theme: the cart shows how many pieces complete a pack and adds them.
+2027-01-01T10:13:07Z,infrangible/m2-checkout-cart-popup-hyva,1.0.0,Andreas Knollmann,Makes Checkout Cart Popup work in stores with the Hyvä theme: a popup after a product was added to the cart.
+2027-01-01T10:13:07Z,infrangible/m2-customer-group-price-preview-hyva,1.0.0,Andreas Knollmann,Shows the price preview of Customer Group Price Preview next to the price in stores with the Hyvä theme.
+2027-01-01T10:14:15Z,unwahas/tool-commands,v1.0.0,Brian.69,A modern PHP library with Laravel Artisan code quality and architecture scanner commands.
+2027-01-01T10:16:48Z,infrangible/m2-bundle-option-mix-hyva,1.0.0,Andreas Knollmann,Makes Bundle Option Mix work in stores with the Hyvä theme: customers fill a bundle with a minimum and maximum number of pieces.
+2027-01-01T10:17:08Z,parallelogram/craft-type,v0.1.0,Parallelogram,"Typography filters for Craft CMS templates: shorten HTML to a number of words, tidy widows, dashes and fractions, and curl quotes."
