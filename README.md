@@ -15,18 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 11:20 UTC
+## Latest list — 2027-01-01 12:19 UTC
 
-New packages created between 2027-01-01 10:21 UTC and 2027-01-01 11:20 UTC.
+New packages created between 2027-01-01 11:20 UTC and 2027-01-01 12:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T11-20-10-096785Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T12-19-09-705672Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 10:34:19 | [zivyaa/cpaas](https://www.nuget.org/packages/zivyaa%2Fcpaas) | v0.1.0 |  | Zivyaa CPaaS for PHP: email and WhatsApp from your own server |
-| 2027-01-01 10:34:53 | [wago-id/php-sdk](https://www.nuget.org/packages/wago-id%2Fphp-sdk) | v2.0.1 |  | Official PHP SDK for WAGO Payment ID |
-| 2027-01-01 10:48:08 | [quransource/adhan](https://www.nuget.org/packages/quransource%2Fadhan) | v0.1.9 |  | Islamic prayer times, Qibla direction, and Sun and Moon calculations |
-| 2027-01-01 11:06:55 | [advancedynamic/laravel-pdf](https://www.nuget.org/packages/advancedynamic%2Flaravel-pdf) | v0.1.0 | Galih Lasahido | PDF for Laravel: Blade views and HTML to PDF, signing, forms, encryption, mergi… |
+| 2027-01-01 11:32:10 | [jumphp-extensions/midi](https://www.nuget.org/packages/jumphp-extensions%2Fmidi) | v1.0.0 |  | Pure PHP MIDI player for JumPHP games: parse standard MIDI files, synthesize Ge… |
+| 2027-01-01 12:06:31 | [adachsoft/public-api-scanner](https://www.nuget.org/packages/adachsoft%2Fpublic-api-scanner) | v0.1.0 | Arkadiusz Adach | Lists the public API of a PHP package: signatures and PHPDoc of public types, w… |
+| 2027-01-01 12:15:39 | [bfsgradar/neos-barrierefreiheitserklaerung](https://www.nuget.org/packages/bfsgradar%2Fneos-barrierefreiheitserklaerung) | v1.0.0 | BFSG-Radar | Barrierefreiheitserklärung nach § 14 BFSG für Neos: Inhaltselement mit den Anga… |
 
 ## Data source
 

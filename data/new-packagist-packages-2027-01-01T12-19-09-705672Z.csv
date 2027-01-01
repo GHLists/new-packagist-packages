@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2027-01-01T11:32:10Z,jumphp-extensions/midi,v1.0.0,,"Pure PHP MIDI player for JumPHP games: parse standard MIDI files, synthesize General MIDI audio, stream through JumPHP_Stream*"
+2027-01-01T12:06:31Z,adachsoft/public-api-scanner,v0.1.0,Arkadiusz Adach,"Lists the public API of a PHP package: signatures and PHPDoc of public types, without internal classes and method bodies."
+2027-01-01T12:15:39Z,bfsgradar/neos-barrierefreiheitserklaerung,v1.0.0,BFSG-Radar,"Barrierefreiheitserklärung nach § 14 BFSG für Neos: Inhaltselement mit den Angaben nach Anlage 3 BFSG (auch BaFG, Österreich). German accessibility statement for businesses (European Accessibility Act)."
