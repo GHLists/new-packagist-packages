@@ -15,20 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 13:22 UTC
+## Latest list — 2027-01-01 14:19 UTC
 
-New packages created between 2027-01-01 12:19 UTC and 2027-01-01 13:22 UTC.
+New packages created between 2027-01-01 13:22 UTC and 2027-01-01 14:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T13-22-11-733478Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T14-19-41-566605Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 12:38:44 | [audienceacuity/aa-api](https://www.nuget.org/packages/audienceacuity%2Faa-api) | 1.0.0 |  | Client for the Audience Acuity API. |
-| 2027-01-01 12:44:00 | [protikhore/laravel-input-guard](https://www.nuget.org/packages/protikhore%2Flaravel-input-guard) | v1.0.0 | Protik Hore | Stop Laravel from saving partial data when a form exceeds PHP's max_input_vars. |
-| 2027-01-01 12:47:54 | [wyrihaximus/structarmed-config](https://www.nuget.org/packages/wyrihaximus%2Fstructarmed-config) | 0.1.0 | Cees-Jan Kiewiet | 🏛️ StructArmed configuration tooling |
-| 2027-01-01 12:49:04 | [datlechin/flarum-bulk-actions](https://www.nuget.org/packages/datlechin%2Fflarum-bulk-actions) | v1.0.0 | Ngo Quoc Dat | Select several discussions or posts and hide, lock, tag, approve or delete them… |
-| 2027-01-01 13:05:32 | [infrangible/m2-catalog-product-badge-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-badge-hyva) | 1.0.0 | Andreas Knollmann | Shows the badges New, Sale and Sold Out of Product Badges on the product images… |
-| 2027-01-01 13:15:12 | [datlechin/flarum-katex](https://www.nuget.org/packages/datlechin%2Fflarum-katex) | v1.0.0 | Ngo Quoc Dat | Write math in posts with TeX, rendered by KaTeX and served from your own forum. |
+| 2027-01-01 13:30:59 | [infrangible/m2-catalog-product-qty-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-qty-hyva) | 1.0.0 | Andreas Knollmann | Shows the price on the product page as the total for the entered quantity in st… |
+| 2027-01-01 13:42:01 | [infrangible/m2-catalog-product-qty-steps-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-qty-steps-hyva) | 1.0.0 | Andreas Knollmann | Replaces the quantity field with a drop-down of fixed quantities on the product… |
+| 2027-01-01 13:47:06 | [adachsoft/project-validator-gitignore](https://www.nuget.org/packages/adachsoft%2Fproject-validator-gitignore) | v0.1.0 | AdachSoft | Project validator for required .gitignore entries |
+| 2027-01-01 13:56:48 | [infrangible/m2-catalog-product-unit-price-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-unit-price-hyva) | 1.0.0 | Andreas Knollmann | Shows the unit price and contents of products in stores with the Hyvä theme, on… |
 
 ## Data source
 

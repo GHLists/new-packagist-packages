@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2027-01-01T13:30:59Z,infrangible/m2-catalog-product-qty-hyva,1.0.0,Andreas Knollmann,Shows the price on the product page as the total for the entered quantity in stores with the Hyvä theme.
+2027-01-01T13:42:01Z,infrangible/m2-catalog-product-qty-steps-hyva,1.0.0,Andreas Knollmann,Replaces the quantity field with a drop-down of fixed quantities on the product and cart page in stores with the Hyvä theme.
+2027-01-01T13:47:06Z,adachsoft/project-validator-gitignore,v0.1.0,AdachSoft,Project validator for required .gitignore entries
+2027-01-01T13:56:48Z,infrangible/m2-catalog-product-unit-price-hyva,1.0.0,Andreas Knollmann,"Shows the unit price and contents of products in stores with the Hyvä theme, on the product page, in product lists and in the cart."
