@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2027-01-01T20:21:01Z,autum/chatbot-tool-google-people,v0.1.0,,"Google People (Google Contacts) OAuth2 tool package for Autum Chatbot (search contacts, list contacts, create contacts, OAuth2 onboarding, and credential check)."
+2027-01-01T20:24:55Z,mplx/academicai,0.1.0,mplx,"A client for the Academic AI API: chat with RAG, knowledge bases, tailored AIs, costs"
+2027-01-01T20:25:59Z,noxx/eve-esi,v0.1.0,Dejan Horakovic,"A lightweight, dependency-free PHP client for the EVE Online ESI API."
+2027-01-01T20:27:36Z,michaelbmuller/iapws-95,v0.1.0,Michael B Muller,"IAPWS-95 water and steam properties for PHP: the scientific reference equation of state (IAPWS R6-95(2018)), with saturation states and cold vapor down to 130 K, verified against the official IAPWS test values. No dependencies."
+2027-01-01T20:29:34Z,klxm/a11y,1.0.0-beta.2,Thomas Skerbis; KLXM Crossmedia GmbH,"Accessibility checker for REDAXO 6: PHP rules on the rendered HTML (extensible with #[AsA11yRule]), axe-core in a check view on the website, reports per website and language, opt-in fixes at output and fixes in the media pool after a click, console command for CI"
+2027-01-01T20:38:15Z,autum/chatbot-tool-whatsapp,v0.1.0,,"Official WhatsApp Business (Meta Cloud API) channel tool package for Autum Chatbot (Meta Embedded Signup UI, credential check, and NeuronAI actions)."
+2027-01-01T20:53:44Z,autum/chatbot-tool-helpdesk,v0.1.0,,Official Autum Helpdesk tool package for Autum Chatbot (open support tickets and check protocol status via NeuronAI actions).
+2027-01-01T20:54:48Z,michaelbmuller/humid-air,v0.1.0,Michael B Muller,"Humid air (moist air) properties for PHP from the IAPWS G8-10 equation of state: density, enthalpy, entropy, heat capacity, speed of sound, relative humidity, dew point, and wet bulb as a real gas, verified against the official IAPWS test values."
+2027-01-01T21:04:10Z,autum/chatbot-tool-agenda,v0.1.0,,"Official Autum Agenda tool package for Autum Chatbot (look up, search, create, and tag contacts and companies via Autum Agenda REST API)."
