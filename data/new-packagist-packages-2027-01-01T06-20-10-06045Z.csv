@@ -1,0 +1,2 @@
+created_at,package,version,author,description
+2027-01-01T06:07:19Z,super-admin-org/hisab,v1.0.0,super-admin,"Double-entry accounting for Laravel. Works on its own, or as a super-admin extension."

@@ -15,16 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 05:20 UTC
+## Latest list — 2027-01-01 06:20 UTC
 
-New packages created between 2027-01-01 04:20 UTC and 2027-01-01 05:20 UTC.
+New packages created between 2027-01-01 05:20 UTC and 2027-01-01 06:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T05-20-45-834347Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T06-20-10-06045Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 04:42:56 | [omaraguilar22/gerasql](https://www.nuget.org/packages/omaraguilar22%2Fgerasql) | v0.1.0 |  | Conector de GeraSQL para PHP |
-| 2027-01-01 04:45:34 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.9.0 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2027-01-01 06:07:19 | [super-admin-org/hisab](https://www.nuget.org/packages/super-admin-org%2Fhisab) | v1.0.0 | super-admin | Double-entry accounting for Laravel. Works on its own, or as a super-admin exte… |
 
 ## Data source
 
