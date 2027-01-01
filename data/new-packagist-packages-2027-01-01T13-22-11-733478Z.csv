@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2027-01-01T12:38:44Z,audienceacuity/aa-api,1.0.0,,Client for the Audience Acuity API.
+2027-01-01T12:44:00Z,protikhore/laravel-input-guard,v1.0.0,Protik Hore,Stop Laravel from saving partial data when a form exceeds PHP's max_input_vars.
+2027-01-01T12:47:54Z,wyrihaximus/structarmed-config,0.1.0,Cees-Jan Kiewiet,🏛️ StructArmed configuration tooling
+2027-01-01T12:49:04Z,datlechin/flarum-bulk-actions,v1.0.0,Ngo Quoc Dat,"Select several discussions or posts and hide, lock, tag, approve or delete them in one go."
+2027-01-01T13:05:32Z,infrangible/m2-catalog-product-badge-hyva,1.0.0,Andreas Knollmann,"Shows the badges New, Sale and Sold Out of Product Badges on the product images of stores with the Hyvä theme."
+2027-01-01T13:15:12Z,datlechin/flarum-katex,v1.0.0,Ngo Quoc Dat,"Write math in posts with TeX, rendered by KaTeX and served from your own forum."

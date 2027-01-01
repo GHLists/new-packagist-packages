@@ -15,17 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 12:19 UTC
+## Latest list — 2027-01-01 13:22 UTC
 
-New packages created between 2027-01-01 11:20 UTC and 2027-01-01 12:19 UTC.
+New packages created between 2027-01-01 12:19 UTC and 2027-01-01 13:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T12-19-09-705672Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T13-22-11-733478Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 11:32:10 | [jumphp-extensions/midi](https://www.nuget.org/packages/jumphp-extensions%2Fmidi) | v1.0.0 |  | Pure PHP MIDI player for JumPHP games: parse standard MIDI files, synthesize Ge… |
-| 2027-01-01 12:06:31 | [adachsoft/public-api-scanner](https://www.nuget.org/packages/adachsoft%2Fpublic-api-scanner) | v0.1.0 | Arkadiusz Adach | Lists the public API of a PHP package: signatures and PHPDoc of public types, w… |
-| 2027-01-01 12:15:39 | [bfsgradar/neos-barrierefreiheitserklaerung](https://www.nuget.org/packages/bfsgradar%2Fneos-barrierefreiheitserklaerung) | v1.0.0 | BFSG-Radar | Barrierefreiheitserklärung nach § 14 BFSG für Neos: Inhaltselement mit den Anga… |
+| 2027-01-01 12:38:44 | [audienceacuity/aa-api](https://www.nuget.org/packages/audienceacuity%2Faa-api) | 1.0.0 |  | Client for the Audience Acuity API. |
+| 2027-01-01 12:44:00 | [protikhore/laravel-input-guard](https://www.nuget.org/packages/protikhore%2Flaravel-input-guard) | v1.0.0 | Protik Hore | Stop Laravel from saving partial data when a form exceeds PHP's max_input_vars. |
+| 2027-01-01 12:47:54 | [wyrihaximus/structarmed-config](https://www.nuget.org/packages/wyrihaximus%2Fstructarmed-config) | 0.1.0 | Cees-Jan Kiewiet | 🏛️ StructArmed configuration tooling |
+| 2027-01-01 12:49:04 | [datlechin/flarum-bulk-actions](https://www.nuget.org/packages/datlechin%2Fflarum-bulk-actions) | v1.0.0 | Ngo Quoc Dat | Select several discussions or posts and hide, lock, tag, approve or delete them… |
+| 2027-01-01 13:05:32 | [infrangible/m2-catalog-product-badge-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-badge-hyva) | 1.0.0 | Andreas Knollmann | Shows the badges New, Sale and Sold Out of Product Badges on the product images… |
+| 2027-01-01 13:15:12 | [datlechin/flarum-katex](https://www.nuget.org/packages/datlechin%2Fflarum-katex) | v1.0.0 | Ngo Quoc Dat | Write math in posts with TeX, rendered by KaTeX and served from your own forum. |
 
 ## Data source
 
