@@ -15,15 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 06:20 UTC
+## Latest list — 2027-01-01 08:22 UTC
 
-New packages created between 2027-01-01 05:20 UTC and 2027-01-01 06:20 UTC.
+New packages created between 2027-01-01 07:20 UTC and 2027-01-01 08:22 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T06-20-10-06045Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T08-22-12-659563Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 06:07:19 | [super-admin-org/hisab](https://www.nuget.org/packages/super-admin-org%2Fhisab) | v1.0.0 | super-admin | Double-entry accounting for Laravel. Works on its own, or as a super-admin exte… |
+| 2027-01-01 07:39:04 | [advancedynamic/pdf-lib](https://www.nuget.org/packages/advancedynamic%2Fpdf-lib) | v0.9.0 | Galih Lasahido | Create, read, edit, sign and convert PDF documents in pure PHP |
 
 ## Data source
 
