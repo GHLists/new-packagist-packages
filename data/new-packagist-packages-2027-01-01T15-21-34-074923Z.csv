@@ -1,0 +1,18 @@
+created_at,package,version,author,description
+2027-01-01T14:21:13Z,easyswoole/cron-expression,1.0.1,Chris Tankersley; EasySwoole contributors,EasySwoole CronExpression for PHP. Validate cron expressions and calculate previous and next run times.
+2027-01-01T14:25:16Z,suyar/php-xid-stubs,v0.4.2,,IDE and static analysis declarations for the native PHP XID extension
+2027-01-01T14:26:00Z,zigopost/zigopost,v1.0.0,,"ZigoPost for PHP: picker sessions, quotes, bookings with quote tokens, labels and webhook checks"
+2027-01-01T14:32:46Z,datlechin/flarum-anonymous,v1.0.0,Ngo Quoc Dat,Let members post without showing their name.
+2027-01-01T14:40:35Z,devravik/laravel-fastsearch,v0.3.0-beta.2,,Native search acceleration package for Laravel Eloquent powered by Blood.
+2027-01-01T14:42:15Z,jefyokta/octane-websocket,v0.0.1,,Laravel broadcasting and Pusher protocol channels on an Octane Swoole listener
+2027-01-01T14:44:15Z,klxm/webapp,1.0.0-beta.1,Thomas Skerbis; KLXM Crossmedia GmbH,"Web app and icons for REDAXO 6 per yrewrite domain: favicon (ICO, SVG with dark mode), Apple touch icon, app icons from letters or a picture, theme-color, web app manifest per language and an optional offline mode"
+2027-01-01T14:45:32Z,konanyhin/modular-commands,v0.1.0,Arsenii Konanykhin,"Add a --module option to any third-party Artisan command, for Laravel apps built with internachi/modular."
+2027-01-01T14:46:01Z,konanyhin/modular-boot,v0.1.0,Arsenii Konanykhin,"Load config files, schedules, closure commands and broadcast channels from internachi/modular modules, also when routes are cached."
+2027-01-01T14:46:32Z,kbm/genealogy,1.0.0,Karl Benedikt Molter,"Genealogical Table - Manage family trees and show them on a website: people with relatives, progeny and ancestors, events, photos and sources"
+2027-01-01T14:46:32Z,kbm/gy-gedcom,1.0.0,Karl Benedikt Molter,"GEDCOM for Genealogical Table - Import, export and merge GEDCOM files for the family trees of the extension genealogy"
+2027-01-01T14:46:39Z,konanyhin/modular-pest,v0.1.0,Arsenii Konanykhin,"Pest plugin for internachi/modular: run the tests of a single module, and enforce module boundaries."
+2027-01-01T15:05:32Z,peptidospty/registro-cadena-frio-lab,v1.0.0,,"Laboratory cold-chain temperature excursion calculator: minutes out of range, degree-minutes, longest excursion and compliance status from timestamped readings."
+2027-01-01T15:06:20Z,premento/jobby,1.0.0,Premento,"Manage all your cron jobs without modifying crontab. Handles locking, logging, error emails, and more."
+2027-01-01T15:07:43Z,adachsoft/project-validator-monorepo-extraction,v0.1.0,AdachSoft,Project validators for extracting libraries from a Composer monorepo
+2027-01-01T15:12:19Z,syntatis/codex-blocks-provider,v0.1.0,Thoriq Firdaus,WordPress® block type registration service provider
+2027-01-01T15:19:29Z,proand/bitrix-include-kit,v0.1.0,Prokofuev Andrew,"Include actions for page blocks in Bitrix site templates: controller, DTO and PHP view"
