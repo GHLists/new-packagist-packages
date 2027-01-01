@@ -15,24 +15,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 16:21 UTC
+## Latest list — 2027-01-01 17:20 UTC
 
-New packages created between 2027-01-01 15:21 UTC and 2027-01-01 16:21 UTC.
+New packages created between 2027-01-01 16:21 UTC and 2027-01-01 17:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T16-21-55-010118Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T17-20-07-250836Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 15:24:07 | [veiled-official/veiled-php](https://www.nuget.org/packages/veiled-official%2Fveiled-php) | v0.1.0 | Veiled Team | Official PHP 8.2+ Bot API v10 & Gateway v10 SDK for Veiled with zero external r… |
-| 2027-01-01 15:25:04 | [infrangible/m2-catalog-product-price-calculation-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-price-calculation-hyva) | 1.0.0 | Andreas Knollmann | Shows personal prices, for example prices of single customers, on product pages… |
-| 2027-01-01 15:36:29 | [andreybolonin/pbre](https://www.nuget.org/packages/andreybolonin%2Fpbre) | v0.3.0 |  | Evaluate, explain and simulate declarative business rules in PHP. |
-| 2027-01-01 15:50:17 | [totyadev/filament-admin-tools](https://www.nuget.org/packages/totyadev%2Ffilament-admin-tools) | v1.0.0 | totyadev | Filament 4 & 5 plugin: mail log, background jobs, mail settings (SMTP / Microso… |
-| 2027-01-01 15:52:31 | [wemanage/magento-connector](https://www.nuget.org/packages/wemanage%2Fmagento-connector) | v1.0.1 |  | WEmanage Connector for Magento 2.4.x, Adobe Commerce, and Mage-OS — real-time o… |
-| 2027-01-01 16:02:33 | [adachsoft/public-api-scanner-tool](https://www.nuget.org/packages/adachsoft%2Fpublic-api-scanner-tool) | v0.1.0 | Arkadiusz Adach | An AI tool that shows an agent the public API of a Composer package, based on p… |
-| 2027-01-01 16:04:53 | [unwahas/tool-commands](https://www.nuget.org/packages/unwahas%2Ftool-commands) | v1.0.4 | Brian.69 | A modern PHP library with Laravel Artisan code quality and architecture scanner… |
-| 2027-01-01 16:07:49 | [limenet/laravel-adminer](https://www.nuget.org/packages/limenet%2Flaravel-adminer) | 1.0.0 | Linus Metzler; Winnie Lin | Adminer database management for Laravel, closed by default and kept up to date |
-| 2027-01-01 16:14:45 | [ui-awesome/html-component-bootstrap5](https://www.nuget.org/packages/ui-awesome%2Fhtml-component-bootstrap5) | 0.1.0 | Wilmer Arambula | Bootstrap 5 and Bootstrap 6 themes for components, form fields and widgets: the… |
-| 2027-01-01 16:14:45 | [ui-awesome/theme-bootstrap](https://www.nuget.org/packages/ui-awesome%2Ftheme-bootstrap) | 0.1.0 | Wilmer Arambula | Bootstrap 5 and Bootstrap 6 themes for components, form fields and widgets: the… |
+| 2027-01-01 16:28:43 | [calcirg/calc_irgdz2022](https://www.nuget.org/packages/calcirg%2Fcalc_irgdz2022) | v1.0.0 | DifAli2024 | Independent PHP package for calculating Algerian IRG (Income Tax). |
+| 2027-01-01 16:29:58 | [osamaelnagar/tinyasr-filament](https://www.nuget.org/packages/osamaelnagar%2Ftinyasr-filament) | v0.1.0 | Osama Mohammed Elnagar | Filament 5 bridge for TinyASR: on-device speech dictation action, ->dictatable(… |
+| 2027-01-01 16:30:36 | [osamaelnagar/tinyasr-laravel](https://www.nuget.org/packages/osamaelnagar%2Ftinyasr-laravel) | v0.1.2 | Osama Mohammed Elnagar | On-device speech dictation for Laravel powered by TinyASR WebAssembly: Arabic (… |
+| 2027-01-01 16:33:01 | [abdulgidcoder/wp-vite](https://www.nuget.org/packages/abdulgidcoder%2Fwp-vite) | v1.0.3 | Ahmed Abdulgid | A lightweight Vite integration for WordPress themes. |
+| 2027-01-01 16:35:52 | [ianflanagan1/php-cs-fixer-remove-names-from-var-tags](https://www.nuget.org/packages/ianflanagan1%2Fphp-cs-fixer-remove-names-from-var-tags) | v0.1.0 | Ian Flanagan | Two PHP-CS-Fixer rules that remove the variable name after the type in a @var t… |
+| 2027-01-01 16:41:50 | [orsal/laravel-email-cloak](https://www.nuget.org/packages/orsal%2Flaravel-email-cloak) | v0.1.2 |  | Email obfuscation for Laravel — zero JavaScript, encrypted mailto proxy, Core W… |
+| 2027-01-01 16:42:25 | [datlechin/flarum-mail-health](https://www.nuget.org/packages/datlechin%2Fflarum-mail-health) | v1.0.0 | Ngo Quoc Dat | Find out why your forum's emails don't arrive. |
+| 2027-01-01 16:51:30 | [infrangible/m2-catalog-product-option-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-option-hyva) | 1.0.0 | Andreas Knollmann | Base of the Infrangible modules for custom product options in stores with the H… |
+| 2027-01-01 16:56:22 | [infrangible/m2-catalog-product-option-value-label-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-option-value-label-hyva) | 1.0.0 | Andreas Knollmann | Shows the prefix and suffix texts of custom option values in stores with the Hy… |
+| 2027-01-01 16:56:23 | [infrangible/m2-catalog-product-option-description-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-option-description-hyva) | 1.0.0 | Andreas Knollmann | Shows the short descriptions of custom options and their values in stores with… |
+| 2027-01-01 16:56:45 | [infrangible/m2-catalog-product-option-badge-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-option-badge-hyva) | 1.0.0 | Andreas Knollmann | Shows the badges of selected custom options on the product image in stores with… |
+| 2027-01-01 16:56:46 | [infrangible/m2-catalog-product-option-info-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-option-info-hyva) | 1.0.0 | Andreas Knollmann | Shows info boxes with headline, text and image for custom options and their val… |
+| 2027-01-01 16:57:25 | [infrangible/m2-catalog-product-option-relation-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-option-relation-hyva) | 1.0.0 | Andreas Knollmann | Enables, disables and hides the values of custom options depending on the selec… |
+| 2027-01-01 16:57:41 | [infrangible/m2-catalog-product-option-select2-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-option-select2-hyva) | 1.0.0 | Andreas Knollmann | Shows custom options of the type Select2 as drop-down in stores with the Hyvä t… |
+| 2027-01-01 17:04:38 | [infrangible/m2-catalog-product-option-cart-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-option-cart-hyva) | 1.0.0 | Andreas Knollmann | Shows the prices of the selected custom options in the cart of stores with the… |
+| 2027-01-01 17:05:00 | [infrangible/m2-catalog-product-option-promote-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-option-promote-hyva) | 1.0.0 | Andreas Knollmann | Offers custom options that are not selected yet in the cart of stores with the… |
+| 2027-01-01 17:05:01 | [infrangible/m2-catalog-product-option-wrapper-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-option-wrapper-hyva) | 1.0.0 | Andreas Knollmann | Adapts the container around each custom option to stores with the Hyvä theme. |
+| 2027-01-01 17:05:34 | [infrangible/m2-bundle-option-wrapper-hyva](https://www.nuget.org/packages/infrangible%2Fm2-bundle-option-wrapper-hyva) | 1.0.0 | Andreas Knollmann | Adapts the container around each bundle option to stores with the Hyvä theme, s… |
+| 2027-01-01 17:06:21 | [typephp/phpstan](https://www.nuget.org/packages/typephp%2Fphpstan) | v0.1.0 |  | PHPStan extension for TypePHP inline generic instantiations (@var on new), @tem… |
+| 2027-01-01 17:10:29 | [infrangible/m2-catalog-product-option-qty-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-option-qty-hyva) | 1.0.0 | Andreas Knollmann | Adds a quantity to custom options in stores with the Hyvä theme and multiplies… |
+| 2027-01-01 17:10:30 | [infrangible/m2-catalog-product-option-offer-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-option-offer-hyva) | 1.0.0 | Andreas Knollmann | Shows offers for combinations of custom options on the product page and in the… |
+| 2027-01-01 17:11:05 | [infrangible/m2-bundle-option-qty-price-hyva](https://www.nuget.org/packages/infrangible%2Fm2-bundle-option-qty-price-hyva) | 1.0.0 | Andreas Knollmann | Multiplies the prices of custom options with the quantity of a bundle option on… |
+| 2027-01-01 17:15:41 | [adachsoft/project-validator-tool](https://www.nuget.org/packages/adachsoft%2Fproject-validator-tool) | v0.1.0 | AdachSoft | AI tool adapter for project validation |
 
 ## Data source
 
