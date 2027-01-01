@@ -15,23 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 21:20 UTC
+## Latest list — 2027-01-01 22:20 UTC
 
-New packages created between 2027-01-01 20:20 UTC and 2027-01-01 21:20 UTC.
+New packages created between 2027-01-01 21:20 UTC and 2027-01-01 22:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T21-20-36-260764Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T22-20-37-745303Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 20:21:01 | [autum/chatbot-tool-google-people](https://www.nuget.org/packages/autum%2Fchatbot-tool-google-people) | v0.1.0 |  | Google People (Google Contacts) OAuth2 tool package for Autum Chatbot (search c… |
-| 2027-01-01 20:24:55 | [mplx/academicai](https://www.nuget.org/packages/mplx%2Facademicai) | 0.1.0 | mplx | A client for the Academic AI API: chat with RAG, knowledge bases, tailored AIs,… |
-| 2027-01-01 20:25:59 | [noxx/eve-esi](https://www.nuget.org/packages/noxx%2Feve-esi) | v0.1.0 | Dejan Horakovic | A lightweight, dependency-free PHP client for the EVE Online ESI API. |
-| 2027-01-01 20:27:36 | [michaelbmuller/iapws-95](https://www.nuget.org/packages/michaelbmuller%2Fiapws-95) | v0.1.0 | Michael B Muller | IAPWS-95 water and steam properties for PHP: the scientific reference equation… |
-| 2027-01-01 20:29:34 | [klxm/a11y](https://www.nuget.org/packages/klxm%2Fa11y) | 1.0.0-beta.2 | Thomas Skerbis; KLXM Crossmed… | Accessibility checker for REDAXO 6: PHP rules on the rendered HTML (extensible… |
-| 2027-01-01 20:38:15 | [autum/chatbot-tool-whatsapp](https://www.nuget.org/packages/autum%2Fchatbot-tool-whatsapp) | v0.1.0 |  | Official WhatsApp Business (Meta Cloud API) channel tool package for Autum Chat… |
-| 2027-01-01 20:53:44 | [autum/chatbot-tool-helpdesk](https://www.nuget.org/packages/autum%2Fchatbot-tool-helpdesk) | v0.1.0 |  | Official Autum Helpdesk tool package for Autum Chatbot (open support tickets an… |
-| 2027-01-01 20:54:48 | [michaelbmuller/humid-air](https://www.nuget.org/packages/michaelbmuller%2Fhumid-air) | v0.1.0 | Michael B Muller | Humid air (moist air) properties for PHP from the IAPWS G8-10 equation of state… |
-| 2027-01-01 21:04:10 | [autum/chatbot-tool-agenda](https://www.nuget.org/packages/autum%2Fchatbot-tool-agenda) | v0.1.0 |  | Official Autum Agenda tool package for Autum Chatbot (look up, search, create,… |
+| 2027-01-01 21:29:40 | [autum/chatbot-tool-wiki](https://www.nuget.org/packages/autum%2Fchatbot-tool-wiki) | v0.1.0 |  | Official Autum Wiki (BookStack) tool package for Autum Chatbot (search docs, li… |
+| 2027-01-01 21:32:01 | [vpndetection/module-order-check](https://www.nuget.org/packages/vpndetection%2Fmodule-order-check) | v1.0.0 | VPNDetection | Notes, holds or refuses a Magento order when its buyer checks out through a VPN… |
+| 2027-01-01 21:36:57 | [autum/chatbot-tool-webchat](https://www.nuget.org/packages/autum%2Fchatbot-tool-webchat) | v0.1.0 |  | Official Web Chat Widget channel tool package for Autum Chatbot (custom visual… |
+| 2027-01-01 21:45:24 | [jovibarba/contao-kachelgrid](https://www.nuget.org/packages/jovibarba%2Fcontao-kachelgrid) | 1.0.0 | Jovibarba | Kachel-Grid für Contao: verschieden große, farbige Kacheln mit Bild, Text und L… |
+| 2027-01-01 21:48:16 | [autum/chatbot-tool-language-detection](https://www.nuget.org/packages/autum%2Fchatbot-tool-language-detection) | v0.1.0 |  | Official offline Language Detection tool package for Autum Chatbot powered by p… |
+| 2027-01-01 22:01:53 | [bryyce/ovh-bundle](https://www.nuget.org/packages/bryyce%2Fovh-bundle) | v0.1.0 | Brice Robin | Unofficial OVHcloud API v2 client and Symfony bundle (OAuth2, retries, paginati… |
 
 ## Data source
 

@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2027-01-01T21:29:40Z,autum/chatbot-tool-wiki,v0.1.0,,"Official Autum Wiki (BookStack) tool package for Autum Chatbot (search docs, list books, read pages in Markdown, and create documentation pages via REST API)."
+2027-01-01T21:32:01Z,vpndetection/module-order-check,v1.0.0,VPNDetection,"Notes, holds or refuses a Magento order when its buyer checks out through a VPN, Tor or a proxy."
+2027-01-01T21:36:57Z,autum/chatbot-tool-webchat,v0.1.0,,"Official Web Chat Widget channel tool package for Autum Chatbot (custom visual Setup.vue with live preview, embed snippet generator, and configuration validation)."
+2027-01-01T21:45:24Z,jovibarba/contao-kachelgrid,1.0.0,Jovibarba,"Kachel-Grid für Contao: verschieden große, farbige Kacheln mit Bild, Text und Link"
+2027-01-01T21:48:16Z,autum/chatbot-tool-language-detection,v0.1.0,,Official offline Language Detection tool package for Autum Chatbot powered by patrickschur/language-detection (zero external API required).
+2027-01-01T22:01:53Z,bryyce/ovh-bundle,v0.1.0,Brice Robin,"Unofficial OVHcloud API v2 client and Symfony bundle (OAuth2, retries, pagination, dry-run)"
