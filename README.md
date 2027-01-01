@@ -15,21 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 00:19 UTC
+## Latest list — 2027-01-01 01:21 UTC
 
-New packages created between 2026-12-31 23:19 UTC and 2027-01-01 00:19 UTC.
+New packages created between 2027-01-01 00:19 UTC and 2027-01-01 01:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T00-19-16-712032Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T01-21-10-485112Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-31 23:34:05 | [caotcha/caotcha](https://www.nuget.org/packages/caotcha%2Fcaotcha) | v1.1.0 |  | Caotcha bot protection for PHP: draw the widget, check tokens and verify webhoo… |
-| 2026-12-31 23:34:05 | [caotcha/laravel](https://www.nuget.org/packages/caotcha%2Flaravel) | v1.1.0 |  | Caotcha bot protection for Laravel: a Blade component, a validation rule and we… |
-| 2026-12-31 23:42:39 | [thefrosty/wp-stop-comment-spam](https://www.nuget.org/packages/thefrosty%2Fwp-stop-comment-spam) | 1.0.0 | Austin Passy | Stops comment spam without a CAPTCHA or an outside service: a signed token that… |
-| 2026-12-31 23:43:00 | [xpaye/xpaye-php](https://www.nuget.org/packages/xpaye%2Fxpaye-php) | v1.0.0 |  | Bibliothèque officielle PHP pour l'API Xpaye (paiements Mobile Money, cartes, t… |
-| 2026-12-31 23:50:25 | [semitexa/essential](https://www.nuget.org/packages/semitexa%2Fessential) | 2026.12.31.2212 |  | Semitexa Essential - the light project skeleton for small sites: PHP, SQLite an… |
-| 2027-01-01 00:08:19 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.5.7 | Tran Ngoc Duc | Catalog package for DXPanel |
-| 2027-01-01 00:14:51 | [adachsoft/workflow-inline](https://www.nuget.org/packages/adachsoft%2Fworkflow-inline) | v0.1.0 | AdachSoft | In-memory workflows over tools already authorized for the current agent and pro… |
+| 2027-01-01 00:24:09 | [opensolutions/parley](https://www.nuget.org/packages/opensolutions%2Fparley) | 0.2.0 |  | Vendor and protocol independent access to switches, routers and other network d… |
+| 2027-01-01 00:36:11 | [turmite/magento2-payment](https://www.nuget.org/packages/turmite%2Fmagento2-payment) | 1.0.0 | Turmite | Crypto payments for Magento Open Source, Adobe Commerce and Mage-OS through you… |
+| 2027-01-01 00:36:19 | [turmite/shopware-payment](https://www.nuget.org/packages/turmite%2Fshopware-payment) | 1.0.0 | Turmite | Crypto payments for Shopware 6 through your own Turmite server: Bitcoin, Monero… |
+| 2027-01-01 00:36:28 | [turmite/bagisto-payment](https://www.nuget.org/packages/turmite%2Fbagisto-payment) | v1.0.0 | Turmite | Crypto payment method for Bagisto: take Bitcoin, Monero, USDT, USDC and more in… |
+| 2027-01-01 00:59:44 | [adachsoft/project-metrics-duplication](https://www.nuget.org/packages/adachsoft%2Fproject-metrics-duplication) | v0.1.0 | Arkadiusz Adach | PHP code duplication metrics provider for adachsoft/project-metrics using a loc… |
 
 ## Data source
 

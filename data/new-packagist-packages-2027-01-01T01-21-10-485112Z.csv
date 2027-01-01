@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2027-01-01T00:24:09Z,opensolutions/parley,0.2.0,,"Vendor and protocol independent access to switches, routers and other network devices, for PHP. Supports SNMP and Arista's eAPI."
+2027-01-01T00:36:11Z,turmite/magento2-payment,1.0.0,Turmite,"Crypto payments for Magento Open Source, Adobe Commerce and Mage-OS through your own Turmite server: Bitcoin, Monero, USDT, USDC and more, with no fee"
+2027-01-01T00:36:19Z,turmite/shopware-payment,1.0.0,Turmite,"Crypto payments for Shopware 6 through your own Turmite server: Bitcoin, Monero, USDT, USDC and more, with no fee"
+2027-01-01T00:36:28Z,turmite/bagisto-payment,v1.0.0,Turmite,"Crypto payment method for Bagisto: take Bitcoin, Monero, USDT, USDC and more in your shop through your own Turmite server, a free self-hosted payment gateway"
+2027-01-01T00:59:44Z,adachsoft/project-metrics-duplication,v0.1.0,Arkadiusz Adach,PHP code duplication metrics provider for adachsoft/project-metrics using a local jscpd executable
