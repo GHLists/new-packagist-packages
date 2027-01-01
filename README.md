@@ -15,20 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 22:20 UTC
+## Latest list — 2027-01-01 23:19 UTC
 
-New packages created between 2027-01-01 21:20 UTC and 2027-01-01 22:20 UTC.
+New packages created between 2027-01-01 22:20 UTC and 2027-01-01 23:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T22-20-37-745303Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T23-19-21-113105Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 21:29:40 | [autum/chatbot-tool-wiki](https://www.nuget.org/packages/autum%2Fchatbot-tool-wiki) | v0.1.0 |  | Official Autum Wiki (BookStack) tool package for Autum Chatbot (search docs, li… |
-| 2027-01-01 21:32:01 | [vpndetection/module-order-check](https://www.nuget.org/packages/vpndetection%2Fmodule-order-check) | v1.0.0 | VPNDetection | Notes, holds or refuses a Magento order when its buyer checks out through a VPN… |
-| 2027-01-01 21:36:57 | [autum/chatbot-tool-webchat](https://www.nuget.org/packages/autum%2Fchatbot-tool-webchat) | v0.1.0 |  | Official Web Chat Widget channel tool package for Autum Chatbot (custom visual… |
-| 2027-01-01 21:45:24 | [jovibarba/contao-kachelgrid](https://www.nuget.org/packages/jovibarba%2Fcontao-kachelgrid) | 1.0.0 | Jovibarba | Kachel-Grid für Contao: verschieden große, farbige Kacheln mit Bild, Text und L… |
-| 2027-01-01 21:48:16 | [autum/chatbot-tool-language-detection](https://www.nuget.org/packages/autum%2Fchatbot-tool-language-detection) | v0.1.0 |  | Official offline Language Detection tool package for Autum Chatbot powered by p… |
-| 2027-01-01 22:01:53 | [bryyce/ovh-bundle](https://www.nuget.org/packages/bryyce%2Fovh-bundle) | v0.1.0 | Brice Robin | Unofficial OVHcloud API v2 client and Symfony bundle (OAuth2, retries, paginati… |
+| 2027-01-01 22:24:12 | [launchyay/yii2-launch-check](https://www.nuget.org/packages/launchyay%2Fyii2-launch-check) | 1.0.0 | LaunchYay | yii launch-check names what is easy to forget before a Yii 2 app goes live: deb… |
+| 2027-01-01 22:33:47 | [skip-the-rest/yii2-software-cost](https://www.nuget.org/packages/skip-the-rest%2Fyii2-software-cost) | 1.0.0 | Skip The Rest | What online software costs for your number of people, in a Yii 2 app: a compone… |
+| 2027-01-01 22:34:07 | [kiltau/child-limit](https://www.nuget.org/packages/kiltau%2Fchild-limit) | 1.0.0 | Dmitrij Kiltau | Limits how many child nodes a node type takes |
+| 2027-01-01 22:46:39 | [autum/chatbot-tool-http-request](https://www.nuget.org/packages/autum%2Fchatbot-tool-http-request) | v0.1.0 |  | Official universal REST/HTTP Request tool package for Autum Chatbot with built-… |
+| 2027-01-01 22:54:07 | [autum/chatbot-tool-mcp-client](https://www.nuget.org/packages/autum%2Fchatbot-tool-mcp-client) | v0.1.0 |  | Official Model Context Protocol (MCP) universal client tool package for Autum C… |
+| 2027-01-01 23:02:06 | [autum/chatbot-tool-brazil-lookup](https://www.nuget.org/packages/autum%2Fchatbot-tool-brazil-lookup) | v0.1.0 |  | Official Brazil Lookup (CEP via ViaCEP/BrasilAPI, CNPJ & Bank Codes via BrasilA… |
+| 2027-01-01 23:10:45 | [michaelbmuller/iapws-ice](https://www.nuget.org/packages/michaelbmuller%2Fiapws-ice) | v0.1.0 | Michael B Muller | Properties of ice for PHP: the IAPWS equation of state of ordinary ice, ice Ih… |
 
 ## Data source
 

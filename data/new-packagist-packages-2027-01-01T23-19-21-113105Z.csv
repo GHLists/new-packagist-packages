@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2027-01-01T22:24:12Z,launchyay/yii2-launch-check,1.0.0,LaunchYay,"yii launch-check names what is easy to forget before a Yii 2 app goes live: debug on, mail written to files, the demo login, Gii open, waiting migrations."
+2027-01-01T22:33:47Z,skip-the-rest/yii2-software-cost,1.0.0,Skip The Rest,"What online software costs for your number of people, in a Yii 2 app: a component with a cache, a grid column and a console command. Each price with its maker's own page and the day it was seen there."
+2027-01-01T22:34:07Z,kiltau/child-limit,1.0.0,Dmitrij Kiltau,Limits how many child nodes a node type takes
+2027-01-01T22:46:39Z,autum/chatbot-tool-http-request,v0.1.0,,"Official universal REST/HTTP Request tool package for Autum Chatbot with built-in anti-SSRF protection, host allowlist, and encrypted authentication."
+2027-01-01T22:54:07Z,autum/chatbot-tool-mcp-client,v0.1.0,,"Official Model Context Protocol (MCP) universal client tool package for Autum Chatbot (Streamable HTTP / JSON-RPC 2.0, anti-SSRF protection, tool allowlist)."
+2027-01-01T23:02:06Z,autum/chatbot-tool-brazil-lookup,v0.1.0,,"Official Brazil Lookup (CEP via ViaCEP/BrasilAPI, CNPJ & Bank Codes via BrasilAPI) zero-config tool package for Autum Chatbot."
+2027-01-01T23:10:45Z,michaelbmuller/iapws-ice,v0.1.0,Michael B Muller,"Properties of ice for PHP: the IAPWS equation of state of ordinary ice, ice Ih (R10-06(2009)), and the melting and sublimation curves of water (R14-08(2011)), verified against the official IAPWS test values. No dependencies."
