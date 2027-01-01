@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2027-01-01T10:34:19Z,zivyaa/cpaas,v0.1.0,,Zivyaa CPaaS for PHP: email and WhatsApp from your own server
+2027-01-01T10:34:53Z,wago-id/php-sdk,v2.0.1,,Official PHP SDK for WAGO Payment ID
+2027-01-01T10:48:08Z,quransource/adhan,v0.1.9,,"Islamic prayer times, Qibla direction, and Sun and Moon calculations"
+2027-01-01T11:06:55Z,advancedynamic/laravel-pdf,v0.1.0,Galih Lasahido,"PDF for Laravel: Blade views and HTML to PDF, signing, forms, encryption, merging and Office conversion with pdf-lib"
