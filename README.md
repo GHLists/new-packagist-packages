@@ -15,19 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 01:21 UTC
+## Latest list — 2027-01-01 03:20 UTC
 
-New packages created between 2027-01-01 00:19 UTC and 2027-01-01 01:21 UTC.
+New packages created between 2027-01-01 02:23 UTC and 2027-01-01 03:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T01-21-10-485112Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T03-20-26-610145Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 00:24:09 | [opensolutions/parley](https://www.nuget.org/packages/opensolutions%2Fparley) | 0.2.0 |  | Vendor and protocol independent access to switches, routers and other network d… |
-| 2027-01-01 00:36:11 | [turmite/magento2-payment](https://www.nuget.org/packages/turmite%2Fmagento2-payment) | 1.0.0 | Turmite | Crypto payments for Magento Open Source, Adobe Commerce and Mage-OS through you… |
-| 2027-01-01 00:36:19 | [turmite/shopware-payment](https://www.nuget.org/packages/turmite%2Fshopware-payment) | 1.0.0 | Turmite | Crypto payments for Shopware 6 through your own Turmite server: Bitcoin, Monero… |
-| 2027-01-01 00:36:28 | [turmite/bagisto-payment](https://www.nuget.org/packages/turmite%2Fbagisto-payment) | v1.0.0 | Turmite | Crypto payment method for Bagisto: take Bitcoin, Monero, USDT, USDC and more in… |
-| 2027-01-01 00:59:44 | [adachsoft/project-metrics-duplication](https://www.nuget.org/packages/adachsoft%2Fproject-metrics-duplication) | v0.1.0 | Arkadiusz Adach | PHP code duplication metrics provider for adachsoft/project-metrics using a loc… |
+| 2027-01-01 03:10:18 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.6.6 | Tran Ngoc Duc | Catalog package for DXPanel |
 
 ## Data source
 
