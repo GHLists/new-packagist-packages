@@ -1,0 +1,14 @@
+created_at,package,version,author,description
+2027-01-01T08:29:49Z,phineup/mail,v0.1.0,,Send and receive email with Phine UP Mail.
+2027-01-01T08:32:13Z,sendlib/sendlib-sdk,v0.1.0,,"Send email and manage contacts, campaigns and journeys with SendLib"
+2027-01-01T08:32:40Z,suyar/php-xid,v0.4.2,,Native 64-bit PHP extension for generating and parsing IDs compatible with rs/xid
+2027-01-01T08:42:52Z,serpbase/serpbase,v0.1.0,SerpBase,"Official PHP SDK for SerpBase — Real-Time Google Search, AI Mode, Amazon, YouTube & Web Scraping SERP JSON API (https://serpbase.dev)"
+2027-01-01T09:02:13Z,urgesta/craft-page-keeper,1.0.0,Urgesta AS,Saves the finished HTML of front-end pages for visitors who are not logged in and serves that copy next time without running your templates.
+2027-01-01T09:02:13Z,urgesta/craft-phrasebook,1.0.0,Urgesta AS,"Edit your Craft site's static translations in the control panel, in a table with one column for each language, and write them back to translations files for Git."
+2027-01-01T09:02:13Z,urgesta/craft-pocket-links,1.0.0,Urgesta AS,"Short links on your own site, such as /go/spring, that send visitors to an entry or a web address. Each link has a QR code for print and a private daily click count."
+2027-01-01T09:07:47Z,urgesta/craft-entry-type-limits,1.0.0,Urgesta AS,"Set how many entries of each entry type a section may hold, and which user groups may create each type. It only ever takes rights away."
+2027-01-01T09:07:47Z,urgesta/craft-term-tips,1.0.0,Urgesta AS,"A glossary for Craft CMS. A Twig filter marks the first use of each term in your text with an accessible tooltip, and a Twig function lists all terms A to Z."
+2027-01-01T09:08:06Z,dgateway/laravel,v0.1.0,,DGateway for Laravel — collect and disburse mobile money and card payments across East Africa.
+2027-01-01T09:11:59Z,par/types,v0.1.0,,"Generic value types for PHP, starting with Optional."
+2027-01-01T09:12:14Z,juliaaan1/array-median,1.0.0,Ivan Abashin,Provides the array_median() function
+2027-01-01T09:17:01Z,zajelo/zajelo,v0.1.0,,"Send email with Zajelo: single emails, templates, contacts, events and webhooks."
