@@ -15,20 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 19:22 UTC
+## Latest list — 2027-01-01 20:20 UTC
 
-New packages created between 2027-01-01 18:20 UTC and 2027-01-01 19:22 UTC.
+New packages created between 2027-01-01 19:22 UTC and 2027-01-01 20:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T19-22-41-9967Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T20-20-58-701323Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 18:25:03 | [steadyprint/steadyprint](https://www.nuget.org/packages/steadyprint%2Fsteadyprint) | v0.1.1 | Bredholt Steadyprint | Client for Steadyprint, the HTML to PDF API: PDF/A, PDF/UA, Factur-X, ZUGFeRD a… |
-| 2027-01-01 18:25:08 | [ravenriptide/default-user-bio](https://www.nuget.org/packages/ravenriptide%2Fdefault-user-bio) | v1.0.0 |  | Tiny private extension for the Second Chance Pub RP forum that populates user b… |
-| 2027-01-01 18:31:53 | [shipmantis/mantis](https://www.nuget.org/packages/shipmantis%2Fmantis) | v0.5.0 |  | Mantis for PHP and Laravel: the branch database as plain Postgres, files, queri… |
-| 2027-01-01 18:43:37 | [autum/chatbot-tool-gemini](https://www.nuget.org/packages/autum%2Fchatbot-tool-gemini) | v0.1.0 |  | Google Gemini LLM, Embeddings, and Toolkit package for Autum Chatbot (Google AI… |
-| 2027-01-01 18:59:13 | [autum/chatbot-tool-google-places](https://www.nuget.org/packages/autum%2Fchatbot-tool-google-places) | v0.1.0 |  | Google Places API (New) tool package for Autum Chatbot (place search, details,… |
-| 2027-01-01 19:12:01 | [autum/chatbot-tool-google-natural-language](https://www.nuget.org/packages/autum%2Fchatbot-tool-google-natural-language) | v0.1.0 |  | Google Cloud Natural Language API tool package for Autum Chatbot (sentiment, en… |
+| 2027-01-01 19:23:43 | [modex/code-style](https://www.nuget.org/packages/modex%2Fcode-style) | v0.1.1 | Vgrish | Code style and static analysis tools rulesets collection |
+| 2027-01-01 19:33:30 | [autum/chatbot-tool-google-drive](https://www.nuget.org/packages/autum%2Fchatbot-tool-google-drive) | v0.1.0 |  | Google Drive OAuth2 tool package for Autum Chatbot (file search, file metadata,… |
+| 2027-01-01 19:41:17 | [bjnstnkvc/mjml](https://www.nuget.org/packages/bjnstnkvc%2Fmjml) | 1.0.0 | Bojan Stankovic | Unofficial port of MJML for Laravel, written in pure Blade. |
+| 2027-01-01 19:57:40 | [orbel/php](https://www.nuget.org/packages/orbel%2Fphp) | v4.0.0-beta.1 |  | The starting point of an API made with Orbel for PHP. |
+| 2027-01-01 20:06:21 | [autum/chatbot-tool-google-calendar](https://www.nuget.org/packages/autum%2Fchatbot-tool-google-calendar) | v0.1.0 |  | Google Calendar OAuth2 tool package for Autum Chatbot (list events, check avail… |
 
 ## Data source
 
