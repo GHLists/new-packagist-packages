@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2027-01-01T03:41:39Z,fabrricemud/laravel-starter-kit,0.1,,The skeleton application for the Laravel framework.
+2027-01-01T03:48:08Z,adachsoft/project-metrics-dead-code,v0.1.0,Arkadiusz Adach,"Dead code metrics for adachsoft/project-metrics, measured with PHPStan and shipmonk/dead-code-detector"
+2027-01-01T04:02:33Z,diepxuan/laravel-catalog,5.8.0,Tran Ngoc Duc,Catalog package for DXPanel

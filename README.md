@@ -15,15 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 03:20 UTC
+## Latest list — 2027-01-01 04:20 UTC
 
-New packages created between 2027-01-01 02:23 UTC and 2027-01-01 03:20 UTC.
+New packages created between 2027-01-01 03:20 UTC and 2027-01-01 04:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T03-20-26-610145Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T04-20-07-720694Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 03:10:18 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.6.6 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2027-01-01 03:41:39 | [fabrricemud/laravel-starter-kit](https://www.nuget.org/packages/fabrricemud%2Flaravel-starter-kit) | 0.1 |  | The skeleton application for the Laravel framework. |
+| 2027-01-01 03:48:08 | [adachsoft/project-metrics-dead-code](https://www.nuget.org/packages/adachsoft%2Fproject-metrics-dead-code) | v0.1.0 | Arkadiusz Adach | Dead code metrics for adachsoft/project-metrics, measured with PHPStan and ship… |
+| 2027-01-01 04:02:33 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.8.0 | Tran Ngoc Duc | Catalog package for DXPanel |
 
 ## Data source
 
