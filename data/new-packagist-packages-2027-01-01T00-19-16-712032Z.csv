@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2026-12-31T23:34:05Z,caotcha/caotcha,v1.1.0,,"Caotcha bot protection for PHP: draw the widget, check tokens and verify webhooks. Includes a Symfony form field."
+2026-12-31T23:34:05Z,caotcha/laravel,v1.1.0,,"Caotcha bot protection for Laravel: a Blade component, a validation rule and webhooks."
+2026-12-31T23:42:39Z,thefrosty/wp-stop-comment-spam,1.0.0,Austin Passy,"Stops comment spam without a CAPTCHA or an outside service: a signed token that only a browser gets, a honeypot and no trackbacks."
+2026-12-31T23:43:00Z,xpaye/xpaye-php,v1.0.0,,"Bibliothèque officielle PHP pour l'API Xpaye (paiements Mobile Money, cartes, transferts, reversements, webhooks)."
+2026-12-31T23:50:25Z,semitexa/essential,2026.12.31.2212,,"Semitexa Essential - the light project skeleton for small sites: PHP, SQLite and Redis, server-rendered pages, and nothing a page does not need"
+2027-01-01T00:08:19Z,diepxuan/laravel-catalog,5.5.7,Tran Ngoc Duc,Catalog package for DXPanel
+2027-01-01T00:14:51Z,adachsoft/workflow-inline,v0.1.0,AdachSoft,In-memory workflows over tools already authorized for the current agent and project.

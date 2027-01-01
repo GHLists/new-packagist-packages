@@ -15,29 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 23:19 UTC
+## Latest list — 2027-01-01 00:19 UTC
 
-New packages created between 2026-12-31 22:20 UTC and 2026-12-31 23:19 UTC.
+New packages created between 2026-12-31 23:19 UTC and 2027-01-01 00:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2026-12-31T23-19-59-327533Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T00-19-16-712032Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2026-12-31 22:22:03 | [diepxuan/laravel-simba](https://www.nuget.org/packages/diepxuan%2Flaravel-simba) | 1.8.7 | Tran Ngoc Duc | Laravel Integration With Simba |
-| 2026-12-31 22:22:40 | [infrangible/m2-url-rewrite](https://www.nuget.org/packages/infrangible%2Fm2-url-rewrite) | 1.0.0 | Andreas Knollmann | Redirects old addresses with parameters, shows when redirects were last used an… |
-| 2026-12-31 22:23:05 | [infrangible/m2-store-sort-order](https://www.nuget.org/packages/infrangible%2Fm2-store-sort-order) | 1.0.0 | Andreas Knollmann | Sorts websites, stores and store views in the admin by their sort order. |
-| 2026-12-31 22:25:16 | [infrangible/m2-webapi-order-item-attributes](https://www.nuget.org/packages/infrangible%2Fm2-webapi-order-item-attributes) | 1.0.0 | Andreas Knollmann | Returns selected product attributes with every order item in the REST and SOAP… |
-| 2026-12-31 22:25:45 | [infrangible/m2-catalog-block](https://www.nuget.org/packages/infrangible%2Fm2-catalog-block) | 1.0.0 | Andreas Knollmann | Shows CMS blocks above and below products and below the product list of categor… |
-| 2026-12-31 22:28:40 | [tagcode/sdk-connect](https://www.nuget.org/packages/tagcode%2Fsdk-connect) | v1.0.0 | TAG CODE DE MÉXICO | Timbra y cancela CFDI 4.0 y Retenciones 2.0 desde PHP con la API de tag code. |
-| 2026-12-31 22:28:45 | [tagcode/sdk-addendas](https://www.nuget.org/packages/tagcode%2Fsdk-addendas) | v1.0.0 | TAG CODE DE MÉXICO | Agrega a tus CFDI 4.0 la addenda de OXXO, FEMSA, Walmart, Soriana, Coppel y más… |
-| 2026-12-31 22:28:53 | [tagcode/sdk-selfinvoice](https://www.nuget.org/packages/tagcode%2Fsdk-selfinvoice) | v1.0.0 | TAG CODE DE MÉXICO | Autofacturación desde PHP con la API de tag code: envía tus ventas y tus client… |
-| 2026-12-31 22:29:00 | [tagcode/sdk-readcfdi](https://www.nuget.org/packages/tagcode%2Fsdk-readcfdi) | v1.0.0 | TAG CODE DE MÉXICO | Lee los XML del SAT como propiedades desde PHP: CFDI 4.0 y Retenciones 2.0 con… |
-| 2026-12-31 22:29:06 | [tagcode/sdk-buildcfdi](https://www.nuget.org/packages/tagcode%2Fsdk-buildcfdi) | v1.0.0 | TAG CODE DE MÉXICO | Crea y sella los XML del SAT desde PHP, sin que el certificado salga de tu serv… |
-| 2026-12-31 22:30:54 | [infrangible/m2-catalog-housekeeping](https://www.nuget.org/packages/infrangible%2Fm2-catalog-housekeeping) | 1.0.0 | Andreas Knollmann | Finds unused product images, attribute values, attributes and products, and del… |
-| 2026-12-31 22:30:55 | [infrangible/m2-catalog-attribute-shipping](https://www.nuget.org/packages/infrangible%2Fm2-catalog-attribute-shipping) | 1.0.0 | Andreas Knollmann | Shipping method with prices by product attributes, for example a surcharge for… |
-| 2026-12-31 22:39:12 | [infrangible/m2-import-shipment-csv](https://www.nuget.org/packages/infrangible%2Fm2-import-shipment-csv) | 1.0.0 | Andreas Knollmann | Imports shipments with tracking numbers from CSV files, for example of an ERP o… |
-| 2026-12-31 22:42:40 | [freepeace13/flatdown](https://www.nuget.org/packages/freepeace13%2Fflatdown) | v0.1.0 |  | Turn flat, positionless text into structured Markdown by inferring headings, li… |
-| 2026-12-31 22:43:35 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.4.6 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2026-12-31 23:34:05 | [caotcha/caotcha](https://www.nuget.org/packages/caotcha%2Fcaotcha) | v1.1.0 |  | Caotcha bot protection for PHP: draw the widget, check tokens and verify webhoo… |
+| 2026-12-31 23:34:05 | [caotcha/laravel](https://www.nuget.org/packages/caotcha%2Flaravel) | v1.1.0 |  | Caotcha bot protection for Laravel: a Blade component, a validation rule and we… |
+| 2026-12-31 23:42:39 | [thefrosty/wp-stop-comment-spam](https://www.nuget.org/packages/thefrosty%2Fwp-stop-comment-spam) | 1.0.0 | Austin Passy | Stops comment spam without a CAPTCHA or an outside service: a signed token that… |
+| 2026-12-31 23:43:00 | [xpaye/xpaye-php](https://www.nuget.org/packages/xpaye%2Fxpaye-php) | v1.0.0 |  | Bibliothèque officielle PHP pour l'API Xpaye (paiements Mobile Money, cartes, t… |
+| 2026-12-31 23:50:25 | [semitexa/essential](https://www.nuget.org/packages/semitexa%2Fessential) | 2026.12.31.2212 |  | Semitexa Essential - the light project skeleton for small sites: PHP, SQLite an… |
+| 2027-01-01 00:08:19 | [diepxuan/laravel-catalog](https://www.nuget.org/packages/diepxuan%2Flaravel-catalog) | 5.5.7 | Tran Ngoc Duc | Catalog package for DXPanel |
+| 2027-01-01 00:14:51 | [adachsoft/workflow-inline](https://www.nuget.org/packages/adachsoft%2Fworkflow-inline) | v0.1.0 | AdachSoft | In-memory workflows over tools already authorized for the current agent and pro… |
 
 ## Data source
 
