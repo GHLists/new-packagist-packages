@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2027-01-01T17:20:14Z,infrangible/m2-catalog-product-option-composite-hyva,1.0.0,Andreas Knollmann,Shows only the custom options that fit the selected variant or bundle products in stores with the Hyvä theme.
+2027-01-01T17:24:40Z,infrangible/m2-catalog-product-option-composite-product-hyva,1.0.0,Andreas Knollmann,Shows products as options on the page for the products of a bundle in the cart of stores with the Hyvä theme.
+2027-01-01T17:36:30Z,flow-php/clickhouse,0.50.0,,"ClickHouse client, catalog and migrations for PHP."
