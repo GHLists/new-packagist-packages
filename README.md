@@ -15,31 +15,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 15:21 UTC
+## Latest list — 2027-01-01 16:21 UTC
 
-New packages created between 2027-01-01 14:19 UTC and 2027-01-01 15:21 UTC.
+New packages created between 2027-01-01 15:21 UTC and 2027-01-01 16:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T15-21-34-074923Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-01T16-21-55-010118Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 14:21:13 | [easyswoole/cron-expression](https://www.nuget.org/packages/easyswoole%2Fcron-expression) | 1.0.1 | Chris Tankersley; EasySwoole… | EasySwoole CronExpression for PHP. Validate cron expressions and calculate prev… |
-| 2027-01-01 14:25:16 | [suyar/php-xid-stubs](https://www.nuget.org/packages/suyar%2Fphp-xid-stubs) | v0.4.2 |  | IDE and static analysis declarations for the native PHP XID extension |
-| 2027-01-01 14:26:00 | [zigopost/zigopost](https://www.nuget.org/packages/zigopost%2Fzigopost) | v1.0.0 |  | ZigoPost for PHP: picker sessions, quotes, bookings with quote tokens, labels a… |
-| 2027-01-01 14:32:46 | [datlechin/flarum-anonymous](https://www.nuget.org/packages/datlechin%2Fflarum-anonymous) | v1.0.0 | Ngo Quoc Dat | Let members post without showing their name. |
-| 2027-01-01 14:40:35 | [devravik/laravel-fastsearch](https://www.nuget.org/packages/devravik%2Flaravel-fastsearch) | v0.3.0-beta.2 |  | Native search acceleration package for Laravel Eloquent powered by Blood. |
-| 2027-01-01 14:42:15 | [jefyokta/octane-websocket](https://www.nuget.org/packages/jefyokta%2Foctane-websocket) | v0.0.1 |  | Laravel broadcasting and Pusher protocol channels on an Octane Swoole listener |
-| 2027-01-01 14:44:15 | [klxm/webapp](https://www.nuget.org/packages/klxm%2Fwebapp) | 1.0.0-beta.1 | Thomas Skerbis; KLXM Crossmed… | Web app and icons for REDAXO 6 per yrewrite domain: favicon (ICO, SVG with dark… |
-| 2027-01-01 14:45:32 | [konanyhin/modular-commands](https://www.nuget.org/packages/konanyhin%2Fmodular-commands) | v0.1.0 | Arsenii Konanykhin | Add a --module option to any third-party Artisan command, for Laravel apps buil… |
-| 2027-01-01 14:46:01 | [konanyhin/modular-boot](https://www.nuget.org/packages/konanyhin%2Fmodular-boot) | v0.1.0 | Arsenii Konanykhin | Load config files, schedules, closure commands and broadcast channels from inte… |
-| 2027-01-01 14:46:32 | [kbm/genealogy](https://www.nuget.org/packages/kbm%2Fgenealogy) | 1.0.0 | Karl Benedikt Molter | Genealogical Table - Manage family trees and show them on a website: people wit… |
-| 2027-01-01 14:46:32 | [kbm/gy-gedcom](https://www.nuget.org/packages/kbm%2Fgy-gedcom) | 1.0.0 | Karl Benedikt Molter | GEDCOM for Genealogical Table - Import, export and merge GEDCOM files for the f… |
-| 2027-01-01 14:46:39 | [konanyhin/modular-pest](https://www.nuget.org/packages/konanyhin%2Fmodular-pest) | v0.1.0 | Arsenii Konanykhin | Pest plugin for internachi/modular: run the tests of a single module, and enfor… |
-| 2027-01-01 15:05:32 | [peptidospty/registro-cadena-frio-lab](https://www.nuget.org/packages/peptidospty%2Fregistro-cadena-frio-lab) | v1.0.0 |  | Laboratory cold-chain temperature excursion calculator: minutes out of range, d… |
-| 2027-01-01 15:06:20 | [premento/jobby](https://www.nuget.org/packages/premento%2Fjobby) | 1.0.0 | Premento | Manage all your cron jobs without modifying crontab. Handles locking, logging,… |
-| 2027-01-01 15:07:43 | [adachsoft/project-validator-monorepo-extraction](https://www.nuget.org/packages/adachsoft%2Fproject-validator-monorepo-extraction) | v0.1.0 | AdachSoft | Project validators for extracting libraries from a Composer monorepo |
-| 2027-01-01 15:12:19 | [syntatis/codex-blocks-provider](https://www.nuget.org/packages/syntatis%2Fcodex-blocks-provider) | v0.1.0 | Thoriq Firdaus | WordPress® block type registration service provider |
-| 2027-01-01 15:19:29 | [proand/bitrix-include-kit](https://www.nuget.org/packages/proand%2Fbitrix-include-kit) | v0.1.0 | Prokofuev Andrew | Include actions for page blocks in Bitrix site templates: controller, DTO and P… |
+| 2027-01-01 15:24:07 | [veiled-official/veiled-php](https://www.nuget.org/packages/veiled-official%2Fveiled-php) | v0.1.0 | Veiled Team | Official PHP 8.2+ Bot API v10 & Gateway v10 SDK for Veiled with zero external r… |
+| 2027-01-01 15:25:04 | [infrangible/m2-catalog-product-price-calculation-hyva](https://www.nuget.org/packages/infrangible%2Fm2-catalog-product-price-calculation-hyva) | 1.0.0 | Andreas Knollmann | Shows personal prices, for example prices of single customers, on product pages… |
+| 2027-01-01 15:36:29 | [andreybolonin/pbre](https://www.nuget.org/packages/andreybolonin%2Fpbre) | v0.3.0 |  | Evaluate, explain and simulate declarative business rules in PHP. |
+| 2027-01-01 15:50:17 | [totyadev/filament-admin-tools](https://www.nuget.org/packages/totyadev%2Ffilament-admin-tools) | v1.0.0 | totyadev | Filament 4 & 5 plugin: mail log, background jobs, mail settings (SMTP / Microso… |
+| 2027-01-01 15:52:31 | [wemanage/magento-connector](https://www.nuget.org/packages/wemanage%2Fmagento-connector) | v1.0.1 |  | WEmanage Connector for Magento 2.4.x, Adobe Commerce, and Mage-OS — real-time o… |
+| 2027-01-01 16:02:33 | [adachsoft/public-api-scanner-tool](https://www.nuget.org/packages/adachsoft%2Fpublic-api-scanner-tool) | v0.1.0 | Arkadiusz Adach | An AI tool that shows an agent the public API of a Composer package, based on p… |
+| 2027-01-01 16:04:53 | [unwahas/tool-commands](https://www.nuget.org/packages/unwahas%2Ftool-commands) | v1.0.4 | Brian.69 | A modern PHP library with Laravel Artisan code quality and architecture scanner… |
+| 2027-01-01 16:07:49 | [limenet/laravel-adminer](https://www.nuget.org/packages/limenet%2Flaravel-adminer) | 1.0.0 | Linus Metzler; Winnie Lin | Adminer database management for Laravel, closed by default and kept up to date |
+| 2027-01-01 16:14:45 | [ui-awesome/html-component-bootstrap5](https://www.nuget.org/packages/ui-awesome%2Fhtml-component-bootstrap5) | 0.1.0 | Wilmer Arambula | Bootstrap 5 and Bootstrap 6 themes for components, form fields and widgets: the… |
+| 2027-01-01 16:14:45 | [ui-awesome/theme-bootstrap](https://www.nuget.org/packages/ui-awesome%2Ftheme-bootstrap) | 0.1.0 | Wilmer Arambula | Bootstrap 5 and Bootstrap 6 themes for components, form fields and widgets: the… |
 
 ## Data source
 

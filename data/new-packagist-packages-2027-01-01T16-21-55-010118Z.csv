@@ -1,0 +1,11 @@
+created_at,package,version,author,description
+2027-01-01T15:24:07Z,veiled-official/veiled-php,v0.1.0,Veiled Team,Official PHP 8.2+ Bot API v10 & Gateway v10 SDK for Veiled with zero external runtime dependencies and a DiscordPHP compatibility helper.
+2027-01-01T15:25:04Z,infrangible/m2-catalog-product-price-calculation-hyva,1.0.0,Andreas Knollmann,"Shows personal prices, for example prices of single customers, on product pages and in product lists in stores with the Hyvä theme."
+2027-01-01T15:36:29Z,andreybolonin/pbre,v0.3.0,,"Evaluate, explain and simulate declarative business rules in PHP."
+2027-01-01T15:50:17Z,totyadev/filament-admin-tools,v1.0.0,totyadev,"Filament 4 & 5 plugin: mail log, background jobs, mail settings (SMTP / Microsoft 365), general and company settings, Laravel log viewer, activity log and test mode. Every part can be switched on or off. Works on plain shared hosting."
+2027-01-01T15:52:31Z,wemanage/magento-connector,v1.0.1,,"WEmanage Connector for Magento 2.4.x, Adobe Commerce, and Mage-OS — real-time order & low-stock webhooks plus CLI integration setup."
+2027-01-01T16:02:33Z,adachsoft/public-api-scanner-tool,v0.1.0,Arkadiusz Adach,"An AI tool that shows an agent the public API of a Composer package, based on public-api-scanner."
+2027-01-01T16:04:53Z,unwahas/tool-commands,v1.0.4,Brian.69,A modern PHP library with Laravel Artisan code quality and architecture scanner commands.
+2027-01-01T16:07:49Z,limenet/laravel-adminer,1.0.0,Linus Metzler; Winnie Lin,"Adminer database management for Laravel, closed by default and kept up to date"
+2027-01-01T16:14:45Z,ui-awesome/html-component-bootstrap5,0.1.0,Wilmer Arambula,"Bootstrap 5 and Bootstrap 6 themes for components, form fields and widgets: the classes and data attributes of every part, in one immutable theme."
+2027-01-01T16:14:45Z,ui-awesome/theme-bootstrap,0.1.0,Wilmer Arambula,"Bootstrap 5 and Bootstrap 6 themes for components, form fields and widgets: the classes and data attributes of every part, in one immutable theme."
