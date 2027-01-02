@@ -1,0 +1,20 @@
+created_at,package,version,author,description
+2027-01-02T00:20:55Z,autum/chatbot-tool-email,v0.1.0,,"Official Transactional Email tool package for Autum Chatbot (Resend, Mailgun, and SMTP support with recipient domain allowlist and header-injection protection)."
+2027-01-02T00:21:47Z,nabd/laravel,v0.1.0,Mohamed Kinan,"User frustration signals for Nabd in Laravel apps, with no data content."
+2027-01-02T00:27:13Z,autum/chatbot-tool-slack,v0.1.0,,Official Slack team notifications and handoff tool package for Autum Chatbot (Bot Token Web API & Incoming Webhook with channel allowlist).
+2027-01-02T00:35:44Z,launchyay/flarum-launch-check,v1.0.0,LaunchYay,"php flarum launch:check names what is easy to forget before your forum opens: the welcome text that came with it, mail that goes nowhere, debug mode, logs that anybody can read."
+2027-01-02T00:37:42Z,autum/chatbot-tool-openrouter,v0.1.0,,Official OpenRouter unified LLM provider and tool package for Autum Chatbot (access 300+ models via one API key with NeuronAI OpenAILike).
+2027-01-02T00:39:35Z,kramkit/module-advanced-product-options,v1.1.0-alpha.1,,"Manage native Magento product options, revisions, conditional personalization, pricing and batch rollouts"
+2027-01-02T00:39:35Z,kramkit/module-ai-content-blog,v0.28.0-alpha.1,,Send approved AI Content campaign articles to KramKit Blog as unpublished drafts
+2027-01-02T00:39:35Z,kramkit/module-help-desk,v0.18.0-beta.1,,"Magento help desk with service calendars, support quality reports, customer ratings and migration tools"
+2027-01-02T00:39:35Z,kramkit/module-shipment-tracking,v0.5.0-alpha.1,,"Private package tracking, customer digests and automatic delivery escalations for Magento 2"
+2027-01-02T00:39:36Z,kramkit/module-ai-content-seo-suite,v0.28.0-alpha.1,,Connect KramKit AI Content with KramKit SEO Suite product and category audit findings and metadata policies
+2027-01-02T00:39:36Z,kramkit/module-gift-cards,v0.16.0-alpha.1,,"Magento digital gift cards with scheduled email, printable cards, USD checkout, REST and GraphQL"
+2027-01-02T00:39:36Z,kramkit/module-order-editor,v0.3.0-alpha.1,,"Preview, independently approve and reconcile order, product and delivery corrections in Magento Admin"
+2027-01-02T00:39:37Z,kramkit/module-ai-content,v0.28.0-alpha.1,,"Reviewed catalog copy, campaign automation, blog insights, creative assets, social publishing and performance reports for Magento Open Source"
+2027-01-02T00:39:37Z,kramkit/module-peppol,v1.0.0-beta.3,,"Build, validate and reconcile Belgian Peppol UBL invoices and credits with an encrypted Magento document queue"
+2027-01-02T00:39:37Z,kramkit/module-preorders,v1.0.1-rc.1,,"Magento preorders and backorders with incoming stock allocation, dispatch confirmation and delay management"
+2027-01-02T00:39:37Z,kramkit/module-subscriptions,v1.2.0-rc.1,,"Recurring orders for Magento with customer review, offline automation and authorized saved-card renewals"
+2027-01-02T00:48:24Z,autum/chatbot-tool-ollama,v0.1.0,,Official Ollama local/on-premise LLM & Embeddings provider tool package for Autum Chatbot (NeuronAI Ollama & OllamaEmbeddingsProvider integration for privacy/LGPD).
+2027-01-02T00:54:08Z,autum/chatbot-tool-web-search,v0.1.0,,"Official Real-Time Web Search tool package for Autum Chatbot (Tavily, Brave Search, and Serper with domain allowlist/blocklist and LLM-ready snippets)."
+2027-01-02T00:59:51Z,autum/chatbot-tool-notion,v0.1.0,,"Official Notion workspace tool package for Autum Chatbot (search pages/databases, read page content as Markdown, query databases, and create entries via Notion API)."

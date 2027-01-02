@@ -15,22 +15,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 00:19 UTC
+## Latest list — 2027-01-02 01:21 UTC
 
-New packages created between 2027-01-01 23:19 UTC and 2027-01-02 00:19 UTC.
+New packages created between 2027-01-02 00:19 UTC and 2027-01-02 01:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-02T00-19-25-562039Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-02T01-21-45-535377Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 23:20:39 | [galantis/mocksend](https://www.nuget.org/packages/galantis%2Fmocksend) | v0.1.0 | Galantis Engine | Wait in a PHPUnit, Pest, Laravel or Symfony test for the email or WhatsApp mess… |
-| 2027-01-01 23:21:57 | [autum/chatbot-tool-anthropic](https://www.nuget.org/packages/autum%2Fchatbot-tool-anthropic) | v0.1.0 |  | Official Anthropic Claude LLM provider and tool package for Autum Chatbot (Neur… |
-| 2027-01-01 23:28:52 | [autum/chatbot-tool-huggingface](https://www.nuget.org/packages/autum%2Fchatbot-tool-huggingface) | v0.1.0 |  | Official Hugging Face Inference Router LLM provider and tool package for Autum… |
-| 2027-01-01 23:39:45 | [autum/chatbot-tool-google-sheets](https://www.nuget.org/packages/autum%2Fchatbot-tool-google-sheets) | v0.1.0 |  | Official Google Sheets tool package for Autum Chatbot (read ranges, search rows… |
-| 2027-01-01 23:44:25 | [vikas5914/nativephp-ota](https://www.nuget.org/packages/vikas5914%2Fnativephp-ota) | v0.2.0 | Vikas Kapadiya | Self-hosted, signed over-the-air updates for NativePHP Mobile apps, from your o… |
-| 2027-01-01 23:50:28 | [autum/chatbot-tool-telegram](https://www.nuget.org/packages/autum%2Fchatbot-tool-telegram) | v0.1.1 |  | Official Telegram Bot channel and messaging tool package for Autum Chatbot (get… |
-| 2027-01-01 23:57:45 | [intellex/json](https://www.nuget.org/packages/intellex%2Fjson) | v1.0.0 | Ivan Sabo | Micro library to handle a few pain points around JSON encoding and parsing |
-| 2027-01-02 00:12:52 | [autum/chatbot-tool-instagram](https://www.nuget.org/packages/autum%2Fchatbot-tool-instagram) | v0.1.0 |  | Official Instagram Direct (Meta Graph Messaging API) omnichannel tool package f… |
+| 2027-01-02 00:20:55 | [autum/chatbot-tool-email](https://www.nuget.org/packages/autum%2Fchatbot-tool-email) | v0.1.0 |  | Official Transactional Email tool package for Autum Chatbot (Resend, Mailgun, a… |
+| 2027-01-02 00:21:47 | [nabd/laravel](https://www.nuget.org/packages/nabd%2Flaravel) | v0.1.0 | Mohamed Kinan | User frustration signals for Nabd in Laravel apps, with no data content. |
+| 2027-01-02 00:27:13 | [autum/chatbot-tool-slack](https://www.nuget.org/packages/autum%2Fchatbot-tool-slack) | v0.1.0 |  | Official Slack team notifications and handoff tool package for Autum Chatbot (B… |
+| 2027-01-02 00:35:44 | [launchyay/flarum-launch-check](https://www.nuget.org/packages/launchyay%2Fflarum-launch-check) | v1.0.0 | LaunchYay | php flarum launch:check names what is easy to forget before your forum opens: t… |
+| 2027-01-02 00:37:42 | [autum/chatbot-tool-openrouter](https://www.nuget.org/packages/autum%2Fchatbot-tool-openrouter) | v0.1.0 |  | Official OpenRouter unified LLM provider and tool package for Autum Chatbot (ac… |
+| 2027-01-02 00:39:35 | [kramkit/module-advanced-product-options](https://www.nuget.org/packages/kramkit%2Fmodule-advanced-product-options) | v1.1.0-alpha.1 |  | Manage native Magento product options, revisions, conditional personalization,… |
+| 2027-01-02 00:39:35 | [kramkit/module-ai-content-blog](https://www.nuget.org/packages/kramkit%2Fmodule-ai-content-blog) | v0.28.0-alpha.1 |  | Send approved AI Content campaign articles to KramKit Blog as unpublished drafts |
+| 2027-01-02 00:39:35 | [kramkit/module-help-desk](https://www.nuget.org/packages/kramkit%2Fmodule-help-desk) | v0.18.0-beta.1 |  | Magento help desk with service calendars, support quality reports, customer rat… |
+| 2027-01-02 00:39:35 | [kramkit/module-shipment-tracking](https://www.nuget.org/packages/kramkit%2Fmodule-shipment-tracking) | v0.5.0-alpha.1 |  | Private package tracking, customer digests and automatic delivery escalations f… |
+| 2027-01-02 00:39:36 | [kramkit/module-ai-content-seo-suite](https://www.nuget.org/packages/kramkit%2Fmodule-ai-content-seo-suite) | v0.28.0-alpha.1 |  | Connect KramKit AI Content with KramKit SEO Suite product and category audit fi… |
+| 2027-01-02 00:39:36 | [kramkit/module-gift-cards](https://www.nuget.org/packages/kramkit%2Fmodule-gift-cards) | v0.16.0-alpha.1 |  | Magento digital gift cards with scheduled email, printable cards, USD checkout,… |
+| 2027-01-02 00:39:36 | [kramkit/module-order-editor](https://www.nuget.org/packages/kramkit%2Fmodule-order-editor) | v0.3.0-alpha.1 |  | Preview, independently approve and reconcile order, product and delivery correc… |
+| 2027-01-02 00:39:37 | [kramkit/module-ai-content](https://www.nuget.org/packages/kramkit%2Fmodule-ai-content) | v0.28.0-alpha.1 |  | Reviewed catalog copy, campaign automation, blog insights, creative assets, soc… |
+| 2027-01-02 00:39:37 | [kramkit/module-peppol](https://www.nuget.org/packages/kramkit%2Fmodule-peppol) | v1.0.0-beta.3 |  | Build, validate and reconcile Belgian Peppol UBL invoices and credits with an e… |
+| 2027-01-02 00:39:37 | [kramkit/module-preorders](https://www.nuget.org/packages/kramkit%2Fmodule-preorders) | v1.0.1-rc.1 |  | Magento preorders and backorders with incoming stock allocation, dispatch confi… |
+| 2027-01-02 00:39:37 | [kramkit/module-subscriptions](https://www.nuget.org/packages/kramkit%2Fmodule-subscriptions) | v1.2.0-rc.1 |  | Recurring orders for Magento with customer review, offline automation and autho… |
+| 2027-01-02 00:48:24 | [autum/chatbot-tool-ollama](https://www.nuget.org/packages/autum%2Fchatbot-tool-ollama) | v0.1.0 |  | Official Ollama local/on-premise LLM & Embeddings provider tool package for Aut… |
+| 2027-01-02 00:54:08 | [autum/chatbot-tool-web-search](https://www.nuget.org/packages/autum%2Fchatbot-tool-web-search) | v0.1.0 |  | Official Real-Time Web Search tool package for Autum Chatbot (Tavily, Brave Sea… |
+| 2027-01-02 00:59:51 | [autum/chatbot-tool-notion](https://www.nuget.org/packages/autum%2Fchatbot-tool-notion) | v0.1.0 |  | Official Notion workspace tool package for Autum Chatbot (search pages/database… |
 
 ## Data source
 
