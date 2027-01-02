@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2027-01-02T03:52:42Z,blockberg/one,v0.1.0,Yang,One place to switch the Floes of Blockberg on and off.
+2027-01-02T03:52:43Z,blockberg/one-essential,v0.1.0,Yang,"Essential, the Collection of Floes that comes with Blockberg One."
+2027-01-02T03:52:45Z,blockberg/one-laravel,v0.1.0,Yang,"Blockberg One for Laravel: the Floes of Essential in the editor and on the page, switched on and off in a config file."
+2027-01-02T03:52:46Z,blockberg/one-symfony,v0.1.0,Yang,"Blockberg One for Symfony: the Floes of Essential in the form field and on the page, switched on and off in the configuration."
+2027-01-02T03:52:48Z,blockberg/one-yii3,v0.1.0,Yang,"Blockberg One for Yii3: the Floes of Essential in the input widget and on the page, switched on and off in the params."
+2027-01-02T03:58:18Z,autum/chatbot-tool-sql-database,v0.1.1,,"Official read-only SQL Database connector (MySQL, MariaDB, PostgreSQL DBaaS) for Autum Chatbot with SSL/TLS, table allowlist, column masking, named parameterized queries, and anti-SSRF protection."
+2027-01-02T04:04:16Z,autum/chatbot-tool-s3-storage,v0.1.1,,"Official S3-compatible Object Storage tool (AWS S3, Cloudflare R2, MinIO, DigitalOcean Spaces, Backblaze B2, GCS HMAC) for Autum Chatbot with native AWS SigV4 signing, presigned URLs, prefix isolation, and anti-SSRF protection."
+2027-01-02T04:05:04Z,hebertcisco/native-php-accelerometer,v0.1.0,,"Stream the device accelerometer into PHP with NativePHP Mobile, on iOS and Android."
+2027-01-02T04:11:46Z,autum/chatbot-tool-supabase,v0.1.1,,"Official Supabase tool package (PostgREST Database, RPC, and Storage Buckets over HTTPS) for Autum Chatbot with table/bucket allowlists, write gating, signed URLs, and anti-SSRF protection."
