@@ -15,21 +15,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 23:19 UTC
+## Latest list — 2027-01-02 00:19 UTC
 
-New packages created between 2027-01-01 22:20 UTC and 2027-01-01 23:19 UTC.
+New packages created between 2027-01-01 23:19 UTC and 2027-01-02 00:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-01T23-19-21-113105Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-02T00-19-25-562039Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-01 22:24:12 | [launchyay/yii2-launch-check](https://www.nuget.org/packages/launchyay%2Fyii2-launch-check) | 1.0.0 | LaunchYay | yii launch-check names what is easy to forget before a Yii 2 app goes live: deb… |
-| 2027-01-01 22:33:47 | [skip-the-rest/yii2-software-cost](https://www.nuget.org/packages/skip-the-rest%2Fyii2-software-cost) | 1.0.0 | Skip The Rest | What online software costs for your number of people, in a Yii 2 app: a compone… |
-| 2027-01-01 22:34:07 | [kiltau/child-limit](https://www.nuget.org/packages/kiltau%2Fchild-limit) | 1.0.0 | Dmitrij Kiltau | Limits how many child nodes a node type takes |
-| 2027-01-01 22:46:39 | [autum/chatbot-tool-http-request](https://www.nuget.org/packages/autum%2Fchatbot-tool-http-request) | v0.1.0 |  | Official universal REST/HTTP Request tool package for Autum Chatbot with built-… |
-| 2027-01-01 22:54:07 | [autum/chatbot-tool-mcp-client](https://www.nuget.org/packages/autum%2Fchatbot-tool-mcp-client) | v0.1.0 |  | Official Model Context Protocol (MCP) universal client tool package for Autum C… |
-| 2027-01-01 23:02:06 | [autum/chatbot-tool-brazil-lookup](https://www.nuget.org/packages/autum%2Fchatbot-tool-brazil-lookup) | v0.1.0 |  | Official Brazil Lookup (CEP via ViaCEP/BrasilAPI, CNPJ & Bank Codes via BrasilA… |
-| 2027-01-01 23:10:45 | [michaelbmuller/iapws-ice](https://www.nuget.org/packages/michaelbmuller%2Fiapws-ice) | v0.1.0 | Michael B Muller | Properties of ice for PHP: the IAPWS equation of state of ordinary ice, ice Ih… |
+| 2027-01-01 23:20:39 | [galantis/mocksend](https://www.nuget.org/packages/galantis%2Fmocksend) | v0.1.0 | Galantis Engine | Wait in a PHPUnit, Pest, Laravel or Symfony test for the email or WhatsApp mess… |
+| 2027-01-01 23:21:57 | [autum/chatbot-tool-anthropic](https://www.nuget.org/packages/autum%2Fchatbot-tool-anthropic) | v0.1.0 |  | Official Anthropic Claude LLM provider and tool package for Autum Chatbot (Neur… |
+| 2027-01-01 23:28:52 | [autum/chatbot-tool-huggingface](https://www.nuget.org/packages/autum%2Fchatbot-tool-huggingface) | v0.1.0 |  | Official Hugging Face Inference Router LLM provider and tool package for Autum… |
+| 2027-01-01 23:39:45 | [autum/chatbot-tool-google-sheets](https://www.nuget.org/packages/autum%2Fchatbot-tool-google-sheets) | v0.1.0 |  | Official Google Sheets tool package for Autum Chatbot (read ranges, search rows… |
+| 2027-01-01 23:44:25 | [vikas5914/nativephp-ota](https://www.nuget.org/packages/vikas5914%2Fnativephp-ota) | v0.2.0 | Vikas Kapadiya | Self-hosted, signed over-the-air updates for NativePHP Mobile apps, from your o… |
+| 2027-01-01 23:50:28 | [autum/chatbot-tool-telegram](https://www.nuget.org/packages/autum%2Fchatbot-tool-telegram) | v0.1.1 |  | Official Telegram Bot channel and messaging tool package for Autum Chatbot (get… |
+| 2027-01-01 23:57:45 | [intellex/json](https://www.nuget.org/packages/intellex%2Fjson) | v1.0.0 | Ivan Sabo | Micro library to handle a few pain points around JSON encoding and parsing |
+| 2027-01-02 00:12:52 | [autum/chatbot-tool-instagram](https://www.nuget.org/packages/autum%2Fchatbot-tool-instagram) | v0.1.0 |  | Official Instagram Direct (Meta Graph Messaging API) omnichannel tool package f… |
 
 ## Data source
 

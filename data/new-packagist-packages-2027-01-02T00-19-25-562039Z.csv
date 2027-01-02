@@ -1,0 +1,9 @@
+created_at,package,version,author,description
+2027-01-01T23:20:39Z,galantis/mocksend,v0.1.0,Galantis Engine,"Wait in a PHPUnit, Pest, Laravel or Symfony test for the email or WhatsApp message your app sends, and read its login code and links."
+2027-01-01T23:21:57Z,autum/chatbot-tool-anthropic,v0.1.0,,"Official Anthropic Claude LLM provider and tool package for Autum Chatbot (NeuronAI Anthropic integration, real API key validation via /v1/models)."
+2027-01-01T23:28:52Z,autum/chatbot-tool-huggingface,v0.1.0,,"Official Hugging Face Inference Router LLM provider and tool package for Autum Chatbot (NeuronAI HuggingFace integration across 11 inference backends, curated open-weight & custom/private models)."
+2027-01-01T23:39:45Z,autum/chatbot-tool-google-sheets,v0.1.0,,"Official Google Sheets tool package for Autum Chatbot (read ranges, search rows, append and update spreadsheet rows via OAuth2 and Sheets API v4)."
+2027-01-01T23:44:25Z,vikas5914/nativephp-ota,v0.2.0,Vikas Kapadiya,"Self-hosted, signed over-the-air updates for NativePHP Mobile apps, from your own S3 or Cloudflare R2 bucket"
+2027-01-01T23:50:28Z,autum/chatbot-tool-telegram,v0.1.1,,"Official Telegram Bot channel and messaging tool package for Autum Chatbot (getMe verification, webhook management, and message delivery via Telegram Bot API)."
+2027-01-01T23:57:45Z,intellex/json,v1.0.0,Ivan Sabo,Micro library to handle a few pain points around JSON encoding and parsing
+2027-01-02T00:12:52Z,autum/chatbot-tool-instagram,v0.1.0,,"Official Instagram Direct (Meta Graph Messaging API) omnichannel tool package for Autum Chatbot (ChannelPluginInterface, webhook HMAC verification, DM reading & sending)."
