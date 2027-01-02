@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2027-01-02T09:30:09Z,brunoscode/laravel-seo-geo,v0.1.0,Bruno Magnani,"SEO and GEO for Laravel: SEO fields, head tags, sitemap, redirects, structured data, robots.txt and llms.txt, read from your Eloquent models."
+2027-01-02T09:43:57Z,ohmyfin/ohmyfin-php,1.1.0,Ohmyfin,"Sanctions screening and payment checks from PHP: the official Ohmyfin SDK. Screen a name against sanctions and PEP lists, check a payment before you send it."
