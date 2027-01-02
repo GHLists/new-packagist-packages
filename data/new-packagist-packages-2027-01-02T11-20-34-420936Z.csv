@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2027-01-02T10:35:20Z,simplarix/laravel-cli-ai,1.0.0,Simplarix,"Use Claude Code, OpenAI Codex and Google Antigravity from Laravel with your own CLI accounts, with optional Laravel AI SDK support."
+2027-01-02T10:51:20Z,layer7-monster/laravel,1.0.1,layer7.monster,"See which bots load your Laravel application, and refuse, slow or ask to leave the AI crawlers you choose (GPTBot, ClaudeBot, CCBot…). No account, no database."

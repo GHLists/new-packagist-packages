@@ -15,16 +15,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 10:19 UTC
+## Latest list — 2027-01-02 11:20 UTC
 
-New packages created between 2027-01-02 09:20 UTC and 2027-01-02 10:19 UTC.
+New packages created between 2027-01-02 10:19 UTC and 2027-01-02 11:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-02T10-19-24-185944Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-02T11-20-34-420936Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-02 09:30:09 | [brunoscode/laravel-seo-geo](https://www.nuget.org/packages/brunoscode%2Flaravel-seo-geo) | v0.1.0 | Bruno Magnani | SEO and GEO for Laravel: SEO fields, head tags, sitemap, redirects, structured… |
-| 2027-01-02 09:43:57 | [ohmyfin/ohmyfin-php](https://www.nuget.org/packages/ohmyfin%2Fohmyfin-php) | 1.1.0 | Ohmyfin | Sanctions screening and payment checks from PHP: the official Ohmyfin SDK. Scre… |
+| 2027-01-02 10:35:20 | [simplarix/laravel-cli-ai](https://www.nuget.org/packages/simplarix%2Flaravel-cli-ai) | 1.0.0 | Simplarix | Use Claude Code, OpenAI Codex and Google Antigravity from Laravel with your own… |
+| 2027-01-02 10:51:20 | [layer7-monster/laravel](https://www.nuget.org/packages/layer7-monster%2Flaravel) | 1.0.1 | layer7.monster | See which bots load your Laravel application, and refuse, slow or ask to leave… |
 
 ## Data source
 
