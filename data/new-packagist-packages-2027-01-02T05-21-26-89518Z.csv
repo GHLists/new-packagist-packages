@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2027-01-02T04:27:59Z,launchyay/before_launch,1.0.0,LaunchYay,"Names what is easy to forget before your Elgg site opens: mail that goes nowhere, cron that never ran, caches that are off, a data folder that anybody can read."
+2027-01-02T04:41:13Z,blockberg/drupal,v0.1.0,Yang,Blockberg for Drupal: write content with the WordPress block editor.
+2027-01-02T04:45:28Z,sumlator/sumlator,v1.0.0,Sumlator,"Zero-dependency PHP 8.1+ SDK (PSR-4) for Sumlator — Multi-Source Website Rankings (19.5M+ domains / 9 sources), Raw Web Stack Search (8.9M+ sites), Bulk Enrich (2,000 domains / CSV), Reverse Stack, Radar, Open Datasets & Live Security Audits."
+2027-01-02T04:48:01Z,automatio/ti-ext-menuimport,v1.0.0,Automatio,"Import your menu from your current website into TastyIgniter. Give the address of your menu page, check the list of dishes and prices, and add them to your Menu Items."
+2027-01-02T04:50:41Z,maatify/php-currency,v1.0.0-rc.1,Maatify,ISO 4217 currency management with direct PDO repositories

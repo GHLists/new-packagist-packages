@@ -15,23 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 04:21 UTC
+## Latest list — 2027-01-02 05:21 UTC
 
-New packages created between 2027-01-02 03:20 UTC and 2027-01-02 04:21 UTC.
+New packages created between 2027-01-02 04:21 UTC and 2027-01-02 05:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-02T04-21-42-668446Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-02T05-21-26-89518Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-02 03:52:42 | [blockberg/one](https://www.nuget.org/packages/blockberg%2Fone) | v0.1.0 | Yang | One place to switch the Floes of Blockberg on and off. |
-| 2027-01-02 03:52:43 | [blockberg/one-essential](https://www.nuget.org/packages/blockberg%2Fone-essential) | v0.1.0 | Yang | Essential, the Collection of Floes that comes with Blockberg One. |
-| 2027-01-02 03:52:45 | [blockberg/one-laravel](https://www.nuget.org/packages/blockberg%2Fone-laravel) | v0.1.0 | Yang | Blockberg One for Laravel: the Floes of Essential in the editor and on the page… |
-| 2027-01-02 03:52:46 | [blockberg/one-symfony](https://www.nuget.org/packages/blockberg%2Fone-symfony) | v0.1.0 | Yang | Blockberg One for Symfony: the Floes of Essential in the form field and on the… |
-| 2027-01-02 03:52:48 | [blockberg/one-yii3](https://www.nuget.org/packages/blockberg%2Fone-yii3) | v0.1.0 | Yang | Blockberg One for Yii3: the Floes of Essential in the input widget and on the p… |
-| 2027-01-02 03:58:18 | [autum/chatbot-tool-sql-database](https://www.nuget.org/packages/autum%2Fchatbot-tool-sql-database) | v0.1.1 |  | Official read-only SQL Database connector (MySQL, MariaDB, PostgreSQL DBaaS) fo… |
-| 2027-01-02 04:04:16 | [autum/chatbot-tool-s3-storage](https://www.nuget.org/packages/autum%2Fchatbot-tool-s3-storage) | v0.1.1 |  | Official S3-compatible Object Storage tool (AWS S3, Cloudflare R2, MinIO, Digit… |
-| 2027-01-02 04:05:04 | [hebertcisco/native-php-accelerometer](https://www.nuget.org/packages/hebertcisco%2Fnative-php-accelerometer) | v0.1.0 |  | Stream the device accelerometer into PHP with NativePHP Mobile, on iOS and Andr… |
-| 2027-01-02 04:11:46 | [autum/chatbot-tool-supabase](https://www.nuget.org/packages/autum%2Fchatbot-tool-supabase) | v0.1.1 |  | Official Supabase tool package (PostgREST Database, RPC, and Storage Buckets ov… |
+| 2027-01-02 04:27:59 | [launchyay/before_launch](https://www.nuget.org/packages/launchyay%2Fbefore_launch) | 1.0.0 | LaunchYay | Names what is easy to forget before your Elgg site opens: mail that goes nowher… |
+| 2027-01-02 04:41:13 | [blockberg/drupal](https://www.nuget.org/packages/blockberg%2Fdrupal) | v0.1.0 | Yang | Blockberg for Drupal: write content with the WordPress block editor. |
+| 2027-01-02 04:45:28 | [sumlator/sumlator](https://www.nuget.org/packages/sumlator%2Fsumlator) | v1.0.0 | Sumlator | Zero-dependency PHP 8.1+ SDK (PSR-4) for Sumlator — Multi-Source Website Rankin… |
+| 2027-01-02 04:48:01 | [automatio/ti-ext-menuimport](https://www.nuget.org/packages/automatio%2Fti-ext-menuimport) | v1.0.0 | Automatio | Import your menu from your current website into TastyIgniter. Give the address… |
+| 2027-01-02 04:50:41 | [maatify/php-currency](https://www.nuget.org/packages/maatify%2Fphp-currency) | v1.0.0-rc.1 | Maatify | ISO 4217 currency management with direct PDO repositories |
 
 ## Data source
 
