@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2027-01-02T01:21:49Z,autum/chatbot-tool-elevenlabs,v0.1.0,,Official ElevenLabs Text-to-Speech (TTS) and Speech-to-Text (Scribe STT) tool package for Autum Chatbot implementing TextToSpeechPluginInterface and AudioTranscriptionPluginInterface.
+2027-01-02T01:28:05Z,autum/chatbot-tool-groq,v0.1.0,,Official Groq ultra-fast LPU LLM and Whisper Speech-to-Text (STT) tool package for Autum Chatbot implementing LlmProviderPluginInterface and AudioTranscriptionPluginInterface.
+2027-01-02T01:37:16Z,autum/chatbot-tool-calcom,v0.1.0,,"Official Cal.com scheduling tool package for Autum Chatbot (Cal.com API v2: list event types, check available slots, create and cancel bookings with zero OAuth friction)."
+2027-01-02T01:44:08Z,autum/chatbot-tool-socialmonitor,v0.1.0,,"Official Autum Social Monitor tool package for Autum Chatbot (social accounts & reports, monitored profiles & growth trends, comments moderation, editorial posts, and AI ROI insights)."
+2027-01-02T02:00:57Z,soroi/laravel-apis,v0.1.0,,"API docs inside your Laravel or Nova app, read from its own code."
+2027-01-02T02:13:42Z,flawlessnode/dompdf-utf8,v3.1.6.1,The Dompdf Community; Flawless Node,HTML to PDF converter for PHP with UTF-8 compatibility
