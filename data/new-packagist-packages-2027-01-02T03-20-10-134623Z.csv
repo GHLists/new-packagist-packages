@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2027-01-02T02:25:40Z,al-falaq/geomagnetic-kernel,v1.0.0,Al-Falaq maintainers,Pure-PHP WGS84 geodesy and Schmidt semi-normalized spherical-harmonic primitives with a development-only provider conformance suite.
+2027-01-02T02:29:11Z,al-falaq/magnetic-wmm2025,v1.0.0,Al-Falaq maintainers,"Reference WMM2025 geomagnetic model provider for al-falaq: pinned coefficients compiled to PHP constants, evaluated through the shared geomagnetic kernel."
+2027-01-02T02:48:46Z,vinny/spv,v0.1.0,Vinny,CLI pre-validator for phpBB styles.
+2027-01-02T02:51:21Z,survos/espocrm-bundle,2.47.68,,"EspoCRM for Symfony: a REST client on Symfony HttpClient, with email drafts, follow-up tasks, campaign links with opt-out, and console commands."
