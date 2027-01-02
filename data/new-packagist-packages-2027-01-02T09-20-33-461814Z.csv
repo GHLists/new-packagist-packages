@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2027-01-02T08:36:03Z,mailsarecheap/mailsarecheap,v1.0.0,,"The mailsarecheap API: transactional email, newsletters, domains and webhooks."
+2027-01-02T08:36:05Z,ultronstudio/open-code-provenance-sdk,v0.9.0,,Read-only OCP public API client
+2027-01-02T08:41:15Z,phroneticlabs/payments,v0.1.0,,"Take payments with Khalti, eSewa, Fonepay and NepalPay through one API."
+2027-01-02T08:50:47Z,aipay/mpesa-hash-decode,v0.1.0,,Finds the phone number behind the SHA-256 that M-Pesa sends in its payment messages.
