@@ -15,19 +15,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 05:21 UTC
+## Latest list — 2027-01-02 06:20 UTC
 
-New packages created between 2027-01-02 04:21 UTC and 2027-01-02 05:21 UTC.
+New packages created between 2027-01-02 05:21 UTC and 2027-01-02 06:20 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-02T05-21-26-89518Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-02T06-20-18-143284Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-02 04:27:59 | [launchyay/before_launch](https://www.nuget.org/packages/launchyay%2Fbefore_launch) | 1.0.0 | LaunchYay | Names what is easy to forget before your Elgg site opens: mail that goes nowher… |
-| 2027-01-02 04:41:13 | [blockberg/drupal](https://www.nuget.org/packages/blockberg%2Fdrupal) | v0.1.0 | Yang | Blockberg for Drupal: write content with the WordPress block editor. |
-| 2027-01-02 04:45:28 | [sumlator/sumlator](https://www.nuget.org/packages/sumlator%2Fsumlator) | v1.0.0 | Sumlator | Zero-dependency PHP 8.1+ SDK (PSR-4) for Sumlator — Multi-Source Website Rankin… |
-| 2027-01-02 04:48:01 | [automatio/ti-ext-menuimport](https://www.nuget.org/packages/automatio%2Fti-ext-menuimport) | v1.0.0 | Automatio | Import your menu from your current website into TastyIgniter. Give the address… |
-| 2027-01-02 04:50:41 | [maatify/php-currency](https://www.nuget.org/packages/maatify%2Fphp-currency) | v1.0.0-rc.1 | Maatify | ISO 4217 currency management with direct PDO repositories |
+| 2027-01-02 05:23:32 | [vedika-io/vedika-sdk](https://www.nuget.org/packages/vedika-io%2Fvedika-sdk) | v0.1.0 |  | The PHP client for the Vedika astrology API. |
+| 2027-01-02 05:33:41 | [cloakwp/media-references](https://www.nuget.org/packages/cloakwp%2Fmedia-references) | v0.1.0 |  | Find image attachments in WordPress posts, blocks and ACF fields. |
+| 2027-01-02 05:41:59 | [cloakwp/yoast](https://www.nuget.org/packages/cloakwp%2Fyoast) | v0.1.0 |  | Rewrite Yoast schema URLs and add FAQ and service data to WordPress page graphs. |
+| 2027-01-02 05:49:14 | [arca-facturacion/arca-facturacion](https://www.nuget.org/packages/arca-facturacion%2Farca-facturacion) | v0.4.1 | Javier Ghio | Integracion guiada y segura de facturacion electronica ARCA para PHP. |
+| 2027-01-02 06:01:51 | [itrukhin/bxkint](https://www.nuget.org/packages/itrukhin%2Fbxkint) | v1.0.0 | Ivan Trukhin | Permanent Kint debug info for admin user in 1C-Bitrix |
+| 2027-01-02 06:13:47 | [as-labs/as-freelancer-theme](https://www.nuget.org/packages/as-labs%2Fas-freelancer-theme) | 1.0.0 | Ayush Singh | AS Freelancer Theme - Modern animated freelancer portfolio theme for TYPO3 v14:… |
 
 ## Data source
 

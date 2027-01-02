@@ -1,0 +1,7 @@
+created_at,package,version,author,description
+2027-01-02T05:23:32Z,vedika-io/vedika-sdk,v0.1.0,,The PHP client for the Vedika astrology API.
+2027-01-02T05:33:41Z,cloakwp/media-references,v0.1.0,,"Find image attachments in WordPress posts, blocks and ACF fields."
+2027-01-02T05:41:59Z,cloakwp/yoast,v0.1.0,,Rewrite Yoast schema URLs and add FAQ and service data to WordPress page graphs.
+2027-01-02T05:49:14Z,arca-facturacion/arca-facturacion,v0.4.1,Javier Ghio,Integracion guiada y segura de facturacion electronica ARCA para PHP.
+2027-01-02T06:01:51Z,itrukhin/bxkint,v1.0.0,Ivan Trukhin,Permanent Kint debug info for admin user in 1C-Bitrix
+2027-01-02T06:13:47Z,as-labs/as-freelancer-theme,1.0.0,Ayush Singh,"AS Freelancer Theme - Modern animated freelancer portfolio theme for TYPO3 v14: Camino-style site set, classic TCA content elements, tx_asft_project portfolio records, EXT:news blog integration, EN/DE/FR localization, self-hosted fonts and GSAP motion, dark mode, GDPR EXT:form contact form, Schema.…"
