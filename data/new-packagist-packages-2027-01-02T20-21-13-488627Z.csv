@@ -1,0 +1,92 @@
+created_at,package,version,author,description
+2027-01-02T19:28:30Z,phlood/phlood,v0.1.0,,"Write PHP extensions in Blood, without writing C"
+2027-01-02T19:38:59Z,ohbounce/ohbounce,v0.1.0,,Official OhBounce SDK for PHP and Laravel. Check one email or a whole list.
+2027-01-02T19:39:28Z,dskripchenko/laravel-admin-backdrop,v0.1.0,Denis Skripchenko,"Page and panel backgrounds for dskripchenko/laravel-admin: gradients, seeded geometric patterns, and SVG or animated SVG from your own files, with a policy for readability and motion."
+2027-01-02T19:45:53Z,renesans/network-policy,v0.1.0,Alex Ivlev,Renesans shared SSRF IP address policy for public unicast validation
+2027-01-02T19:47:04Z,renesans/application,v0.1.0,Alex Ivlev,"Renesans application kernel, service providers and HTTP kernel"
+2027-01-02T19:47:04Z,renesans/application-bindings,v0.1.0,Alex Ivlev,Service providers and console commands integrating Renesans domain packages with Application
+2027-01-02T19:47:04Z,renesans/auth,v0.1.0,Alex Ivlev,"Renesans authentication guards, middleware, remember-me, tokens and password flows"
+2027-01-02T19:47:04Z,renesans/auth-audit,v0.1.0,Alex Ivlev,"Renesans authentication audit log interfaces, events, trail and PSR-3 logger adapter"
+2027-01-02T19:47:05Z,renesans/auth-contracts,v0.1.0,Alex Ivlev,Renesans low-level authentication contracts and exceptions shared by auth and auth-rbac packages
+2027-01-02T19:47:05Z,renesans/auth-passkeys,v0.1.0,Alex Ivlev,Renesans WebAuthn/passkey authentication service integrating renesans/auth with renesans/webauthn
+2027-01-02T19:47:05Z,renesans/auth-rbac,v0.1.0,Alex Ivlev,"Renesans RBAC authorization: Gate, roles, permissions, hierarchy, SQL registry and schema"
+2027-01-02T19:47:05Z,renesans/auth-storage,v0.1.0,Alex Ivlev,"Renesans database persistence core for auth storage: SQL schema, table names, dialect helpers and base store"
+2027-01-02T19:47:05Z,renesans/auth-storage-auth,v0.1.0,Alex Ivlev,"Renesans database persistence adapters for auth tokens (API tokens, remember-me, password reset and email verification)"
+2027-01-02T19:47:05Z,renesans/auth-storage-oauth2-client,v0.1.0,Alex Ivlev,Renesans database persistence adapters for OAuth2 client authorization state and tokens
+2027-01-02T19:47:05Z,renesans/auth-storage-oauth2-server,v0.1.0,Alex Ivlev,"Renesans database persistence adapters for OAuth2 server clients, authorization codes, access and refresh tokens"
+2027-01-02T19:47:05Z,renesans/auth-storage-oidc,v0.1.0,Alex Ivlev,"Renesans database persistence adapters for OIDC authorization state, discovery cache and JWKS cache"
+2027-01-02T19:47:05Z,renesans/auth-storage-rate-limit,v0.1.0,Alex Ivlev,"Renesans database rate-limit store for fixed window, sliding window and token bucket algorithms"
+2027-01-02T19:47:05Z,renesans/auth-storage-two-factor,v0.1.0,Alex Ivlev,"Renesans database persistence adapters for two-factor secrets, recovery codes and time-step reservations"
+2027-01-02T19:47:05Z,renesans/auth-storage-webauthn,v0.1.0,Alex Ivlev,Renesans database persistence adapters for WebAuthn challenges and credentials
+2027-01-02T19:47:05Z,renesans/cache,v0.1.0,Alex Ivlev,"Renesans PSR-6 and PSR-16 cache with memory, file and Redis stores"
+2027-01-02T19:47:05Z,renesans/config,v0.1.0,Alex Ivlev,Renesans configuration repository and environment loader
+2027-01-02T19:47:05Z,renesans/console,v0.1.0,Alex Ivlev,"Renesans console input/output, commands and console kernel"
+2027-01-02T19:47:05Z,renesans/cookie,v0.1.0,Alex Ivlev,"Renesans cookie value objects, jar, Set-Cookie middleware and signing"
+2027-01-02T19:47:05Z,renesans/coroutine,v0.1.0,Alex Ivlev,Renesans coroutine runtime on top of PHP Fibers and the Renesans event loop
+2027-01-02T19:47:06Z,renesans/csrf,v0.1.0,Alex Ivlev,Renesans CSRF protection middleware built on session tokens
+2027-01-02T19:47:06Z,renesans/database,v0.1.0,Alex Ivlev,Renesans coroutine-aware database abstraction with connection pooling
+2027-01-02T19:47:06Z,renesans/database-mysql,v0.1.0,Alex Ivlev,Renesans coroutine-aware MySQL wire protocol driver
+2027-01-02T19:47:06Z,renesans/database-postgres,v0.1.0,Alex Ivlev,Renesans coroutine-aware PostgreSQL wire protocol v3 driver
+2027-01-02T19:47:06Z,renesans/database-sqlite,v0.1.0,Alex Ivlev,Renesans coroutine-aware SQLite database driver
+2027-01-02T19:47:06Z,renesans/dev-server,v0.1.0,Alex Ivlev,Renesans development server supervisor with inotify file watching and automatic restart
+2027-01-02T19:47:06Z,renesans/di,v0.1.0,Alex Ivlev,Renesans coroutine-aware dependency injection container
+2027-01-02T19:47:06Z,renesans/dns,v0.1.0,Alex Ivlev,Renesans DNS wire protocol codec and coroutine client
+2027-01-02T19:47:06Z,renesans/encryption,v0.1.0,Alex Ivlev,"Renesans encryption, key rotation and secrets management"
+2027-01-02T19:47:06Z,renesans/event-loop,v0.1.0,Alex Ivlev,Renesans event loop built on the PHP 8.6 Polling API
+2027-01-02T19:47:06Z,renesans/events,v0.1.0,Alex Ivlev,"Renesans event dispatcher with listeners, subscribers and async listeners"
+2027-01-02T19:47:06Z,renesans/features,v0.1.0,Alex Ivlev,"Renesans feature flags with pluggable stores, context and gradual rollout"
+2027-01-02T19:47:06Z,renesans/filesystem,v0.1.0,Alex Ivlev,"Renesans filesystem abstractions, local and S3 drivers, signed URLs and uploads"
+2027-01-02T19:47:06Z,renesans/http,v0.1.0,Alex Ivlev,"Renesans HTTP compatibility package: renesans/http-core (middleware, router, static files) and renesans/http-server (HTTP/1.1 and HTTP/2 server)"
+2027-01-02T19:47:07Z,renesans/http-client,v0.1.0,Alex Ivlev,Renesans coroutine-aware PSR-18 HTTP/1.1 client
+2027-01-02T19:47:07Z,renesans/http-core,v0.1.0,Alex Ivlev,"Renesans HTTP application layer: PSR-15 middleware, router, CORS, compression, static files, Server-Sent Events, versioning and serialization"
+2027-01-02T19:47:07Z,renesans/http-message,v0.1.0,Alex Ivlev,Renesans PSR-7 and PSR-17 HTTP message implementation
+2027-01-02T19:47:07Z,renesans/http-server,v0.1.0,Alex Ivlev,Renesans coroutine HTTP/1.1 and HTTP/2 server transport built on renesans/http-core
+2027-01-02T19:47:07Z,renesans/http2,v0.1.0,Alex Ivlev,Renesans HTTP/2 wire codec: frames and HPACK
+2027-01-02T19:47:07Z,renesans/jwt,v0.1.0,Alex Ivlev,"Renesans JWT/JWS encode, decode, key sets and claims validation"
+2027-01-02T19:47:07Z,renesans/logger,v0.1.0,Alex Ivlev,"Renesans PSR-3 logger with formatters, stream handlers and service provider"
+2027-01-02T19:47:07Z,renesans/mailer,v0.1.0,Alex Ivlev,"Renesans mailer with MIME messages, async SMTP transport and DKIM signing"
+2027-01-02T19:47:07Z,renesans/manticore,v0.1.0,Alex Ivlev,Renesans Manticore Search HTTP API client
+2027-01-02T19:47:07Z,renesans/migrations,v0.1.0,Alex Ivlev,"Database migrations, ORM schema diff and console commands for the Renesans framework"
+2027-01-02T19:47:07Z,renesans/mongodb,v0.1.0,Alex Ivlev,Renesans asynchronous pure PHP MongoDB driver
+2027-01-02T19:47:07Z,renesans/mongodb-odm,v0.1.0,Alex Ivlev,Renesans MongoDB ODM built on top of renesans/mongodb
+2027-01-02T19:47:08Z,renesans/oauth2-client,v0.1.0,Alex Ivlev,"Renesans PSR-18 OAuth2 client with authorization code PKCE, refresh rotation and token storage"
+2027-01-02T19:47:08Z,renesans/oauth2-server,v0.1.0,Alex Ivlev,"Renesans OAuth2 authorization server with PKCE, refresh rotation, introspection and revocation"
+2027-01-02T19:47:08Z,renesans/observability,v0.1.0,Alex Ivlev,"Renesans observability: Prometheus metrics, OpenTelemetry tracing, access logs and health endpoints"
+2027-01-02T19:47:08Z,renesans/oidc,v0.1.0,Alex Ivlev,Renesans OpenID Connect relying party and provider on top of OAuth2 and JWT
+2027-01-02T19:47:08Z,renesans/openapi,v0.1.0,Alex Ivlev,Renesans OpenAPI 3.1 schema generation from routes and typed request/response DTOs
+2027-01-02T19:47:08Z,renesans/orm,v0.1.0,Alex Ivlev,Renesans DataMapper ORM built on top of renesans/database
+2027-01-02T19:47:08Z,renesans/password,v0.1.0,Alex Ivlev,Renesans password hashing and policy API with Argon2id support
+2027-01-02T19:47:08Z,renesans/qdrant,v0.1.0,Alex Ivlev,Renesans Qdrant vector database client
+2027-01-02T19:47:08Z,renesans/queue,v0.1.0,Alex Ivlev,"Renesans queues with Redis and database drivers, workers, retries and dead-letter"
+2027-01-02T19:47:08Z,renesans/quic,v0.1.0,Alex Ivlev,"Renesans QUIC stack metapackage: QUIC v1 codec/crypto, TLS 1.3, X.509, transport, HTTP/3 and WebTransport"
+2027-01-02T19:47:08Z,renesans/quic-codec,v0.1.0,Alex Ivlev,"Renesans QUIC v1 wire codec: VarInt, ConnectionId, PacketNumber, packets, frames and transport parameters"
+2027-01-02T19:47:08Z,renesans/quic-crypto,v0.1.0,Alex Ivlev,"Renesans QUIC packet protection and cryptography: HKDF, initial secrets, packet keys/cipher, retry integrity, stateless reset"
+2027-01-02T19:47:08Z,renesans/quic-http3,v0.1.0,Alex Ivlev,"Renesans HTTP/3 and QPACK over QUIC, plus WebTransport over HTTP/3 (draft-17) sessions, streams and capsules"
+2027-01-02T19:47:08Z,renesans/quic-tls,v0.1.0,Alex Ivlev,"Renesans TLS 1.3 handshake state machine for QUIC: key schedule, X25519, extensions, PSK/session tickets, 0-RTT and mTLS"
+2027-01-02T19:47:09Z,renesans/quic-tls-codec,v0.1.0,Alex Ivlev,Renesans TLS 1.3 handshake/message/extension codecs and certificate message structures
+2027-01-02T19:47:09Z,renesans/quic-transport,v0.1.0,Alex Ivlev,"Renesans QUIC v1 connection, server and client transport: state machine, congestion control, pacing, loss recovery and metrics"
+2027-01-02T19:47:09Z,renesans/quic-webtransport,v0.1.0,Alex Ivlev,"Renesans WebTransport over HTTP/2 (draft-ietf-webtrans-http2-16): adapter, HTTP/2 connection, server and stream transports"
+2027-01-02T19:47:09Z,renesans/quic-x509,v0.1.0,Alex Ivlev,"Renesans X.509 certificate validation, CRL/OCSP revocation, name constraints, policies and AIA/CDP fetching"
+2027-01-02T19:47:09Z,renesans/rate-limit,v0.1.0,Alex Ivlev,"Renesans rate limiting algorithms, Redis/in-memory stores and PSR-15 middleware"
+2027-01-02T19:47:09Z,renesans/redis,v0.1.0,Alex Ivlev,Renesans coroutine-aware RESP3 Redis client with connection pooling
+2027-01-02T19:47:09Z,renesans/reflection,v0.1.0,Alex Ivlev,Renesans reflection metadata cache with optional persistent storage
+2027-01-02T19:47:09Z,renesans/runtime,v0.1.0,Alex Ivlev,"Renesans production runtime process manager with multi-worker, graceful reload and TLS certificate reload"
+2027-01-02T19:47:09Z,renesans/scheduler,v0.1.0,Alex Ivlev,"Renesans cron scheduler with jobs, due checks and event-loop integration"
+2027-01-02T19:47:09Z,renesans/security,v0.1.0,Alex Ivlev,"Renesans security headers, trusted proxy handling, CSP and parser fuzz/conformance helpers"
+2027-01-02T19:47:09Z,renesans/serializer,v0.1.0,Alex Ivlev,Renesans typed DTO serialization and PSR-7 request mapping for JSON and XML
+2027-01-02T19:47:09Z,renesans/server,v0.1.0,Alex Ivlev,Renesans coroutine-based TCP server transport
+2027-01-02T19:47:09Z,renesans/session,v0.1.0,Alex Ivlev,"Renesans session manager with cookie middleware, flash, CSRF and pluggable stores"
+2027-01-02T19:47:09Z,renesans/skeleton,v0.1.1,Alex Ivlev,Application skeleton for the Renesans framework
+2027-01-02T19:47:09Z,renesans/state-machine,v0.1.0,Alex Ivlev,Renesans graph-based event-driven state machine with coroutine actions
+2027-01-02T19:47:10Z,renesans/testing,v0.1.0,Alex Ivlev,"Renesans application testing helpers and fakes for HTTP, auth, sessions, mailer and security"
+2027-01-02T19:47:10Z,renesans/testing-phpunit,v0.1.0,Alex Ivlev,"PHPUnit assertion helpers for Renesans testing package (ResponseAssertions, MailerTester, FakeHttpClient)"
+2027-01-02T19:47:10Z,renesans/translation,v0.1.0,Alex Ivlev,"Renesans i18n translator with catalogs, pluralization, fallback and locale formatting"
+2027-01-02T19:47:10Z,renesans/two-factor,v0.1.0,Alex Ivlev,"Renesans TOTP/HOTP two-factor authentication, recovery codes and auth challenge flow"
+2027-01-02T19:47:10Z,renesans/validation,v0.1.0,Alex Ivlev,Renesans validation library with attribute-based constraints
+2027-01-02T19:47:10Z,renesans/webauthn,v0.1.0,Alex Ivlev,"Renesans WebAuthn/FIDO2 passkeys server ceremonies, CBOR and COSE verification"
+2027-01-02T19:47:10Z,renesans/webdav,v0.1.0,Alex Ivlev,"Renesans WebDAV Class 2 server with pluggable storage, property and lock backends"
+2027-01-02T19:47:10Z,renesans/webhooks,v0.1.0,Alex Ivlev,"Renesans webhooks: signed deliveries, SSRF-safe URL policy, retries, dead-letter and incoming verification"
+2027-01-02T19:47:10Z,renesans/websocket,v0.1.0,Alex Ivlev,Renesans coroutine WebSocket server and client (RFC 6455)
+2027-01-02T19:52:49Z,jamalnasir/safar,v1.0.0,Jamal Abdul Nasir,One Laravel-style API for flight and hotel search across suppliers.
+2027-01-02T19:56:14Z,cloakwp/acf-performance,v0.1.0,,Load ACF Pro block forms on demand and index local field definitions in WordPress.
+2027-01-02T20:09:35Z,expression-digital/statamic-rummage,1.0.0,Rummage,"Website search with AI answers, typo correction and filters."
