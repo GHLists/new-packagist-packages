@@ -1,0 +1,14 @@
+created_at,package,version,author,description
+2027-01-02T11:24:55Z,radioplatform/useragentkit,1.0.0,,"Turns a user agent into an app, system and device with versions and matching icons. Knows radio apps and smart speakers, and keeps its rules up to date."
+2027-01-02T11:29:52Z,fluxis/module-integration,1.2.0,Fluxis; Spindle,"Connects a Magento 2 shop to Fluxis: one-button connect, order, product and customer events, store facts and stock updates."
+2027-01-02T11:48:26Z,cantic/maze,v0.17.0,Cantic Ltd,"Logs attackers out of your website without telling them. Your visitors notice nothing. For Laravel, Symfony, Drupal and any other PHP website with Composer."
+2027-01-02T11:51:07Z,betech/m2-language-me,1.0.1,Betech d.o.o.,Montenegrin language pack for Magento 2 and Adobe Commerce: sr_Latn_ME translations and the module that makes the locale selectable
+2027-01-02T11:51:07Z,betech/m2-language-sr-cyrl-rs,1.3.0,Betech d.o.o.,"Serbian (Cyrillic, sr_Cyrl_RS) language pack for Magento 2 and Adobe Commerce"
+2027-01-02T11:51:07Z,betech/m2-language-sr-latn-rs,1.3.0,Betech d.o.o.,"Serbian (Latin, sr_Latn_RS) language pack for Magento 2 and Adobe Commerce"
+2027-01-02T11:51:07Z,betech/m2-language-sr-me,1.2.0,Betech d.o.o.,"Montenegrin (Latin, sr_Latn_ME) language pack for Magento 2 and Adobe Commerce"
+2027-01-02T11:51:07Z,betech/m2-language-sr-rs,1.3.0,Betech d.o.o.,Serbian language pack for Magento 2 and Adobe Commerce: Latin (sr_Latn_RS) and Cyrillic (sr_Cyrl_RS)
+2027-01-02T11:51:07Z,betech/m2-module-locale-me,1.1.1,Betech d.o.o.,Adds the Montenegrin locale (sr_Latn_ME) to the locales allowed in Magento 2 and Adobe Commerce
+2027-01-02T11:51:08Z,betech/m2-language-bs-ba,1.1.0,Betech d.o.o.,"Bosnian (Latin, bs_Latn_BA) language pack for Magento 2 and Adobe Commerce"
+2027-01-02T11:51:08Z,betech/m2-language-mk-mk,1.2.0,Betech d.o.o.,Macedonian (mk_MK) language pack for Magento 2 and Adobe Commerce
+2027-01-02T11:54:52Z,jamal/laravel-field-crypto,v0.1.0,,"Field-level encryption, masking and key rotation for Eloquent using libsodium (XChaCha20-Poly1305)."
+2027-01-02T12:11:05Z,bfsgradar/typo3-linktexte,v1.0.0,BFSG-Radar,"Dashboard-Widget für TYPO3: zeigt Links ohne aussagekräftigen Text („hier“, „mehr“, nackte Adressen, leere Links) in sichtbaren Inhaltselementen, mit Link zum Bearbeiten. Dashboard widget listing vague or empty link texts (accessibility, WCAG 2.4.4)."
