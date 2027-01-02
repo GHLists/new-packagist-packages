@@ -15,19 +15,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 16:21 UTC
+## Latest list — 2027-01-02 17:19 UTC
 
-New packages created between 2027-01-02 15:21 UTC and 2027-01-02 16:21 UTC.
+New packages created between 2027-01-02 16:21 UTC and 2027-01-02 17:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-02T16-21-21-918638Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-02T17-19-27-114692Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-02 15:44:34 | [possy/api-sdk](https://www.nuget.org/packages/possy%2Fapi-sdk) | v1.0.0 | Possy.ru | Официальный PHP SDK для API Possy.ru: товары, цены, штрихкоды, поиск, выгрузки… |
-| 2027-01-02 15:50:06 | [vpndetection/typo3](https://www.nuget.org/packages/vpndetection%2Ftypo3) | v1.0.0 | VPNDetection | Flags or refuses a TYPO3 form that somebody sends through a VPN, Tor or a proxy. |
-| 2027-01-02 15:51:59 | [pierreminiggio/telegram-bot-client](https://www.nuget.org/packages/pierreminiggio%2Ftelegram-bot-client) | 1.0.0 |  | A small Telegram Bot API client: messages, audio, inline buttons, message clean… |
-| 2027-01-02 15:56:54 | [tiny-blocks/phone](https://www.nuget.org/packages/tiny-blocks%2Fphone) | 1.0.0 | Gustavo Freze de Araujo Santos | Provides an immutable phone number value object for PHP that reads, validates,… |
-| 2027-01-02 16:08:06 | [drupal/clipboardjs_js](https://www.nuget.org/packages/drupal%2Fclipboardjs_js) | 2.0.11 |  | Installs the clipboard.js JavaScript library from npm for Drupal modules and th… |
+| 2027-01-02 16:39:21 | [erikwang2013/dm-php](https://www.nuget.org/packages/erikwang2013%2Fdm-php) | v1.2.1 | erik | Dameng (DM8) database driver for PHP: Eloquent ORM, think-orm and popular frame… |
+| 2027-01-02 16:40:24 | [typephp/tempest](https://www.nuget.org/packages/typephp%2Ftempest) | v1.0.0 |  | Zero-config .tphp discovery, config loading, and AOT dist/ integration for Temp… |
+| 2027-01-02 16:46:33 | [erikwang2013/opengauss-php](https://www.nuget.org/packages/erikwang2013%2Fopengauss-php) | v1.2.1 | erik | Huawei openGauss database driver for PHP - Eloquent/Laravel, ThinkPHP/think-orm… |
+| 2027-01-02 16:50:58 | [freeframework/core-service-page-controller](https://www.nuget.org/packages/freeframework%2Fcore-service-page-controller) | v1.0.0 | Aleksey Anikeev | A service for displaying 403 and 404 pages or launching a request processing se… |
+| 2027-01-02 17:08:03 | [erikwang2013/g-base-php](https://www.nuget.org/packages/erikwang2013%2Fg-base-php) | v1.1.0 | erik | PHP database driver for GBase databases (8a, 8s/8t, 8c) over PDO, with dialect… |
 
 ## Data source
 

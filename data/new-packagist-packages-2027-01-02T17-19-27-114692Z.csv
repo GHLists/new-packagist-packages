@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2027-01-02T16:39:21Z,erikwang2013/dm-php,v1.2.1,erik,"Dameng (DM8) database driver for PHP: Eloquent ORM, think-orm and popular framework integrations."
+2027-01-02T16:40:24Z,typephp/tempest,v1.0.0,,"Zero-config .tphp discovery, config loading, and AOT dist/ integration for Tempest PHP"
+2027-01-02T16:46:33Z,erikwang2013/opengauss-php,v1.2.1,erik,"Huawei openGauss database driver for PHP - Eloquent/Laravel, ThinkPHP/think-orm, webman, Hyperf, Yii2 and Yii3"
+2027-01-02T16:50:58Z,freeframework/core-service-page-controller,v1.0.0,Aleksey Anikeev,A service for displaying 403 and 404 pages or launching a request processing service from FreeFramework. Alpha version.
+2027-01-02T17:08:03Z,erikwang2013/g-base-php,v1.1.0,erik,"PHP database driver for GBase databases (8a, 8s/8t, 8c) over PDO, with dialect grammars, schema introspection and bridges for Laravel, ThinkPHP, Webman, Hyperf, Yii2 and Yii3."
