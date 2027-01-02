@@ -1,0 +1,3 @@
+created_at,package,version,author,description
+2027-01-02T08:09:03Z,wszdb/flarum-see-past-first-post,1.0.0,wszdb,Guests read only the first post; replies stay hidden server-side behind a permission. Encourages registration and limits bulk scraping of forum content.
+2027-01-02T08:19:30Z,wszdb/flarum-money-reward-chunks,1.0.0,wszdb,Publishes the missing lazy-loaded JS chunks of huoxin/money-reward on Flarum 2.
