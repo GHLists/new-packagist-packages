@@ -15,19 +15,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 17:19 UTC
+## Latest list — 2027-01-02 18:19 UTC
 
-New packages created between 2027-01-02 16:21 UTC and 2027-01-02 17:19 UTC.
+New packages created between 2027-01-02 17:19 UTC and 2027-01-02 18:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-02T17-19-27-114692Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-02T18-19-26-561683Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-02 16:39:21 | [erikwang2013/dm-php](https://www.nuget.org/packages/erikwang2013%2Fdm-php) | v1.2.1 | erik | Dameng (DM8) database driver for PHP: Eloquent ORM, think-orm and popular frame… |
-| 2027-01-02 16:40:24 | [typephp/tempest](https://www.nuget.org/packages/typephp%2Ftempest) | v1.0.0 |  | Zero-config .tphp discovery, config loading, and AOT dist/ integration for Temp… |
-| 2027-01-02 16:46:33 | [erikwang2013/opengauss-php](https://www.nuget.org/packages/erikwang2013%2Fopengauss-php) | v1.2.1 | erik | Huawei openGauss database driver for PHP - Eloquent/Laravel, ThinkPHP/think-orm… |
-| 2027-01-02 16:50:58 | [freeframework/core-service-page-controller](https://www.nuget.org/packages/freeframework%2Fcore-service-page-controller) | v1.0.0 | Aleksey Anikeev | A service for displaying 403 and 404 pages or launching a request processing se… |
-| 2027-01-02 17:08:03 | [erikwang2013/g-base-php](https://www.nuget.org/packages/erikwang2013%2Fg-base-php) | v1.1.0 | erik | PHP database driver for GBase databases (8a, 8s/8t, 8c) over PDO, with dialect… |
+| 2027-01-02 17:24:24 | [gooyer/framework](https://www.nuget.org/packages/gooyer%2Fframework) | v0.2.0 | Łukasz Grajewski | Minimal PHP framework on Swoole |
+| 2027-01-02 17:27:54 | [cloakwp/acf-presets](https://www.nuget.org/packages/cloakwp%2Facf-presets) | v0.2.0 |  | Reusable ACF fields and field sets for WordPress themes and plugins. |
+| 2027-01-02 18:02:09 | [klxm/search](https://www.nuget.org/packages/klxm%2Fsearch) | 1.0.0-beta.1 | Thomas Skerbis; KLXM Crossmed… | Website search for REDAXO 6: full-text index of the published pages with typo t… |
+| 2027-01-02 18:03:22 | [klxm/proxy](https://www.nuget.org/packages/klxm%2Fproxy) | 1.0.0-beta.1 | Thomas Skerbis; KLXM Crossmed… | Central proxy for external resources in REDAXO 6: addons register their sources… |
+| 2027-01-02 18:03:25 | [klxm/data_picker](https://www.nuget.org/packages/klxm%2Fdata_picker) | 1.0.0-beta.1 | Thomas Skerbis; KLXM Crossmed… | Data picker for REDAXO 6: search, pick and sort records of any table in modules… |
+| 2027-01-02 18:03:28 | [klxm/fluid_starter](https://www.nuget.org/packages/klxm%2Ffluid_starter) | 1.0.0-beta.1 | Thomas Skerbis; KLXM Crossmed… | fluid starter – the simple start with fluid plus (REDAXO 6): a small, ordinary… |
+| 2027-01-02 18:06:22 | [cloakwp/block-styles](https://www.nuget.org/packages/cloakwp%2Fblock-styles) | v0.1.0 |  | Compile scoped responsive, interaction and visibility CSS for headless WordPres… |
 
 ## Data source
 

@@ -1,0 +1,8 @@
+created_at,package,version,author,description
+2027-01-02T17:24:24Z,gooyer/framework,v0.2.0,Łukasz Grajewski,Minimal PHP framework on Swoole
+2027-01-02T17:27:54Z,cloakwp/acf-presets,v0.2.0,,Reusable ACF fields and field sets for WordPress themes and plugins.
+2027-01-02T18:02:09Z,klxm/search,1.0.0-beta.1,Thomas Skerbis; KLXM Crossmedia GmbH,"Website search for REDAXO 6: full-text index of the published pages with typo tolerance and stemming (Loupe, SQLite), no external service – reads the fields of any module, works with fluid"
+2027-01-02T18:03:22Z,klxm/proxy,1.0.0-beta.1,Thomas Skerbis; KLXM Crossmedia GmbH,"Central proxy for external resources in REDAXO 6: addons register their sources (allowed addresses, cache lifetime, size limits), the browser only talks to the own server; overview under System"
+2027-01-02T18:03:25Z,klxm/data_picker,1.0.0-beta.1,Thomas Skerbis; KLXM Crossmedia GmbH,"Data picker for REDAXO 6: search, pick and sort records of any table in modules, meta fields, YForm and fluid"
+2027-01-02T18:03:28Z,klxm/fluid_starter,1.0.0-beta.1,Thomas Skerbis; KLXM Crossmedia GmbH,"fluid starter – the simple start with fluid plus (REDAXO 6): a small, ordinary company website with the elements of kit NativeCSS – fresh installations start with it"
+2027-01-02T18:06:22Z,cloakwp/block-styles,v0.1.0,,"Compile scoped responsive, interaction and visibility CSS for headless WordPress blocks."
