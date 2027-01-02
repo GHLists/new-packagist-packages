@@ -15,17 +15,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 14:19 UTC
+## Latest list — 2027-01-02 15:21 UTC
 
-New packages created between 2027-01-02 13:18 UTC and 2027-01-02 14:19 UTC.
+New packages created between 2027-01-02 14:19 UTC and 2027-01-02 15:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-02T14-19-07-329633Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-02T15-21-52-658345Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-02 13:50:01 | [wszdb/flarum-notification-policy](https://www.nuget.org/packages/wszdb%2Fflarum-notification-policy) | v0.1.0 | wszdb | Allow administrators to force or disable in-app and email notification channels… |
-| 2027-01-02 13:59:27 | [blockberg/one-advanced](https://www.nuget.org/packages/blockberg%2Fone-advanced) | v0.2.0 | Yang | Advanced, an optional Collection of Floes for Blockberg that visitors can play… |
-| 2027-01-02 14:02:39 | [c975l/story-bundle](https://www.nuget.org/packages/c975l%2Fstory-bundle) | v1.0.0 | Laurent Marquet; 975L Communi… | Symfony bundle to write, read and proofread stories on the c975L core: comics a… |
+| 2027-01-02 15:07:30 | [fatihrizqon/laravel-workflow](https://www.nuget.org/packages/fatihrizqon%2Flaravel-workflow) | v0.1.0 |  | Sequential approval workflows with tenant isolation and audit history for Larav… |
 
 ## Data source
 
