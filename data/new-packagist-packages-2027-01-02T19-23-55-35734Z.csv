@@ -1,0 +1,10 @@
+created_at,package,version,author,description
+2027-01-02T18:29:10Z,j87nl/laravel-tado,v0.1.0,Johan Montenij,Reads tado X rooms and sets timed temperatures from a Laravel app.
+2027-01-02T18:33:32Z,skip-the-rest/flarum-software-cost,v1.0.1,Skip The Rest,"[cost tool=calendly people=7] in a post becomes what that tool costs for your number of people, with a link to its maker's own price page and the day it was seen there."
+2027-01-02T18:34:00Z,expression-digital/craft-rummage,1.0.1,,"Website search with AI answers, typo correction and filters. Works with Craft Commerce."
+2027-01-02T18:35:37Z,par/collections,v0.2.0,,Mutable and immutable collections for PHP that compare their elements by value.
+2027-01-02T18:35:37Z,par/stream,v0.1.0,,"Lazy steps over arrays, collections and generators for PHP, in the style of Java's streams."
+2027-01-02T18:37:29Z,yii2-extensions/ui-awesome,0.1.0,Wilmer Arambula,"UI Awesome forms for Yii2 models: fields, server and client validation on Yii 2.0 and 22.0."
+2027-01-02T18:47:02Z,uams-web/patches-loupe-php-loupe,v1.0.0,,Patches UAMS-Web repositories apply to loupe/loupe
+2027-01-02T18:47:11Z,kiltau/anchor,v1.0.0,Dmitrij Kiltau,"Anchors for content elements: editors name an element, links lead to it"
+2027-01-02T18:50:26Z,cloakwp/acf-migrations,v0.1.0,,"Plan, run and roll back ACF field migrations in WordPress."

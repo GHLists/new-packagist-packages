@@ -15,21 +15,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 18:19 UTC
+## Latest list — 2027-01-02 19:23 UTC
 
-New packages created between 2027-01-02 17:19 UTC and 2027-01-02 18:19 UTC.
+New packages created between 2027-01-02 18:19 UTC and 2027-01-02 19:23 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-02T18-19-26-561683Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-02T19-23-55-35734Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-02 17:24:24 | [gooyer/framework](https://www.nuget.org/packages/gooyer%2Fframework) | v0.2.0 | Łukasz Grajewski | Minimal PHP framework on Swoole |
-| 2027-01-02 17:27:54 | [cloakwp/acf-presets](https://www.nuget.org/packages/cloakwp%2Facf-presets) | v0.2.0 |  | Reusable ACF fields and field sets for WordPress themes and plugins. |
-| 2027-01-02 18:02:09 | [klxm/search](https://www.nuget.org/packages/klxm%2Fsearch) | 1.0.0-beta.1 | Thomas Skerbis; KLXM Crossmed… | Website search for REDAXO 6: full-text index of the published pages with typo t… |
-| 2027-01-02 18:03:22 | [klxm/proxy](https://www.nuget.org/packages/klxm%2Fproxy) | 1.0.0-beta.1 | Thomas Skerbis; KLXM Crossmed… | Central proxy for external resources in REDAXO 6: addons register their sources… |
-| 2027-01-02 18:03:25 | [klxm/data_picker](https://www.nuget.org/packages/klxm%2Fdata_picker) | 1.0.0-beta.1 | Thomas Skerbis; KLXM Crossmed… | Data picker for REDAXO 6: search, pick and sort records of any table in modules… |
-| 2027-01-02 18:03:28 | [klxm/fluid_starter](https://www.nuget.org/packages/klxm%2Ffluid_starter) | 1.0.0-beta.1 | Thomas Skerbis; KLXM Crossmed… | fluid starter – the simple start with fluid plus (REDAXO 6): a small, ordinary… |
-| 2027-01-02 18:06:22 | [cloakwp/block-styles](https://www.nuget.org/packages/cloakwp%2Fblock-styles) | v0.1.0 |  | Compile scoped responsive, interaction and visibility CSS for headless WordPres… |
+| 2027-01-02 18:29:10 | [j87nl/laravel-tado](https://www.nuget.org/packages/j87nl%2Flaravel-tado) | v0.1.0 | Johan Montenij | Reads tado X rooms and sets timed temperatures from a Laravel app. |
+| 2027-01-02 18:33:32 | [skip-the-rest/flarum-software-cost](https://www.nuget.org/packages/skip-the-rest%2Fflarum-software-cost) | v1.0.1 | Skip The Rest | [cost tool=calendly people=7] in a post becomes what that tool costs for your n… |
+| 2027-01-02 18:34:00 | [expression-digital/craft-rummage](https://www.nuget.org/packages/expression-digital%2Fcraft-rummage) | 1.0.1 |  | Website search with AI answers, typo correction and filters. Works with Craft C… |
+| 2027-01-02 18:35:37 | [par/collections](https://www.nuget.org/packages/par%2Fcollections) | v0.2.0 |  | Mutable and immutable collections for PHP that compare their elements by value. |
+| 2027-01-02 18:35:37 | [par/stream](https://www.nuget.org/packages/par%2Fstream) | v0.1.0 |  | Lazy steps over arrays, collections and generators for PHP, in the style of Jav… |
+| 2027-01-02 18:37:29 | [yii2-extensions/ui-awesome](https://www.nuget.org/packages/yii2-extensions%2Fui-awesome) | 0.1.0 | Wilmer Arambula | UI Awesome forms for Yii2 models: fields, server and client validation on Yii 2… |
+| 2027-01-02 18:47:02 | [uams-web/patches-loupe-php-loupe](https://www.nuget.org/packages/uams-web%2Fpatches-loupe-php-loupe) | v1.0.0 |  | Patches UAMS-Web repositories apply to loupe/loupe |
+| 2027-01-02 18:47:11 | [kiltau/anchor](https://www.nuget.org/packages/kiltau%2Fanchor) | v1.0.0 | Dmitrij Kiltau | Anchors for content elements: editors name an element, links lead to it |
+| 2027-01-02 18:50:26 | [cloakwp/acf-migrations](https://www.nuget.org/packages/cloakwp%2Facf-migrations) | v0.1.0 |  | Plan, run and roll back ACF field migrations in WordPress. |
 
 ## Data source
 
