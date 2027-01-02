@@ -1,0 +1,6 @@
+created_at,package,version,author,description
+2027-01-02T15:44:34Z,possy/api-sdk,v1.0.0,Possy.ru,"Официальный PHP SDK для API Possy.ru: товары, цены, штрихкоды, поиск, выгрузки и ценники"
+2027-01-02T15:50:06Z,vpndetection/typo3,v1.0.0,VPNDetection,"Flags or refuses a TYPO3 form that somebody sends through a VPN, Tor or a proxy."
+2027-01-02T15:51:59Z,pierreminiggio/telegram-bot-client,1.0.0,,"A small Telegram Bot API client: messages, audio, inline buttons, message cleanup and webhook updates"
+2027-01-02T15:56:54Z,tiny-blocks/phone,1.0.0,Gustavo Freze de Araujo Santos,"Provides an immutable phone number value object for PHP that reads, validates, formats, and masks the numbers of every country, with E.164 as the value to store."
+2027-01-02T16:08:06Z,drupal/clipboardjs_js,2.0.11,,Installs the clipboard.js JavaScript library from npm for Drupal modules and themes.
