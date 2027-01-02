@@ -1,0 +1,5 @@
+created_at,package,version,author,description
+2027-01-02T06:42:00Z,amenalseady11/laravel-pdf-generator,v1.0.0,Ameen Naji,"HTML to PDF for Laravel and PHP with native Arabic and RTL support, 17 built-in Arabic fonts and S3 storage. Extends DomPDF with letter shaping, bidi reordering and RTL tables, plus invoice and report templates."
+2027-01-02T06:46:58Z,absensindo/laravel-sdk,v1.0.0,Absensindo,Laravel integration for Absensindo RFID attendance devices.
+2027-01-02T07:00:19Z,alekth85/laravel-tdd-lens,v0.1.0,alekth85,"Trace SQL in Laravel feature tests, detect repeated queries and missing ownership filters, and optionally review traces with OpenAI."
+2027-01-02T07:18:38Z,jovian/topside-harfbuzz,0.12.0,Angel Gonzalez,"Text set by HarfBuzz for Venusian Topside, drawn by the graphics card (A VenusianPHP Framework)"

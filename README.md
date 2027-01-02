@@ -15,20 +15,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 06:20 UTC
+## Latest list — 2027-01-02 07:21 UTC
 
-New packages created between 2027-01-02 05:21 UTC and 2027-01-02 06:20 UTC.
+New packages created between 2027-01-02 06:20 UTC and 2027-01-02 07:21 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-02T06-20-18-143284Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-02T07-21-59-166682Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-02 05:23:32 | [vedika-io/vedika-sdk](https://www.nuget.org/packages/vedika-io%2Fvedika-sdk) | v0.1.0 |  | The PHP client for the Vedika astrology API. |
-| 2027-01-02 05:33:41 | [cloakwp/media-references](https://www.nuget.org/packages/cloakwp%2Fmedia-references) | v0.1.0 |  | Find image attachments in WordPress posts, blocks and ACF fields. |
-| 2027-01-02 05:41:59 | [cloakwp/yoast](https://www.nuget.org/packages/cloakwp%2Fyoast) | v0.1.0 |  | Rewrite Yoast schema URLs and add FAQ and service data to WordPress page graphs. |
-| 2027-01-02 05:49:14 | [arca-facturacion/arca-facturacion](https://www.nuget.org/packages/arca-facturacion%2Farca-facturacion) | v0.4.1 | Javier Ghio | Integracion guiada y segura de facturacion electronica ARCA para PHP. |
-| 2027-01-02 06:01:51 | [itrukhin/bxkint](https://www.nuget.org/packages/itrukhin%2Fbxkint) | v1.0.0 | Ivan Trukhin | Permanent Kint debug info for admin user in 1C-Bitrix |
-| 2027-01-02 06:13:47 | [as-labs/as-freelancer-theme](https://www.nuget.org/packages/as-labs%2Fas-freelancer-theme) | 1.0.0 | Ayush Singh | AS Freelancer Theme - Modern animated freelancer portfolio theme for TYPO3 v14:… |
+| 2027-01-02 06:42:00 | [amenalseady11/laravel-pdf-generator](https://www.nuget.org/packages/amenalseady11%2Flaravel-pdf-generator) | v1.0.0 | Ameen Naji | HTML to PDF for Laravel and PHP with native Arabic and RTL support, 17 built-in… |
+| 2027-01-02 06:46:58 | [absensindo/laravel-sdk](https://www.nuget.org/packages/absensindo%2Flaravel-sdk) | v1.0.0 | Absensindo | Laravel integration for Absensindo RFID attendance devices. |
+| 2027-01-02 07:00:19 | [alekth85/laravel-tdd-lens](https://www.nuget.org/packages/alekth85%2Flaravel-tdd-lens) | v0.1.0 | alekth85 | Trace SQL in Laravel feature tests, detect repeated queries and missing ownersh… |
+| 2027-01-02 07:18:38 | [jovian/topside-harfbuzz](https://www.nuget.org/packages/jovian%2Ftopside-harfbuzz) | 0.12.0 | Angel Gonzalez | Text set by HarfBuzz for Venusian Topside, drawn by the graphics card (A Venusi… |
 
 ## Data source
 
