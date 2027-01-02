@@ -15,21 +15,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 13:18 UTC
+## Latest list — 2027-01-02 14:19 UTC
 
-New packages created between 2027-01-02 12:20 UTC and 2027-01-02 13:18 UTC.
+New packages created between 2027-01-02 13:18 UTC and 2027-01-02 14:19 UTC.
 
-[Full CSV](data/new-packagist-packages-2027-01-02T13-18-41-26792Z.csv)
+[Full CSV](data/new-packagist-packages-2027-01-02T14-19-07-329633Z.csv)
 
 | Created (UTC) | Package | Version | Author | Description |
 | :------------ | :------ | :------ | :------ | :----------- |
-| 2027-01-02 12:20:37 | [ssaezba/datamodel-rdf](https://www.nuget.org/packages/ssaezba%2Fdatamodel-rdf) | 0.1.0 | Sergio Sáez | RDF serialization (RDF/XML, Turtle) compatible with OSLC and HTTP resolver of r… |
-| 2027-01-02 12:29:11 | [baidouabdellah/laravel-relay-sync](https://www.nuget.org/packages/baidouabdellah%2Flaravel-relay-sync) | v1.0.0 |  | Bidirectional encrypted Laravel callbacks with durable retries, topic handlers… |
-| 2027-01-02 12:46:17 | [karabella/laravel-multifactor](https://www.nuget.org/packages/karabella%2Flaravel-multifactor) | v1.0.0 | Karabella | Двухфакторная авторизация через Multifactor (multifactor.ru) для Laravel + Iner… |
-| 2027-01-02 12:50:18 | [pdmfc/nova-ai-filters](https://www.nuget.org/packages/pdmfc%2Fnova-ai-filters) | v1.0.0 | João Mendonça | Filter Laravel Nova resources by describing what you are looking for. AI fills… |
-| 2027-01-02 13:03:34 | [msstc4phpext/html-sanitizer](https://www.nuget.org/packages/msstc4phpext%2Fhtml-sanitizer) | 0.1.0 | Maxim Shamaev | Cleans untrusted HTML; written in Rust, configured like HTMLPurifier |
-| 2027-01-02 13:04:17 | [kikpin/pinterest-presets](https://www.nuget.org/packages/kikpin%2Fpinterest-presets) | v1.0.0 | Faraz Xavier | Zero-dependency PHP library for Pinterest and Open Graph image dimension preset… |
-| 2027-01-02 13:06:14 | [linna/psr7](https://www.nuget.org/packages/linna%2Fpsr7) | v0.1.0 | Sebastian Rapetti | Linna PSR-7 implementation |
+| 2027-01-02 13:50:01 | [wszdb/flarum-notification-policy](https://www.nuget.org/packages/wszdb%2Fflarum-notification-policy) | v0.1.0 | wszdb | Allow administrators to force or disable in-app and email notification channels… |
+| 2027-01-02 13:59:27 | [blockberg/one-advanced](https://www.nuget.org/packages/blockberg%2Fone-advanced) | v0.2.0 | Yang | Advanced, an optional Collection of Floes for Blockberg that visitors can play… |
+| 2027-01-02 14:02:39 | [c975l/story-bundle](https://www.nuget.org/packages/c975l%2Fstory-bundle) | v1.0.0 | Laurent Marquet; 975L Communi… | Symfony bundle to write, read and proofread stories on the c975L core: comics a… |
 
 ## Data source
 

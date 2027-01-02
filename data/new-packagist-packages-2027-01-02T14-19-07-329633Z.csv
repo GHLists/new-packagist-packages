@@ -1,0 +1,4 @@
+created_at,package,version,author,description
+2027-01-02T13:50:01Z,wszdb/flarum-notification-policy,v0.1.0,wszdb,Allow administrators to force or disable in-app and email notification channels for each notification type.
+2027-01-02T13:59:27Z,blockberg/one-advanced,v0.2.0,Yang,"Advanced, an optional Collection of Floes for Blockberg that visitors can play with."
+2027-01-02T14:02:39Z,c975l/story-bundle,v1.0.0,Laurent Marquet; 975L Community,"Symfony bundle to write, read and proofread stories on the c975L core: comics and novels, their characters, places and plan, a reader turning the pages from cover to cover, corrections accepted or refused, approval page by page and a PDF export."
